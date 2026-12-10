@@ -202,9 +202,7 @@ export default function Page() {
           muted={muted}
           promptCount={BERKELEY_PROMPTS.length}
           onStartToday={() => startDate(todayKey)}
-          onGauntlet={startGauntlet}
           onArchive={() => setArchiveOpen(true)}
-          onBearTrap={() => setView("beartrap")}
           onRanked={() => setRankedOpen(true)}
           onToggleTheme={toggleTheme}
           onToggleMute={toggleMute}
