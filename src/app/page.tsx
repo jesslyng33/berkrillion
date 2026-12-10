@@ -9,6 +9,7 @@ import GameArena from "@/components/GameArena";
 import RankedModal from "@/components/RankedModal";
 import ResultsReceipt from "@/components/ResultsReceipt";
 import { DivisionEmblem, fmt, TierChip } from "@/components/ui";
+import BearMascot from "@/components/BearMascot";
 import { BERKELEY_PROMPTS, TOTAL_ENTITIES } from "@/data/berkeleyPrompts";
 import type { PackId, Prompt } from "@/data/schema";
 import { dayNumber, pacificDateKey, prettyDate, promptsForDate, randomPrompts, ROUNDS_PER_DAY } from "@/lib/dailySeed";
@@ -232,6 +233,8 @@ export default function Page() {
             <>
               <section className="card overflow-hidden">
                 <div className="grid gap-4 p-4 sm:p-6 md:grid-cols-[1.25fr_1fr] md:items-center">
+                  <div className="flex items-start gap-3">
+                  <BearMascot size={110} className="hidden shrink-0 sm:block" />
                   <div>
                     <p className="pill bg-gold text-[#18181B]">Daily Climb #{dayNumber(todayKey)}</p>
                     <h1 className="mt-3 font-display text-[2.1rem] font-black leading-[1.02] sm:text-5xl">
@@ -241,6 +244,7 @@ export default function Page() {
                       Seven Berkeley prompts, 25 seconds each. Any valid answer scores, but the rarer it is the more
                       you earn, and every point climbs you 3 feet from BART Plaza toward Grizzly Peak.
                     </p>
+                  </div>
                   </div>
                   <div className="rounded-lg border-2 border-ink bg-canvas p-4">
                     {todayRecord ? (
