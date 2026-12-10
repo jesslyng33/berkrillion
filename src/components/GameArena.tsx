@@ -27,6 +27,11 @@ export const CATEGORY_LABEL: Record<string, string> = {
   outdoors: "Parks & Hills",
   culture: "Culture",
   life: "Berkeley Life",
+  academic: "Academic",
+  clubs: "Clubs",
+  people: "People",
+  greek: "Frats & Sororities",
+  places: "Food & Places",
 };
 
 type Phase = "ready" | "read" | "active" | "checking" | "reveal";
