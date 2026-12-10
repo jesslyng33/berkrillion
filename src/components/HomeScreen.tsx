@@ -1,31 +1,29 @@
 "use client";
 
-import { CalendarDays, Flame, Moon, Sun, Swords, Users, Volume2, VolumeX } from "lucide-react";
-import { DivisionEmblem, fmt, TierChip } from "@/components/ui";
-import type { DailyRecord } from "@/store/useGameStore";
-import { tierInfo, TIER_LIST } from "@/lib/resolver";
-import type { divisionFor } from "@/lib/ranked";
+import { CalendarDays, Flame, Moon, Sun, Volume2, VolumeX } from "lucide-react";
+import { fmt } from "@/components/ui";
+import { useEffect, useState } from "react";
+import { pacificDateKey } from "@/lib/dailySeed";
+import { fetchBoard, type Board } from "@/lib/leaderboard";
+import { PLAYER_NAME_MAX, type DailyRecord } from "@/store/useGameStore";
+import { SUMMIT_POINTS } from "@/components/CampanileScene";
 
 interface Props {
   dayNumber: number;
   dateLabel: string;
   todayRecord?: DailyRecord;
+  playerName: string;
+  onPlayerNameChange: (name: string) => void;
   streak: number;
-  mmr: number;
-  division: ReturnType<typeof divisionFor>;
   theme: "day" | "night";
   muted: boolean;
-  promptCount: number;
   onStartToday: () => void;
-  onGauntlet: () => void;
   onArchive: () => void;
-  onBearTrap: () => void;
-  onRanked: () => void;
   onToggleTheme: () => void;
   onToggleMute: () => void;
 }
 
-/** Home: the Campanile scene stays visible, with the title on top, panels at the sides and the main buttons at the bottom. */
+/** Home: the Campanile scene stays visible, with the title on top and the main buttons at the bottom. */
 export default function HomeScreen(p: Props) {
   const played = !!p.todayRecord;
 
@@ -36,9 +34,8 @@ export default function HomeScreen(p: Props) {
         <span className="pill bg-surface" title="Daily streak" aria-label={`${p.streak} day streak`}>
           <Flame size={12} className="text-crimson" /> <span className="font-mono">{p.streak}</span>
         </span>
-        <button className="btn btn-sm gap-1.5 px-1.5 sm:px-2.5" onClick={p.onRanked} aria-label={`Ranked ladder: ${p.division.name}, ${p.mmr} MMR`}>
-          <DivisionEmblem id={p.division.id} size={22} />
-          <span className="font-mono text-xs">{fmt(p.mmr)}</span>
+        <button className="btn btn-icon" onClick={p.onArchive} aria-label="Past climbs" title="Past climbs">
+          <CalendarDays size={18} />
         </button>
         <button className="btn btn-icon" onClick={p.onToggleTheme} aria-label={p.theme === "day" ? "Switch to night mode" : "Switch to day mode"}>
           {p.theme === "day" ? <Moon size={18} /> : <Sun size={18} />}
@@ -57,84 +54,45 @@ export default function HomeScreen(p: Props) {
           BERKRILLION
         </h1>
         <p className="mx-auto mt-3 w-fit rounded-md border-2 border-ink bg-surface px-3 py-1 font-mono text-[11px] font-bold uppercase tracking-widest sm:text-xs" style={{ boxShadow: "3px 3px 0 var(--shadow)" }}>
-          Daily Climb #{p.dayNumber} · 7 prompts · 25 sec each · new every midnight
+          7 prompts · 25 seconds each · rarer answers climb higher
         </p>
+
+        {/* collapsible rules, closed by default */}
+        <details className="group mx-auto mt-3 w-fit max-w-lg text-left">
+          <summary
+            className="mx-auto w-fit cursor-pointer list-none rounded-md border-2 border-ink/30 bg-surface/60 px-3 py-1 font-mono text-[11px] font-bold uppercase tracking-widest text-ink/60 backdrop-blur-sm transition-colors hover:bg-surface/80 hover:text-ink/80 sm:text-xs [&::-webkit-details-marker]:hidden"
+          >
+            <span className="inline-block transition-transform group-open:rotate-90">▸</span> How to play
+          </summary>
+          <ul
+            className="mt-2 grid gap-1.5 rounded-md border-2 border-ink/30 bg-surface/75 px-4 py-3 font-mono text-[11px] font-bold uppercase leading-snug tracking-wide text-ink/75 backdrop-blur-sm sm:text-xs"
+          >
+            <li>7 prompts a day. Every Bear gets the same ones.</li>
+            <li>25 seconds to name one Berkeley thing. Misses don&apos;t end the round, so keep guessing.</li>
+            <li>Obvious answers barely leave the steps. Deep cuts send your bear up the Campanile.</li>
+            <li className="sm:whitespace-nowrap">{SUMMIT_POINTS} points reaches the spire.</li>
+            <li>One ranked climb per day. Replays are just for fun.</li>
+          </ul>
+        </details>
       </header>
 
-      {/* side panels (stack under the buttons on small screens) */}
-      <div className="mt-6 flex flex-1 flex-col gap-4 lg:mt-0 lg:flex-row lg:items-start lg:justify-between lg:pt-10">
-        {/* left: today + modes */}
-        <section className="card order-2 w-full p-4 lg:order-1 lg:w-[300px]" aria-label="Today and game modes">
-          <h2 className="font-display text-xl font-black">Today</h2>
-          {played && p.todayRecord ? (
-            <div className="mt-2">
-              <p className="font-mono text-3xl font-extrabold leading-none">{fmt(p.todayRecord.score)} pts</p>
-              <p className="mt-1 font-mono text-xs font-bold text-muted">
-                {fmt(p.todayRecord.feet)} ft{p.todayRecord.delta !== null && <span className="text-moss"> · ▲ +{p.todayRecord.delta} LP</span>}
-              </p>
-              <p className="mt-1 text-lg tracking-widest" aria-label="Tiers earned">
-                {p.todayRecord.tiers.map((t) => tierInfo(t).emoji).join(" ")}
-              </p>
-              {p.todayRecord.catchName && <p className="truncate text-xs font-bold">Best: {p.todayRecord.catchName}</p>}
-            </div>
-          ) : (
-            <p className="mt-1 text-sm font-medium text-muted">Same seven prompts for everyone. Your first run counts toward your MMR.</p>
-          )}
+      {/* empty middle keeps the tower in view */}
+      <div className="flex-1" />
 
-          <h2 className="mt-4 font-display text-xl font-black">More ways to play</h2>
-          <div className="mt-2 grid gap-2">
-            <ModeButton icon={<Swords size={16} />} title="Ranked Gauntlet" blurb="5 prompts vs a ghost rival. Win or lose LP." onClick={p.onGauntlet} />
-            <ModeButton icon={<CalendarDays size={16} />} title="Archive & Packs" blurb="Replay past days or drill a themed pack." onClick={p.onArchive} />
-            <ModeButton icon={<Users size={16} />} title="Bear Trap" blurb="2–8 players, one keyboard, three lives." onClick={p.onBearTrap} />
-          </div>
-        </section>
-
-        {/* right: how it works */}
-        <section className="card order-3 w-full p-4 lg:w-[320px]" aria-label="How it works">
-          <h2 className="font-display text-xl font-black">How it works</h2>
-          <ul className="mt-2 grid gap-2 text-sm font-medium leading-snug">
-            <li>
-              <b>Name anything Berkeley</b> that fits the prompt. Wrong guesses don't end the round, so keep trying until the 25 seconds run out.
-            </li>
-            <li>
-              <b>Rarer climbs higher.</b> Obvious answers barely move you. Deep cuts send your bear up the Campanile.
-            </li>
-            <li>
-              <b>Be quick.</b> Locking in early adds a speed bonus.
-            </li>
-          </ul>
-          <ul className="mt-3 flex flex-wrap gap-1.5" aria-label="Rarity tiers">
-            {[...TIER_LIST]
-              .filter((t) => t.pts > 0)
-              .map((t) => (
-                <li key={t.pts} className="flex items-center gap-1">
-                  <TierChip pts={t.pts} />
-                  <span className="font-mono text-[11px] font-extrabold">{t.pts}</span>
-                </li>
-              ))}
-          </ul>
-        </section>
-
-        {/* center spacer keeps the tower visible between the panels on wide screens */}
-        <div className="order-1 hidden flex-1 lg:order-2 lg:block" />
+      {/* left column: name + leaderboard (wide screens only) */}
+      <div className="absolute left-5 top-1/2 hidden w-60 -translate-y-1/2 flex-col gap-3 lg:flex">
+        <NameBox name={p.playerName} onChange={p.onPlayerNameChange} />
+        <Leaderboard dayNumber={p.dayNumber} today={p.todayRecord} name={p.playerName} />
       </div>
 
       {/* main buttons + footer */}
-      <div className="mx-auto mt-6 flex w-full max-w-xl flex-col items-center gap-3 lg:mt-auto">
-        <div className="flex w-full flex-col gap-3 sm:flex-row">
-          <button className="btn btn-gold flex-1 py-4 text-lg" onClick={p.onStartToday} autoFocus>
-            {played ? "Replay today (unranked)" : "Start today's climb"} <span className="kbd">Enter</span>
-          </button>
-          <button className="btn flex-1 py-4 text-lg" onClick={p.onArchive}>
-            Practice climb
-          </button>
-        </div>
+      <div className="mx-auto mt-6 flex w-full max-w-xl flex-col items-center gap-3">
+        <button className="btn btn-gold w-full max-w-sm py-4 text-lg" onClick={p.onStartToday} autoFocus>
+          {played ? "Replay today's climb" : "Start today's climb"} <span className="kbd">Enter</span>
+        </button>
         <p className="flex flex-wrap justify-center gap-2 text-[11px] font-semibold">
           <span className="rounded-md border-2 border-ink bg-surface px-2 py-0.5">
-            BerKrillion #{p.dayNumber} · {p.dateLabel}
-          </span>
-          <span className="rounded-md border-2 border-ink bg-surface px-2 py-0.5">
-            {p.promptCount} prompts · instant matching with typo suggestions
+            Berkrillion #{p.dayNumber} · {p.dateLabel}
           </span>
         </p>
       </div>
@@ -142,13 +100,113 @@ export default function HomeScreen(p: Props) {
   );
 }
 
-function ModeButton({ icon, title, blurb, onClick }: { icon: React.ReactNode; title: string; blurb: string; onClick: () => void }) {
+const BOARD_ROWS = 5;
+const BOARD_REFRESH_MS = 60_000;
+
+/**
+ * Today's leaderboard on the left of the home screen (wide screens only), from /api/scores.
+ * Shows the top rows, plus the player's own row if they're further down.
+ * Until Supabase is set up it falls back to just the player's own score.
+ */
+function Leaderboard({ dayNumber, today, name }: { dayNumber: number; today?: DailyRecord; name: string }) {
+  const [board, setBoard] = useState<Board | null>(null);
+
+  useEffect(() => {
+    let live = true;
+    const load = () =>
+      fetchBoard(pacificDateKey())
+        .then((b) => live && setBoard(b))
+        .catch(() => live && setBoard({ available: false }));
+    load();
+    const id = window.setInterval(load, BOARD_REFRESH_MS);
+    return () => {
+      live = false;
+      window.clearInterval(id);
+    };
+  }, [today?.score]);
+
+  const top = board?.available ? (board.top ?? []).slice(0, BOARD_ROWS) : [];
+  const me = board?.available ? board.me : null;
+  const meInTop = !!me && top.some((r) => r.rank === me.rank && r.name === me.name && r.score === me.score);
+
   return (
-    <button className="btn h-auto flex-col items-start gap-0.5 px-3 py-2 text-left" onClick={onClick}>
-      <span className="flex items-center gap-2 self-start font-display text-base font-black">
-        {icon} {title}
+    <aside
+      className="rounded-md border-2 border-ink/25 bg-surface/55 px-4 py-3 font-mono text-ink/70 backdrop-blur-sm"
+      aria-label="Leaderboard"
+    >
+      <h2 className="text-[11px] font-bold uppercase tracking-widest text-ink/60">Leaderboard · #{dayNumber}</h2>
+      <ol className="mt-2 grid gap-1 text-xs font-bold">
+        {board?.available ? (
+          <>
+            {top.map((r, i) => {
+              const mine = meInTop && me && r.rank === me.rank && r.name === me.name && r.score === me.score;
+              return (
+                <li
+                  key={i}
+                  className={`flex items-center justify-between gap-2 rounded px-2 py-1 ${mine ? "bg-gold/25 text-ink/80" : ""}`}
+                >
+                  <span className="truncate">
+                    {r.rank}. {r.name}
+                  </span>
+                  <span className="shrink-0">{fmt(r.score)} pts</span>
+                </li>
+              );
+            })}
+            {top.length === 0 && <li className="px-2 py-1 text-ink/45">No climbs yet today. Be the first.</li>}
+            {me && !meInTop && (
+              <li className="mt-1 flex items-center justify-between gap-2 rounded bg-gold/25 px-2 py-1 text-ink/80">
+                <span className="truncate">
+                  {me.rank}. {me.name}
+                </span>
+                <span className="shrink-0">{fmt(me.score)} pts</span>
+              </li>
+            )}
+          </>
+        ) : (
+          <li className="flex items-center justify-between rounded bg-gold/25 px-2 py-1 text-ink/80">
+            <span className="truncate">{name.trim() || "You"}</span>
+            <span>{today ? `${fmt(today.score)} pts` : "not played"}</span>
+          </li>
+        )}
+      </ol>
+      <p className="mt-2 text-[10px] font-semibold uppercase tracking-wide text-ink/45">
+        {board === null
+          ? "Loading…"
+          : board.available
+            ? `${fmt(board.total ?? 0)} climber${board.total === 1 ? "" : "s"} today`
+            : "Live rankings coming soon"}
+      </p>
+    </aside>
+  );
+}
+
+/** "Your name" box above the leaderboard, in the same boxed style as the subtitle. Saved in the browser. */
+function NameBox({ name, onChange }: { name: string; onChange: (name: string) => void }) {
+  return (
+    <label
+      className="block rounded-md border-2 border-ink bg-surface px-3 py-2 font-mono"
+      style={{ boxShadow: "3px 3px 0 var(--shadow)" }}
+    >
+      <span className="text-[11px] font-bold uppercase tracking-widest">Your name:</span>
+      <input
+        className="mt-1 w-full rounded border-2 border-ink bg-canvas px-2 py-1 text-sm font-bold outline-none focus:border-gold"
+        value={name}
+        maxLength={PLAYER_NAME_MAX}
+        placeholder="You"
+        autoComplete="nickname"
+        spellCheck={false}
+        onChange={(e) => onChange(e.target.value)}
+        onKeyDown={(e) => {
+          // Keep Enter here from starting the climb; just finish editing.
+          if (e.key === "Enter") {
+            e.stopPropagation();
+            e.currentTarget.blur();
+          }
+        }}
+      />
+      <span className="mt-1.5 block text-[10px] font-semibold leading-snug text-ink/60">
+        Add your name before you climb to show up on the leaderboard.
       </span>
-      <span className="text-xs font-medium text-muted">{blurb}</span>
-    </button>
+    </label>
   );
 }

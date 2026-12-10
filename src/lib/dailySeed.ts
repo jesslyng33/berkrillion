@@ -1,7 +1,7 @@
 import type { Prompt } from "@/data/schema";
 
 /** Day #1 of BERKRILLION, as a Pacific-time calendar date. */
-export const LAUNCH_DATE = "2026-10-30";
+export const LAUNCH_DATE = "2026-12-10";
 export const ROUNDS_PER_DAY = 7;
 
 export function mulberry32(seed: number): () => number {

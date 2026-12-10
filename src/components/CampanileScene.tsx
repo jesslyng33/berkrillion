@@ -9,15 +9,21 @@
  *   sky (fixed) → horizon (0.08×) → clouds (0.55×) → tower + campus (1×) → foreground trees (1.35×)
  *
  * Tuning:
- *   SUMMIT_FEET   game feet (3 ft per point) needed to reach the belfry
+ *   FEET_PER_POINT (in lib/resolver) sets how fast the bear climbs
  *   COMPARISONS   height markers beside the tower, in real tower feet
  */
 
 import { AnimatePresence, motion, useMotionValue, useReducedMotion, useSpring, useTransform } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
+import { FEET_PER_POINT, TOWER_FT } from "@/lib/resolver";
 
-export const SUMMIT_FEET = 1500; // 500 pts × 3 ft/pt — a strong run reaches the top
-const TOWER_FT = 307; // real height of Sather Tower
+export { TOWER_FT };
+/** Points needed to reach the top of the tower. */
+export const SUMMIT_POINTS = Math.round(TOWER_FT / FEET_PER_POINT);
+export const SUMMIT_FEET = TOWER_FT;
+
+/** Game feet are already feet up the real 307 ft tower; this just keeps them in range. */
+export const towerFeetFor = (feet: number): number => Math.round(Math.min(TOWER_FT, Math.max(0, feet)));
 const PERCH_FT = 245; // the climber stops on the ledge under the belfry
 const TOWER_SCREENS = 3.4; // tower height in viewport heights
 
@@ -36,14 +42,14 @@ const NIGHT_FILTER = "brightness(0.42) saturate(0.75) hue-rotate(-8deg)";
 // Berkeley landmarks at the same height. approx = estimated from the number of stories, not a published figure.
 type Comparison = { ft: number; label: string; approx?: boolean };
 const COMPARISONS: Comparison[] = [
-  { ft: 60, label: "Wheeler Hall (4 stories)", approx: true },
-  { ft: 100, label: "Doe Library (9 stories)", approx: true },
+  { ft: 60, label: "Wheeler Hall", approx: true },
+  { ft: 100, label: "Doe Library", approx: true },
   { ft: 195, label: "Tallest building in Berkeley" }, // Residence Inn, downtown
   { ft: 200, label: "Campanile observation deck" },
   { ft: 285, label: "Stanford's Hoover Tower" },
   { ft: 307, label: "Top of the Campanile" },
 ];
-const ftLabel = (c: Comparison) => `${c.approx ? "≈" : ""}${c.ft} ft`;
+const ftLabel = (c: Comparison) => `${c.ft} ft`;
 
 function useViewport() {
   const [size, setSize] = useState({ w: 1200, h: 800 });
@@ -92,28 +98,48 @@ interface Props {
   mode?: "home" | "run";
 }
 
+/** How far the scene zooms in during a game (1 = no zoom). */
+const RUN_ZOOM = 1.25;
+/** Speed of the zoom and camera move when a game starts or ends. Lower stiffness = slower (this settles in ~5s). */
+const CAMERA_EASE = { stiffness: 1.5, damping: 3 };
+
 export default function CampanileScene({ feet: realFeet, night, mode = "home" }: Props) {
   const override = useClimbOverride();
   const feet = override ?? realFeet;
   const { w, h } = useViewport();
   const L = layoutFor(h);
   const reduce = useReducedMotion();
-  const focus = mode === "run" ? 0.5 : 0.42; // climber's height on screen, as a fraction from the bottom
+  const focus = mode === "run" ? 0.37 : 0.42; // climber's height on screen, as a fraction from the bottom
 
   const target = Math.min(1, Math.max(0, feet / SUMMIT_FEET));
-  const progress = useSpring(target, { stiffness: 38, damping: 16, mass: 1.3 });
+  const progress = useSpring(target, { stiffness: 16, damping: 12, mass: 1.3 }); // lower stiffness = slower climb
   useEffect(() => progress.set(target), [target, progress]);
 
   const hMv = useMotionValue(h);
-  const focusMv = useMotionValue(focus);
+  // Camera framing eases between home and game together with the zoom, so starting a climb is one smooth move.
+  const focusMv = useSpring(focus, CAMERA_EASE);
   // On the home screen the ground stays pinned to the bottom edge; during a run it lifts above the game panel.
   // During a run the ground lifts only by about the game card's height (as a fraction of the screen),
   // so the campus art still reaches the bottom edge instead of leaving a plain fill below it.
   const RUN_LIFT = 0.13;
-  const floorMv = useMotionValue(mode === "run" ? -RUN_LIFT : 0);
+  const floorMv = useSpring(mode === "run" ? -RUN_LIFT : 0, CAMERA_EASE);
   useEffect(() => hMv.set(h), [h, hMv]);
   useEffect(() => focusMv.set(focus), [focus, focusMv]);
   useEffect(() => floorMv.set(mode === "run" ? -RUN_LIFT : 0), [mode, floorMv]);
+
+  // During a run the whole scene zooms in a little toward the middle of the screen, so the climb is the focus.
+  const zoom = useSpring(1, CAMERA_EASE);
+  useEffect(() => zoom.set(mode === "run" && !reduce ? RUN_ZOOM : 1), [mode, reduce, zoom]);
+
+  // Going home snaps straight back to the base: no panning down the tower or sliding the bear down.
+  // (Declared after the effects above so it cancels the animations they just started.)
+  useEffect(() => {
+    if (mode !== "home" || target !== 0) return;
+    progress.jump(0);
+    zoom.jump(1);
+    focusMv.jump(focus);
+    floorMv.jump(0);
+  }, [mode, target, focus, progress, zoom, focusMv, floorMv]);
 
   const climberY = useTransform([progress, hMv], ([p, hv]: number[]) => ftToY(layoutFor(hv), Math.min(p * TOWER_FT, PERCH_FT)));
   const cam = useTransform([climberY, hMv, focusMv, floorMv], ([y, hv, f, floor]: number[]) => {
@@ -127,6 +153,7 @@ export default function CampanileScene({ feet: realFeet, night, mode = "home" }:
   const yFront = useTransform(cam, (v) => (v > 0 ? v * 1.35 : v)); // stays planted when the ground is lifted
   const highSky = useTransform(progress, [0, 1], [0, 1]);
 
+
   // Each time the climb goes up: pop the points and animate the climber.
   const [pop, setPop] = useState<{ id: number; pts: number } | null>(null);
   const [climbing, setClimbing] = useState(false);
@@ -137,16 +164,18 @@ export default function CampanileScene({ feet: realFeet, night, mode = "home" }:
     if (gained <= 0) return;
     setPop({ id: Date.now(), pts: Math.round(gained / 3) });
     setClimbing(true);
-    const id = window.setTimeout(() => setClimbing(false), 2200);
+    const id = window.setTimeout(() => setClimbing(false), 3400);
     return () => window.clearTimeout(id);
   }, [feet]);
 
   const climbedFt = Math.round(target * TOWER_FT);
-  const nextUp = COMPARISONS.find((c) => c.ft > climbedFt);
   const roomForLabels = mode === "run" && w > L.towerW + 380; // height markers only during a game
   const bearH = Math.max(52, h * 0.1);
   const bearW = bearH * 0.7;
   const dim = night ? NIGHT_FILTER : undefined;
+  // Zoom toward the middle of the screen, where the camera keeps the bear, so the tower stays centered
+  // and the spire stays in view at the top.
+  const zoomOrigin = useTransform(focusMv, (f) => `50% ${(1 - f) * 100}%`);
 
   const sky = night
     ? { low: "linear-gradient(180deg,#070d1f 0%,#13203f 60%,#24345a 100%)", high: "linear-gradient(180deg,#02050d 0%,#0a1430 70%,#16244a 100%)" }
@@ -154,6 +183,7 @@ export default function CampanileScene({ feet: realFeet, night, mode = "home" }:
 
   return (
     <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden" aria-hidden="true">
+      <motion.div className="absolute inset-0" style={{ scale: zoom, transformOrigin: zoomOrigin }}>
       {/* Sky: deepens as you climb */}
       <div className="absolute inset-0" style={{ background: sky.low }} />
       <motion.div className="absolute inset-0" style={{ background: sky.high, opacity: highSky }} />
@@ -247,8 +277,8 @@ export default function CampanileScene({ feet: realFeet, night, mode = "home" }:
           draggable={false}
         />
       </motion.div>
+      </motion.div>
 
-      {mode === "run" && <Hud climbedFt={climbedFt} nextUp={nextUp} />}
     </div>
   );
 }
@@ -289,37 +319,8 @@ function ClimberBear({ climbing, celebrating, night }: { climbing: boolean; cele
 }
 
 /* ------------------------------------------------------------------ */
-/* HUD + markers                                                       */
+/* Height markers                                                      */
 /* ------------------------------------------------------------------ */
-
-function Hud({ climbedFt, nextUp }: { climbedFt: number; nextUp?: Comparison }) {
-  return (
-    <>
-      <div className="absolute left-3 top-3 rounded-lg border-2 border-ink bg-surface px-3 py-2 sm:left-5 sm:top-5" style={{ boxShadow: "3px 3px 0 var(--shadow)" }}>
-        <p className="font-display text-lg font-black leading-none">
-          BER<span className="text-crimson">KRILLION</span>
-        </p>
-        <p className="mt-1 text-[10px] font-extrabold uppercase tracking-widest text-muted">
-          {nextUp ? (
-            <>
-              Next up · <span className="text-ink">{nextUp.label}</span> · {ftLabel(nextUp)}
-            </>
-          ) : (
-            <span className="text-ink">You topped the Campanile!</span>
-          )}
-        </p>
-      </div>
-      <div className="absolute right-3 top-3 min-w-[110px] rounded-lg border-2 border-ink bg-surface px-3 py-2 text-center sm:right-5 sm:top-5" style={{ boxShadow: "3px 3px 0 var(--shadow)" }}>
-        <p className="text-[10px] font-extrabold uppercase tracking-widest text-muted">Climbed</p>
-        <p className="font-mono text-2xl font-extrabold leading-none">{climbedFt}</p>
-        <p className="text-[10px] font-bold text-muted">of {TOWER_FT} ft</p>
-        <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-line">
-          <div className="h-full bg-gold transition-[width] duration-700" style={{ width: `${(climbedFt / TOWER_FT) * 100}%` }} />
-        </div>
-      </div>
-    </>
-  );
-}
 
 /** Real-world things the same height, beside the tower. */
 function Comparisons({ L, climbedFt }: { L: Layout; climbedFt: number }) {
@@ -345,7 +346,7 @@ function Comparisons({ L, climbedFt }: { L: Layout; climbedFt: number }) {
 
 /** Tick marks for the tower's real height, 0–307 ft. */
 function HeightTape({ L }: { L: Layout }) {
-  const marks = [0, 50, 100, 150, 200, 250, 307];
+  const marks = [...Array.from({ length: 13 }, (_, i) => i * 25), TOWER_FT]; // every 25 ft (0–300), plus the top
   return (
     <>
       {marks.map((ft) => (

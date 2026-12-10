@@ -1,12 +1,13 @@
 "use client";
 
 import { AnimatePresence, motion } from "framer-motion";
-import { CornerDownLeft, Lock, X, Zap } from "lucide-react";
+import { CornerDownLeft, Lock, X } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { Entity, Prompt } from "@/data/schema";
 import { ghostTurn, type GhostMatch } from "@/lib/ranked";
 import { judgeGuess } from "@/lib/judge";
-import { READ_LOCK_SECONDS, ROUND_SECONDS, scoreRound, speedBonus, tierInfo, type RoundResult } from "@/lib/resolver";
+import { feetFor, READ_LOCK_SECONDS, ROUND_SECONDS, tierInfo, type RoundResult } from "@/lib/resolver";
+import { towerFeetFor } from "./CampanileScene";
 import { heartbeat, keyClick, tick, tierChime } from "@/lib/sound";
 import RevealOverlay from "./RevealOverlay";
 import { fmt } from "./ui";
@@ -47,9 +48,11 @@ interface Props {
   onQuit: () => void;
   /** "dock": compact single-card layout for the bottom of the Campanile climb screen. */
   variant?: "full" | "dock";
+  /** Called whenever the round or results change: current prompt index and each finished round's tier. */
+  onProgress?: (p: { round: number; tiers: number[] }) => void;
 }
 
-export default function GameArena({ title, subtitle, prompts, ghost, onScore, onFinish, onQuit, variant = "full" }: Props) {
+export default function GameArena({ title, subtitle, prompts, ghost, onScore, onFinish, onQuit, variant = "full", onProgress }: Props) {
   const [idx, setIdx] = useState(0);
   const [phase, setPhase] = useState<Phase>("ready");
   const [value, setValue] = useState("");
@@ -74,6 +77,10 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
   const ghostScore = results.reduce((acc, r) => acc + (r.ghost?.total ?? 0), 0);
   const current = results[idx];
 
+  useEffect(() => {
+    onProgress?.({ round: idx, tiers: results.map((r) => r.tier) });
+  }, [idx, results, onProgress]);
+
   const beginRound = useCallback(() => {
     setValue("");
     setMiss(null);
@@ -92,14 +99,13 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
       if (phaseRef.current !== "active") return;
       const elapsed = Math.min(ROUND_SECONDS, (performance.now() - startRef.current) / 1000);
       const tier = entity?.pts ?? 0;
-      const scored = scoreRound(tier, elapsed);
       const result: RoundResult = {
         promptId: prompt.id,
         answer,
         entityName: entity?.name ?? null,
         note: entity?.note ?? null,
         tier,
-        ...scored,
+        total: tier,
         elapsed: Math.round(elapsed * 10) / 10,
         timedOut,
         viaArbiter: false,
@@ -189,14 +195,19 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
 
   /* Reveal auto-advance. */
   useEffect(() => {
-    if (phase !== "reveal" || paused) return;
+    if (phase !== "reveal" || paused || variant === "dock") return;
     const id = window.setTimeout(advance, REVEAL_MS);
     return () => window.clearTimeout(id);
-  }, [phase, paused, advance]);
+  }, [phase, paused, advance, variant]);
 
   useEffect(() => {
     mountedAtRef.current = performance.now();
   }, []);
+
+  /* The docked climb has no Start card: the first prompt begins as soon as the run opens. */
+  useEffect(() => {
+    if (variant === "dock" && phaseRef.current === "ready") beginRound();
+  }, [variant, beginRound]);
 
   /* Enter works even when focus has wandered off the input. */
   useEffect(() => {
@@ -224,8 +235,6 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
     else if (phase === "reveal") advance();
   };
 
-  const liveElapsed = ROUND_SECONDS - remaining;
-  const live = speedBonus(liveElapsed);
   const urgent = phase === "active" && remaining <= 5;
   const showInput = phase === "read" || phase === "active";
 
@@ -233,27 +242,64 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
     const t = current ? tierInfo(current.tier) : null;
     const pct = phase === "read" ? 100 : (remaining / ROUND_SECONDS) * 100;
     const isLast = idx + 1 >= prompts.length;
+    const secs = phase === "read" ? ROUND_SECONDS : Math.ceil(remaining);
+    const revealing = phase === "reveal" && current && t;
+    // Feet this answer climbed on the real 307 ft tower (what the top bar shows).
+    const climbedThisRound = current ? towerFeetFor(feetFor(score)) - towerFeetFor(feetFor(score - current.total)) : 0;
     return (
       <section className="flex flex-col gap-2" aria-label={title}>
-        {/* header: prompt count, score, clock, quit */}
-        <div className="flex items-center justify-between gap-3">
-          <span className="text-[11px] font-extrabold uppercase tracking-[0.2em] text-crimson">
-            {phase === "ready" ? title : `Prompt ${idx + 1} of ${prompts.length}`}
-          </span>
-          <span className="flex items-center gap-3">
-            <span className="font-mono text-xs font-bold text-muted">
-              <span className="text-ink">{fmt(score)}</span> pts{ghost ? ` · vs ${fmt(ghostScore)}` : ""}
-            </span>
-            {phase !== "ready" && (
-              <span className={`w-[2ch] text-right font-mono text-lg font-extrabold leading-none ${urgent ? "urgent text-crimson" : ""}`} aria-live="off">
-                {phase === "read" ? ROUND_SECONDS : Math.ceil(remaining)}
-              </span>
-            )}
-            <button className="focusable rounded p-0.5 text-muted hover:text-ink" onClick={onQuit} aria-label="Quit run">
-              <X size={16} />
-            </button>
-          </span>
-        </div>
+        {/* Prompt card: floats in the upper middle of the screen, over the scene */}
+        {phase !== "ready" && (
+          <div className="fixed inset-x-0 top-[25vh] z-20 flex justify-center px-3">
+            <div
+              className={`relative w-full rounded-md border-2 border-ink px-5 py-4 transition-colors duration-300 sm:px-7 sm:py-5 ${revealing ? "max-w-md bg-surface/45 backdrop-blur-[2px]" : "max-w-xl bg-surface"}`}
+              style={{ boxShadow: "3px 3px 0 var(--shadow)" }}
+            >
+              <div className="flex items-center justify-between gap-3">
+                <span className="font-mono text-[11px] font-bold uppercase tracking-widest text-muted">
+                  Prompt {idx + 1} of {prompts.length}
+                  {ghost ? ` · vs ${fmt(ghostScore)}` : ""}
+                </span>
+                <button className="focusable -mr-2 rounded p-0.5 text-muted hover:text-ink" onClick={onQuit} aria-label="Quit run">
+                  <X size={18} />
+                </button>
+              </div>
+              <AnimatePresence mode="wait">
+                {revealing ? (
+                  <motion.div
+                    key={`result-${idx}`}
+                    className="flex flex-col items-center text-center"
+                    initial={{ opacity: 0, scale: 0.96 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    exit={{ opacity: 0 }}
+                    transition={{ type: "spring", stiffness: 300, damping: 24 }}
+                  >
+                    <p className="font-mono text-2xl font-extrabold uppercase tracking-[0.25em] sm:text-3xl">{t.label}</p>
+                    <p className="mt-2 font-mono text-base font-bold sm:text-lg">
+                      {current.timedOut && !current.answer ? "Time's up" : `“${current.entityName ?? current.answer}”`}
+                    </p>
+                    <p className="mt-3 font-mono text-sm font-extrabold uppercase tracking-widest sm:text-base">
+                      +{current.total} pts · climb {climbedThisRound} ft
+                    </p>
+                    {current.timedOut && (
+                      <p className="mt-2 max-w-md font-mono text-xs font-medium tracking-wide text-muted">Nothing locked in before the clock ran out.</p>
+                    )}
+                    {current.ghost && ghost && (
+                      <p className="mt-2 font-mono text-[11px] font-bold uppercase tracking-widest text-muted">
+                        {ghost.persona.handle}: {current.ghost.entityName ?? "whiffed"} (+{current.ghost.total})
+                      </p>
+                    )}
+                  </motion.div>
+                ) : (
+                  <motion.div key={prompt.id} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.2 }}>
+                    <h2 className="mt-2 font-mono text-xl font-extrabold leading-snug tracking-wide sm:text-3xl">{prompt.text}</h2>
+                    <p className="mt-2 font-mono text-[11px] font-bold uppercase tracking-widest text-muted">▲ rarer answers climb higher ▲</p>
+                  </motion.div>
+                )}
+              </AnimatePresence>
+            </div>
+          </div>
+        )}
 
         {phase === "ready" ? (
           <div className="flex flex-wrap items-center justify-between gap-3">
@@ -261,7 +307,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
               <p className="font-display text-lg font-black leading-tight sm:text-xl">
                 {prompts.length} prompts · {ROUND_SECONDS} seconds each
               </p>
-              <p className="text-xs font-medium text-muted">Rarer answers climb higher. Lock in early for a speed bonus.</p>
+              <p className="text-xs font-medium text-muted">Rarer answers climb higher.</p>
             </div>
             <button className="btn btn-gold px-6" onClick={beginRound} autoFocus>
               Start <span className="kbd">Enter</span>
@@ -269,72 +315,25 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
           </div>
         ) : (
           <>
-            <AnimatePresence mode="wait">
-              <motion.h2
-                key={prompt.id}
-                className="font-display text-lg font-black leading-snug sm:text-2xl"
-                initial={{ opacity: 0, y: 8 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0 }}
-                transition={{ duration: 0.2 }}
-              >
-                {prompt.text}
-              </motion.h2>
-            </AnimatePresence>
 
-            <div className="h-1.5 overflow-hidden rounded-full bg-line" role="timer" aria-label={`${Math.ceil(remaining)} seconds left`}>
-              <div className="h-full" style={{ width: `${pct}%`, background: urgent ? "var(--crimson)" : remaining > 13 ? "var(--moss)" : "var(--gold)" }} />
-            </div>
-
-            {phase === "reveal" && current && t && (
-              <motion.button
-                type="button"
-                className="focusable flex w-full items-center gap-3 rounded-lg border-2 border-ink bg-surface p-2 text-left"
-                initial={{ opacity: 0, y: 8 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ type: "spring", stiffness: 420, damping: 30 }}
-                onMouseEnter={() => setPaused(true)}
-                onMouseLeave={() => setPaused(false)}
-                onClick={advance}
-              >
-                <span className="shrink-0 rounded-md border-2 border-ink px-2 py-1 text-center" style={{ background: t.color, color: t.ink }}>
-                  <span className="block text-lg leading-none" aria-hidden>
-                    {t.emoji}
-                  </span>
-                  <span className="block text-[9px] font-black uppercase tracking-wider">{t.label}</span>
-                </span>
-                <span className="min-w-0 flex-1">
-                  <span className="block truncate font-display text-base font-black">
-                    {current.entityName ?? (current.timedOut ? "Time's up" : `“${current.answer}”`)}
-                  </span>
-                  <span className="block truncate text-xs font-medium text-muted">
-                    {current.note ?? (current.timedOut ? "Nothing locked in before the clock ran out." : "Not on the list for this prompt.")}
-                  </span>
-                  {current.ghost && ghost && (
-                    <span className="block truncate text-[11px] font-bold">
-                      {ghost.persona.handle}: {current.ghost.entityName ?? "whiffed"} (+{current.ghost.total})
-                    </span>
-                  )}
-                </span>
-                <span className="shrink-0 text-right">
-                  <span className="block font-mono text-xl font-extrabold leading-none">+{current.total}</span>
-                  <span className="mt-1 block text-[10px] font-bold text-muted">
-                    {paused ? "Paused · " : ""}
-                    {isLast ? "Results" : "Next"} ⏎
-                  </span>
-                </span>
-              </motion.button>
+            {revealing && (
+              <motion.div className="flex justify-center" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.25 }}>
+                <button className="btn btn-gold px-10 py-4 font-mono text-lg tracking-[0.25em]" onClick={advance}>
+                  {isLast ? "See results" : "Climb ▲"} <span className="kbd">Enter</span>
+                </button>
+              </motion.div>
             )}
 
             {/* The input stays mounted (and focused) through the reveal so mobile keyboards stay up. */}
-            <div className={showInput ? "flex gap-2" : "h-0 overflow-hidden opacity-0"}>
+            <div className={showInput ? "flex items-center gap-2 sm:gap-3" : "h-0 overflow-hidden opacity-0"}>
+              <ClockDial secs={secs} pct={pct} urgent={urgent} />
               <label className="sr-only" htmlFor="answer">
                 Your answer
               </label>
               <input
                 id="answer"
                 ref={inputRef}
-                className="focusable min-w-0 flex-1 rounded-lg border-2 border-ink bg-surface px-3 py-2 font-display text-lg font-bold placeholder:font-sans placeholder:text-base placeholder:font-semibold placeholder:text-muted"
+                className="min-w-0 flex-1 rounded-md border-2 border-ink bg-surface px-3 py-3 font-mono text-base font-bold outline-none placeholder:font-mono placeholder:text-sm placeholder:font-bold placeholder:uppercase placeholder:tracking-widest placeholder:text-muted focus:border-gold"
                 value={value}
                 onChange={(e) => {
                   if (phase !== "active") return;
@@ -355,15 +354,20 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                 data-lpignore="true"
                 aria-disabled={phase !== "active"}
               />
-              <button className="btn btn-gold px-5" disabled={phase !== "active" || !value.trim()} onClick={() => guess(value)} aria-label="Lock in answer">
+              <button className="btn btn-gold px-6 py-3 font-mono tracking-widest" disabled={phase !== "active" || !value.trim()} onClick={() => guess(value)} aria-label="Lock in answer">
                 GO
               </button>
             </div>
-            {phase === "active" && miss && <MissFeedback key={shakeKey} miss={miss} onFill={fillSuggestion} compact />}
-            {phase === "active" && !miss && live.mult > 1 && (
-              <p className="-mt-1 flex items-center gap-1 text-[11px] font-bold text-muted">
-                <Zap size={11} /> Lock in now for +{Math.round((live.mult - 1) * 100)}% · {live.label}
-              </p>
+            {showInput && (
+              <div className="h-2 overflow-hidden rounded-md border-2 border-ink bg-canvas" role="timer" aria-label={`${secs} seconds left`}>
+                <div className="h-full" style={{ width: `${pct}%`, background: urgent ? "var(--crimson)" : "var(--gold)" }} />
+              </div>
+            )}
+            {/* fixed-height slot under the input, so the message appears without pushing the input up */}
+            {showInput && (
+              <div className="-mt-1 flex h-8 items-center overflow-hidden">
+                {phase === "active" && miss && <MissFeedback key={shakeKey} miss={miss} onFill={fillSuggestion} compact />}
+              </div>
             )}
           </>
         )}
@@ -414,8 +418,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
         <div className="card p-5 text-center sm:p-8">
           <p className="font-display text-2xl font-black sm:text-3xl">{prompts.length} prompts. 25 seconds each.</p>
           <p className="mx-auto mt-2 max-w-md text-sm font-medium text-muted">
-            You get 2.5 seconds to read, then the clock starts. Name the most obscure answer that still counts. Lock in
-            early for a speed bonus.
+            You get 2.5 seconds to read, then the clock starts. Name the most obscure answer that still counts.
           </p>
           {ghost && (
             <p className="mx-auto mt-3 max-w-md rounded-lg border-2 border-ink bg-canvas p-2 text-sm font-semibold">
@@ -440,12 +443,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                 <span className="pill bg-ink text-surface">
                   <Lock size={11} /> Read carefully… {readLeft.toFixed(1)}
                 </span>
-              ) : phase === "active" ? (
-                <span className={`pill ${live.mult > 1 ? "bg-gold text-[#18181B]" : "bg-surface"}`}>
-                  <Zap size={11} />
-                  {live.mult > 1 ? `+${Math.round((live.mult - 1) * 100)}% ${live.label}` : live.label}
-                </span>
-              ) : (
+              ) : phase === "active" ? null : (
                 <span className="pill bg-surface">Locked</span>
               )}
             </div>
@@ -557,6 +555,36 @@ function MissFeedback({ miss, onFill, compact = false }: { miss: Miss; onFill: (
       ) : (
         <p className={`${text} font-semibold text-crimson`}>“{miss.typed}” isn’t on the list. Keep trying!</p>
       )}
+    </div>
+  );
+}
+
+/** Round countdown dial for the climb screen: a gold ring that empties as time runs out. */
+function ClockDial({ secs, pct, urgent }: { secs: number; pct: number; urgent: boolean }) {
+  const R = 22;
+  const C = 2 * Math.PI * R;
+  return (
+    <div
+      className="relative h-14 w-14 shrink-0 rounded-full border-2 border-ink bg-surface"
+      style={{ boxShadow: "3px 3px 0 var(--shadow)" }}
+      role="timer"
+      aria-label={`${secs} seconds left`}
+    >
+      <svg viewBox="0 0 52 52" className="absolute inset-0 h-full w-full -rotate-90">
+        <circle cx="26" cy="26" r={R} fill="none" stroke="var(--line)" strokeWidth="4" />
+        <circle
+          cx="26"
+          cy="26"
+          r={R}
+          fill="none"
+          stroke={urgent ? "var(--crimson)" : "var(--gold)"}
+          strokeWidth="4"
+          strokeDasharray={C}
+          strokeDashoffset={C * (1 - pct / 100)}
+          strokeLinecap="round"
+        />
+      </svg>
+      <span className={`absolute inset-0 grid place-items-center font-mono text-lg font-extrabold ${urgent ? "urgent text-crimson" : ""}`}>{secs}</span>
     </div>
   );
 }

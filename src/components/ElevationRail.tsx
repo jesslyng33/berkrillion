@@ -1,25 +1,28 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { FEET_PER_POINT, TOWER_FT } from "@/lib/resolver";
 import { fmt } from "./ui";
 
 export interface Landmark {
   ft: number;
   name: string;
   short: string;
+  /** Height estimated from the number of stories, not a published figure. */
+  approx?: boolean;
 }
 
+/** Heights up Sather Tower, matching the markers beside the tower in CampanileScene. */
 export const LANDMARKS: Landmark[] = [
-  { ft: 0, name: "Downtown Berkeley BART Plaza", short: "BART Plaza" },
-  { ft: 250, name: "Sather Gate & Sproul Plaza", short: "Sather Gate" },
-  { ft: 307, name: "Top of the Campanile", short: "Campanile" },
-  { ft: 650, name: "Memorial Stadium & Tightwad Hill", short: "Tightwad Hill" },
-  { ft: 1050, name: "Lawrence Hall of Science", short: "Lawrence Hall" },
-  { ft: 1400, name: "Tilden Steam Trains & Little Farm", short: "Steam Trains" },
-  { ft: 1754, name: "Grizzly Peak Summit", short: "Grizzly Peak" },
+  { ft: 0, name: "Base of the Campanile", short: "Base" },
+  { ft: 60, name: "As tall as Wheeler Hall", short: "Wheeler Hall", approx: true },
+  { ft: 100, name: "As tall as Doe Library", short: "Doe Library", approx: true },
+  { ft: 200, name: "Campanile observation deck", short: "Observation deck" },
+  { ft: 285, name: "As tall as Stanford's Hoover Tower", short: "Hoover Tower" },
+  { ft: TOWER_FT, name: "Top of the Campanile", short: "Top of Campanile" },
 ];
 
-const TOP_FT = 1900;
+const TOP_FT = 320;
 const H = 620;
 const Y0 = 590;
 const Y1 = 34;
@@ -29,7 +32,7 @@ export function reachedLandmark(feet: number): Landmark {
   return [...LANDMARKS].reverse().find((l) => feet >= l.ft) ?? LANDMARKS[0];
 }
 
-/** Hand-tuned contour bands: closer together as the hills steepen. */
+/** Decorative contour bands behind the rail. */
 const CONTOURS = [560, 520, 486, 450, 420, 388, 352, 322, 296, 262, 236, 204, 178, 150, 118, 92, 64];
 
 function contourPath(y: number, i: number): string {
@@ -38,7 +41,7 @@ function contourPath(y: number, i: number): string {
   return `M0 ${y} C 30 ${y - a}, 55 ${y + b}, 92 ${y - b} S 150 ${y + a}, 176 ${y - a / 2} S 215 ${y + b}, 240 ${y - 2}`;
 }
 
-/** Desktop: the Campanile-to-Grizzly-Peak vertical rail. */
+/** Desktop: vertical rail up Sather Tower, base to top. */
 export function ElevationRail({ feet, label }: { feet: number; label: string }) {
   const y = yFor(feet);
   const railX = 52;
@@ -51,16 +54,10 @@ export function ElevationRail({ feet, label }: { feet: number; label: string }) 
           <span className="text-xs font-semibold text-muted"> ft</span>
         </span>
       </div>
-      <svg viewBox={`0 0 240 ${H}`} className="block w-full" role="img" aria-label={`${fmt(feet)} feet climbed. At or above ${reachedLandmark(feet).name}.`}>
+      <svg viewBox={`0 0 240 ${H}`} className="block w-full" style={{ height: "min(600px, calc(100dvh - 290px))" }} role="img" aria-label={`${fmt(feet)} feet climbed. At or above ${reachedLandmark(feet).name}.`}>
         {CONTOURS.map((cy, i) => (
           <path key={cy} d={contourPath(cy, i)} fill="none" stroke="var(--moss)" strokeWidth={i % 4 === 0 ? 1.4 : 0.8} opacity={i % 4 === 0 ? 0.4 : 0.22} />
         ))}
-        {/* the fog line the summit sits above */}
-        <rect x="0" y={yFor(1700)} width="240" height={yFor(1480) - yFor(1700)} fill="var(--mist)" opacity="0.13" />
-        <text x="232" y={yFor(1590) + 3} textAnchor="end" fontSize="8.5" fontWeight="700" letterSpacing="2" fill="var(--mist)">
-          BAY FOG
-        </text>
-
         {/* route line, transit-map style */}
         <line x1={railX} y1={Y1 - 14} x2={railX} y2={Y0} stroke="var(--line)" strokeWidth="9" strokeLinecap="round" />
         <motion.line
@@ -79,16 +76,16 @@ export function ElevationRail({ feet, label }: { feet: number; label: string }) 
         {LANDMARKS.map((l) => {
           const ly = yFor(l.ft);
           const hit = feet >= l.ft;
-          const isCampanile = l.ft === 307;
           return (
             <g key={l.ft}>
               <circle cx={railX} cy={ly} r="7" fill={hit ? "var(--gold)" : "var(--surface)"} stroke="var(--ink)" strokeWidth="2.2" />
               <text x={railX - 14} y={ly + 3.5} textAnchor="end" fontSize="9.5" fontFamily="var(--font-mono)" fontWeight="700" fill="var(--muted)">
+                {l.approx ? "~" : ""}
                 {fmt(l.ft)}
               </text>
               <text
                 x={railX + 15}
-                y={isCampanile ? ly - 4 : l.ft === 250 ? ly + 11 : ly + 3.5}
+                y={l.ft === 285 ? ly + 8 : l.ft === TOWER_FT ? ly - 2 : ly + 3.5}
                 fontSize="11"
                 fontWeight={hit ? 800 : 600}
                 fill={hit ? "var(--ink)" : "var(--muted)"}
@@ -99,27 +96,22 @@ export function ElevationRail({ feet, label }: { feet: number; label: string }) 
           );
         })}
 
-        {/* Sather Tower, drawn to its mark */}
-        <g transform={`translate(196 ${yFor(307) - 6})`} fill="none" stroke="var(--ink)" strokeWidth="1.6" strokeLinejoin="round">
-          <path d="M-6 96V20h12v76z" fill="var(--surface)" />
-          <path d="M-8 20h16M-6 20L0 0l6 20" fill="var(--surface)" />
-          <path d="M-3 26v10M0 26v10M3 26v10" strokeWidth="1.1" />
-          <circle cx="0" cy="46" r="2.6" fill="var(--gold)" />
+        {/* Sather Tower, drawn to scale along the rail */}
+        <g fill="var(--surface)" stroke="var(--ink)" strokeWidth="1.6" strokeLinejoin="round" opacity="0.9">
+          <path d={`M188 ${yFor(0)}V${yFor(250)}h16V${yFor(0)}z`} />
+          <path d={`M186 ${yFor(250)}h20l-10 ${yFor(TOWER_FT) - yFor(250)}z`} />
+          <path d={`M192 ${yFor(215)}v14M196 ${yFor(215)}v14M200 ${yFor(215)}v14`} strokeWidth="1.1" fill="none" />
+          <circle cx="196" cy={yFor(195)} r="3" fill="var(--gold)" />
         </g>
 
         {/* the climber */}
         <motion.g initial={false} animate={{ y }} transition={{ type: "spring", stiffness: 90, damping: 14 }}>
           <circle cx={railX} cy="0" r="12" fill="var(--crimson)" stroke="var(--ink)" strokeWidth="2.5" />
           <path d={`M${railX - 5} 3l5-8 5 8z`} fill="#fff" />
-          {feet > TOP_FT && (
-            <text x={railX + 18} y="4" fontSize="10" fontWeight="800" fill="var(--crimson)">
-              ▲ off the map
-            </text>
-          )}
         </motion.g>
       </svg>
       <p className="border-t-2 border-ink px-3 py-2 text-[11px] font-semibold leading-snug text-muted">
-        1 point = 3 ft. A perfect, fast run tops out above 2,100 ft.
+        1 point = {FEET_PER_POINT} ft up the Campanile. About {Math.round(TOWER_FT / FEET_PER_POINT)} points reaches the top ({TOWER_FT} ft).
       </p>
     </aside>
   );
@@ -138,7 +130,7 @@ export function ElevationBar({ feet }: { feet: number }) {
           <span className="text-muted"> · {here.short}</span>
         </span>
         <span className="shrink-0 text-muted">
-          {next ? `next: ${next.short} ${fmt(next.ft)}` : "above the fog 🌁"}
+          {next ? `next: ${next.short} ${fmt(next.ft)}` : "at the top 🔔"}
         </span>
       </div>
       <div className="relative h-3 rounded-full border-2 border-ink bg-surface">

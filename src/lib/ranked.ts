@@ -1,6 +1,6 @@
 import type { CategoryId, Entity, Prompt } from "@/data/schema";
 import { hashString, mulberry32 } from "./dailySeed";
-import { scoreRound, type GhostRound } from "./resolver";
+import type { GhostRound } from "./resolver";
 
 /* ---------- Divisions ---------- */
 
@@ -163,7 +163,7 @@ export function ghostTurn(match: GhostMatch, prompt: Prompt, rand: () => number 
   if (!pool.length) pool = prompt.entities.filter((x) => x.pts === 30);
   if (!pool.length) pool = prompt.entities;
   const ent = pool[Math.floor(rand() * pool.length)];
-  return { entityName: ent.name, tier: ent.pts, total: scoreRound(ent.pts, elapsed).total, elapsed };
+  return { entityName: ent.name, tier: ent.pts, total: ent.pts, elapsed };
 }
 
 /* ---------- Simulated ghost league ---------- */
@@ -273,8 +273,7 @@ export interface Badge {
 export const BADGES: Badge[] = [
   { id: "first-ascent", name: "First Ascent", emoji: "🥾", how: "Finish a Daily Climb." },
   { id: "carillon", name: "Noon Carillon", emoji: "🔔", how: "Land a One in a Krillion." },
-  { id: "express", name: "Express 51B", emoji: "🚌", how: "Lock a valid answer in 3 seconds or less." },
-  { id: "above-fog", name: "Above the Fog", emoji: "🌁", how: "Climb past Grizzly Peak (1,754 ft) in one run." },
+  { id: "above-fog", name: "Top of the Campanile", emoji: "🔔", how: "Climb all 307 ft of Sather Tower in one run." },
   { id: "clean-sheet", name: "Clean Sheet", emoji: "🧾", how: "Finish a run with no Out of Bounds." },
   { id: "berkeley-time", name: "Berkeley Time", emoji: "⏰", how: "Keep a 7-day Daily Climb streak." },
   { id: "promoted", name: "Promoted", emoji: "📈", how: "Climb into a new ranked division." },

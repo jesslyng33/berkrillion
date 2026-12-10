@@ -2,22 +2,22 @@
 
 import { CalendarDays, Flame, Moon, Sun, Volume2, VolumeX } from "lucide-react";
 import { useCallback, useEffect, useState } from "react";
-import ArchiveModal, { PACKS } from "@/components/ArchiveModal";
-import CampanileScene from "@/components/CampanileScene";
+import ArchiveModal from "@/components/ArchiveModal";
+import CampanileScene, { TOWER_FT, towerFeetFor } from "@/components/CampanileScene";
 import HomeScreen from "@/components/HomeScreen";
+import ClimbHud from "@/components/ClimbHud";
 import BearTrapMode from "@/components/BearTrapMode";
 import { ElevationBar, ElevationRail } from "@/components/ElevationRail";
 import GameArena from "@/components/GameArena";
-import RankedModal from "@/components/RankedModal";
 import ResultsReceipt from "@/components/ResultsReceipt";
-import { DivisionEmblem, fmt } from "@/components/ui";
 import { BERKELEY_PROMPTS } from "@/data/berkeleyPrompts";
-import type { PackId, Prompt } from "@/data/schema";
-import { dayNumber, pacificDateKey, prettyDate, promptsForDate, randomPrompts, ROUNDS_PER_DAY } from "@/lib/dailySeed";
-import { divisionFor, pickGhost, type GhostMatch } from "@/lib/ranked";
+import type { Prompt } from "@/data/schema";
+import { dayNumber, pacificDateKey, prettyDate, promptsForDate } from "@/lib/dailySeed";
+import type { GhostMatch } from "@/lib/ranked";
+import { submitDailyScore } from "@/lib/leaderboard";
 import { feetFor, type RoundResult } from "@/lib/resolver";
 import { setMuted } from "@/lib/sound";
-import { useGameStore, type RunMode, type RunSummary } from "@/store/useGameStore";
+import { liveStreak, useGameStore, type RunMode, type RunSummary } from "@/store/useGameStore";
 
 interface RunConfig {
   mode: RunMode;
@@ -27,7 +27,6 @@ interface RunConfig {
   shareTitle: string;
   prompts: Prompt[];
   ghost?: GhostMatch;
-  pack?: PackId;
 }
 
 type View = "home" | "run" | "receipt" | "beartrap";
@@ -39,11 +38,12 @@ export default function Page() {
   const [run, setRun] = useState<RunConfig | null>(null);
   const [runId, setRunId] = useState(0);
   const [liveScore, setLiveScore] = useState(0);
+  const [progress, setProgress] = useState<{ round: number; tiers: number[] }>({ round: 0, tiers: [] });
   const [finished, setFinished] = useState<{ results: RoundResult[]; summary: RunSummary } | null>(null);
-  const [rankedOpen, setRankedOpen] = useState(false);
   const [archiveOpen, setArchiveOpen] = useState(false);
 
-  const { mmr, streak, muted, theme, history, toggleMute, toggleTheme, recordRun } = useGameStore();
+  const { streak: savedStreak, lastDailyDate, muted, theme, history, playerName, toggleMute, toggleTheme, setTheme, setPlayerName, recordRun } = useGameStore();
+  const streak = liveStreak(savedStreak, lastDailyDate, todayKey);
 
   useEffect(() => {
     setMounted(true);
@@ -56,17 +56,19 @@ export default function Page() {
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
   }, [theme]);
+
+  /* Every visit starts in day mode; the moon/sun button switches it for the rest of the visit. */
+  useEffect(() => setTheme("day"), [setTheme]);
   useEffect(() => setMuted(muted), [muted]);
 
   const todayRecord = todayKey ? history[todayKey] : undefined;
-  const div = divisionFor(mmr);
 
   const launch = useCallback((cfg: RunConfig) => {
     setRun(cfg);
     setRunId((n) => n + 1);
     setLiveScore(0);
+    setProgress({ round: 0, tiers: [] });
     setFinished(null);
-    setRankedOpen(false);
     setArchiveOpen(false);
     setView("run");
   }, []);
@@ -88,39 +90,14 @@ export default function Page() {
     [todayKey, history, launch],
   );
 
-  const startPack = useCallback(
-    (pack: PackId) => {
-      const info = PACKS.find((p) => p.id === pack);
-      launch({
-        mode: "pack",
-        dateKey: todayKey,
-        title: "Practice Pack",
-        subtitle: `${info?.name ?? pack} · Unranked`,
-        shareTitle: "BERKRILLION Practice",
-        prompts: randomPrompts(BERKELEY_PROMPTS.filter((p) => p.pack === pack), ROUNDS_PER_DAY),
-        pack,
-      });
-    },
-    [todayKey, launch],
-  );
-
-  const startGauntlet = useCallback(() => {
-    const ghost = pickGhost(useGameStore.getState().mmr);
-    launch({
-      mode: "gauntlet",
-      dateKey: todayKey,
-      title: "Ranked Gauntlet",
-      subtitle: `vs ${ghost.persona.handle} · ${fmt(ghost.mmr)} MMR`,
-      shareTitle: "BERKRILLION Gauntlet",
-      prompts: randomPrompts(BERKELEY_PROMPTS, 5),
-      ghost,
-    });
-  }, [todayKey, launch]);
-
   const onFinish = useCallback(
     (results: RoundResult[]) => {
       if (!run) return;
       const summary = recordRun({ mode: run.mode, dateKey: run.dateKey, todayKey, results, ghostMmr: run.ghost?.mmr });
+      // Today's climb goes on the shared leaderboard; the server keeps only the first one per player per day.
+      if (run.mode === "daily") {
+        submitDailyScore(run.dateKey, useGameStore.getState().playerName, results).catch(() => {});
+      }
       setFinished({ results, summary });
       setView("receipt");
     },
@@ -134,7 +111,7 @@ export default function Page() {
 
   /* Keyboard-first: Enter on the home screen starts today's climb. */
   useEffect(() => {
-    if (view !== "home" || rankedOpen || archiveOpen || !todayKey) return;
+    if (view !== "home" || archiveOpen || !todayKey) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.key !== "Enter" || e.repeat) return;
       const t = e.target;
@@ -145,10 +122,10 @@ export default function Page() {
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [view, rankedOpen, archiveOpen, todayKey, startDate]);
+  }, [view, archiveOpen, todayKey, startDate]);
 
-  const railFeet = view === "run" ? feetFor(liveScore) : view === "receipt" && finished ? finished.summary.feet : (todayRecord?.feet ?? 0);
-  const railLabel = view === "home" ? "Today's climb" : "This run";
+  const railFeet = view === "run" ? feetFor(liveScore) : view === "receipt" && finished ? feetFor(finished.summary.score) : (todayRecord?.feet ?? 0);
+  const railLabel = view === "home" ? "Today's climb" : "This climb";
 
 
   if (!mounted || !todayKey) {
@@ -157,14 +134,19 @@ export default function Page() {
 
   return (
     <div className={`relative isolate mx-auto flex min-h-dvh w-full flex-col ${view === "home" ? "" : "max-w-6xl px-3 pb-6 sm:px-5"} ${view === "run" ? "pt-2 sm:pt-0" : ""}`}>
-      <header className={`items-center justify-between gap-2 py-3 ${view === "run" || view === "home" ? "hidden" : "flex"}`}>
-        <button className="focusable min-w-0 rounded text-left" onClick={goHome} aria-label="BERKRILLION home">
-          <span className="block font-display text-[1.05rem] font-black leading-[0.95] tracking-tight sm:text-3xl">
-            BERK
-            <br className="sm:hidden" />
-            <span className="text-crimson">RILLION</span>
+      <header className={`items-start justify-between gap-2 pb-4 pt-3 ${view === "run" || view === "home" ? "hidden" : "flex"}`}>
+        <button className="focusable mt-5 min-w-0 rounded text-left sm:mt-9" onClick={goHome} aria-label="BERKRILLION home">
+          {/* same look as the home title and its label badge, just smaller */}
+          <span
+            className="block font-display text-2xl font-black leading-none tracking-tight text-gold sm:text-4xl"
+            style={{ WebkitTextStroke: "2px #18181b", textShadow: "3px 3px 0 #18181b", paintOrder: "stroke fill" }}
+          >
+            BERKRILLION
           </span>
-          <span className="hidden text-[10px] font-extrabold uppercase tracking-[0.22em] text-muted sm:block">
+          <span
+            className="mt-2 hidden w-fit rounded-md border-2 border-ink bg-surface px-2.5 py-0.5 font-mono text-[11px] font-bold uppercase tracking-widest text-ink sm:block"
+            style={{ boxShadow: "3px 3px 0 var(--shadow)" }}
+          >
             #{dayNumber(todayKey)} · {prettyDate(todayKey)} · Pacific
           </span>
         </button>
@@ -172,11 +154,7 @@ export default function Page() {
           <span className="pill bg-surface" title="Daily streak" aria-label={`${streak} day streak`}>
             <Flame size={12} className="text-crimson" /> <span className="font-mono">{streak}</span>
           </span>
-          <button className="btn btn-sm gap-1.5 px-1.5 sm:px-2.5" onClick={() => setRankedOpen(true)} aria-label={`Ranked ladder: ${div.name}, ${mmr} MMR`}>
-            <DivisionEmblem id={div.id} size={24} />
-            <span className="font-mono text-xs">{fmt(mmr)}</span>
-          </button>
-          <button className="btn btn-icon" onClick={() => setArchiveOpen(true)} aria-label="Archive and practice packs">
+          <button className="btn btn-icon" onClick={() => setArchiveOpen(true)} aria-label="Past climbs">
             <CalendarDays size={18} />
           </button>
           <button className="btn btn-icon" onClick={toggleTheme} aria-label={theme === "day" ? "Switch to night mode" : "Switch to day mode"}>
@@ -188,24 +166,21 @@ export default function Page() {
         </nav>
       </header>
 
-      <CampanileScene feet={railFeet} night={theme === "night"} mode={view === "run" ? "run" : "home"} />
+      {/* home always shows the bear back at the bottom, even after today's climb */}
+      <CampanileScene feet={view === "home" ? 0 : railFeet} night={theme === "night"} mode={view === "run" ? "run" : "home"} />
 
       {view === "home" ? (
         <HomeScreen
           dayNumber={dayNumber(todayKey)}
           dateLabel={prettyDate(todayKey)}
           todayRecord={todayRecord}
+          playerName={playerName}
+          onPlayerNameChange={setPlayerName}
           streak={streak}
-          mmr={mmr}
-          division={div}
           theme={theme}
           muted={muted}
-          promptCount={BERKELEY_PROMPTS.length}
           onStartToday={() => startDate(todayKey)}
-          onGauntlet={startGauntlet}
           onArchive={() => setArchiveOpen(true)}
-          onBearTrap={() => setView("beartrap")}
-          onRanked={() => setRankedOpen(true)}
           onToggleTheme={toggleTheme}
           onToggleMute={toggleMute}
         />
@@ -214,12 +189,23 @@ export default function Page() {
         {view !== "run" && <ElevationRail feet={railFeet} label={railLabel} />}
 
         <main className="flex min-w-0 flex-1 flex-col gap-3">
-          {view !== "beartrap" && view !== "run" && <ElevationBar feet={railFeet} />}
+          {/* the receipt already shows feet climbed, so the phone progress bar is left off there */}
+          {view !== "beartrap" && view !== "run" && view !== "receipt" && <ElevationBar feet={railFeet} />}
 
+          {view === "run" && run && (
+            <ClimbHud
+              climbedFt={towerFeetFor(railFeet)}
+              towerFt={TOWER_FT}
+              score={liveScore}
+              round={progress.round}
+              rounds={run.prompts.length}
+              tiers={progress.tiers}
+            />
+          )}
           {view === "run" && run && (
             /* The game panel docks at the bottom so the Campanile climb fills the screen above it. */
             <div className="fixed inset-x-0 bottom-0 z-20 max-h-[50dvh] overflow-y-auto bg-gradient-to-t from-[#0d1b2a] via-[#0d1b2a]/85 to-transparent px-2 pt-8 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-4">
-              <div className="mx-auto max-w-2xl rounded-xl border-2 border-ink bg-canvas px-3 py-2.5 sm:px-4 sm:py-3" style={{ boxShadow: "4px 4px 0 var(--shadow)" }}>
+              <div className="mx-auto max-w-2xl">
                 <GameArena
                   key={runId}
                   title={run.title}
@@ -227,6 +213,7 @@ export default function Page() {
                   prompts={run.prompts}
                   ghost={run.ghost}
                   onScore={setLiveScore}
+                  onProgress={setProgress}
                   onFinish={onFinish}
                   onQuit={goHome}
                   variant="dock"
@@ -244,8 +231,6 @@ export default function Page() {
               prompts={run.prompts}
               ghostHandle={run.ghost?.persona.handle}
               onHome={goHome}
-              onAgain={run.mode === "gauntlet" ? startGauntlet : run.pack ? () => startPack(run.pack as PackId) : undefined}
-              againLabel={run.mode === "gauntlet" ? "Next rival" : "New draw"}
             />
           )}
 
@@ -255,8 +240,7 @@ export default function Page() {
       </div>
       )}
 
-      <RankedModal open={rankedOpen} onClose={() => setRankedOpen(false)} todayKey={todayKey} onGauntlet={startGauntlet} />
-      <ArchiveModal open={archiveOpen} onClose={() => setArchiveOpen(false)} todayKey={todayKey} onPlayDate={startDate} onPlayPack={startPack} />
+      <ArchiveModal open={archiveOpen} onClose={() => setArchiveOpen(false)} todayKey={todayKey} onPlayDate={startDate} />
     </div>
   );
 }
