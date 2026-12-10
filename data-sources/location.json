@@ -46,6 +46,34 @@
   ],
   "answer_sources": [
     {
+      "url": "https://www.924gilman.org/",
+      "site": "924gilman.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "924 Gilman show"
+      ]
+    },
+    {
+      "url": "https://www.amtrak.com/stations/bky",
+      "site": "amtrak.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-way-to-get-around-berkeley"
+      ],
+      "answers": [
+        "Amtrak"
+      ]
+    },
+    {
       "url": "https://www.apartmentlist.com/ca/berkeley/parker--2",
       "site": "apartmentlist.com",
       "kind": "source",
@@ -81,10 +109,112 @@
       "http": 200,
       "checked": "2026-12-10",
       "prompts": [
-        "location-berkeley-apartment-building"
+        "location-berkeley-apartment-building",
+        "location-place-to-live-in-berkeley"
       ],
       "answers": [
         "Telegraph Commons"
+      ]
+    },
+    {
+      "url": "https://bampfa.org/",
+      "site": "bampfa.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "BAMPFA"
+      ]
+    },
+    {
+      "url": "https://www.bart.gov/stations/dbrk",
+      "site": "bart.gov",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-way-to-get-around-berkeley"
+      ],
+      "answers": [
+        "BART"
+      ]
+    },
+    {
+      "url": "https://berkeleyca.gov/community-recreation/parks-recreation/adventure-playground",
+      "site": "berkeleyca.gov",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Adventure Playground"
+      ]
+    },
+    {
+      "url": "https://berkeleyca.gov/community-recreation/parks-recreation/berkeley-marina",
+      "site": "berkeleyca.gov",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-place-to-live-in-berkeley",
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Berkeley Marina",
+        "Liveaboard at the Berkeley Marina"
+      ]
+    },
+    {
+      "url": "https://berkeleyca.gov/community-recreation/parks-recreation/shorebird-park-nature-center",
+      "site": "berkeleyca.gov",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Shorebird Park Nature Center"
+      ]
+    },
+    {
+      "url": "https://berkeleyca.gov/search?search=scooter",
+      "site": "berkeleyca.gov",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-way-to-get-around-berkeley"
+      ],
+      "answers": [
+        "Lime scooter",
+        "Veo scooter"
+      ]
+    },
+    {
+      "url": "https://www.berkeleypaths.org/",
+      "site": "berkeleypaths.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Berkeley Path Wanderers stairs"
       ]
     },
     {
@@ -103,6 +233,34 @@
       ]
     },
     {
+      "url": "https://www.berkeleyrep.org/",
+      "site": "berkeleyrep.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Berkeley Repertory Theatre"
+      ]
+    },
+    {
+      "url": "https://botanicalgarden.berkeley.edu/",
+      "site": "botanicalgarden.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "UC Botanical Garden"
+      ]
+    },
+    {
       "url": "https://bsc.coop/housing/our-houses-apartments",
       "site": "bsc.coop",
       "kind": "source",
@@ -111,7 +269,8 @@
       "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-apartment-building",
-        "location-berkeley-co-op"
+        "location-berkeley-co-op",
+        "location-place-to-live-in-berkeley"
       ],
       "answers": [
         "African American Theme House",
@@ -138,6 +297,62 @@
       ]
     },
     {
+      "url": "https://www.cal-sailing.org/",
+      "site": "cal-sailing.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Cal Sailing Club"
+      ]
+    },
+    {
+      "url": "https://calbears.com/facilities/california-memorial-stadium/1",
+      "site": "calbears.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-place-to-work-out-in-berkeley"
+      ],
+      "answers": [
+        "Memorial Stadium stairs"
+      ]
+    },
+    {
+      "url": "https://calbears.com/sports/football",
+      "site": "calbears.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Cal football game"
+      ]
+    },
+    {
+      "url": "https://calbears.com/sports/mens-basketball",
+      "site": "calbears.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Cal basketball game"
+      ]
+    },
+    {
       "url": "https://capitalstrategies.berkeley.edu/undergraduate-academic-building",
       "site": "capitalstrategies.berkeley.edu",
       "kind": "source",
@@ -149,6 +364,107 @@
       ],
       "answers": [
         "Evans Hall"
+      ]
+    },
+    {
+      "url": "https://dac.berkeley.edu/wayfinding/loop-golf-cart",
+      "site": "dac.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-way-to-get-around-berkeley"
+      ],
+      "answers": [
+        "The Loop golf cart"
+      ]
+    },
+    {
+      "url": "https://www.ebparks.org/parks/claremont",
+      "site": "ebparks.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-place-to-work-out-in-berkeley"
+      ],
+      "answers": [
+        "Claremont Canyon"
+      ]
+    },
+    {
+      "url": "https://www.ebparks.org/parks/tilden",
+      "site": "ebparks.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-place-to-work-out-in-berkeley",
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Tilden Merry-Go-Round",
+        "Tilden Regional Park"
+      ]
+    },
+    {
+      "url": "https://www.ebparks.org/parks/tilden/botanic-garden",
+      "site": "ebparks.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Regional Parks Botanic Garden"
+      ]
+    },
+    {
+      "url": "https://www.ebparks.org/parks/tilden/lake-anza",
+      "site": "ebparks.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-place-to-work-out-in-berkeley",
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Lake Anza"
+      ]
+    },
+    {
+      "url": "https://www.ebparks.org/parks/tilden/little-farm",
+      "site": "ebparks.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Tilden Little Farm"
+      ]
+    },
+    {
+      "url": "https://ecologycenter.org/fm/",
+      "site": "ecologycenter.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Berkeley Farmers' Market"
       ]
     },
     {
@@ -234,20 +550,6 @@
       ],
       "answers": [
         "Fourth Street"
-      ]
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Big_C_(Berkeley)",
-      "site": "en.wikipedia.org",
-      "kind": "source",
-      "status": "dead",
-      "http": 404,
-      "checked": "2026-12-10",
-      "prompts": [
-        "location-berkeley-landmark"
-      ],
-      "answers": [
-        "The Big C"
       ]
     },
     {
@@ -337,20 +639,6 @@
       ]
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Faculty_Club_(University_of_California,_Berkeley)",
-      "site": "en.wikipedia.org",
-      "kind": "source",
-      "status": "dead",
-      "http": 404,
-      "checked": "2026-12-10",
-      "prompts": [
-        "location-berkeley-building"
-      ],
-      "answers": [
-        "Faculty Club"
-      ]
-    },
-    {
       "url": "https://en.wikipedia.org/wiki/First_Church_of_Christ,_Scientist_(Berkeley,_California)",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -436,20 +724,6 @@
       ]
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Hearst_Memorial_Gymnasium",
-      "site": "en.wikipedia.org",
-      "kind": "source",
-      "status": "dead",
-      "http": 404,
-      "checked": "2026-12-10",
-      "prompts": [
-        "location-berkeley-building"
-      ],
-      "answers": [
-        "Hearst Memorial Gymnasium"
-      ]
-    },
-    {
       "url": "https://en.wikipedia.org/wiki/Hearst_Memorial_Mining_Building",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -521,65 +795,42 @@
       ]
     },
     {
-      "url": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_buildings",
+      "url": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "dead",
-      "http": 404,
-      "checked": "2026-12-10",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
       "prompts": [
-        "location-berkeley-building",
-        "location-berkeley-landmark"
+        "location-berkeley-neighborhood",
+        "location-place-to-live-in-berkeley"
       ],
       "answers": [
-        "Anthony Hall",
-        "Barker Hall",
-        "Bechtel Engineering Center",
-        "Berkeley Way West",
-        "Birge Hall",
-        "California Hall",
-        "Campbell Hall",
-        "Chou Hall",
-        "Cory Hall",
-        "Davis Hall",
-        "Durant Hall",
-        "Dwinelle Hall",
-        "Eshleman Hall",
-        "Etcheverry Hall",
-        "Eucalyptus Grove",
-        "Faculty Glade",
-        "Giannini Hall",
-        "Gilman Hall",
-        "Haviland Hall",
-        "Hertz Hall",
-        "Hesse Hall",
-        "Hildebrand Hall",
-        "Hilgard Hall",
-        "Jacobs Hall",
-        "Koshland Hall",
-        "Latimer Hall",
-        "Lewis Hall",
-        "Li Ka Shing Center",
-        "MLK Jr. Student Union",
-        "McCone Hall",
-        "McLaughlin Hall",
-        "Memorial Glade",
-        "Minor Hall",
-        "Morrison Hall",
-        "Mulford Hall",
-        "North Gate Hall",
-        "O'Brien Hall",
-        "Old Art Gallery",
-        "Pelican statues on Anthony Hall",
-        "Pimentel Hall",
-        "Soda Hall",
-        "Stanley Hall",
-        "Stephens Hall",
-        "Sutardja Dai Hall",
-        "Tan Hall",
-        "Tang Center",
-        "Wellman Hall",
-        "Wheeler Hall"
+        "Berkeley Hills",
+        "Berkeley Marina",
+        "Central Berkeley",
+        "Claremont",
+        "Cragmont",
+        "Downtown Berkeley",
+        "Elmwood",
+        "Gourmet Ghetto",
+        "Harmon Tract",
+        "Holy Hill",
+        "La Loma Park",
+        "LeConte",
+        "Lorin District",
+        "North Berkeley",
+        "Northbrae",
+        "Northside",
+        "Ocean View",
+        "Panoramic Hill",
+        "Poets Corner",
+        "South Berkeley",
+        "Southampton",
+        "Southside",
+        "Thousand Oaks",
+        "West Berkeley",
+        "Westbrae"
       ]
     },
     {
@@ -669,21 +920,6 @@
       ]
     },
     {
-      "url": "https://en.wikipedia.org/wiki/South_Hall_(University_of_California,_Berkeley)",
-      "site": "en.wikipedia.org",
-      "kind": "source",
-      "status": "dead",
-      "http": 404,
-      "checked": "2026-12-10",
-      "prompts": [
-        "location-berkeley-building",
-        "location-berkeley-landmark"
-      ],
-      "answers": [
-        "South Hall"
-      ]
-    },
-    {
       "url": "https://en.wikipedia.org/wiki/Sproul_Hall",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -712,20 +948,6 @@
       "answers": [
         "Free Speech Monument",
         "Sproul Plaza"
-      ]
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Strawberry_Creek_(California)",
-      "site": "en.wikipedia.org",
-      "kind": "source",
-      "status": "dead",
-      "http": 404,
-      "checked": "2026-12-10",
-      "prompts": [
-        "location-berkeley-landmark"
-      ],
-      "answers": [
-        "Strawberry Creek"
       ]
     },
     {
@@ -790,22 +1012,6 @@
       ]
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Valley_Life_Sciences_Building",
-      "site": "en.wikipedia.org",
-      "kind": "source",
-      "status": "dead",
-      "http": 404,
-      "checked": "2026-12-10",
-      "prompts": [
-        "location-berkeley-building",
-        "location-berkeley-landmark"
-      ],
-      "answers": [
-        "Osborn the T. rex (VLSB)",
-        "Valley Life Sciences Building"
-      ]
-    },
-    {
       "url": "https://en.wikipedia.org/wiki/Wurster_Hall",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -834,6 +1040,35 @@
       ]
     },
     {
+      "url": "https://essig.berkeley.edu/",
+      "site": "essig.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Essig Museum of Entomology"
+      ]
+    },
+    {
+      "url": "https://www.fourthstreet.com/",
+      "site": "fourthstreet.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-neighborhood",
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Fourth Street"
+      ]
+    },
+    {
       "url": "https://gradfamilyliving.berkeley.edu/graduate-communities/ida-l-jackson-house/",
       "site": "gradfamilyliving.berkeley.edu",
       "kind": "source",
@@ -842,7 +1077,8 @@
       "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-apartment-building",
-        "location-berkeley-dorm"
+        "location-berkeley-dorm",
+        "location-place-to-live-in-berkeley"
       ],
       "answers": [
         "Ida L. Jackson House"
@@ -863,6 +1099,20 @@
       ]
     },
     {
+      "url": "https://hearstmuseum.berkeley.edu/",
+      "site": "hearstmuseum.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Phoebe A. Hearst Museum of Anthropology"
+      ]
+    },
+    {
       "url": "https://housing.berkeley.edu/apartments/",
       "site": "housing.berkeley.edu",
       "kind": "source",
@@ -871,7 +1121,8 @@
       "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-apartment-building",
-        "location-berkeley-dorm"
+        "location-berkeley-dorm",
+        "location-place-to-live-in-berkeley"
       ],
       "answers": [
         "Clark Kerr Apartments",
@@ -885,20 +1136,6 @@
       ]
     },
     {
-      "url": "https://housing.berkeley.edu/channing_bowditch",
-      "site": "housing.berkeley.edu",
-      "kind": "source",
-      "status": "dead",
-      "http": 404,
-      "checked": "2026-12-10",
-      "prompts": [
-        "location-berkeley-apartment-building"
-      ],
-      "answers": [
-        "Channing-Bowditch Apartments"
-      ]
-    },
-    {
       "url": "https://housing.berkeley.edu/explore-housing-options/apartments/xucyun-ruwway-apartments/",
       "site": "housing.berkeley.edu",
       "kind": "source",
@@ -907,7 +1144,8 @@
       "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-apartment-building",
-        "location-berkeley-dorm"
+        "location-berkeley-dorm",
+        "location-place-to-live-in-berkeley"
       ],
       "answers": [
         "xučyun ruwway"
@@ -955,16 +1193,25 @@
       "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-apartment-building",
-        "location-berkeley-dorm"
+        "location-berkeley-dorm",
+        "location-place-to-live-in-berkeley"
       ],
       "answers": [
+        "Bowles Hall",
         "Channing-Bowditch Apartments",
         "Clark Kerr Campus",
         "David Blackwell Hall",
         "Foothill",
+        "Helen Diller Anchor House",
+        "Ida Sproul Hall",
+        "International House",
         "Martinez Commons",
         "Stern Hall",
-        "University Village"
+        "Unit 1",
+        "Unit 2",
+        "Unit 3",
+        "University Village",
+        "Wada Apartments"
       ]
     },
     {
@@ -975,10 +1222,39 @@
       "http": 200,
       "checked": "2026-12-10",
       "prompts": [
-        "location-berkeley-apartment-building"
+        "location-berkeley-apartment-building",
+        "location-place-to-live-in-berkeley"
       ],
       "answers": [
         "The Standard at Berkeley"
+      ]
+    },
+    {
+      "url": "https://lawrencehallofscience.org/",
+      "site": "lawrencehallofscience.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Lawrence Hall of Science"
+      ]
+    },
+    {
+      "url": "https://lead.berkeley.edu/greek-life/",
+      "site": "lead.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-place-to-live-in-berkeley"
+      ],
+      "answers": [
+        "Greek house"
       ]
     },
     {
@@ -1050,7 +1326,8 @@
       "prompts": [
         "location-berkeley-building",
         "location-berkeley-library",
-        "location-berkeley-study-spot"
+        "location-berkeley-study-spot",
+        "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
       "answers": [
         "Art History/Classics Library",
@@ -1076,7 +1353,8 @@
         "Newspapers & Microforms Library",
         "Northern Regional Library Facility",
         "Social Research Library",
-        "South/Southeast Asia Library"
+        "South/Southeast Asia Library",
+        "Study at the library"
       ]
     },
     {
@@ -1148,6 +1426,34 @@
       ]
     },
     {
+      "url": "https://www.lyft.com/rider/cities/san-francisco-ca",
+      "site": "lyft.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-way-to-get-around-berkeley"
+      ],
+      "answers": [
+        "Lyft"
+      ]
+    },
+    {
+      "url": "https://music.berkeley.edu/carillon/",
+      "site": "music.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Sunday carillon concert"
+      ]
+    },
+    {
       "url": "https://news.berkeley.edu/2020/11/18/uc-berkeleys-leconte-and-barrows-halls-lose-their-names/",
       "site": "news.berkeley.edu",
       "kind": "source",
@@ -1213,7 +1519,8 @@
       "http": 200,
       "checked": "2026-12-10",
       "prompts": [
-        "location-berkeley-apartment-building"
+        "location-berkeley-apartment-building",
+        "location-place-to-live-in-berkeley"
       ],
       "answers": [
         "Varsity Berkeley"
@@ -1227,10 +1534,1223 @@
       "http": 200,
       "checked": "2026-12-10",
       "prompts": [
-        "location-berkeley-apartment-building"
+        "location-berkeley-apartment-building",
+        "location-place-to-live-in-berkeley"
       ],
       "answers": [
         "Garden Village"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=510%20Skate%20Shop%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "510 Skate Shop"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Amoeba%20Music%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Amoeba Music"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Andronico%27s%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Andronico's"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Anthropologie%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Anthropologie"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Anytime%20Fitness%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-place-to-work-out-in-berkeley"
+      ],
+      "answers": [
+        "Anytime Fitness"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Apple%20Store%20Fourth%20Street%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Apple Store"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Aquatic%20Park%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Aquatic Park"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Bancroft%20Clothing%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Bancroft Clothing"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Benchmark%20Climbing%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-place-to-work-out-in-berkeley"
+      ],
+      "answers": [
+        "Benchmark Climbing"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Berkeley%20Barbell%20Club%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-place-to-work-out-in-berkeley"
+      ],
+      "answers": [
+        "Berkeley Barbell Club"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Berkeley%20Bowl%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store",
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Berkeley Bowl",
+        "Berkeley Bowl run"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Berkeley%20Flea%20Market%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store",
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Berkeley Flea Market"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Berkeley%20Ironworks%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-place-to-work-out-in-berkeley"
+      ],
+      "answers": [
+        "Berkeley Ironworks"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Berkeley%20Lawn%20Bowling%20Club%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-place-to-work-out-in-berkeley"
+      ],
+      "answers": [
+        "Berkeley Lawn Bowling Club"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Berkeley%20Marina%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-place-to-work-out-in-berkeley"
+      ],
+      "answers": [
+        "Berkeley Marina"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Berkeley%20Musical%20Instrument%20Exchange%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Berkeley Musical Instrument Exchange"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Berkeley%20Rose%20Garden%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Berkeley Rose Garden"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Berkeley%20Student%20Food%20Collective%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Berkeley Student Food Collective"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Berkeley%20YMCA%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-place-to-work-out-in-berkeley"
+      ],
+      "answers": [
+        "Berkeley YMCA"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Big%20C%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-place-to-work-out-in-berkeley",
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Hike the Big C",
+        "The Big C"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Blick%20Art%20Materials%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Blick Art Materials"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Builders%20Booksource%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Builders Booksource"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Cal%20Student%20Store%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Cal Student Store"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Cesar%20Chavez%20Park%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Cesar Chavez Park"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Cheese%20Board%20Collective%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store",
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Cheese Board Collective",
+        "Cheese Board pizza"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Codornices%20Park%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Codornices Park slide"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=CorePower%20Yoga%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-place-to-work-out-in-berkeley"
+      ],
+      "answers": [
+        "CorePower Yoga"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Cragmont%20Rock%20Park%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Cragmont Rock"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Crossroads%20Trading%20Co.%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Crossroads Trading Co."
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=CycleBar%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-place-to-work-out-in-berkeley"
+      ],
+      "answers": [
+        "CycleBar"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Dark%20Carnival%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Dark Carnival"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Ecology%20Center%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Ecology Center Store"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Equinox%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-place-to-work-out-in-berkeley"
+      ],
+      "answers": [
+        "Equinox"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Fantastic%20Comics%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Fantastic Comics"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Funky%20Door%20Yoga%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-place-to-work-out-in-berkeley"
+      ],
+      "answers": [
+        "Funky Door Yoga"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Games%20of%20Berkeley%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Games of Berkeley"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Goodwill%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Goodwill"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Grizzly%20Peak%20Boulevard%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-place-to-work-out-in-berkeley",
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Grizzly Peak"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Halcyon%20Commons%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-neighborhood"
+      ],
+      "answers": [
+        "Halcyon"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Halmar%20Work%20Clothes%20Center%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Halmar Work Clothes Center"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Indian%20Rock%20Park%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-place-to-work-out-in-berkeley",
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Indian Rock"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Kathmandu%20Imports%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Kathmandu Imports"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Kermit%20Lynch%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Kermit Lynch Wine Merchant"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=King%20Pool%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-place-to-work-out-in-berkeley"
+      ],
+      "answers": [
+        "King Pool"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Lark%20in%20the%20Morning%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Lark in the Morning"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Mighty%20bear%20Mini%20Mart%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Mighty Bear Mini Mart"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Mike%27s%20Bikes%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Mike's Bikes"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Moe%27s%20Books%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Moe's Books"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Monterey%20Market%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Monterey Market"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Mosaic%20Boulders%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-place-to-work-out-in-berkeley"
+      ],
+      "answers": [
+        "Mosaic Boulders"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Mr.%20Mopps%27%20Toy%20Shop%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Mr. Mopps' Toy Shop"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Mrs.%20Dalloway%27s%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Mrs. Dalloway's"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Orangetheory%20Fitness%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-place-to-work-out-in-berkeley"
+      ],
+      "answers": [
+        "Orangetheory Fitness"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Out%20of%20the%20Closet%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Out of the Closet"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Paper%20Source%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Paper Source"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Pegasus%20Books%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Pegasus Books"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Pure%20Barre%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-place-to-work-out-in-berkeley"
+      ],
+      "answers": [
+        "Pure Barre"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Rasputin%20Music%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Rasputin Music"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=REI%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "REI"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Revolution%20Books%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Revolution Books"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Safeway%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Safeway"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=San%20Pablo%20Park%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-neighborhood"
+      ],
+      "answers": [
+        "San Pablo Park"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Sports%20Basement%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Sports Basement"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Standard%20and%20Strange%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Standard and Strange"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Strawberry%20Canyon%20Fire%20Trail%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-place-to-work-out-in-berkeley",
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Fire Trails"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Subway%20Guitars%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Subway Guitars"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Takara%20Sake%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Takara Sake tasting room"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Target%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Target"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Telegraph%20Avenue%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Telegraph Avenue"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=The%20Bar%20Method%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-place-to-work-out-in-berkeley"
+      ],
+      "answers": [
+        "The Bar Method"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=The%20Caning%20Shop%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "The Caning Shop"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=The%20Escapist%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "The Escapist"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=The%20Oaks%20Climbing%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-place-to-work-out-in-berkeley"
+      ],
+      "answers": [
+        "The Oaks Climbing"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Trader%20Joe%27s%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Trader Joe's"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Urban%20Ore%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Urban Ore"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=West%20Campus%20Pool%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-place-to-work-out-in-berkeley"
+      ],
+      "answers": [
+        "West Campus Pool"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Westbrae%20Nursery%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Westbrae Nursery"
+      ]
+    },
+    {
+      "url": "https://www.openstreetmap.org/search?query=Whole%20Foods%20Market%2C%20Berkeley%2C%20California",
+      "site": "openstreetmap.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Whole Foods Market"
+      ]
+    },
+    {
+      "url": "https://pt.berkeley.edu/ac-transit-route-info",
+      "site": "pt.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-way-to-get-around-berkeley"
+      ],
+      "answers": [
+        "18 bus",
+        "22 bus",
+        "27 bus",
+        "36 bus",
+        "51B bus",
+        "52 bus",
+        "6 bus",
+        "65 bus",
+        "67 bus",
+        "7 bus",
+        "800 bus",
+        "851 bus",
+        "88 bus",
+        "F bus"
+      ]
+    },
+    {
+      "url": "https://pt.berkeley.edu/active-transport/baywheels-berkeley",
+      "site": "pt.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-way-to-get-around-berkeley"
+      ],
+      "answers": [
+        "Bay Wheels"
+      ]
+    },
+    {
+      "url": "https://pt.berkeley.edu/actransit",
+      "site": "pt.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-way-to-get-around-berkeley"
+      ],
+      "answers": [
+        "AC Transit"
+      ]
+    },
+    {
+      "url": "https://pt.berkeley.edu/night-safety",
+      "site": "pt.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-way-to-get-around-berkeley"
+      ],
+      "answers": [
+        "Safewalk"
+      ]
+    },
+    {
+      "url": "https://pt.berkeley.edu/public-transportation/bear-transit",
+      "site": "pt.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-way-to-get-around-berkeley"
+      ],
+      "answers": [
+        "Bear Transit",
+        "Bear Transit Central Campus line",
+        "Bear Transit Hill line",
+        "Bear Transit Perimeter line",
+        "Door-to-Door night service",
+        "Night Safety Shuttle"
+      ]
+    },
+    {
+      "url": "https://pt.berkeley.edu/transit",
+      "site": "pt.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-way-to-get-around-berkeley"
+      ],
+      "answers": [
+        "BayPass",
+        "Bike",
+        "Car",
+        "E-bike",
+        "Onewheel",
+        "Rollerblades",
+        "Running",
+        "Skateboard",
+        "Walking"
       ]
     },
     {
@@ -1248,18 +2768,56 @@
       ]
     },
     {
-      "url": "https://www.redfin.com/rental-sitemap/1590/CA/Berkeley/apartment-buildings",
-      "site": "redfin.com",
+      "url": "https://recwell.berkeley.edu/facilities/",
+      "site": "recwell.berkeley.edu",
       "kind": "source",
-      "status": "dead",
-      "http": 404,
-      "checked": "2026-12-10",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
       "prompts": [
-        "location-berkeley-apartment-building"
+        "location-place-to-work-out-in-berkeley"
       ],
       "answers": [
-        "Berkeley Central",
-        "Fourth and U"
+        "Anchor House Fitness Center",
+        "Cal Tennis Courts",
+        "Edwards Stadium",
+        "Golden Bear Recreation Center",
+        "Hearst Gymnasium",
+        "Memorial Stadium Fitness Center",
+        "RecWell Fitness Studio",
+        "Recreational Sports Facility",
+        "Spieker Pool",
+        "Strawberry Canyon Recreation Area",
+        "UC Aquatic Center"
+      ]
+    },
+    {
+      "url": "https://www.redwoodvalleyrailway.com/",
+      "site": "redwoodvalleyrailway.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Tilden Steam Trains"
+      ]
+    },
+    {
+      "url": "https://www.solanoavenueassn.org/",
+      "site": "solanoavenueassn.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-neighborhood",
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Solano Avenue"
       ]
     },
     {
@@ -1274,6 +2832,76 @@
       ],
       "answers": [
         "Asha Tea House"
+      ]
+    },
+    {
+      "url": "https://thefreight.org/",
+      "site": "thefreight.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Freight & Salvage"
+      ]
+    },
+    {
+      "url": "https://thegreekberkeley.com/",
+      "site": "thegreekberkeley.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "Greek Theatre concert"
+      ]
+    },
+    {
+      "url": "https://www.theuctheatre.org/",
+      "site": "theuctheatre.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-thing-to-do-in-berkeley-on-a-weekend"
+      ],
+      "answers": [
+        "The UC Theatre"
+      ]
+    },
+    {
+      "url": "https://www.uber.com/global/en/cities/san-francisco/",
+      "site": "uber.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-way-to-get-around-berkeley"
+      ],
+      "answers": [
+        "Uber"
+      ]
+    },
+    {
+      "url": "https://www.urbanoutfitters.com/stores",
+      "site": "urbanoutfitters.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-berkeley-store"
+      ],
+      "answers": [
+        "Urban Outfitters"
       ]
     },
     {
@@ -1343,6 +2971,20 @@
       ],
       "answers": [
         "Aquatic Fourth Street"
+      ]
+    },
+    {
+      "url": "https://www.zipcar.com/universities/uc-berkeley",
+      "site": "zipcar.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "location-way-to-get-around-berkeley"
+      ],
+      "answers": [
+        "Zipcar"
       ]
     }
   ]

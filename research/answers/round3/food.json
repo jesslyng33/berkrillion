@@ -1,0 +1,2151 @@
+{
+ "category": "food",
+ "strategy": {
+  "general": "Signal = OSM presence + tag count (more tags = more mapped/visited), Wikipedia pageviews (Nov 2025–Nov 2026) where an article exists, and proximity to Southside/campus student routes. Rank by signal, cut to target distribution, then curate Too Clever (chain/loophole picks) and One in a Krillion.",
+  "One in a Krillion": "0–1 fun, obscure, verified pick",
+  "Deep Cut": "few OSM tags and far from campus routes",
+  "Rare": "mid tag count or off the main student strip",
+  "Schooler": "student-strip places or well-tagged known spots",
+  "Too Clever": "chains or loophole answers (non-dining-hall Cal Dining spots, 7-Eleven, Starbucks)",
+  "Plankton": "top-of-mind: highest pageviews/tags and on student routes"
+ },
+ "prompts": {
+  "food-berkeley-dining-hall": {
+   "text": "Name a Berkeley dining hall",
+   "strategy": "Universe = official Cal Dining locations list (13 + Pizzeria 1868). 4 dining commons are the core; non-DC Cal Dining spots are valid but the \"not-a-dining-hall\" ones students reach for are Too Clever.",
+   "answers": [
+    {
+     "name": "Crossroads",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "crossroads dining hall",
+      "xroads",
+      "cross roads",
+      "crossroads dc"
+     ],
+     "note": "2415 Bowditch St; largest dining commons; osm 3 tags",
+     "source": "https://dining.berkeley.edu/locations/"
+    },
+    {
+     "name": "Cafe 3",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "café 3",
+      "cafe three",
+      "c3",
+      "cafe3"
+     ],
+     "note": "2400 Durant Ave (Unit 3); osm 8 tags",
+     "source": "https://dining.berkeley.edu/locations/"
+    },
+    {
+     "name": "Foothill",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "foothill dining hall",
+      "foothill dc",
+      "foothill dining commons"
+     ],
+     "note": "2700 Hearst Ave; Northside, fewer students pass it",
+     "source": "https://dining.berkeley.edu/locations/"
+    },
+    {
+     "name": "Clark Kerr",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "ckc",
+      "clark kerr dining hall",
+      "clark kerr campus",
+      "ck dining"
+     ],
+     "note": "2601 Warring St; 1 mile from Sather Gate",
+     "source": "https://dining.berkeley.edu/locations/"
+    },
+    {
+     "name": "The Golden Bear Cafe",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "golden bear cafe",
+      "gbc",
+      "golden bear café",
+      "golden bear"
+     ],
+     "note": "Sproul Plaza; a campus restaurant, not a dining commons, but an official Cal Dining location",
+     "source": "https://dining.berkeley.edu/locations/"
+    },
+    {
+     "name": "The Den",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "den",
+      "the den crossroads"
+     ],
+     "note": "Inside Crossroads (Peet's + Pizzeria 1868); convenience store, not a dining hall",
+     "source": "https://dining.berkeley.edu/locations/"
+    },
+    {
+     "name": "Pizzeria 1868",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "1868",
+      "pizzeria 1868 crossroads"
+     ],
+     "note": "In The Den at Crossroads",
+     "source": "https://dining.berkeley.edu/locations/"
+    },
+    {
+     "name": "Bear Market",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "bear market cafe 3"
+     ],
+     "note": "Convenience store at Cafe 3",
+     "source": "https://dining.berkeley.edu/locations/"
+    },
+    {
+     "name": "Cub Market",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "cub market foothill"
+     ],
+     "note": "Convenience store at Foothill",
+     "source": "https://dining.berkeley.edu/locations/"
+    },
+    {
+     "name": "Brown's",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "browns",
+      "brown's cafe",
+      "browns cafe"
+     ],
+     "note": "2255 Hearst Ave; listed \"Temporarily closed\" on dining.berkeley.edu (Dec 2026)",
+     "source": "https://dining.berkeley.edu/locations/"
+    },
+    {
+     "name": "The Eateries at Student Union",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "eateries",
+      "student union eateries",
+      "mlk eateries",
+      "monsoon",
+      "ladle and leaf",
+      "ladle & leaf"
+     ],
+     "note": "2495 Bancroft Way; Ladle & Leaf and Monsoon kitchens",
+     "source": "https://dining.berkeley.edu/locations/"
+    },
+    {
+     "name": "Gateway Café",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "gateway cafe",
+      "gateway"
+     ],
+     "note": "Hearst Ave at Arch St; newer Mediterranean bowls + Peet's",
+     "source": "https://dining.berkeley.edu/locations/"
+    },
+    {
+     "name": "Local x Design",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "local by design",
+      "local x design cafe",
+      "lxd",
+      "wurster cafe"
+     ],
+     "note": "Bauer Wurster Hall",
+     "source": "https://dining.berkeley.edu/locations/"
+    },
+    {
+     "name": "Qualcomm Café",
+     "tier": "One in a Krillion",
+     "points": 100,
+     "aliases": [
+      "qualcomm cafe",
+      "sutardja dai cafe"
+     ],
+     "note": "2594 Hearst Ave, inside Sutardja Dai Hall; newest Cal Dining spot (2026)",
+     "source": "https://dining.berkeley.edu/locations/"
+    }
+   ],
+   "rejected": [
+    {
+     "name": "Free Speech Movement Cafe",
+     "reason": "Library cafe, not on the Cal Dining locations list"
+    },
+    {
+     "name": "Unit 1/2 dining hall",
+     "reason": "No such dining commons; Units 1/2 eat at Crossroads"
+    }
+   ]
+  },
+  "food-berkeley-bar": {
+   "text": "Name a Berkeley bar",
+   "strategy": "OSM amenity=bar/pub/biergarten in Berkeley (CA bbox), tiered by tag count + Southside student proximity.",
+   "answers": [
+    {
+     "name": "Kip's Bar and Grill",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "kips",
+      "kip's",
+      "kip's bar"
+     ],
+     "note": "2439 Durant Avenue; student bar on Durant; osm 14 tags",
+     "source": "https://www.openstreetmap.org/node/9756197484"
+    },
+    {
+     "name": "Raleigh's Pub",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "raleighs",
+      "raleigh's",
+      "raleighs pub"
+     ],
+     "note": "2438 Telegraph Avenue; Telegraph student pub since 1987; open per official site Dec 2026; osm 8 tags",
+     "source": "https://www.openstreetmap.org/node/366088651"
+    },
+    {
+     "name": "Henry's",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "henrys",
+      "henry's pub",
+      "henrys bar"
+     ],
+     "note": "2600 Durant Avenue; in Hotel Durant/Graduate; game-day student bar; osm 5 tags",
+     "source": "https://www.openstreetmap.org/node/286080783"
+    },
+    {
+     "name": "Triple Rock Brewery",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "triple rock",
+      "triple rock brewing",
+      "triple rock taphouse"
+     ],
+     "note": "1920 Shattuck Avenue; brewpub since 1986; osm 19 tags, wikidata Q16901987",
+     "source": "https://www.openstreetmap.org/node/282601069"
+    },
+    {
+     "name": "Jupiter",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "jupiter beer",
+      "jupiter beer garden",
+      "jupiter berkeley"
+     ],
+     "note": "2181 Shattuck Avenue; downtown brewpub/beer garden; osm 19 tags",
+     "source": "https://www.openstreetmap.org/node/3191146332"
+    },
+    {
+     "name": "Study Hall Rooftop Lounge",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "study hall",
+      "study hall rooftop",
+      "study hall lounge"
+     ],
+     "note": "2121 Center Street; 12th-floor hotel rooftop bar; the pun answer everyone finds; osm 30 tags",
+     "source": "https://www.openstreetmap.org/node/9910789304"
+    },
+    {
+     "name": "Beta Lounge",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "beta",
+      "beta bar"
+     ],
+     "note": "2129 Durant Avenue; \"Berkeley's biggest little bar\"; osm 13 tags",
+     "source": "https://www.openstreetmap.org/node/540608832"
+    },
+    {
+     "name": "Tap Haus",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "taphaus",
+      "tap house"
+     ],
+     "note": "2516 Durant Avenue; Durant; osm 6 tags",
+     "source": "https://www.openstreetmap.org/node/12594452807"
+    },
+    {
+     "name": "Cornerstone Craft Beer & Live Music",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "cornerstone",
+      "cornerstone berkeley"
+     ],
+     "note": "2367 Shattuck Avenue; beer hall + music venue; osm 9 tags",
+     "source": "https://www.openstreetmap.org/way/1022312146"
+    },
+    {
+     "name": "Tupper & Reed",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "tupper and reed",
+      "tupper",
+      "tupper & reed bar"
+     ],
+     "note": "2271 Shattuck Avenue; cocktail bar in 1925 music store; osm 28 tags",
+     "source": "https://www.openstreetmap.org/node/3520885167"
+    },
+    {
+     "name": "Cali's Sports Bar & Kitchen",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "calis",
+      "cali's",
+      "calis sports bar"
+     ],
+     "note": "2367 Telegraph Avenue; Telegraph; osm 11 tags",
+     "source": "https://www.openstreetmap.org/node/12793734595"
+    },
+    {
+     "name": "Headlands Brewing (Bancroft)",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "headlands",
+      "headland's",
+      "headlands brewing",
+      "headlands on campus"
+     ],
+     "note": "2465 Bancroft Way; 2465 Bancroft taproom; osm 7 tags",
+     "source": "https://www.openstreetmap.org/node/308995420"
+    },
+    {
+     "name": "Spats",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "spats bar"
+     ],
+     "note": "1974 Shattuck Avenue; tiki-ish downtown dive; osm 10 tags",
+     "source": "https://www.openstreetmap.org/node/3781573621"
+    },
+    {
+     "name": "The Starry Plough",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "starry plough",
+      "the plough"
+     ],
+     "note": "Irish pub + music, Shattuck/Prince; osm 9 tags",
+     "source": "https://www.openstreetmap.org/node/2336118596"
+    },
+    {
+     "name": "Gilman Brewing Company",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "gilman brewing",
+      "gilman brew"
+     ],
+     "note": "912 Gilman Street; West Berkeley taproom; osm 28 tags",
+     "source": "https://www.openstreetmap.org/node/6257279907"
+    },
+    {
+     "name": "Fieldwork Brewing Co.",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "fieldwork",
+      "fieldwork brewing"
+     ],
+     "note": "1160 Sixth Street; West Berkeley taproom; osm 21 tags",
+     "source": "https://www.openstreetmap.org/node/4934580890"
+    },
+    {
+     "name": "Tip-Sea",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "tipsea",
+      "tip sea"
+     ],
+     "note": "2327 Shattuck Avenue; osm 20 tags",
+     "source": "https://www.openstreetmap.org/node/2379687561"
+    },
+    {
+     "name": "The BreakRoom",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "breakroom",
+      "break room"
+     ],
+     "note": "2021 Shattuck Avenue; downtown; houses new Top Dog outpost; osm 13 tags",
+     "source": "https://www.openstreetmap.org/node/5791412962"
+    },
+    {
+     "name": "Great Notion Brewing",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "great notion"
+     ],
+     "note": "2031 Fourth Street; Fourth St; osm 10 tags",
+     "source": "https://www.openstreetmap.org/node/3509555873"
+    },
+    {
+     "name": "Acme Bar",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "acme",
+      "acme bar and company"
+     ],
+     "note": "2115 San Pablo Avenue; San Pablo dive; osm 11 tags",
+     "source": "https://www.openstreetmap.org/node/1519114464"
+    },
+    {
+     "name": "Missouri Lounge",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "missouri",
+      "the missouri"
+     ],
+     "note": "2600 San Pablo Avenue; San Pablo; osm 11 tags",
+     "source": "https://www.openstreetmap.org/node/926977575"
+    },
+    {
+     "name": "Bar Panisse",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "panisse bar"
+     ],
+     "note": "1515 Shattuck Avenue; Gourmet Ghetto; osm 11 tags",
+     "source": "https://www.openstreetmap.org/node/314115432"
+    },
+    {
+     "name": "Roses on Adeline",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "roses"
+     ],
+     "note": "3218 Alcatraz Avenue; Lorin district; osm 17 tags",
+     "source": "https://www.openstreetmap.org/node/12110803269"
+    },
+    {
+     "name": "Hoi Polloi",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "hoi polloi brewing"
+     ],
+     "note": "1763 Alcatraz Avenue; Alcatraz Ave; osm 13 tags",
+     "source": "https://www.openstreetmap.org/node/3143039763"
+    },
+    {
+     "name": "Yeti Sports Bar and Restaurant",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "yeti",
+      "yeti sports bar"
+     ],
+     "note": "3290 Adeline Street; Adeline; osm 13 tags",
+     "source": "https://www.openstreetmap.org/node/308813308"
+    },
+    {
+     "name": "In The Wood",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "in the wood bar"
+     ],
+     "note": "2930 College Avenue; College Ave; osm 6 tags",
+     "source": "https://www.openstreetmap.org/node/7946005788"
+    },
+    {
+     "name": "Tap In Lounge",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "tap in"
+     ],
+     "note": "2012 Shattuck Avenue; osm 14 tags",
+     "source": "https://www.openstreetmap.org/node/10592570803"
+    },
+    {
+     "name": "Adega Azul",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "1287 Gilman Street; Gilman St; osm 8 tags",
+     "source": "https://www.openstreetmap.org/node/12065477778"
+    },
+    {
+     "name": "Headlands Brewing Westbrae Beer Garden",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "westbrae beer garden",
+      "westbrae biergarten"
+     ],
+     "note": "1280 Gilman Street; biergarten; osm 10 tags",
+     "source": "https://www.openstreetmap.org/way/771876291"
+    },
+    {
+     "name": "Berkeley Yacht Club Bar",
+     "tier": "One in a Krillion",
+     "points": 100,
+     "aliases": [
+      "berkeley yacht club",
+      "yacht club bar"
+     ],
+     "note": "at the Marina; osm 2 tags",
+     "source": "https://www.openstreetmap.org/node/12994531935"
+    }
+   ],
+   "rejected": [
+    {
+     "name": "Free House",
+     "reason": "OSM pub with no address (6 tags, check 2024); could not confirm open"
+    },
+    {
+     "name": "Pappy's",
+     "reason": "not in OSM; not confirmed open"
+    },
+    {
+     "name": "Albatross Pub",
+     "reason": "not in OSM Berkeley bars; not confirmed open"
+    }
+   ]
+  },
+  "food-berkeley-grocery-store": {
+   "text": "Name a Berkeley grocery store",
+   "strategy": "OSM shop=supermarket/convenience/greengrocer/seafood/cheese; pageviews for those with articles (chains noted as chain pv).",
+   "answers": [
+    {
+     "name": "Berkeley Bowl",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "the bowl",
+      "berkeley bowl west",
+      "bowl",
+      "berkeley bowl marketplace"
+     ],
+     "note": "2020 Oregon Street; Oregon St + Berkeley Bowl West; osm 15 tags, pv 6.9k/yr",
+     "source": "https://www.openstreetmap.org/way/23226440"
+    },
+    {
+     "name": "Trader Joe's",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "trader joes",
+      "tj",
+      "tjs",
+      "tj's"
+     ],
+     "note": "1885 University Avenue; 1885 University; osm 15 tags, chain pv 487k/yr",
+     "source": "https://www.openstreetmap.org/node/775881481"
+    },
+    {
+     "name": "Safeway",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "safeway shattuck"
+     ],
+     "note": "1444 Shattuck Avenue; 1444 Shattuck; osm 16 tags, chain pv 146k/yr",
+     "source": "https://www.openstreetmap.org/way/24221445"
+    },
+    {
+     "name": "Whole Foods Market",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "whole foods",
+      "whole paycheck"
+     ],
+     "note": "3000 Telegraph Avenue; Telegraph + Gilman; osm 17 tags, chain pv 218k/yr",
+     "source": "https://www.openstreetmap.org/way/37994792"
+    },
+    {
+     "name": "7-Eleven",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "7 eleven",
+      "seven eleven",
+      "711",
+      "7/11"
+     ],
+     "note": "2601 Telegraph Avenue; Telegraph/Dwight; convenience-store loophole; osm 18 tags",
+     "source": "https://www.openstreetmap.org/node/1349552622"
+    },
+    {
+     "name": "The Cheese Board Collective",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "cheese board",
+      "cheeseboard",
+      "cheese board collective"
+     ],
+     "note": "1500;1504 Shattuck Avenue; shop=cheese bakery/cheese counter, not the pizza side; osm 18 tags, pv 4.3k/yr",
+     "source": "https://www.openstreetmap.org/node/314115470"
+    },
+    {
+     "name": "Monterey Market",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "monterey"
+     ],
+     "note": "1550 Hopkins Street; Hopkins St produce market; osm 13 tags, wikidata Q6905325, pv 745/yr",
+     "source": "https://www.openstreetmap.org/way/32456726"
+    },
+    {
+     "name": "Andronico's",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "andronicos",
+      "andronico's community market"
+     ],
+     "note": "1550 Shattuck Avenue; Shattuck + Solano; osm 20 tags",
+     "source": "https://www.openstreetmap.org/way/310635103"
+    },
+    {
+     "name": "Berkeley Student Food Collective",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "bsfc",
+      "food collective",
+      "student food collective"
+     ],
+     "note": "2440 Bancroft Way; Bancroft nonprofit co-op grocery; osm 7 tags, pv 1.1k/yr",
+     "source": "https://www.openstreetmap.org/node/10679966671"
+    },
+    {
+     "name": "Johnston's Market",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "johnstons",
+      "johnstons market"
+     ],
+     "note": "2515 Durant Avenue; Durant convenience; osm 5 tags",
+     "source": "https://www.openstreetmap.org/node/10969667014"
+    },
+    {
+     "name": "Bear Market",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "bear mart"
+     ],
+     "note": "Cal Dining store at Cafe 3; osm 4 tags",
+     "source": "https://www.openstreetmap.org/node/12717366198"
+    },
+    {
+     "name": "Tokyo Fish Market",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "tokyo fish"
+     ],
+     "note": "1220 San Pablo Ave; Japanese grocery; OSM shop=seafood",
+     "source": "https://tokyofish.net/"
+    },
+    {
+     "name": "Star Grocery",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "star market"
+     ],
+     "note": "3068 Claremont Avenue; Claremont Ave; osm 8 tags",
+     "source": "https://www.openstreetmap.org/node/661753960"
+    },
+    {
+     "name": "Vik's Market",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "viks",
+      "viks market",
+      "vik's chaat market"
+     ],
+     "note": "2380 Fourth Street; Indian grocery, 4th St; osm 16 tags",
+     "source": "https://www.openstreetmap.org/way/376181030"
+    },
+    {
+     "name": "Fillgood",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "fillgood refillery"
+     ],
+     "note": "1579 Solano Avenue; Solano zero-waste refill shop; osm 18 tags",
+     "source": "https://www.openstreetmap.org/node/8787289254"
+    },
+    {
+     "name": "Mi Tierra",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "mi tierra foods"
+     ],
+     "note": "San Pablo Avenue; Mexican supermarket, San Pablo; osm 5 tags",
+     "source": "https://www.openstreetmap.org/node/910883497"
+    },
+    {
+     "name": "Middle East Market Grocery Store",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "middle east market"
+     ],
+     "note": "2054 San Pablo Avenue; osm 7 tags",
+     "source": "https://www.openstreetmap.org/node/9528614134"
+    },
+    {
+     "name": "Kathmandu Market",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "kathmandu"
+     ],
+     "note": "2521 Telegraph Avenue; Telegraph; osm 5 tags",
+     "source": "https://www.openstreetmap.org/node/8197278077"
+    },
+    {
+     "name": "Mighty bear Mini Mart",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "mighty bear"
+     ],
+     "note": "2140 Oxford Street; Oxford St; osm 7 tags",
+     "source": "https://www.openstreetmap.org/node/3516376983"
+    },
+    {
+     "name": "E-Z Stop Deli",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "ez stop",
+      "e z stop"
+     ],
+     "note": "2233 Shattuck Avenue; Shattuck; osm 12 tags",
+     "source": "https://www.openstreetmap.org/node/2235910278"
+    },
+    {
+     "name": "Milan Indian Grocery",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "milan"
+     ],
+     "note": "9th Street; osm 5 tags",
+     "source": "https://www.openstreetmap.org/node/910883477"
+    },
+    {
+     "name": "Zara Supermarket Halal Meat and Grocery",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "zara supermarket",
+      "zara halal"
+     ],
+     "note": "1920 San Pablo Avenue; osm 8 tags",
+     "source": "https://www.openstreetmap.org/node/1669812484"
+    },
+    {
+     "name": "South Berkeley Produce & Meat Market",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "south berkeley produce"
+     ],
+     "note": "3120 Sacramento Street; osm 9 tags",
+     "source": "https://www.openstreetmap.org/node/2849740423"
+    },
+    {
+     "name": "Derby Food Center",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "derby food"
+     ],
+     "note": "2707 College Avenue; College Ave; osm 6 tags",
+     "source": "https://www.openstreetmap.org/node/2557860419"
+    },
+    {
+     "name": "Cedar Market",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "1601 California Street; osm 7 tags",
+     "source": "https://www.openstreetmap.org/node/417709342"
+    },
+    {
+     "name": "Green Leaf Market",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "green leaf"
+     ],
+     "note": "1531 San Pablo Avenue; osm 10 tags",
+     "source": "https://www.openstreetmap.org/node/12383756077"
+    },
+    {
+     "name": "Food Town Market",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "food town"
+     ],
+     "note": "3049 Sacramento Street; osm 7 tags",
+     "source": "https://www.openstreetmap.org/node/4578653090"
+    },
+    {
+     "name": "Vendizone",
+     "tier": "One in a Krillion",
+     "points": 100,
+     "aliases": [
+      "vendizone sather lane"
+     ],
+     "note": "2433 Sather Lane; vending-machine shop off Telegraph (Sather Lane); osm 7 tags",
+     "source": "https://www.openstreetmap.org/node/14262761592"
+    }
+   ],
+   "rejected": [
+    {
+     "name": "Grocery Outlet",
+     "reason": "no Berkeley store in OSM (nearest Oakland/Albany)"
+    },
+    {
+     "name": "Berkeley Finer Foods",
+     "reason": "Berkeley, Illinois (OSM area-name collision)"
+    }
+   ]
+  },
+  "food-berkeley-food-deal": {
+   "text": "Name a Berkeley food deal",
+   "strategy": "Only deals verified on an official page in Dec 2026. Small universe by design.",
+   "answers": [
+    {
+     "name": "Dining hall meal swipe",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "meal swipe",
+      "swipes",
+      "dining hall swipes",
+      "meal plan",
+      "cal dining meal plan",
+      "meal points"
+     ],
+     "note": "Cal Dining meal plans (2026-27)",
+     "source": "https://dining.berkeley.edu/"
+    },
+    {
+     "name": "Basic Needs Food Pantry",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "food pantry",
+      "bnc pantry",
+      "basic needs pantry",
+      "free food pantry",
+      "mlk food pantry"
+     ],
+     "note": "free food for any UC Berkeley student with Cal ID; Fall 2026 hours posted",
+     "source": "https://basicneeds.berkeley.edu/pantry"
+    },
+    {
+     "name": "CalFresh",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "calfresh",
+      "snap",
+      "ebt",
+      "food stamps",
+      "cal fresh"
+     ],
+     "note": "up to $298/mo; most undergrads eligible under LPIE from June 2026; BNC helps apply",
+     "source": "https://basicneeds.berkeley.edu/calfresh"
+    },
+    {
+     "name": "Sliver lunch deal",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "sliver lunch special",
+      "sliver happy hour",
+      "sliver deal"
+     ],
+     "note": "Sliver \"Lunch Deals\" 11am–4:30pm (official site)",
+     "source": "https://www.sliverpizzeria.com/lunch-deals"
+    },
+    {
+     "name": "Cal Dining 10% off with flex dollars",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "flex dollars discount",
+      "flex 10% off",
+      "10% off flex",
+      "flex discount"
+     ],
+     "note": "10% off at Cal Dining convenience stores + campus restaurants (dining.berkeley.edu homepage, Dec 2026)",
+     "source": "https://dining.berkeley.edu/"
+    },
+    {
+     "name": "Triple Rock Chow & Brau special",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "chow and brau",
+      "chow & brau",
+      "triple rock lunch special",
+      "triple rock special"
+     ],
+     "note": "weekly $13.99 lunch special until 8pm",
+     "source": "https://triplerock.com/"
+    },
+    {
+     "name": "Tupper & Reed happy hour",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "tupper happy hour",
+      "tupper and reed happy hour"
+     ],
+     "note": "Mon–Fri 5–7pm; free pool Tuesdays",
+     "source": "https://www.tupperandreed.com/"
+    },
+    {
+     "name": "Beta Lounge happy hour",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "beta happy hour"
+     ],
+     "note": "Mon–Fri 3–6pm, $6 drafts/well",
+     "source": "https://betalounge.net"
+    },
+    {
+     "name": "Berkeley Food Pantry",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "berkeley food pantry sacramento"
+     ],
+     "note": "community pantry, 1600 Sacramento St (OSM)",
+     "source": "https://www.berkeleyfoodpantry.org/"
+    }
+   ],
+   "rejected": [
+    {
+     "name": "Cheese Board half-off",
+     "reason": "no such deal on official site"
+    },
+    {
+     "name": "Free food at club events",
+     "reason": "not verifiable"
+    }
+   ]
+  },
+  "food-berkeley-restaurant": {
+   "text": "Name a Berkeley restaurant",
+   "strategy": "NEW answers only (OSM restaurants with many tags not already listed).",
+   "answers": [
+    {
+     "name": "Cancún",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "cancun",
+      "cancun taqueria",
+      "cancun sabor mexicano"
+     ],
+     "note": "2134 Allston Way; downtown taqueria; osm 19 tags",
+     "source": "https://www.openstreetmap.org/node/2819609607"
+    },
+    {
+     "name": "Crepevine",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "crepe vine"
+     ],
+     "note": "1600 Shattuck Avenue; osm 22 tags",
+     "source": "https://www.openstreetmap.org/node/420034459"
+    },
+    {
+     "name": "Super Duper Burger",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "super duper",
+      "superduper"
+     ],
+     "note": "2355 Telegraph Avenue; Telegraph; osm 13 tags",
+     "source": "https://www.openstreetmap.org/node/365795396"
+    },
+    {
+     "name": "Steve's Korean B.B.Q.",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "steves",
+      "steve's korean bbq",
+      "steve's bbq"
+     ],
+     "note": "2521 Durant Avenue; Durant food court; osm 8 tags",
+     "source": "https://www.openstreetmap.org/node/9574578734"
+    },
+    {
+     "name": "La Note",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "la note brunch"
+     ],
+     "note": "2377 Shattuck Avenue; Provençal brunch; osm 7 tags",
+     "source": "https://www.openstreetmap.org/node/540535763"
+    },
+    {
+     "name": "Mount Everest",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "mount everest restaurant",
+      "mt everest"
+     ],
+     "note": "2598 Telegraph Avenue; Nepalese, Telegraph; osm 26 tags",
+     "source": "https://www.openstreetmap.org/node/7926192173"
+    },
+    {
+     "name": "Cha Ya",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "chaya",
+      "cha-ya"
+     ],
+     "note": "1686 Shattuck Avenue; vegan Japanese; osm 24 tags",
+     "source": "https://www.openstreetmap.org/node/314115558"
+    },
+    {
+     "name": "Long Life Vegi House",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "long life",
+      "long life veggie house"
+     ],
+     "note": "1725 University Avenue; osm 24 tags",
+     "source": "https://www.openstreetmap.org/node/6654037890"
+    },
+    {
+     "name": "Noodles Fresh",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "2430 Shattuck Avenue; osm 23 tags",
+     "source": "https://www.openstreetmap.org/node/7471934966"
+    },
+    {
+     "name": "Kiraku",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "2566 Telegraph Avenue; izakaya, Telegraph; osm 22 tags",
+     "source": "https://www.openstreetmap.org/node/3036917827"
+    },
+    {
+     "name": "Ethiopia Restaurant",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "ethiopia"
+     ],
+     "note": "2955 Telegraph Avenue; Telegraph; osm 22 tags",
+     "source": "https://www.openstreetmap.org/way/443718719"
+    },
+    {
+     "name": "Musashi",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "musashi onigiri"
+     ],
+     "note": "2126 Dwight Way; Dwight Way; osm 21 tags",
+     "source": "https://www.openstreetmap.org/node/5072636672"
+    },
+    {
+     "name": "Kirala",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "2100 Ward Street; robata/sushi; osm 21 tags",
+     "source": "https://www.openstreetmap.org/node/368199832"
+    },
+    {
+     "name": "Nippon Curry",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "2512 Bancroft Way; Bancroft; osm 21 tags",
+     "source": "https://www.openstreetmap.org/node/12198278636"
+    },
+    {
+     "name": "Thai Basil",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "thai basil berkeley"
+     ],
+     "note": "2519F Durant Avenue; Durant food court; osm 10 tags",
+     "source": "https://www.openstreetmap.org/node/4218253001"
+    },
+    {
+     "name": "Bears Ramen House",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "bears ramen",
+      "bear ramen"
+     ],
+     "note": "2521 Durant Avenue; Durant; osm 9 tags",
+     "source": "https://www.openstreetmap.org/node/9574578736"
+    },
+    {
+     "name": "Tane Vegan Izakaya",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "tane"
+     ],
+     "note": "1956 Shattuck Avenue; osm 22 tags",
+     "source": "https://www.openstreetmap.org/node/3075614341"
+    },
+    {
+     "name": "Li's Knife Cut Noodle",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "lis knife cut",
+      "li knife cut noodle"
+     ],
+     "note": "2126 Center Street; osm 21 tags",
+     "source": "https://www.openstreetmap.org/node/354702929"
+    },
+    {
+     "name": "Lemat",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "3212 Adeline Street; Ethiopian, Adeline; osm 27 tags",
+     "source": "https://www.openstreetmap.org/way/317092789"
+    },
+    {
+     "name": "Mitama",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "3201 College Avenue; sushi, College Ave; osm 27 tags",
+     "source": "https://www.openstreetmap.org/node/623752524"
+    },
+    {
+     "name": "Tanzie's Chiang Mai Thai Brunch",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "tanzies"
+     ],
+     "note": "1453 Dwight Way; osm 19 tags",
+     "source": "https://www.openstreetmap.org/node/10104531860"
+    },
+    {
+     "name": "Chipotle",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "chipotle mexican grill"
+     ],
+     "note": "2311 Telegraph Avenue; chain trap pick; osm 15 tags",
+     "source": "https://www.openstreetmap.org/node/366086636"
+    },
+    {
+     "name": "Panda Express",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "panda"
+     ],
+     "note": "2580 Bancroft Way; chain trap pick, Bancroft; osm 12 tags",
+     "source": "https://www.openstreetmap.org/node/12756347392"
+    }
+   ],
+   "rejected": []
+  },
+  "food-berkeley-food-spot": {
+   "text": "Name a Berkeley food spot",
+   "strategy": "NEW answers only; same OSM additions as restaurant.",
+   "answers": [
+    {
+     "name": "Cancún",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "cancun",
+      "cancun taqueria",
+      "cancun sabor mexicano"
+     ],
+     "note": "2134 Allston Way; downtown taqueria; osm 19 tags",
+     "source": "https://www.openstreetmap.org/node/2819609607"
+    },
+    {
+     "name": "Crepevine",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "crepe vine"
+     ],
+     "note": "1600 Shattuck Avenue; osm 22 tags",
+     "source": "https://www.openstreetmap.org/node/420034459"
+    },
+    {
+     "name": "Super Duper Burger",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "super duper",
+      "superduper"
+     ],
+     "note": "2355 Telegraph Avenue; Telegraph; osm 13 tags",
+     "source": "https://www.openstreetmap.org/node/365795396"
+    },
+    {
+     "name": "Steve's Korean B.B.Q.",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "steves",
+      "steve's korean bbq",
+      "steve's bbq"
+     ],
+     "note": "2521 Durant Avenue; Durant food court; osm 8 tags",
+     "source": "https://www.openstreetmap.org/node/9574578734"
+    },
+    {
+     "name": "La Note",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "la note brunch"
+     ],
+     "note": "2377 Shattuck Avenue; Provençal brunch; osm 7 tags",
+     "source": "https://www.openstreetmap.org/node/540535763"
+    },
+    {
+     "name": "Mount Everest",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "mount everest restaurant",
+      "mt everest"
+     ],
+     "note": "2598 Telegraph Avenue; Nepalese, Telegraph; osm 26 tags",
+     "source": "https://www.openstreetmap.org/node/7926192173"
+    },
+    {
+     "name": "Cha Ya",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "chaya",
+      "cha-ya"
+     ],
+     "note": "1686 Shattuck Avenue; vegan Japanese; osm 24 tags",
+     "source": "https://www.openstreetmap.org/node/314115558"
+    },
+    {
+     "name": "Long Life Vegi House",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "long life",
+      "long life veggie house"
+     ],
+     "note": "1725 University Avenue; osm 24 tags",
+     "source": "https://www.openstreetmap.org/node/6654037890"
+    },
+    {
+     "name": "Noodles Fresh",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "2430 Shattuck Avenue; osm 23 tags",
+     "source": "https://www.openstreetmap.org/node/7471934966"
+    },
+    {
+     "name": "Kiraku",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "2566 Telegraph Avenue; izakaya, Telegraph; osm 22 tags",
+     "source": "https://www.openstreetmap.org/node/3036917827"
+    },
+    {
+     "name": "Ethiopia Restaurant",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "ethiopia"
+     ],
+     "note": "2955 Telegraph Avenue; Telegraph; osm 22 tags",
+     "source": "https://www.openstreetmap.org/way/443718719"
+    },
+    {
+     "name": "Musashi",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "musashi onigiri"
+     ],
+     "note": "2126 Dwight Way; Dwight Way; osm 21 tags",
+     "source": "https://www.openstreetmap.org/node/5072636672"
+    },
+    {
+     "name": "Kirala",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "2100 Ward Street; robata/sushi; osm 21 tags",
+     "source": "https://www.openstreetmap.org/node/368199832"
+    },
+    {
+     "name": "Nippon Curry",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "2512 Bancroft Way; Bancroft; osm 21 tags",
+     "source": "https://www.openstreetmap.org/node/12198278636"
+    },
+    {
+     "name": "Thai Basil",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "thai basil berkeley"
+     ],
+     "note": "2519F Durant Avenue; Durant food court; osm 10 tags",
+     "source": "https://www.openstreetmap.org/node/4218253001"
+    },
+    {
+     "name": "Bears Ramen House",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "bears ramen",
+      "bear ramen"
+     ],
+     "note": "2521 Durant Avenue; Durant; osm 9 tags",
+     "source": "https://www.openstreetmap.org/node/9574578736"
+    },
+    {
+     "name": "Tane Vegan Izakaya",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "tane"
+     ],
+     "note": "1956 Shattuck Avenue; osm 22 tags",
+     "source": "https://www.openstreetmap.org/node/3075614341"
+    },
+    {
+     "name": "Li's Knife Cut Noodle",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "lis knife cut",
+      "li knife cut noodle"
+     ],
+     "note": "2126 Center Street; osm 21 tags",
+     "source": "https://www.openstreetmap.org/node/354702929"
+    },
+    {
+     "name": "Lemat",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "3212 Adeline Street; Ethiopian, Adeline; osm 27 tags",
+     "source": "https://www.openstreetmap.org/way/317092789"
+    },
+    {
+     "name": "Mitama",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "3201 College Avenue; sushi, College Ave; osm 27 tags",
+     "source": "https://www.openstreetmap.org/node/623752524"
+    },
+    {
+     "name": "Tanzie's Chiang Mai Thai Brunch",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "tanzies"
+     ],
+     "note": "1453 Dwight Way; osm 19 tags",
+     "source": "https://www.openstreetmap.org/node/10104531860"
+    },
+    {
+     "name": "Chipotle",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "chipotle mexican grill"
+     ],
+     "note": "2311 Telegraph Avenue; chain trap pick; osm 15 tags",
+     "source": "https://www.openstreetmap.org/node/366086636"
+    },
+    {
+     "name": "Panda Express",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "panda"
+     ],
+     "note": "2580 Bancroft Way; chain trap pick, Bancroft; osm 12 tags",
+     "source": "https://www.openstreetmap.org/node/12756347392"
+    }
+   ],
+   "rejected": []
+  },
+  "food-berkeley-boba-spot": {
+   "text": "Name a Berkeley boba spot",
+   "strategy": "NEW answers only (OSM cuisine=bubble_tea not listed).",
+   "answers": [
+    {
+     "name": "Teaspoon",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "tea spoon"
+     ],
+     "note": "2129 University Avenue; University Ave; osm 10 tags",
+     "source": "https://www.openstreetmap.org/node/12035126951"
+    },
+    {
+     "name": "RareTea",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "rare tea"
+     ],
+     "note": "2440 Bancroft Way; Bancroft; osm 14 tags",
+     "source": "https://www.openstreetmap.org/node/8121733052"
+    },
+    {
+     "name": "Presotea",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "preso tea"
+     ],
+     "note": "1812 University Avenue; University Ave; osm 9 tags",
+     "source": "https://www.openstreetmap.org/node/12645782955"
+    },
+    {
+     "name": "ChaHalo",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "cha halo"
+     ],
+     "note": "2041 University Avenue; University Ave; osm 10 tags",
+     "source": "https://www.openstreetmap.org/node/13061272707"
+    },
+    {
+     "name": "Mochinut",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "mochi nut"
+     ],
+     "note": "mochi donuts + boba; osm 6 tags",
+     "source": "https://www.openstreetmap.org/node/10876095870"
+    },
+    {
+     "name": "Taiwan Professional Tea",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "2383 Telegraph Avenue; Telegraph; osm 11 tags",
+     "source": "https://www.openstreetmap.org/node/10205094247"
+    },
+    {
+     "name": "Tea Hut",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "1801 Shattuck Avenue; Shattuck; osm 12 tags",
+     "source": "https://www.openstreetmap.org/node/2512329707"
+    },
+    {
+     "name": "J's Snacks and Tea",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "js snacks"
+     ],
+     "note": "2505 Hearst Avenue; Hearst/Euclid; osm 8 tags",
+     "source": "https://www.openstreetmap.org/node/9462746178"
+    },
+    {
+     "name": "Forest Tea Bar",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "2628 Shattuck Avenue; Shattuck; osm 15 tags",
+     "source": "https://www.openstreetmap.org/node/12793538442"
+    }
+   ],
+   "rejected": []
+  },
+  "food-berkeley-coffee-shop": {
+   "text": "Name a Berkeley coffee shop",
+   "strategy": "NEW answers only (OSM cafes not listed).",
+   "answers": [
+    {
+     "name": "Starbucks",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "sbux"
+     ],
+     "note": "1444 Shattuck Place; chain trap pick; osm 19 tags",
+     "source": "https://www.openstreetmap.org/node/2193950100"
+    },
+    {
+     "name": "Free Speech Movement Cafe",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "fsm cafe",
+      "fsm",
+      "free speech cafe",
+      "moffitt cafe"
+     ],
+     "note": "Moffitt Library; osm 8 tags",
+     "source": "https://www.openstreetmap.org/node/354639996"
+    },
+    {
+     "name": "Sightglass Coffee",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "sightglass"
+     ],
+     "note": "2169 University Avenue; downtown, University Ave; osm 9 tags",
+     "source": "https://www.openstreetmap.org/node/12839034469"
+    },
+    {
+     "name": "Cafenated Coffee Co.",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "cafenated"
+     ],
+     "note": "2085 Vine Street; Vine St + College Ave; osm 35 tags",
+     "source": "https://www.openstreetmap.org/node/9830192820"
+    },
+    {
+     "name": "Signal Coffee",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "signal"
+     ],
+     "note": "1707 Solano Avenue; Solano + Center St; osm 27 tags",
+     "source": "https://www.openstreetmap.org/node/343610938"
+    },
+    {
+     "name": "Way Station Brew",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "way station"
+     ],
+     "note": "2120 Dwight Way; Dwight Way; osm 22 tags",
+     "source": "https://www.openstreetmap.org/node/2174314527"
+    },
+    {
+     "name": "Romeo's Coffee",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "romeos"
+     ],
+     "note": "2499 Telegraph Avenue; Telegraph; osm 16 tags",
+     "source": "https://www.openstreetmap.org/node/6308626056"
+    },
+    {
+     "name": "Berkeley Espresso",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "1900 Shattuck Avenue; Shattuck; osm 22 tags",
+     "source": "https://www.openstreetmap.org/node/314115682"
+    },
+    {
+     "name": "Coffee Hut",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "2170 Shattuck Avenue; Shattuck; osm 23 tags",
+     "source": "https://www.openstreetmap.org/node/9921987067"
+    },
+    {
+     "name": "Artís Coffee",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "artis",
+      "artis coffee"
+     ],
+     "note": "1717 Fourth Street; Fourth St; osm 15 tags",
+     "source": "https://www.openstreetmap.org/node/3921100197"
+    },
+    {
+     "name": "Red Bay Coffee",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "red bay"
+     ],
+     "note": "1741 Alcatraz Avenue; Alcatraz Ave; osm 16 tags",
+     "source": "https://www.openstreetmap.org/node/2640325788"
+    },
+    {
+     "name": "Gold Bean Cafe",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "gold bean"
+     ],
+     "note": "2503 Hearst Avenue; Hearst + Durant; osm 10 tags",
+     "source": "https://www.openstreetmap.org/node/8316933705"
+    },
+    {
+     "name": "SoDoI Coffee Tasting House",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "sodoi"
+     ],
+     "note": "2438 Durant Avenue; Durant; osm 10 tags",
+     "source": "https://www.openstreetmap.org/node/11247451358"
+    },
+    {
+     "name": "Quargo Coffee",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "quargo"
+     ],
+     "note": "2344 Telegraph Avenue; Telegraph; osm 9 tags",
+     "source": "https://www.openstreetmap.org/node/286632448"
+    },
+    {
+     "name": "Abe's Cafe",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "abes cafe"
+     ],
+     "note": "1842 Euclid Avenue; Euclid; osm 10 tags",
+     "source": "https://www.openstreetmap.org/node/2195112504"
+    },
+    {
+     "name": "Mudrakers Cafe",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "mudrakers"
+     ],
+     "note": "2801 Telegraph Avenue; Telegraph; osm 9 tags",
+     "source": "https://www.openstreetmap.org/node/7926253272"
+    }
+   ],
+   "rejected": []
+  },
+  "food-berkeley-pizza-spot": {
+   "text": "Name a Berkeley pizza spot",
+   "strategy": "NEW answers only.",
+   "answers": [
+    {
+     "name": "Pizzeria 1868",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "1868"
+     ],
+     "note": "Cal Dining pizzeria inside The Den (Crossroads)",
+     "source": "https://dining.berkeley.edu/locations/"
+    },
+    {
+     "name": "Arinell Pizza",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "arinell",
+      "arinells"
+     ],
+     "note": "2199 Kala Bagai Way; NY slices, downtown; osm 15 tags",
+     "source": "https://www.openstreetmap.org/node/2186231182"
+    },
+    {
+     "name": "Lo Coco's",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "lococos",
+      "lo cocos"
+     ],
+     "note": "1400 Shattuck Avenue; Shattuck; osm 11 tags",
+     "source": "https://www.openstreetmap.org/node/314115388"
+    },
+    {
+     "name": "Curry Pizza House",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "curry pizza"
+     ],
+     "note": "2380 Telegraph Avenue; Telegraph; osm 10 tags",
+     "source": "https://www.openstreetmap.org/node/7988427212"
+    },
+    {
+     "name": "Red Tomato Pizza House",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "red tomato"
+     ],
+     "note": "2017 University Avenue; University Ave; osm 17 tags",
+     "source": "https://www.openstreetmap.org/node/2263422860"
+    },
+    {
+     "name": "The Bootstrapper",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "bootstrapper"
+     ],
+     "note": "2836 Sacramento Street; Sacramento St; osm 11 tags",
+     "source": "https://www.openstreetmap.org/node/7863174321"
+    },
+    {
+     "name": "Pizza Guys",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "1109 University Avenue; University Ave; osm 8 tags",
+     "source": "https://www.openstreetmap.org/node/1669803326"
+    },
+    {
+     "name": "Domino's",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "dominos"
+     ],
+     "note": "3264 Adeline Street; chain trap pick; osm 20 tags",
+     "source": "https://www.openstreetmap.org/node/11845776353"
+    },
+    {
+     "name": "Pizza My Heart",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "pmh"
+     ],
+     "note": "chain, downtown; osm 6 tags",
+     "source": "https://www.openstreetmap.org/node/9347384613"
+    }
+   ],
+   "rejected": []
+  },
+  "food-berkeley-dessert-spot": {
+   "text": "Name a Berkeley dessert spot",
+   "strategy": "NEW answers only.",
+   "answers": [
+    {
+     "name": "Cold Stone Creamery",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "cold stone",
+      "coldstone"
+     ],
+     "note": "1951 Shattuck Avenue; chain trap pick; osm 11 tags",
+     "source": "https://www.openstreetmap.org/node/12550873894"
+    },
+    {
+     "name": "Crepes a Go Go",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "crepes a gogo",
+      "crepes-a-go-go"
+     ],
+     "note": "2055 A Center Street; Center St; osm 10 tags",
+     "source": "https://www.openstreetmap.org/node/3520889350"
+    },
+    {
+     "name": "Cinnaholic",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "2505 Hearst Avenue; Hearst/Euclid; osm 16 tags",
+     "source": "https://www.openstreetmap.org/node/14291339601"
+    },
+    {
+     "name": "Caravaggio",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "caravaggio gelato"
+     ],
+     "note": "1797 Shattuck Avenue; gelato, Shattuck; osm 15 tags",
+     "source": "https://www.openstreetmap.org/node/3148784805"
+    },
+    {
+     "name": "Annie’s Ice Cream Gelato",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "annie's",
+      "annies ice cream"
+     ],
+     "note": "2079 University Avenue; University Ave; osm 13 tags",
+     "source": "https://www.openstreetmap.org/node/5305392975"
+    },
+    {
+     "name": "La Crêpe à moi",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "la crepe a moi"
+     ],
+     "note": "1854 Euclid Avenue; Euclid; osm 14 tags",
+     "source": "https://www.openstreetmap.org/node/11230453092"
+    },
+    {
+     "name": "Popbar",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "pop bar"
+     ],
+     "note": "2125 University Avenue; gelato pops, University Ave; osm 6 tags",
+     "source": "https://www.openstreetmap.org/node/13958618210"
+    },
+    {
+     "name": "U : Dessert Story",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "u dessert story",
+      "dessert story"
+     ],
+     "note": "1849 Shattuck Avenue; Shattuck; osm 16 tags",
+     "source": "https://www.openstreetmap.org/node/314115665"
+    },
+    {
+     "name": "Cupcakin' Bake Shop",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "cupcakin",
+      "cupcakin bake shop"
+     ],
+     "note": "1690 Shattuck Avenue; Shattuck; osm 11 tags",
+     "source": "https://www.openstreetmap.org/node/314115561"
+    },
+    {
+     "name": "Lexie’s Frozen Custard",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "lexies",
+      "lexie's"
+     ],
+     "note": "2010 Addison Street; Addison; osm 9 tags",
+     "source": "https://www.openstreetmap.org/node/14330139686"
+    },
+    {
+     "name": "Serotonin Scoops",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "1511 Shattuck Avenue; Shattuck; osm 6 tags",
+     "source": "https://www.openstreetmap.org/node/314115415"
+    },
+    {
+     "name": "Dream Fluff Donuts",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "dream fluff"
+     ],
+     "note": "2637 College Avenue; College Ave; osm 13 tags",
+     "source": "https://www.openstreetmap.org/node/6522127294"
+    },
+    {
+     "name": "Donut Farm",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "3278 Adeline Street; vegan donuts, Adeline; osm 21 tags",
+     "source": "https://www.openstreetmap.org/node/12596386402"
+    },
+    {
+     "name": "Sweet Adeline Bake Shop",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "sweet adeline"
+     ],
+     "note": "3350 Adeline Street; osm 22 tags",
+     "source": "https://www.openstreetmap.org/node/2340738115"
+    },
+    {
+     "name": "Fosters Freeze",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "foster's freeze"
+     ],
+     "note": "1199 University Avenue; University Ave; osm 17 tags",
+     "source": "https://www.openstreetmap.org/way/43313850"
+    }
+   ],
+   "rejected": []
+  },
+  "food-berkeley-late-night-food-spot": {
+   "text": "Name a Berkeley late-night food spot",
+   "strategy": "NEW answers only; OSM opening_hours past midnight.",
+   "answers": [
+    {
+     "name": "Sweetheart Cafe",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "sweetheart"
+     ],
+     "note": "2523 Durant Avenue; OSM hours to 2–3am; osm 14 tags",
+     "source": "https://www.openstreetmap.org/node/2688829746"
+    },
+    {
+     "name": "Sharetea",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "share tea"
+     ],
+     "note": "2328 Telegraph Avenue; OSM hours to 1am (term); osm 12 tags",
+     "source": "https://www.openstreetmap.org/node/8023118913"
+    },
+    {
+     "name": "Thai Basil",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "2519F Durant Avenue; OSM hours to 1–2am Fri/Sat; osm 10 tags",
+     "source": "https://www.openstreetmap.org/node/4218253001"
+    },
+    {
+     "name": "Bunz",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "bunz burgers"
+     ],
+     "note": "2518 Durant Avenue; OSM hours 5:30pm–2:30am; osm 11 tags",
+     "source": "https://www.openstreetmap.org/node/3430431123"
+    },
+    {
+     "name": "Nation's Giant Hamburgers",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "nations",
+      "nation's"
+     ],
+     "note": "1800 University Avenue; OSM hours to 12:30/1:30am; osm 16 tags",
+     "source": "https://www.openstreetmap.org/node/288991105"
+    },
+    {
+     "name": "Eureka!",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "eureka"
+     ],
+     "note": "2068 Center Street; OSM hours to midnight/1am; osm 12 tags",
+     "source": "https://www.openstreetmap.org/way/264221297"
+    },
+    {
+     "name": "University Taqueria",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "2021 University Avenue; OSM hours to midnight; osm 16 tags",
+     "source": "https://www.openstreetmap.org/node/2437969084"
+    },
+    {
+     "name": "Gold Bean Cafe",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "gold bean"
+     ],
+     "note": "2503 Hearst Avenue; OSM hours 5pm–midnight; osm 10 tags",
+     "source": "https://www.openstreetmap.org/node/8316933705"
+    },
+    {
+     "name": "Heyma Yemeni Coffee",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "heyma"
+     ],
+     "note": "1122 University Avenue; OSM hours to midnight Fri/Sat; osm 10 tags",
+     "source": "https://www.openstreetmap.org/node/10555191279"
+    },
+    {
+     "name": "McDonald's",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "mcdonalds",
+      "mcd",
+      "mickey ds"
+     ],
+     "note": "1198 San Pablo Avenue; San Pablo location 24/7 per OSM; osm 18 tags",
+     "source": "https://www.openstreetmap.org/node/4390546116"
+    }
+   ],
+   "rejected": []
+  }
+ },
+ "retier": [],
+ "flag": [
+  {
+   "prompt": "food-berkeley-food-spot",
+   "name": "TP Tea",
+   "problem": "not in OSM — possibly closed"
+  },
+  {
+   "prompt": "food-berkeley-boba-spot",
+   "name": "TP Tea",
+   "problem": "not in OSM — possibly closed"
+  },
+  {
+   "prompt": "food-berkeley-food-spot",
+   "name": "Brewed Awakening",
+   "problem": "not in OSM — possibly closed"
+  },
+  {
+   "prompt": "food-berkeley-coffee-shop",
+   "name": "Brewed Awakening",
+   "problem": "not in OSM — possibly closed"
+  },
+  {
+   "prompt": "food-berkeley-food-spot",
+   "name": "Northside Cafe",
+   "problem": "not in OSM — possibly closed"
+  },
+  {
+   "prompt": "food-berkeley-restaurant",
+   "name": "Northside Cafe",
+   "problem": "not in OSM — possibly closed"
+  },
+  {
+   "prompt": "food-berkeley-coffee-shop",
+   "name": "Northside Cafe",
+   "problem": "not in OSM — possibly closed"
+  },
+  {
+   "prompt": "food-berkeley-food-spot",
+   "name": "Mind Coffee",
+   "problem": "not in OSM — possibly closed"
+  },
+  {
+   "prompt": "food-berkeley-coffee-shop",
+   "name": "Mind Coffee",
+   "problem": "not in OSM — possibly closed"
+  },
+  {
+   "prompt": "food-berkeley-late-night-food-spot",
+   "name": "IB's Hoagies",
+   "problem": "not in OSM — possibly closed"
+  },
+  {
+   "prompt": "food-berkeley-pizza-spot",
+   "name": "Bigotes Pizza",
+   "problem": "not in OSM — possibly closed"
+  },
+  {
+   "prompt": "food-berkeley-dessert-spot",
+   "name": "Scoop N Chill",
+   "problem": "not in OSM — possibly closed"
+  },
+  {
+   "prompt": "food-berkeley-boba-spot",
+   "name": "Tibear",
+   "problem": "not closed: OSM has it as \"T-Bear\" (1938 Shattuck, website tibearbk); add alias \"t-bear\""
+  },
+  {
+   "prompt": "food-berkeley-food-spot",
+   "name": "Top Dog",
+   "problem": "OSM still lists the Shattuck Ave Top Dog (closed 2024 per existing note); OSM stale, answer fine"
+  }
+ ]
+}

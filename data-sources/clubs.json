@@ -2273,20 +2273,6 @@
       ]
     },
     {
-      "url": "https://www.empowered.org/Public-Health-Brigades-at-UC-Berkeley",
-      "site": "empowered.org",
-      "kind": "source",
-      "status": "dead",
-      "http": 404,
-      "checked": "2026-12-10",
-      "prompts": [
-        "clubs-berkeley-health-club"
-      ],
-      "answers": [
-        "Global Public Health Brigades"
-      ]
-    },
-    {
       "url": "https://enabletech.studentorg.berkeley.edu",
       "site": "enabletech.studentorg.berkeley.edu",
       "kind": "website",
@@ -3398,23 +3384,6 @@
       ],
       "answers": [
         "Muslims of Haas"
-      ]
-    },
-    {
-      "url": "https://nature.berkeley.edu/sites/default/files/Getting%20Involved%20at%20Cal.pdf",
-      "site": "nature.berkeley.edu",
-      "kind": "source",
-      "status": "dead",
-      "http": 404,
-      "checked": "2026-12-10",
-      "prompts": [
-        "clubs-berkeley-health-club"
-      ],
-      "answers": [
-        "Cal Pre-Vet Club",
-        "Cal Undergraduate Public Health Coalition",
-        "Foresight Pre-Optometry Club",
-        "Pre-Nursing Society at Cal"
       ]
     },
     {

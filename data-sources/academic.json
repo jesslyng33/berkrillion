@@ -70,6 +70,277 @@
   ],
   "answer_sources": [
     {
+      "url": "https://als.lbl.gov/",
+      "site": "als.lbl.gov",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "Advanced Light Source"
+      ]
+    },
+    {
+      "url": "https://www.amazon.com/amazonprime?planOptimizationId=WLPStudentMonthlyEligiblePlans",
+      "site": "amazon.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-student-discount"
+      ],
+      "answers": [
+        "Amazon Prime Student"
+      ]
+    },
+    {
+      "url": "https://amplab.cs.berkeley.edu/",
+      "site": "amplab.cs.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "AMPLab"
+      ]
+    },
+    {
+      "url": "https://www.apple.com/us-edu/store",
+      "site": "apple.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-student-discount"
+      ],
+      "answers": [
+        "Apple Education Pricing"
+      ]
+    },
+    {
+      "url": "https://bair.berkeley.edu/",
+      "site": "bair.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "Berkeley Artificial Intelligence Research (BAIR)"
+      ]
+    },
+    {
+      "url": "https://bampfa.org/visit",
+      "site": "bampfa.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-free-thing-berkeley-students-get"
+      ],
+      "answers": [
+        "BAMPFA admission"
+      ]
+    },
+    {
+      "url": "https://basicneeds.berkeley.edu/pantry",
+      "site": "basicneeds.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-free-thing-berkeley-students-get"
+      ],
+      "answers": [
+        "Basic Needs Food Pantry"
+      ]
+    },
+    {
+      "url": "https://bconnected.berkeley.edu/",
+      "site": "bconnected.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-free-thing-berkeley-students-get"
+      ],
+      "answers": [
+        "A Berkeley email address",
+        "Google Workspace (bConnected)",
+        "Zoom"
+      ]
+    },
+    {
+      "url": "https://bella.lbl.gov/",
+      "site": "bella.lbl.gov",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "Berkeley Lab Laser Accelerator (BELLA)"
+      ]
+    },
+    {
+      "url": "https://belonging.berkeley.edu/",
+      "site": "belonging.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "Othering & Belonging Institute"
+      ]
+    },
+    {
+      "url": "https://www.berkeley.edu/academics/schools-colleges/",
+      "site": "berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-college"
+      ],
+      "answers": [
+        "Berkeley Law",
+        "Berkeley School of Education",
+        "College of Chemistry",
+        "College of Computing, Data Science, and Society",
+        "College of Engineering",
+        "College of Environmental Design",
+        "College of Letters and Science",
+        "Goldman School of Public Policy",
+        "Graduate School of Journalism",
+        "Haas School of Business",
+        "Herbert Wertheim School of Optometry & Vision Science",
+        "Rausser College of Natural Resources",
+        "School of Information",
+        "School of Public Health",
+        "School of Social Welfare"
+      ]
+    },
+    {
+      "url": "https://www.berkeleycitycollege.edu/",
+      "site": "berkeleycitycollege.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-college"
+      ],
+      "answers": [
+        "Berkeley City College"
+      ]
+    },
+    {
+      "url": "https://berkeleydecal.com/api/approvedCourses?semester=Fall%202026",
+      "site": "berkeleydecal.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-decal"
+      ],
+      "answers": [
+        "(Introduction to) Jugger",
+        "Adulting",
+        "Art and Science of the Human Voice",
+        "Artistry, Policy, & Entrepreneurship: Taylor's Version",
+        "Beginner's Guide to the Universe",
+        "Cal Pokémon Academy",
+        "Chemistry of Cooking",
+        "Criminal Psychology",
+        "Cubstart: Introduction to Building Apps",
+        "Cult Classic Cinema",
+        "Deconstructing MRI: The Anatomy of a Scanner",
+        "Digital Subcultures with Anthropomorphic Identities",
+        "Exercise is Medicine",
+        "Fairy Tales and Feminist Retellings",
+        "Free Speech @ Berkeley",
+        "House it Going? Housing Policy",
+        "How to Build a Sports Team",
+        "IEEE Micromouse",
+        "Intro to Compost and Vermiculture",
+        "Introduction to AI Safety",
+        "Introduction to Biotech Investing",
+        "Introduction to Full-Stack Development",
+        "Introduction to Medical Cantonese",
+        "Introduction to Psychedelic Science",
+        "Introduction to Real Estate Investing",
+        "Introduction to Surgery",
+        "Journalism 101, taught by The Daily Californian",
+        "Learn to Fly: Private Pilot Ground School",
+        "Learn to Play the Sather Tower Bells — A Carillon Study",
+        "Linux System Administration",
+        "MATH 174: Introduction to Category Theory",
+        "Magic: the Gathering™: the Class",
+        "Moot Court",
+        "Percy Jackson and the Olympians",
+        "Period Party!",
+        "Pre-Law DeCal",
+        "Quantum Algorithms",
+        "Rubik's Cube/Speedcubing DeCal",
+        "SwingCal",
+        "Tamarkoz: Sufi Meditation",
+        "The Twilight Saga",
+        "UC Hogwarts: The Wonderful Wizarding World of Harry Potter",
+        "UCBUGG: 3D Modeling and Animation",
+        "United Nations 101",
+        "Video Game Design and Development",
+        "Volunteer Income Tax Assistance (VITA)"
+      ]
+    },
+    {
+      "url": "https://berkeleydecal.com/api/approvedCourses?semester=Spring%202026",
+      "site": "berkeleydecal.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-decal"
+      ],
+      "answers": [
+        "Bending Literary Canon — A Critical Analysis of Avatar: The Last Airbender",
+        "Cal History, Spirit, and Traditions",
+        "Introduction to Go",
+        "Introduction to Origami Art and Design",
+        "Introduction to Skincare",
+        "K-pop & The Global Music Industry",
+        "Life Skills: Intro to Baking",
+        "Next Generation Leaders: BTS",
+        "Premed 101",
+        "Prog Rock!",
+        "Reading Danmei",
+        "The Art of Taiko Drumming",
+        "The Madness of March: Stats, Strategy, and History",
+        "TreeCal: Tree ID & Ecology",
+        "Wargaming"
+      ]
+    },
+    {
       "url": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs",
       "site": "berkeleyguidearchive.github.io",
       "kind": "source",
@@ -229,6 +500,107 @@
       ]
     },
     {
+      "url": "https://www.berkeleyrep.org/",
+      "site": "berkeleyrep.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-student-discount"
+      ],
+      "answers": [
+        "Berkeley Rep student rush / under-30 tickets"
+      ]
+    },
+    {
+      "url": "https://bids.berkeley.edu/",
+      "site": "bids.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "Berkeley Institute for Data Science"
+      ]
+    },
+    {
+      "url": "https://botanicalgarden.berkeley.edu/visit",
+      "site": "botanicalgarden.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-free-thing-berkeley-students-get"
+      ],
+      "answers": [
+        "UC Botanical Garden admission"
+      ]
+    },
+    {
+      "url": "https://bwrc.eecs.berkeley.edu/",
+      "site": "bwrc.eecs.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "Berkeley Wireless Research Center"
+      ]
+    },
+    {
+      "url": "https://calbears.com/sports/2018/5/23/tickets-student-tickets.aspx",
+      "site": "calbears.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-student-discount",
+        "academic-free-thing-berkeley-students-get"
+      ],
+      "answers": [
+        "Cal football/basketball student tickets",
+        "Free-admission Cal sports"
+      ]
+    },
+    {
+      "url": "https://calperformances.org/tickets/discounts/",
+      "site": "calperformances.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-student-discount"
+      ],
+      "answers": [
+        "Cal Performances student tickets"
+      ]
+    },
+    {
+      "url": "https://calperformances.org/tickets/ucb-students/",
+      "site": "calperformances.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-student-discount"
+      ],
+      "answers": [
+        "Cal Performances Flex Pass",
+        "Cal Performances Student Rush"
+      ]
+    },
+    {
       "url": "https://cdss.berkeley.edu/academics/data-science-undergraduate-studies/data-science-minor",
       "site": "cdss.berkeley.edu",
       "kind": "source",
@@ -257,6 +629,20 @@
       ]
     },
     {
+      "url": "https://cega.berkeley.edu/",
+      "site": "cega.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "Center for Effective Global Action"
+      ]
+    },
+    {
       "url": "https://chancellor.berkeley.edu/node/881",
       "site": "chancellor.berkeley.edu",
       "kind": "source",
@@ -268,6 +654,20 @@
       ],
       "answers": [
         "John Clarke"
+      ]
+    },
+    {
+      "url": "https://citris-uc.org/",
+      "site": "citris-uc.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "CITRIS"
       ]
     },
     {
@@ -330,6 +730,20 @@
       ]
     },
     {
+      "url": "https://cltc.berkeley.edu/",
+      "site": "cltc.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "Center for Long-Term Cybersecurity"
+      ]
+    },
+    {
       "url": "https://cstms.berkeley.edu/teaching/undergraduate-minor-sts",
       "site": "cstms.berkeley.edu",
       "kind": "source",
@@ -355,6 +769,20 @@
       ],
       "answers": [
         "Physics for Future Presidents"
+      ]
+    },
+    {
+      "url": "https://cyclotron.lbl.gov/",
+      "site": "cyclotron.lbl.gov",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "88-Inch Cyclotron"
       ]
     },
     {
@@ -386,6 +814,34 @@
       ]
     },
     {
+      "url": "https://dlab.berkeley.edu/",
+      "site": "dlab.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "D-Lab"
+      ]
+    },
+    {
+      "url": "https://ebi.berkeley.edu/",
+      "site": "ebi.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "Energy Biosciences Institute"
+      ]
+    },
+    {
       "url": "https://econ.berkeley.edu/",
       "site": "econ.berkeley.edu",
       "kind": "source",
@@ -411,6 +867,20 @@
       ],
       "answers": [
         "Gabriel Zucman"
+      ]
+    },
+    {
+      "url": "https://education.github.com/pack",
+      "site": "education.github.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-student-discount"
+      ],
+      "answers": [
+        "GitHub Student Developer Pack"
       ]
     },
     {
@@ -476,17 +946,17 @@
       ]
     },
     {
-      "url": "https://erg.berkeley.edu/physicist-and-climate-scientist-dan-kammen-retires",
-      "site": "erg.berkeley.edu",
+      "url": "https://essig.berkeley.edu/",
+      "site": "essig.berkeley.edu",
       "kind": "source",
-      "status": "dead",
-      "http": 404,
-      "checked": "2026-12-10",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
       "prompts": [
-        "academic-berkeley-professor"
+        "academic-berkeley-research-lab"
       ],
       "answers": [
-        "Daniel Kammen"
+        "Essig Museum of Entomology"
       ]
     },
     {
@@ -544,6 +1014,20 @@
       ],
       "answers": [
         "Hany Farid"
+      ]
+    },
+    {
+      "url": "https://foundry.lbl.gov/",
+      "site": "foundry.lbl.gov",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "Molecular Foundry"
       ]
     },
     {
@@ -881,6 +1365,20 @@
       ]
     },
     {
+      "url": "https://humancompatible.ai/",
+      "site": "humancompatible.ai",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "Center for Human-Compatible AI"
+      ]
+    },
+    {
       "url": "https://ib.berkeley.edu/",
       "site": "ib.berkeley.edu",
       "kind": "source",
@@ -892,6 +1390,34 @@
       ],
       "answers": [
         "Robert Full"
+      ]
+    },
+    {
+      "url": "https://www.icsi.berkeley.edu/",
+      "site": "icsi.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "International Computer Science Institute"
+      ]
+    },
+    {
+      "url": "https://innovativegenomics.org/",
+      "site": "innovativegenomics.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "Innovative Genomics Institute"
       ]
     },
     {
@@ -913,6 +1439,34 @@
       ]
     },
     {
+      "url": "https://www.jbei.org/",
+      "site": "jbei.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "Joint BioEnergy Institute"
+      ]
+    },
+    {
+      "url": "https://jgi.doe.gov/",
+      "site": "jgi.doe.gov",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "Joint Genome Institute"
+      ]
+    },
+    {
       "url": "https://www.law.berkeley.edu/our-faculty/",
       "site": "law.berkeley.edu",
       "kind": "source",
@@ -925,6 +1479,35 @@
       "answers": [
         "Erwin Chemerinsky",
         "John Yoo"
+      ]
+    },
+    {
+      "url": "https://www.lawrencehallofscience.org/",
+      "site": "lawrencehallofscience.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab",
+        "academic-berkeley-student-discount"
+      ],
+      "answers": [
+        "Lawrence Hall of Science"
+      ]
+    },
+    {
+      "url": "https://www.lbl.gov/",
+      "site": "lbl.gov",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "Lawrence Berkeley National Laboratory"
       ]
     },
     {
@@ -972,6 +1555,20 @@
       ]
     },
     {
+      "url": "https://www.moorea.berkeley.edu/",
+      "site": "moorea.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "Richard B. Gump South Pacific Research Station"
+      ]
+    },
+    {
       "url": "https://muller.lbl.gov/teaching/Physics10/PffP_main.html",
       "site": "muller.lbl.gov",
       "kind": "source",
@@ -1000,6 +1597,20 @@
       ]
     },
     {
+      "url": "https://mvz.berkeley.edu/",
+      "site": "mvz.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "Museum of Vertebrate Zoology"
+      ]
+    },
+    {
       "url": "https://myapp.berkeley.edu/freshman-transfer-edge/popular_courses.pdf",
       "site": "myapp.berkeley.edu",
       "kind": "source",
@@ -1012,6 +1623,34 @@
       "answers": [
         "Math 1A",
         "Psych 1"
+      ]
+    },
+    {
+      "url": "https://www.nersc.gov/",
+      "site": "nersc.gov",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "NERSC"
+      ]
+    },
+    {
+      "url": "https://neuroscience.berkeley.edu/",
+      "site": "neuroscience.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "Helen Wills Neuroscience Institute"
       ]
     },
     {
@@ -1043,6 +1682,48 @@
       ]
     },
     {
+      "url": "https://www.notion.com/product/notion-for-education",
+      "site": "notion.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-student-discount"
+      ],
+      "answers": [
+        "Notion Education plan"
+      ]
+    },
+    {
+      "url": "https://www.ocf.berkeley.edu/",
+      "site": "ocf.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-free-thing-berkeley-students-get"
+      ],
+      "answers": [
+        "OCF printing & computing"
+      ]
+    },
+    {
+      "url": "https://peer.berkeley.edu/",
+      "site": "peer.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "Pacific Earthquake Engineering Research Center"
+      ]
+    },
+    {
       "url": "https://psychology.berkeley.edu/",
       "site": "psychology.berkeley.edu",
       "kind": "source",
@@ -1057,17 +1738,330 @@
       ]
     },
     {
-      "url": "https://psychology.berkeley.edu/user/113",
-      "site": "psychology.berkeley.edu",
+      "url": "https://pt.berkeley.edu/",
+      "site": "pt.berkeley.edu",
       "kind": "source",
-      "status": "dead",
-      "http": 404,
-      "checked": "2026-12-10",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
       "prompts": [
-        "academic-berkeley-professor"
+        "academic-free-thing-berkeley-students-get"
       ],
       "answers": [
-        "Matthew Walker"
+        "Night Safety Shuttle",
+        "The Loop golf cart"
+      ]
+    },
+    {
+      "url": "https://pt.berkeley.edu/active-transport/baywheels-berkeley",
+      "site": "pt.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-student-discount",
+        "academic-free-thing-berkeley-students-get"
+      ],
+      "answers": [
+        "Bay Wheels membership for EOP students",
+        "Bay Wheels student membership"
+      ]
+    },
+    {
+      "url": "https://pt.berkeley.edu/baypass",
+      "site": "pt.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-free-thing-berkeley-students-get"
+      ],
+      "answers": [
+        "BayPass (free transit on Clipper)",
+        "Transit Royale"
+      ]
+    },
+    {
+      "url": "https://pt.berkeley.edu/public-transportation/bear-transit",
+      "site": "pt.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-free-thing-berkeley-students-get"
+      ],
+      "answers": [
+        "Bear Transit shuttle"
+      ]
+    },
+    {
+      "url": "https://qb3.berkeley.edu/",
+      "site": "qb3.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "QB3 (California Institute for Quantitative Biosciences)"
+      ]
+    },
+    {
+      "url": "https://ral.berkeley.edu/",
+      "site": "ral.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "Radio Astronomy Laboratory"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/memberships",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-free-thing-berkeley-students-get"
+      ],
+      "answers": [
+        "RSF / Recreational Sports Facility membership"
+      ]
+    },
+    {
+      "url": "https://rise.cs.berkeley.edu/",
+      "site": "rise.cs.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "RISELab"
+      ]
+    },
+    {
+      "url": "https://sagehen.ucnrs.org/",
+      "site": "sagehen.ucnrs.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "Sagehen Creek Field Station"
+      ]
+    },
+    {
+      "url": "https://seismo.berkeley.edu/",
+      "site": "seismo.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "Berkeley Seismological Laboratory"
+      ]
+    },
+    {
+      "url": "https://seti.berkeley.edu/",
+      "site": "seti.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "Berkeley SETI Research Center"
+      ]
+    },
+    {
+      "url": "https://www.seti.org/ata",
+      "site": "seti.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "Hat Creek Radio Observatory"
+      ]
+    },
+    {
+      "url": "https://www.sfsymphony.org/",
+      "site": "sfsymphony.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-student-discount"
+      ],
+      "answers": [
+        "SF Symphony student tickets"
+      ]
+    },
+    {
+      "url": "https://simons.berkeley.edu/",
+      "site": "simons.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "Simons Institute for the Theory of Computing"
+      ]
+    },
+    {
+      "url": "https://sky.cs.berkeley.edu/",
+      "site": "sky.cs.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "Sky Computing Lab"
+      ]
+    },
+    {
+      "url": "https://skydeck.berkeley.edu/",
+      "site": "skydeck.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "Berkeley SkyDeck"
+      ]
+    },
+    {
+      "url": "https://slc.berkeley.edu/",
+      "site": "slc.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-free-thing-berkeley-students-get"
+      ],
+      "answers": [
+        "Student Learning Center tutoring"
+      ]
+    },
+    {
+      "url": "https://www.slmath.org/",
+      "site": "slmath.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "SLMath (formerly MSRI)"
+      ]
+    },
+    {
+      "url": "https://software.berkeley.edu/adobe",
+      "site": "software.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-free-thing-berkeley-students-get"
+      ],
+      "answers": [
+        "Adobe Creative Cloud"
+      ]
+    },
+    {
+      "url": "https://software.berkeley.edu/software-catalog",
+      "site": "software.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-free-thing-berkeley-students-get"
+      ],
+      "answers": [
+        "Autodesk (AutoCAD, Fusion)",
+        "ChemDraw",
+        "Esri ArcGIS",
+        "JMP",
+        "LabVIEW",
+        "LastPass Premium",
+        "MATLAB",
+        "Mathematica",
+        "Microsoft 365 / Office",
+        "SAS",
+        "SPSS",
+        "Stata",
+        "Tableau",
+        "TextMate",
+        "bSecure VPN"
+      ]
+    },
+    {
+      "url": "https://www.spotify.com/us/student/",
+      "site": "spotify.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-student-discount"
+      ],
+      "answers": [
+        "Hulu (Spotify Student bundle)",
+        "Spotify Premium Student"
+      ]
+    },
+    {
+      "url": "https://www.ssl.berkeley.edu/",
+      "site": "ssl.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "Space Sciences Laboratory"
       ]
     },
     {
@@ -1082,6 +2076,62 @@
       ],
       "answers": [
         "Dacher Keltner"
+      ]
+    },
+    {
+      "url": "https://technology.berkeley.edu/",
+      "site": "technology.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-free-thing-berkeley-students-get"
+      ],
+      "answers": [
+        "Eduroam Wi-Fi"
+      ]
+    },
+    {
+      "url": "https://ucjeps.berkeley.edu/",
+      "site": "ucjeps.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "University and Jepson Herbaria"
+      ]
+    },
+    {
+      "url": "https://ucmp.berkeley.edu/",
+      "site": "ucmp.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-research-lab"
+      ],
+      "answers": [
+        "University of California Museum of Paleontology"
+      ]
+    },
+    {
+      "url": "https://uhs.berkeley.edu/counseling",
+      "site": "uhs.berkeley.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-free-thing-berkeley-students-get"
+      ],
+      "answers": [
+        "Counseling at Tang (CAPS)"
       ]
     },
     {
@@ -1240,6 +2290,20 @@
         "Trevor Darrell",
         "Umesh Vazirani",
         "William Kahan"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/premium/student",
+      "site": "youtube.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "academic-berkeley-student-discount"
+      ],
+      "answers": [
+        "YouTube Premium Student"
       ]
     }
   ]

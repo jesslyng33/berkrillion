@@ -510,20 +510,6 @@
       ]
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Andre_Carter_(defensive_end)",
-      "site": "en.wikipedia.org",
-      "kind": "source",
-      "status": "dead",
-      "http": 404,
-      "checked": "2026-12-10",
-      "prompts": [
-        "people-cal-football-player"
-      ],
-      "answers": [
-        "Andre Carter"
-      ]
-    },
-    {
       "url": "https://en.wikipedia.org/wiki/Andrej_Stojakovi%C4%87",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -666,20 +652,6 @@
       ]
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Anyscale",
-      "site": "en.wikipedia.org",
-      "kind": "source",
-      "status": "dead",
-      "http": 404,
-      "checked": "2026-12-10",
-      "prompts": [
-        "people-berkeley-founder"
-      ],
-      "answers": [
-        "Robert Nishihara"
-      ]
-    },
-    {
       "url": "https://en.wikipedia.org/wiki/Aravind_Srinivas",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -691,36 +663,6 @@
       ],
       "answers": [
         "Aravind Srinivas"
-      ]
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Archie_Williams_(athlete)",
-      "site": "en.wikipedia.org",
-      "kind": "source",
-      "status": "dead",
-      "http": 404,
-      "checked": "2026-12-10",
-      "prompts": [
-        "people-berkeley-cal-athlete",
-        "people-cal-olympian",
-        "people-famous-berkeley-alum"
-      ],
-      "answers": [
-        "Archie Williams"
-      ]
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Asha_Thomas",
-      "site": "en.wikipedia.org",
-      "kind": "source",
-      "status": "dead",
-      "http": 404,
-      "checked": "2026-12-10",
-      "prompts": [
-        "people-cal-basketball-player"
-      ],
-      "answers": [
-        "Asha Thomas"
       ]
     },
     {
@@ -1334,20 +1276,6 @@
       ],
       "answers": [
         "Desmond Bishop"
-      ]
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Devanei_Hampton",
-      "site": "en.wikipedia.org",
-      "kind": "source",
-      "status": "dead",
-      "http": 404,
-      "checked": "2026-12-10",
-      "prompts": [
-        "people-cal-basketball-player"
-      ],
-      "answers": [
-        "Devanei Hampton"
       ]
     },
     {
@@ -3646,20 +3574,6 @@
       ]
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Russell_White_(American_football)",
-      "site": "en.wikipedia.org",
-      "kind": "source",
-      "status": "dead",
-      "http": 404,
-      "checked": "2026-12-10",
-      "prompts": [
-        "people-cal-football-player"
-      ],
-      "answers": [
-        "Russell White"
-      ]
-    },
-    {
       "url": "https://en.wikipedia.org/wiki/Ryan_Anderson_(basketball)",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -4040,20 +3954,6 @@
       ],
       "answers": [
         "Syd'Quan Thompson"
-      ]
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Talia_Caldwell",
-      "site": "en.wikipedia.org",
-      "kind": "source",
-      "status": "dead",
-      "http": 404,
-      "checked": "2026-12-10",
-      "prompts": [
-        "people-cal-basketball-player"
-      ],
-      "answers": [
-        "Talia Caldwell"
       ]
     },
     {

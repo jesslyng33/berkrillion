@@ -46,6 +46,20 @@
   ],
   "answer_sources": [
     {
+      "url": "https://andytownsf.com/",
+      "site": "andytownsf.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Andytown Coffee Roasters"
+      ]
+    },
+    {
       "url": "https://api.bart.gov/docs/route/routes.aspx",
       "site": "api.bart.gov",
       "kind": "source",
@@ -57,6 +71,34 @@
       ],
       "answers": [
         "Beige Line"
+      ]
+    },
+    {
+      "url": "https://ashateahouse.com/",
+      "site": "ashateahouse.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Asha Tea House"
+      ]
+    },
+    {
+      "url": "https://asianbox.com/",
+      "site": "asianbox.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Asian Box"
       ]
     },
     {
@@ -172,6 +214,34 @@
       ]
     },
     {
+      "url": "https://bambudessertdrinks.com/",
+      "site": "bambudessertdrinks.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Bambu"
+      ]
+    },
+    {
+      "url": "https://barneyshamburgers.com/",
+      "site": "barneyshamburgers.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Barney's Gourmet Hamburgers"
+      ]
+    },
+    {
       "url": "https://www.bart.gov/schedules/pdfs",
       "site": "bart.gov",
       "kind": "source",
@@ -253,6 +323,129 @@
       ]
     },
     {
+      "url": "https://blondiespizza.com/",
+      "site": "blondiespizza.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Blondie's Pizza"
+      ]
+    },
+    {
+      "url": "https://burmasuperstar.com/",
+      "site": "burmasuperstar.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Burma Superstar"
+      ]
+    },
+    {
+      "url": "https://www.california.com/sf-slang-bay-area-phrases-ll-have-you-talking-talk",
+      "site": "california.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-slang-word"
+      ],
+      "answers": [
+        "415",
+        "cutty",
+        "for the F",
+        "good looks",
+        "joog",
+        "juiced",
+        "on one",
+        "raw",
+        "the City",
+        "the Town",
+        "yadadamean",
+        "yee"
+      ]
+    },
+    {
+      "url": "https://cheesesteakshop.com/",
+      "site": "cheesesteakshop.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "The Cheese Steak Shop"
+      ]
+    },
+    {
+      "url": "https://creamnation.com/",
+      "site": "creamnation.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "CREAM"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Academy_of_Art_University",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Academy of Art University"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Adobe_Inc.",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Adobe"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Airbnb",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Airbnb"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Alameda,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -283,6 +476,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/AMD",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "AMD"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/American_Canyon,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -294,6 +501,20 @@
       ],
       "answers": [
         "American Canyon"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Anthropic",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Anthropic"
       ]
     },
     {
@@ -311,6 +532,62 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Apple_Inc.",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Apple"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Applied_Materials",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Applied Materials"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Arista_Networks",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Arista Networks"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Arizmendi_Bakery",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Arizmendi Bakery"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Asian_Art_Museum_(San_Francisco)",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -322,6 +599,34 @@
       ],
       "answers": [
         "Asian Art Museum"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ask.com",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Ask.com"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Atari,_Inc.",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Atari"
       ]
     },
     {
@@ -339,6 +644,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Autodesk",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Autodesk"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Baker_Beach",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -350,6 +669,48 @@
       ],
       "answers": [
         "Baker Beach"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bay_Area_Derby",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "Bay Area Derby"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bay_Area_Panthers",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "Bay Area Panthers"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bay_FC",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "Bay FC"
       ]
     },
     {
@@ -395,6 +756,34 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Berkeley_City_College",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Berkeley City College"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Berkeley_School_of_Theology",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Berkeley School of Theology"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Berkeley,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -406,6 +795,76 @@
       ],
       "answers": [
         "Berkeley"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Block,_Inc.",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Block"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Blue_Bottle_Coffee",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Blue Bottle Coffee"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Boba_Guys",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Boba Guys"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Boudin_Bakery",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Boudin Bakery"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Box,_Inc.",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Box"
       ]
     },
     {
@@ -437,6 +896,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Broadcom",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Broadcom"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Burlingame,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -448,6 +921,34 @@
       ],
       "answers": [
         "Burlingame"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cadence_Design_Systems",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Cadence Design Systems"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cal_State_East_Bay_Pioneers",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "Cal State East Bay Pioneers"
       ]
     },
     {
@@ -465,6 +966,62 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/California_College_of_the_Arts",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "California College of the Arts"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/California_Golden_Bears",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "Cal Golden Bears"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/California_Golden_Seals",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "California Golden Seals"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/California_Institute_of_Integral_Studies",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "California Institute of Integral Studies"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/California_Palace_of_the_Legion_of_Honor",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -476,6 +1033,34 @@
       ],
       "answers": [
         "Legion of Honor"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/California_State_University_Maritime_Academy",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Cal Maritime"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/California_State_University,_East_Bay",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Cal State East Bay"
       ]
     },
     {
@@ -518,6 +1103,20 @@
       ],
       "answers": [
         "Campbell"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cañada_College",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Cañada College"
       ]
     },
     {
@@ -577,6 +1176,34 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Cerebras_Systems",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Cerebras"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chabot_College",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Chabot College"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Chabot_Space_%26_Science_Center",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -591,6 +1218,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Character.ai",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Character.AI"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Chase_Center",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -602,6 +1243,20 @@
       ],
       "answers": [
         "Chase Center"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chevys_Fresh_Mex",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Chevys Fresh Mex"
       ]
     },
     {
@@ -633,6 +1288,48 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Church_Divinity_School_of_the_Pacific",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Church Divinity School of the Pacific"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cisco",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Cisco"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/City_College_of_San_Francisco",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "City College of San Francisco"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Clayton,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -644,6 +1341,20 @@
       ],
       "answers": [
         "Clayton"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cloudflare",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Cloudflare"
       ]
     },
     {
@@ -661,6 +1372,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Coinbase",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Coinbase"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Coit_Tower",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -672,6 +1397,48 @@
       ],
       "answers": [
         "Coit Tower"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/College_of_Alameda",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "College of Alameda"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/College_of_Marin",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "College of Marin"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/College_of_San_Mateo",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "College of San Mateo"
       ]
     },
     {
@@ -717,6 +1484,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Contra_Costa_College",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Contra Costa College"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Corona_Heights,_San_Francisco",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -759,6 +1540,48 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Coursera",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Coursera"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Craigslist",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Craigslist"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Credit_Karma",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Credit Karma"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Crissy_Field",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -784,6 +1607,20 @@
       ],
       "answers": [
         "Cupertino"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Curry_Up_Now",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Curry Up Now"
       ]
     },
     {
@@ -816,6 +1653,34 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Databricks",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Databricks"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/De_Anza_College",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "De Anza College"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/de_Young_Museum",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -830,6 +1695,34 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Diablo_Valley_College",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Diablo Valley College"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Discord",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Discord"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Dixon,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -841,6 +1734,76 @@
       ],
       "answers": [
         "Dixon"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dolby",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Dolby"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dominican_School_of_Philosophy_and_Theology",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Dominican School of Philosophy and Theology"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dominican_University_of_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Dominican University of California"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/DoorDash",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "DoorDash"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dropbox",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Dropbox"
       ]
     },
     {
@@ -869,6 +1832,20 @@
       ],
       "answers": [
         "East Palo Alto"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/EBay",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "eBay"
       ]
     },
     {
@@ -901,6 +1878,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Electronic_Arts",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Electronic Arts"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Emeryville,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -916,6 +1907,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Evergreen_Valley_College",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Evergreen Valley College"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Exploratorium",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -927,6 +1932,34 @@
       ],
       "answers": [
         "Exploratorium"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Extreme_Pizza",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Extreme Pizza"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fairchild_Semiconductor",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Fairchild Semiconductor"
       ]
     },
     {
@@ -958,6 +1991,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Figma",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Figma"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Filbert_Street",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -986,6 +2033,48 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Fitbit",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Fitbit"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fog_in_San_Francisco",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-slang-word"
+      ],
+      "answers": [
+        "Karl the Fog"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Foothill_College",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Foothill College"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Fort_Point,_San_Francisco",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1000,6 +2089,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Fortinet",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Fortinet"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Foster_City,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1011,6 +2114,20 @@
       ],
       "answers": [
         "Foster City"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Four_Barrel_Coffee",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Four Barrel Coffee"
       ]
     },
     {
@@ -1056,6 +2173,48 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Gavilan_College",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Gavilan College"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Genentech",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Genentech"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ghirardelli_Chocolate_Company",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Ghirardelli"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Ghirardelli_Square",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1081,6 +2240,20 @@
       ],
       "answers": [
         "Gilroy"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/GitHub",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "GitHub"
       ]
     },
     {
@@ -1126,6 +2299,90 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Golden_Gate_University",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Golden Gate University"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Golden_State_Valkyries",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "Golden State Valkyries"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Golden_State_Warriors",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "Golden State Warriors"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Google",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Google"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Gordon_Biersch_Brewing_Company",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Gordon Biersch"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Gott's_Roadside",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Gott's Roadside"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Grace_Cathedral,_San_Francisco",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1137,6 +2394,34 @@
       ],
       "answers": [
         "Grace Cathedral"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Graduate_Theological_Union",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Graduate Theological Union"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Grammarly",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Grammarly"
       ]
     },
     {
@@ -1165,6 +2450,20 @@
       ],
       "answers": [
         "Great Highway"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Groq",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Groq"
       ]
     },
     {
@@ -1239,6 +2538,21 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Hella",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-slang-word"
+      ],
+      "answers": [
+        "hecka",
+        "hella"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Hercules,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1268,6 +2582,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Hewlett-Packard",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Hewlett-Packard"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Hillsborough,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1279,6 +2607,151 @@
       ],
       "answers": [
         "Hillsborough"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/HP_Inc.",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "HP Inc."
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hult_International_Business_School",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Hult International Business School"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hyphy",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-slang-word"
+      ],
+      "answers": [
+        "ghost ride the whip",
+        "go dumb",
+        "hyphy",
+        "stunna shades",
+        "the Yay",
+        "thizz"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Industrial_Light_&_Magic",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Industrial Light & Magic"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Instacart",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Instacart"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Instagram",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Instagram"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Institute_of_Buddhist_Studies",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Institute of Buddhist Studies"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Intel",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Intel"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/International_Technological_University",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "International Technological University"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Intuit",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Intuit"
       ]
     },
     {
@@ -1338,6 +2811,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Juniper_Networks",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Juniper Networks"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Kensington,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1349,6 +2836,34 @@
       ],
       "answers": [
         "Kensington"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/KLA_Corporation",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "KLA"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kraken_(cryptocurrency_exchange)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Kraken"
       ]
     },
     {
@@ -1395,17 +2910,17 @@
       ]
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Lakeside_Park_(Oakland,_California)",
+      "url": "https://en.wikipedia.org/wiki/Lam_Research",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "dead",
-      "http": 404,
-      "checked": "2026-12-10",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
       "prompts": [
-        "bayarea-spot-in-oakland"
+        "bayarea-bay-area-tech-company"
       ],
       "answers": [
-        "Lakeside Park"
+        "Lam Research"
       ]
     },
     {
@@ -1423,6 +2938,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Laney_College",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Laney College"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Larkspur,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1434,6 +2963,76 @@
       ],
       "answers": [
         "Larkspur"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Las_Positas_College",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Las Positas College"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Las_Vegas_Raiders",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "Oakland Raiders"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lee's_Sandwiches",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Lee's Sandwiches"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lincoln_University_(California)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Lincoln University"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/LinkedIn",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "LinkedIn"
       ]
     },
     {
@@ -1579,17 +3178,45 @@
       ]
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr._Regional_Shoreline",
+      "url": "https://en.wikipedia.org/wiki/Los_Medanos_College",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "dead",
-      "http": 404,
-      "checked": "2026-12-10",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
       "prompts": [
-        "bayarea-spot-in-oakland"
+        "bayarea-bay-area-college"
       ],
       "answers": [
-        "Arrowhead Marsh"
+        "Los Medanos College"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lucid_Motors",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Lucid Motors"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lyft",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Lyft"
       ]
     },
     {
@@ -1607,6 +3234,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Marvell_Technology",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Marvell Technology"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/McLaren_Park",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1621,6 +3262,48 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Medium_(website)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Medium"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mel's_Drive-In",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Mel's Drive-In"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Menlo_College",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Menlo College"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Menlo_Park,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1632,6 +3315,34 @@
       ],
       "answers": [
         "Menlo Park"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Merritt_College",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Merritt College"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Meta_Platforms",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Meta"
       ]
     },
     {
@@ -1663,6 +3374,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Mills_College",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Mills College"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Milpitas,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1674,6 +3399,34 @@
       ],
       "answers": [
         "Milpitas"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Minerva_University",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Minerva University"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mission_College_(California)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Mission College"
       ]
     },
     {
@@ -1762,6 +3515,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Mountain_Mike's_Pizza",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Mountain Mike's Pizza"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Mountain_View_Cemetery_(Oakland,_California)",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1790,6 +3557,48 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Mozilla_Corporation",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Mozilla"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mrs._Fields",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Mrs. Fields"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Napa_Valley_College",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Napa Valley College"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Napa,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1801,6 +3610,62 @@
       ],
       "answers": [
         "Napa"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nation's_Giant_Hamburgers",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Nation's Giant Hamburgers"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/NetApp",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "NetApp"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Netflix",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Netflix"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Neuralink",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Neuralink"
       ]
     },
     {
@@ -1818,6 +3683,48 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Niantic,_Inc.",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Niantic"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Notion_(productivity_software)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Notion"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Notre_Dame_de_Namur_University",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Notre Dame de Namur University"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Novato,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1829,6 +3736,34 @@
       ],
       "answers": [
         "Novato"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nutanix",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Nutanix"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nvidia",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Nvidia"
       ]
     },
     {
@@ -1846,6 +3781,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Oakland_Athletics",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "Oakland Athletics"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Oakland_Ballers",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1853,9 +3802,11 @@
       "http": 200,
       "checked": "2026-12-10",
       "prompts": [
+        "bayarea-bay-area-sports-team",
         "bayarea-spot-in-oakland"
       ],
       "answers": [
+        "Oakland Ballers",
         "Raimondi Park"
       ]
     },
@@ -1888,6 +3839,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Oakland_Invaders",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "Oakland Invaders"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Oakland_Museum_of_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1899,6 +3864,62 @@
       ],
       "answers": [
         "Oakland Museum of California"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Oakland_Oaks_(ABA)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "Oakland Oaks"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Oakland_Roots_SC",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "Oakland Roots SC"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Oakland_Soul_SC",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "Oakland Soul SC"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Oakland_Spiders",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "Oakland Spiders"
       ]
     },
     {
@@ -1959,6 +3980,62 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Ohlone_College",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Ohlone College"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Okta,_Inc.",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Okta"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/OpenAI",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "OpenAI"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Oracle_Corporation",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Oracle"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Oracle_Park",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1970,6 +4047,20 @@
       ],
       "answers": [
         "Oracle Park"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Original_Joe's",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Original Joe's"
       ]
     },
     {
@@ -1985,6 +4076,34 @@
       ],
       "answers": [
         "Orinda"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pacific_School_of_Religion",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Pacific School of Religion"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pacific_Union_College",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Pacific Union College"
       ]
     },
     {
@@ -2030,6 +4149,34 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Palo_Alto_Networks",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Palo Alto Networks"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Palo_Alto_University",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Palo Alto University"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Palo_Alto,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2041,6 +4188,20 @@
       ],
       "answers": [
         "Palo Alto"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pandora_(service)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Pandora"
       ]
     },
     {
@@ -2058,6 +4219,62 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Patreon",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Patreon"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/PayPal",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "PayPal"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Peet's_Coffee",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Peet's Coffee"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Perplexity_AI",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Perplexity"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Petaluma,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2069,6 +4286,34 @@
       ],
       "answers": [
         "Petaluma"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Philz_Coffee",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Philz Coffee"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Phở_Hòa",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Phở Hòa"
       ]
     },
     {
@@ -2116,6 +4361,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Pinterest",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Pinterest"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Pittsburg,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2127,6 +4386,20 @@
       ],
       "answers": [
         "Pittsburg"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pixar",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Pixar"
       ]
     },
     {
@@ -2201,6 +4474,34 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Quora",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Quora"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Reddit",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Reddit"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Redwood_City,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2226,6 +4527,20 @@
       ],
       "answers": [
         "Redwood Regional Park"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Replit",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Replit"
       ]
     },
     {
@@ -2258,6 +4573,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Ritual_Coffee_Roasters",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Ritual Coffee Roasters"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Robert_Sibley_Volcanic_Regional_Preserve",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2269,6 +4598,34 @@
       ],
       "answers": [
         "Sibley Volcanic Regional Preserve"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Robinhood_(company)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Robinhood"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Roblox_Corporation",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Roblox"
       ]
     },
     {
@@ -2300,17 +4657,59 @@
       ]
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Salesforce_Park",
+      "url": "https://en.wikipedia.org/wiki/Round_Table_Pizza",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "dead",
-      "http": 404,
-      "checked": "2026-12-10",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
       "prompts": [
-        "bayarea-spot-in-sf"
+        "bayarea-bay-area-food-chain"
       ],
       "answers": [
-        "Salesforce Park"
+        "Round Table Pizza"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Saint_Mary's_College_of_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Saint Mary's College of California"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Saint_Mary's_Gaels_men's_basketball",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "Saint Mary's Gaels"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Salesforce",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Salesforce"
       ]
     },
     {
@@ -2325,6 +4724,20 @@
       ],
       "answers": [
         "Salesforce Tower"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Samuel_Merritt_University",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Samuel Merritt University"
       ]
     },
     {
@@ -2371,6 +4784,34 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/San_Francisco_49ers",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "San Francisco 49ers"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Francisco_Bay_Blackhawks",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "San Francisco Bay Blackhawks"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/San_Francisco_City_Hall",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2382,6 +4823,48 @@
       ],
       "answers": [
         "City Hall"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Francisco_Conservatory_of_Music",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "San Francisco Conservatory of Music"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Francisco_Demons",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "San Francisco Demons"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Francisco_Dons",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "San Francisco Dons"
       ]
     },
     {
@@ -2399,6 +4882,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/San_Francisco_Giants",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "San Francisco Giants"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/San_Francisco_Museum_of_Modern_Art",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2410,6 +4907,202 @@
       ],
       "answers": [
         "SFMOMA"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Francisco_Seals_(PCL)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "San Francisco Seals"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Francisco_State_Gators",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "San Francisco State Gators"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Francisco_State_University",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "San Francisco State University"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Francisco_Unicorns",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "San Francisco Unicorns"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Jose_Barracuda",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "San Jose Barracuda"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Jose_City_College",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "San Jose City College"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Jose_Earthquakes",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "San Jose Earthquakes"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Jose_Earthquakes_II",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "The Town FC"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Jose_Giants",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "San Jose Giants"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Jose_Lasers",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "San Jose Lasers"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Jose_SaberCats",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "San Jose SaberCats"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Jose_Sharks",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "San Jose Sharks"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Jose_State_Spartans_football",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "San Jose State Spartans"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Jose_State_University",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "San Jose State University"
       ]
     },
     {
@@ -2499,6 +5192,48 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Sandisk",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Sandisk"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Santa_Clara_Broncos",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "Santa Clara Broncos"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Santa_Clara_University",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Santa Clara University"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Santa_Clara,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2510,6 +5245,20 @@
       ],
       "answers": [
         "Santa Clara"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Santa_Rosa_Junior_College",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Santa Rosa Junior College"
       ]
     },
     {
@@ -2555,6 +5304,34 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Scale_AI",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Scale AI"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scraper_bike",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-slang-word"
+      ],
+      "answers": [
+        "scraper bike"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Sebastopol,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2566,6 +5343,132 @@
       ],
       "answers": [
         "Sebastopol"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/See's_Candies",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "See's Candies"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/ServiceNow",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "ServiceNow"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sideshow_(automotive)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-slang-word"
+      ],
+      "answers": [
+        "sideshow"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Skyline_College",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Skyline College"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Slack_Technologies",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Slack"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Snowflake_Inc.",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Snowflake"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Solano_Community_College",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Solano Community College"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sonoma_State_University",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Sonoma State University"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sonoma_Stompers",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "Sonoma Stompers"
       ]
     },
     {
@@ -2583,6 +5486,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Sony_Interactive_Entertainment",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Sony Interactive Entertainment"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/South_San_Francisco,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2594,6 +5511,20 @@
       ],
       "answers": [
         "South San Francisco"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Souvla",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Souvla"
       ]
     },
     {
@@ -2611,6 +5542,48 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Stanford_Cardinal",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-sports-team"
+      ],
+      "answers": [
+        "Stanford Cardinal"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Stanford_University",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Stanford University"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Starr_King_School_for_the_Ministry",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Starr King School for the Ministry"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Stow_Lake",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2622,6 +5595,62 @@
       ],
       "answers": [
         "Stow Lake"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strava",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Strava"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Straw_Hat_Pizza",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Straw Hat Pizza"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Stripe,_Inc.",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Stripe"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Substack",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Substack"
       ]
     },
     {
@@ -2639,6 +5668,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Sun_Microsystems",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Sun Microsystems"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Sunnyvale,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2650,6 +5693,34 @@
       ],
       "answers": [
         "Sunnyvale"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Supermicro",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Supermicro"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sushirrito",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Sushirrito"
       ]
     },
     {
@@ -2695,6 +5766,34 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Swensen's",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Swensen's"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Synopsys",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Synopsys"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Telegraph_Avenue",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2706,6 +5805,20 @@
       ],
       "answers": [
         "Telegraph Avenue"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tesla,_Inc.",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Tesla"
       ]
     },
     {
@@ -2723,6 +5836,34 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Theranos",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Theranos"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/ThredUp",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "ThredUp"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Tiburon,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2734,6 +5875,20 @@
       ],
       "answers": [
         "Tiburon"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Touro_University_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "Touro University California"
       ]
     },
     {
@@ -2765,6 +5920,34 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Turfing",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-slang-word"
+      ],
+      "answers": [
+        "turf dancing"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Twilio",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Twilio"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Twin_Peaks_(San_Francisco)",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2776,6 +5959,62 @@
       ],
       "answers": [
         "Twin Peaks"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Twitch_(service)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Twitch"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Twitter",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Twitter / X"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Uber",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Uber"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Udemy",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Udemy"
       ]
     },
     {
@@ -2807,6 +6046,62 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/University_of_California_College_of_the_Law,_San_Francisco",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "UC Law San Francisco"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/University_of_California,_Berkeley",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "UC Berkeley"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/University_of_California,_San_Francisco",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "UC San Francisco"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/University_of_San_Francisco",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "University of San Francisco"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Vacaville,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2832,6 +6127,48 @@
       ],
       "answers": [
         "Vallejo"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Vercel",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Vercel"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Visa_Inc.",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Visa"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/VMware",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "VMware"
       ]
     },
     {
@@ -2864,17 +6201,45 @@
       ]
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Woodminster_Amphitheater",
+      "url": "https://en.wikipedia.org/wiki/Waymo",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "dead",
-      "http": 404,
-      "checked": "2026-12-10",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
       "prompts": [
-        "bayarea-spot-in-oakland"
+        "bayarea-bay-area-tech-company"
       ],
       "answers": [
-        "Woodminster Amphitheater"
+        "Waymo"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/West_Valley_College",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "West Valley College"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Western_Digital",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Western Digital"
       ]
     },
     {
@@ -2889,6 +6254,62 @@
       ],
       "answers": [
         "Woodside"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Workday,_Inc.",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Workday"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/X_Corp.",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "xAI"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Yahoo",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Yahoo"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Yelp",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Yelp"
       ]
     },
     {
@@ -2934,6 +6355,90 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/YouTube",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "YouTube"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Zoom_Communications",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Zoom"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Zoox",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Zoox"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Zynga",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-tech-company"
+      ],
+      "answers": [
+        "Zynga"
+      ]
+    },
+    {
+      "url": "https://en.wiktionary.org/wiki/bammer",
+      "site": "en.wiktionary.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-slang-word"
+      ],
+      "answers": [
+        "bammer"
+      ]
+    },
+    {
+      "url": "https://equatorcoffees.com/",
+      "site": "equatorcoffees.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Equator Coffees"
+      ]
+    },
+    {
       "url": "https://www.gardensatlakemerritt.org/",
       "site": "gardensatlakemerritt.org",
       "kind": "source",
@@ -2948,6 +6453,37 @@
       ]
     },
     {
+      "url": "https://goldenstatswarrior.substack.com/p/bay-area-slang-redux",
+      "site": "goldenstatswarrior.substack.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-slang-word"
+      ],
+      "answers": [
+        "cattin",
+        "giggin",
+        "moded",
+        "to the kneck"
+      ]
+    },
+    {
+      "url": "https://gordotaqueria.com/",
+      "site": "gordotaqueria.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Gordo Taqueria"
+      ]
+    },
+    {
       "url": "https://www.gsbg.org/",
       "site": "gsbg.org",
       "kind": "source",
@@ -2959,6 +6495,93 @@
       ],
       "answers": [
         "Bonsai Garden at Lake Merritt"
+      ]
+    },
+    {
+      "url": "https://humphryslocombe.com/",
+      "site": "humphryslocombe.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Humphry Slocombe"
+      ]
+    },
+    {
+      "url": "https://ikessandwich.com/",
+      "site": "ikessandwich.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Ike's Love & Sandwiches"
+      ]
+    },
+    {
+      "url": "https://kasaindian.com/",
+      "site": "kasaindian.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Kasa Indian Eatery"
+      ]
+    },
+    {
+      "url": "https://kindersmeats.com/",
+      "site": "kindersmeats.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Kinder's"
+      ]
+    },
+    {
+      "url": "https://www.kqed.org/arts/13908052/food-doesnt-slap",
+      "site": "kqed.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-slang-word"
+      ],
+      "answers": [
+        "Frisco",
+        "bipper",
+        "bootsie",
+        "slaps"
+      ]
+    },
+    {
+      "url": "https://littlestarpizza.com/",
+      "site": "littlestarpizza.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Little Star Pizza"
       ]
     },
     {
@@ -3074,6 +6697,48 @@
       ]
     },
     {
+      "url": "https://mixt.com/",
+      "site": "mixt.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Mixt"
+      ]
+    },
+    {
+      "url": "https://mrpickles.com/",
+      "site": "mrpickles.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Mr. Pickle's Sandwich Shop"
+      ]
+    },
+    {
+      "url": "https://www.noahs.com/",
+      "site": "noahs.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Noah's Bagels"
+      ]
+    },
+    {
       "url": "https://www.nps.gov/alca/",
       "site": "nps.gov",
       "kind": "source",
@@ -3088,45 +6753,213 @@
       ]
     },
     {
-      "url": "https://www.portofoakland.com/community/parks-public-access/middle-harbor-shoreline-park/",
-      "site": "portofoakland.com",
+      "url": "https://orenshummus.com/",
+      "site": "orenshummus.com",
       "kind": "source",
-      "status": "dead",
-      "http": 404,
-      "checked": "2026-12-10",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
       "prompts": [
-        "bayarea-spot-in-oakland"
+        "bayarea-bay-area-food-chain"
       ],
       "answers": [
-        "Middle Harbor Shoreline Park"
+        "Oren's Hummus"
       ]
     },
     {
-      "url": "https://sfrecpark.org/Facilities/Facility/Details/Bernal-Heights-Park-161",
-      "site": "sfrecpark.org",
+      "url": "https://pacificcatch.com/",
+      "site": "pacificcatch.com",
       "kind": "source",
-      "status": "dead",
-      "http": 404,
-      "checked": "2026-12-10",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
       "prompts": [
-        "bayarea-spot-in-sf"
+        "bayarea-bay-area-food-chain"
       ],
       "answers": [
-        "Bernal Heights Park"
+        "Pacific Catch"
       ]
     },
     {
-      "url": "https://sfrecpark.org/Facilities/Facility/Details/Tank-Hill-171",
-      "site": "sfrecpark.org",
+      "url": "https://patxispizza.com/",
+      "site": "patxispizza.com",
       "kind": "source",
-      "status": "dead",
-      "http": 404,
-      "checked": "2026-12-10",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
       "prompts": [
-        "bayarea-spot-in-sf"
+        "bayarea-bay-area-food-chain"
       ],
       "answers": [
-        "Tank Hill"
+        "Patxi's Pizza"
+      ]
+    },
+    {
+      "url": "https://www.pizzeriadelfina.com/",
+      "site": "pizzeriadelfina.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Pizzeria Delfina"
+      ]
+    },
+    {
+      "url": "https://purplekow.com/",
+      "site": "purplekow.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Purple Kow"
+      ]
+    },
+    {
+      "url": "https://reveillecoffee.com/",
+      "site": "reveillecoffee.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Réveille Coffee"
+      ]
+    },
+    {
+      "url": "https://roosterandrice.com/",
+      "site": "roosterandrice.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Rooster & Rice"
+      ]
+    },
+    {
+      "url": "https://senorsisig.com/",
+      "site": "senorsisig.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Señor Sisig"
+      ]
+    },
+    {
+      "url": "https://sightglass.com/",
+      "site": "sightglass.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Sightglass Coffee"
+      ]
+    },
+    {
+      "url": "https://sliverpizzeria.com/",
+      "site": "sliverpizzeria.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Sliver Pizzeria"
+      ]
+    },
+    {
+      "url": "https://smittenicecream.com/",
+      "site": "smittenicecream.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Smitten Ice Cream"
+      ]
+    },
+    {
+      "url": "https://starbirdchicken.com/",
+      "site": "starbirdchicken.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Starbird"
+      ]
+    },
+    {
+      "url": "https://superduperburgers.com/",
+      "site": "superduperburgers.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Super Duper Burgers"
+      ]
+    },
+    {
+      "url": "https://tacolicious.com/",
+      "site": "tacolicious.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Tacolicious"
+      ]
+    },
+    {
+      "url": "https://tartinebakery.com/",
+      "site": "tartinebakery.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Tartine"
       ]
     },
     {
@@ -3141,6 +6974,90 @@
       ],
       "answers": [
         "Kaiser Roof Garden"
+      ]
+    },
+    {
+      "url": "https://teaspoonlife.com/",
+      "site": "teaspoonlife.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Teaspoon"
+      ]
+    },
+    {
+      "url": "https://themelt.com/",
+      "site": "themelt.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "The Melt"
+      ]
+    },
+    {
+      "url": "https://togos.com/",
+      "site": "togos.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Togo's"
+      ]
+    },
+    {
+      "url": "https://tpumps.com/",
+      "site": "tpumps.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Tpumps"
+      ]
+    },
+    {
+      "url": "https://www.wi.edu/",
+      "site": "wi.edu",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-college"
+      ],
+      "answers": [
+        "The Wright Institute"
+      ]
+    },
+    {
+      "url": "https://zacharys.com/",
+      "site": "zacharys.com",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-food-chain"
+      ],
+      "answers": [
+        "Zachary's Chicago Pizza"
       ]
     }
   ]

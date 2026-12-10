@@ -151,20 +151,6 @@
       ]
     },
     {
-      "url": "https://kapiucb.com/fall2025",
-      "site": "kapiucb.com",
-      "kind": "source",
-      "status": "dead",
-      "http": 404,
-      "checked": "2026-12-10",
-      "prompts": [
-        "greek-berkeley-professional-frat"
-      ],
-      "answers": [
-        "Kappa Alpha Pi"
-      ]
-    },
-    {
       "url": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/",
       "site": "lead.berkeley.edu",
       "kind": "source",

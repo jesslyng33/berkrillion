@@ -1,0 +1,2697 @@
+{
+ "category": "location",
+ "strategy": {
+  "general": "Measured signals first: OSM presence (place=neighbourhood, shop=*, leisure=*) for existence, Wikipedia yearly pageviews (Nov 2025-Nov 2026) where an article exists, official lists (RecWell, UC Parking & Transportation, City of Berkeley) for currency. Then tier by how fast a Cal undergrad blurts it out.",
+  "One in a Krillion": "one fun, verified, genuinely obscure answer per prompt",
+  "Deep Cut": "real but known only to locals/specialists: grad housing, tiny tracts, niche shops, owl-line buses",
+  "Rare": "specific named places a knowledgeable student might give",
+  "Schooler": "solid well-known answers beyond the first few",
+  "Too Clever": "meme / loophole picks that feel clever but are common",
+  "Plankton": "first answers most players type"
+ },
+ "prompts": {
+  "location-place-to-live-in-berkeley": {
+   "text": "Name a place to live in Berkeley",
+   "strategy": "Broad: dorm complexes, co-ops, apartment buildings, neighborhoods, Greek housing. Freshman unit complexes + the two big neighborhoods are Plankton; named halls/co-ops students know are Schooler; specific co-ops/UC apartments and outer neighborhoods are Rare; grad/family housing and hill pockets Deep Cut. Names reuse the dorm/co-op/apartment lists.",
+   "answers": [
+    {
+     "name": "Unit 1",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "unit one",
+      "u1"
+     ],
+     "note": "core freshman dorm complex",
+     "source": "https://housing.berkeley.edu/resources/compare-housing-options/"
+    },
+    {
+     "name": "Unit 2",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "unit two",
+      "u2"
+     ],
+     "note": "core freshman dorm complex",
+     "source": "https://housing.berkeley.edu/resources/compare-housing-options/"
+    },
+    {
+     "name": "Unit 3",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "unit three",
+      "u3"
+     ],
+     "note": "core freshman dorm complex",
+     "source": "https://housing.berkeley.edu/resources/compare-housing-options/"
+    },
+    {
+     "name": "Clark Kerr Campus",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "ck",
+      "clark kerr",
+      "ckc"
+     ],
+     "source": "https://housing.berkeley.edu/resources/compare-housing-options/"
+    },
+    {
+     "name": "Foothill",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "foothill residence hall",
+      "foothill dorms"
+     ],
+     "source": "https://housing.berkeley.edu/resources/compare-housing-options/"
+    },
+    {
+     "name": "Southside",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "south side",
+      "southside berkeley",
+      "south of campus"
+     ],
+     "note": "where most students rent",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "Northside",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "north side",
+      "northside berkeley",
+      "north of campus"
+     ],
+     "note": "pv 1.5k/yr",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "International House",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "i-house",
+      "ihouse",
+      "i house"
+     ],
+     "note": "the 'worldly' pick everyone says",
+     "source": "https://housing.berkeley.edu/resources/compare-housing-options/"
+    },
+    {
+     "name": "Bowles Hall",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "bowles",
+      "the castle"
+     ],
+     "note": "the castle on the hill; meme pick",
+     "source": "https://housing.berkeley.edu/resources/compare-housing-options/"
+    },
+    {
+     "name": "Greek house",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "frat house",
+      "sorority house",
+      "greek row",
+      "frat row",
+      "a frat",
+      "a sorority"
+     ],
+     "note": "the 'live at the frat' joke; valid but common",
+     "source": "https://lead.berkeley.edu/greek-life/"
+    },
+    {
+     "name": "David Blackwell Hall",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "blackwell",
+      "blackwell hall",
+      "dbh"
+     ],
+     "source": "https://housing.berkeley.edu/resources/compare-housing-options/"
+    },
+    {
+     "name": "Martinez Commons",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "martinez",
+      "maximino martinez commons"
+     ],
+     "source": "https://housing.berkeley.edu/resources/compare-housing-options/"
+    },
+    {
+     "name": "Helen Diller Anchor House",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "anchor house",
+      "anchor",
+      "diller"
+     ],
+     "note": "transfer-student housing, opened 2024",
+     "source": "https://housing.berkeley.edu/resources/compare-housing-options/"
+    },
+    {
+     "name": "Stern Hall",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "stern"
+     ],
+     "source": "https://housing.berkeley.edu/resources/compare-housing-options/"
+    },
+    {
+     "name": "Berkeley Student Cooperative",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "bsc",
+      "co-op",
+      "coop",
+      "the co-ops",
+      "usca"
+     ],
+     "note": "the co-op system as a whole",
+     "source": "https://bsc.coop/housing/our-houses-apartments"
+    },
+    {
+     "name": "Cloyne Court",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "cloyne"
+     ],
+     "source": "https://bsc.coop/housing/our-houses-apartments"
+    },
+    {
+     "name": "Casa Zimbabwe",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "cz",
+      "casa z"
+     ],
+     "source": "https://bsc.coop/housing/our-houses-apartments"
+    },
+    {
+     "name": "The Standard at Berkeley",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "the standard",
+      "standard"
+     ],
+     "source": "https://landmarkproperties.com/property/the-standard-at-berkeley"
+    },
+    {
+     "name": "Panoramic Berkeley",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "panoramic",
+      "the panoramic",
+      "the nexus"
+     ],
+     "source": "https://housing.berkeley.edu/apartments/"
+    },
+    {
+     "name": "Downtown Berkeley",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "downtown"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "Elmwood",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "elmwood district"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "Rochdale Apartments",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "rochdale",
+      "rochdale village"
+     ],
+     "source": "https://bsc.coop/housing/our-houses-apartments"
+    },
+    {
+     "name": "Telegraph Commons",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://www.apartments.com/telegraph-commons-berkeley-ca/5kqhz2q"
+    },
+    {
+     "name": "Channing-Bowditch Apartments",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "channing bowditch",
+      "cb"
+     ],
+     "source": "https://housing.berkeley.edu/resources/compare-housing-options/"
+    },
+    {
+     "name": "Ida Sproul Hall",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "ida sproul"
+     ],
+     "note": "Unit 3 building",
+     "source": "https://housing.berkeley.edu/resources/compare-housing-options/"
+    },
+    {
+     "name": "Garden Village",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "found study southside"
+     ],
+     "source": "https://och.berkeley.edu/housing/property/garden-village/h0tjf50"
+    },
+    {
+     "name": "Varsity Berkeley",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "varsity",
+      "found study downtown"
+     ],
+     "source": "https://och.berkeley.edu/housing/property/found-study-downtown-berkeley/6ll6y2t"
+    },
+    {
+     "name": "Wada Apartments",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "wada"
+     ],
+     "source": "https://housing.berkeley.edu/resources/compare-housing-options/"
+    },
+    {
+     "name": "Kingman Hall",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "kingman"
+     ],
+     "source": "https://bsc.coop/housing/our-houses-apartments"
+    },
+    {
+     "name": "Lothlorien",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "loth"
+     ],
+     "source": "https://bsc.coop/housing/our-houses-apartments"
+    },
+    {
+     "name": "Hoyt Hall",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "hoyt"
+     ],
+     "note": "women's co-op",
+     "source": "https://bsc.coop/housing/our-houses-apartments"
+    },
+    {
+     "name": "Stebbins Hall",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "stebbins"
+     ],
+     "source": "https://bsc.coop/housing/our-houses-apartments"
+    },
+    {
+     "name": "Fenwick Weavers' Village",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "fenwick"
+     ],
+     "source": "https://bsc.coop/housing/our-houses-apartments"
+    },
+    {
+     "name": "xučyun ruwway",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "xucyun",
+      "ruwway",
+      "xucyun ruwway"
+     ],
+     "note": "new UC apartments",
+     "source": "https://housing.berkeley.edu/explore-housing-options/apartments/xucyun-ruwway-apartments/"
+    },
+    {
+     "name": "North Berkeley",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "north berkeley"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "South Berkeley",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "West Berkeley",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "Berkeley Hills",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "the hills"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "Ida L. Jackson House",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "ida jackson",
+      "jackson house",
+      "ida l jackson"
+     ],
+     "note": "grad housing",
+     "source": "https://gradfamilyliving.berkeley.edu/graduate-communities/ida-l-jackson-house/"
+    },
+    {
+     "name": "Manville Apartments",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "manville"
+     ],
+     "note": "law/grad housing",
+     "source": "https://housing.berkeley.edu/apartments/"
+    },
+    {
+     "name": "Enclave Apartments",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "enclave"
+     ],
+     "source": "https://housing.berkeley.edu/apartments/"
+    },
+    {
+     "name": "University Village",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "uvillage",
+      "u village",
+      "albany village"
+     ],
+     "note": "family housing, technically in Albany",
+     "source": "https://housing.berkeley.edu/resources/compare-housing-options/"
+    },
+    {
+     "name": "Panoramic Hill",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "hillside streets above the stadium",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "Holy Hill",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "gtu"
+     ],
+     "note": "seminary cluster north of campus",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "Thousand Oaks",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "Hillegass-Parker House",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "hip",
+      "hillegass parker"
+     ],
+     "source": "https://bsc.coop/housing/our-houses-apartments"
+    },
+    {
+     "name": "Liveaboard at the Berkeley Marina",
+     "tier": "One in a Krillion",
+     "points": 100,
+     "aliases": [
+      "houseboat",
+      "liveaboard",
+      "boat at the marina",
+      "berkeley marina"
+     ],
+     "note": "the Marina allows liveaboard berths",
+     "source": "https://berkeleyca.gov/community-recreation/parks-recreation/berkeley-marina"
+    }
+   ],
+   "rejected": [
+    {
+     "name": "People's Park",
+     "reason": "UC housing project there is not open; meme answer only"
+    }
+   ]
+  },
+  "location-berkeley-neighborhood": {
+   "text": "Name a Berkeley neighborhood",
+   "strategy": "Universe from OSM place=neighbourhood inside Berkeley (24 nodes) + Wikipedia 'List of neighborhoods in Berkeley'. Tier by student exposure: campus-adjacent districts Plankton, citywide quadrants Schooler, named sub-districts Rare, tiny tracts Deep Cut.",
+   "answers": [
+    {
+     "name": "Southside",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "south side",
+      "southside berkeley",
+      "telegraph",
+      "telegraph district"
+     ],
+     "note": "OSM place=neighbourhood",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "Northside",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "north side",
+      "northside berkeley"
+     ],
+     "note": "pv 1.5k/yr; OSM place=neighbourhood",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "Downtown Berkeley",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "downtown"
+     ],
+     "note": "OSM place=neighbourhood",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "North Berkeley",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "note": "OSM place=neighbourhood",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "Elmwood",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "the elmwood",
+      "elmwood district"
+     ],
+     "note": "OSM place=neighbourhood",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "Gourmet Ghetto",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "north shattuck",
+      "the gourmet ghetto",
+      "gourmet ghetto north shattuck"
+     ],
+     "note": "renamed North Shattuck in 2018; the 'foodie' pick everyone knows",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "Fourth Street",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "4th street",
+      "fourth street district"
+     ],
+     "note": "a shopping district inside Ocean View/West Berkeley; feels sneaky, commonly said",
+     "source": "https://www.fourthstreet.com/"
+    },
+    {
+     "name": "West Berkeley",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "OSM place=neighbourhood",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "South Berkeley",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "OSM place=neighbourhood",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "Berkeley Hills",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "the hills"
+     ],
+     "note": "OSM place=neighbourhood",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "Claremont",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "claremont district",
+      "claremont hills"
+     ],
+     "note": "OSM place=neighbourhood; straddles Oakland",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "Berkeley Marina",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "the marina"
+     ],
+     "note": "OSM place=neighbourhood",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "Solano Avenue",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "solano"
+     ],
+     "note": "commercial strip on the Albany border; not an official neighborhood",
+     "source": "https://www.solanoavenueassn.org/"
+    },
+    {
+     "name": "Thousand Oaks",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "OSM place=neighbourhood",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "Panoramic Hill",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "OSM place=neighbourhood",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "Holy Hill",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "GTU seminary area north of campus",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "Westbrae",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "OSM place=neighbourhood",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "Northbrae",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "OSM place=neighbourhood",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "Central Berkeley",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "the flats",
+      "berkeley flats"
+     ],
+     "note": "OSM place=neighbourhood",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "Lorin District",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "lorin",
+      "lorin station"
+     ],
+     "note": "OSM place=neighbourhood (Adeline/Alcatraz)",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "LeConte",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "le conte",
+      "leconte district"
+     ],
+     "note": "OSM place=neighbourhood",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "La Loma Park",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "nut hill",
+      "la loma"
+     ],
+     "note": "OSM place=neighbourhood",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "Cragmont",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "OSM place=neighbourhood",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "Poets Corner",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "poet's corner",
+      "poets' corner",
+      "suds"
+     ],
+     "note": "OSM place=neighbourhood; streets named for poets",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "Harmon Tract",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "harmon"
+     ],
+     "note": "OSM place=neighbourhood",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "San Pablo Park",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "OSM place=neighbourhood (South Berkeley)",
+     "source": "https://www.openstreetmap.org/search?query=San%20Pablo%20Park%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Southampton",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "hills area above Arlington Ave",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    },
+    {
+     "name": "Halcyon",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "halcyon district"
+     ],
+     "note": "South Berkeley pocket near Ashby BART / Halcyon Commons",
+     "source": "https://www.openstreetmap.org/search?query=Halcyon%20Commons%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Ocean View",
+     "tier": "One in a Krillion",
+     "points": 100,
+     "aliases": [
+      "oceanview"
+     ],
+     "note": "OSM place=neighbourhood; the 1850s settlement that became Berkeley",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+    }
+   ],
+   "rejected": [
+    {
+     "name": "Rockridge",
+     "reason": "in Oakland"
+    },
+    {
+     "name": "Temescal",
+     "reason": "in Oakland"
+    },
+    {
+     "name": "Albany",
+     "reason": "separate city"
+    }
+   ]
+  },
+  "location-berkeley-store": {
+   "text": "Name a Berkeley store",
+   "strategy": "Retail stores tagged shop=* in OSM within Berkeley, CA (Overpass, Dec 2026). Groceries/chains and Telegraph icons Plankton; well-known campus-area or big-box stores Schooler; specialty shops Rare; tiny neighborhood specialty shops Deep Cut. OSM tag count recorded as presence signal.",
+   "answers": [
+    {
+     "name": "Berkeley Bowl",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "the bowl",
+      "berkeley bowl west",
+      "bowl"
+     ],
+     "note": "OSM shop=supermarket, 15+17 tags (2 stores)",
+     "source": "https://www.openstreetmap.org/search?query=Berkeley%20Bowl%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Trader Joe's",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "trader joes",
+      "tj's",
+      "tjs"
+     ],
+     "note": "OSM shop=supermarket, University Ave",
+     "source": "https://www.openstreetmap.org/search?query=Trader%20Joe%27s%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Target",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "target berkeley",
+      "shattuck target"
+     ],
+     "note": "OSM shop=department_store (Shattuck & University Ave)",
+     "source": "https://www.openstreetmap.org/search?query=Target%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Cal Student Store",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "student store",
+      "the student store",
+      "asuc student store",
+      "cal store"
+     ],
+     "note": "OSM shop=books/clothes",
+     "source": "https://www.openstreetmap.org/search?query=Cal%20Student%20Store%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Moe's Books",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "moes",
+      "moe's",
+      "moes books"
+     ],
+     "note": "pv 2.1k/yr; OSM shop=books, Telegraph",
+     "source": "https://www.openstreetmap.org/search?query=Moe%27s%20Books%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Amoeba Music",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "amoeba",
+      "amoeba records"
+     ],
+     "note": "OSM shop=music, Telegraph",
+     "source": "https://www.openstreetmap.org/search?query=Amoeba%20Music%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Whole Foods Market",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "whole foods",
+      "whole paycheck"
+     ],
+     "note": "OSM shop=supermarket (Telegraph, Gilman)",
+     "source": "https://www.openstreetmap.org/search?query=Whole%20Foods%20Market%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Cheese Board Collective",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "cheese board",
+      "cheeseboard",
+      "the cheese board"
+     ],
+     "note": "a bakery/cheese shop; the 'iconic Berkeley' pick",
+     "source": "https://www.openstreetmap.org/search?query=Cheese%20Board%20Collective%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Urban Outfitters",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "uo",
+      "urban"
+     ],
+     "note": "chain on Telegraph/Bancroft; not tagged in OSM, verify still open",
+     "source": "https://www.urbanoutfitters.com/stores"
+    },
+    {
+     "name": "Safeway",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "OSM shop=supermarket, Shattuck",
+     "source": "https://www.openstreetmap.org/search?query=Safeway%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Andronico's",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "andronicos",
+      "andronico's community market"
+     ],
+     "note": "OSM shop=supermarket (Shattuck, Solano)",
+     "source": "https://www.openstreetmap.org/search?query=Andronico%27s%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Monterey Market",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "monterey"
+     ],
+     "note": "OSM shop=supermarket, Hopkins St",
+     "source": "https://www.openstreetmap.org/search?query=Monterey%20Market%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "REI",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "rei berkeley"
+     ],
+     "note": "OSM shop=outdoor, 20 tags",
+     "source": "https://www.openstreetmap.org/search?query=REI%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Sports Basement",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "OSM shop=outdoor, Milvia St",
+     "source": "https://www.openstreetmap.org/search?query=Sports%20Basement%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Rasputin Music",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "rasputin",
+      "rasputins"
+     ],
+     "note": "OSM shop=music, Telegraph",
+     "source": "https://www.openstreetmap.org/search?query=Rasputin%20Music%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Games of Berkeley",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "games of berkeley"
+     ],
+     "note": "OSM shop=games, Durant Ave",
+     "source": "https://www.openstreetmap.org/search?query=Games%20of%20Berkeley%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Crossroads Trading Co.",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "crossroads",
+      "crossroads trading"
+     ],
+     "note": "OSM shop=clothes, Shattuck",
+     "source": "https://www.openstreetmap.org/search?query=Crossroads%20Trading%20Co.%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Anthropologie",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "anthro"
+     ],
+     "note": "OSM shop=clothes, Hearst Ave (North Shattuck)",
+     "source": "https://www.openstreetmap.org/search?query=Anthropologie%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Apple Store",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "apple fourth street",
+      "apple"
+     ],
+     "note": "OSM shop=electronics, Fourth Street",
+     "source": "https://www.openstreetmap.org/search?query=Apple%20Store%20Fourth%20Street%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Bancroft Clothing",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "bancroft clothing company"
+     ],
+     "note": "Cal gear on Bancroft; OSM shop=clothes",
+     "source": "https://www.openstreetmap.org/search?query=Bancroft%20Clothing%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Berkeley Student Food Collective",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "food collective",
+      "bsfc",
+      "student food collective"
+     ],
+     "note": "OSM convenience, Bancroft Way",
+     "source": "https://www.openstreetmap.org/search?query=Berkeley%20Student%20Food%20Collective%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Pegasus Books",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "pegasus"
+     ],
+     "note": "OSM shop=books (Shattuck, Solano)",
+     "source": "https://www.openstreetmap.org/search?query=Pegasus%20Books%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Goodwill",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "OSM shop=charity, University Ave",
+     "source": "https://www.openstreetmap.org/search?query=Goodwill%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Blick Art Materials",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "blick",
+      "blick art supplies"
+     ],
+     "note": "OSM shop=craft, University Ave",
+     "source": "https://www.openstreetmap.org/search?query=Blick%20Art%20Materials%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Mrs. Dalloway's",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "mrs dalloways",
+      "mrs. dalloway's books"
+     ],
+     "note": "OSM shop=books, College Ave",
+     "source": "https://www.openstreetmap.org/search?query=Mrs.%20Dalloway%27s%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Urban Ore",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "OSM shop=second_hand; giant salvage yard",
+     "source": "https://www.openstreetmap.org/search?query=Urban%20Ore%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Fantastic Comics",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "OSM shop=books, MLK Way",
+     "source": "https://www.openstreetmap.org/search?query=Fantastic%20Comics%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Mike's Bikes",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "mikes bikes"
+     ],
+     "note": "OSM shop=bicycle, University Ave",
+     "source": "https://www.openstreetmap.org/search?query=Mike%27s%20Bikes%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Paper Source",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "OSM shop=stationery, Hearst Ave",
+     "source": "https://www.openstreetmap.org/search?query=Paper%20Source%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Standard and Strange",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "standard & strange"
+     ],
+     "note": "OSM shop=clothes",
+     "source": "https://www.openstreetmap.org/search?query=Standard%20and%20Strange%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Out of the Closet",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "OSM shop=second_hand, University Ave",
+     "source": "https://www.openstreetmap.org/search?query=Out%20of%20the%20Closet%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Berkeley Flea Market",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "ashby flea market",
+      "flea market"
+     ],
+     "note": "weekends at Ashby BART",
+     "source": "https://www.openstreetmap.org/search?query=Berkeley%20Flea%20Market%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Kermit Lynch Wine Merchant",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "kermit lynch"
+     ],
+     "note": "OSM shop=alcohol, San Pablo Ave",
+     "source": "https://www.openstreetmap.org/search?query=Kermit%20Lynch%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "510 Skate Shop",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "510 skate",
+      "510"
+     ],
+     "note": "OSM shop=clothes, Telegraph",
+     "source": "https://www.openstreetmap.org/search?query=510%20Skate%20Shop%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Subway Guitars",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "OSM shop=musical_instrument, Cedar St",
+     "source": "https://www.openstreetmap.org/search?query=Subway%20Guitars%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Revolution Books",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "OSM shop=books, Durant Ave",
+     "source": "https://www.openstreetmap.org/search?query=Revolution%20Books%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Mr. Mopps' Toy Shop",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "mr mopps",
+      "mr. mopps"
+     ],
+     "note": "OSM shop=toys/books, MLK Way",
+     "source": "https://www.openstreetmap.org/search?query=Mr.%20Mopps%27%20Toy%20Shop%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Ecology Center Store",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "ecology center"
+     ],
+     "note": "OSM shop=gift, San Pablo Ave",
+     "source": "https://www.openstreetmap.org/search?query=Ecology%20Center%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Dark Carnival",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "sci-fi/fantasy bookstore; OSM shop=books, Claremont Ave",
+     "source": "https://www.openstreetmap.org/search?query=Dark%20Carnival%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "The Escapist",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "escapist comics"
+     ],
+     "note": "OSM shop=books, Claremont Ave",
+     "source": "https://www.openstreetmap.org/search?query=The%20Escapist%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Builders Booksource",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "architecture bookstore, Fourth St; OSM shop=books",
+     "source": "https://www.openstreetmap.org/search?query=Builders%20Booksource%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Halmar Work Clothes Center",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "halmar"
+     ],
+     "note": "OSM shop=clothes, University Ave",
+     "source": "https://www.openstreetmap.org/search?query=Halmar%20Work%20Clothes%20Center%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Berkeley Musical Instrument Exchange",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "bmie"
+     ],
+     "note": "OSM shop=music, Adeline St",
+     "source": "https://www.openstreetmap.org/search?query=Berkeley%20Musical%20Instrument%20Exchange%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Lark in the Morning",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "folk-instrument shop; OSM shop=musical_instrument",
+     "source": "https://www.openstreetmap.org/search?query=Lark%20in%20the%20Morning%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Westbrae Nursery",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "OSM shop=garden_centre, Gilman St",
+     "source": "https://www.openstreetmap.org/search?query=Westbrae%20Nursery%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Kathmandu Imports",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "OSM shop=gift (Telegraph, Solano)",
+     "source": "https://www.openstreetmap.org/search?query=Kathmandu%20Imports%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Mighty Bear Mini Mart",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "mighty bear"
+     ],
+     "note": "OSM convenience, Oxford St",
+     "source": "https://www.openstreetmap.org/search?query=Mighty%20bear%20Mini%20Mart%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "The Caning Shop",
+     "tier": "One in a Krillion",
+     "points": 100,
+     "aliases": [
+      "caning shop"
+     ],
+     "note": "chair-caning supply store on Gilman St; OSM shop=gift",
+     "source": "https://www.openstreetmap.org/search?query=The%20Caning%20Shop%2C%20Berkeley%2C%20California"
+    }
+   ],
+   "rejected": [
+    {
+     "name": "Buffalo Exchange",
+     "reason": "not found in OSM shop data for Berkeley (Dec 2026); could not verify open"
+    },
+    {
+     "name": "Black Oak Books",
+     "reason": "not found in OSM shop data for Berkeley (Dec 2026); Shattuck store long gone"
+    }
+   ]
+  },
+  "location-place-to-work-out-in-berkeley": {
+   "text": "Name a place to work out in Berkeley",
+   "strategy": "RecWell facility list + OSM leisure=fitness_centre/sports_centre/swimming_pool in Berkeley. Campus gyms and the Big C Plankton; other RecWell sites, chains, trails Schooler; boutique studios and climbing gyms Rare; city pools and niche clubs Deep Cut.",
+   "answers": [
+    {
+     "name": "Recreational Sports Facility",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "rsf",
+      "the rsf",
+      "rec sports facility",
+      "recreational sports facility (rsf)"
+     ],
+     "note": "OSM sports_centre; main campus gym",
+     "source": "https://recwell.berkeley.edu/facilities/"
+    },
+    {
+     "name": "Memorial Stadium Fitness Center",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "stadium gym",
+      "memorial stadium gym",
+      "fitwell",
+      "stadium fitness center",
+      "memorial stadium"
+     ],
+     "note": "RecWell facility",
+     "source": "https://recwell.berkeley.edu/facilities/"
+    },
+    {
+     "name": "The Big C",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "big c",
+      "big c hike",
+      "charter hill"
+     ],
+     "note": "the classic uphill workout",
+     "source": "https://www.openstreetmap.org/search?query=Big%20C%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Berkeley Ironworks",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "ironworks",
+      "berkeley ironworks climbing",
+      "touchstone ironworks"
+     ],
+     "note": "OSM sports_centre climbing, 16 tags",
+     "source": "https://www.openstreetmap.org/search?query=Berkeley%20Ironworks%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Memorial Stadium stairs",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "stadium stairs",
+      "the stairs",
+      "stair running"
+     ],
+     "note": "the 'hardcore' pick lots of people say",
+     "source": "https://calbears.com/facilities/california-memorial-stadium/1"
+    },
+    {
+     "name": "Indian Rock",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "indian rock park",
+      "bouldering at indian rock"
+     ],
+     "note": "bouldering spot; feels niche, widely known",
+     "source": "https://www.openstreetmap.org/search?query=Indian%20Rock%20Park%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Hearst Gymnasium",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "hearst gym",
+      "hearst pool"
+     ],
+     "note": "RecWell lists Hearst Pool",
+     "source": "https://recwell.berkeley.edu/facilities/"
+    },
+    {
+     "name": "Spieker Pool",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "spieker",
+      "spieker aquatics complex"
+     ],
+     "note": "RecWell facility; OSM swimming_pool",
+     "source": "https://recwell.berkeley.edu/facilities/"
+    },
+    {
+     "name": "Golden Bear Recreation Center",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "golden bear pool",
+      "gbrc",
+      "golden bear rec center"
+     ],
+     "note": "RecWell facility (Clark Kerr)",
+     "source": "https://recwell.berkeley.edu/facilities/"
+    },
+    {
+     "name": "Strawberry Canyon Recreation Area",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "strawberry canyon pool",
+      "strawberry canyon",
+      "strawberry canyon rec area",
+      "scra"
+     ],
+     "note": "RecWell facility; OSM swimming_pool",
+     "source": "https://recwell.berkeley.edu/facilities/"
+    },
+    {
+     "name": "Fire Trails",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "fire trail",
+      "strawberry canyon fire trail",
+      "the fire trails"
+     ],
+     "note": "popular run/hike above the stadium",
+     "source": "https://www.openstreetmap.org/search?query=Strawberry%20Canyon%20Fire%20Trail%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Edwards Stadium",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "edwards track",
+      "goldman field",
+      "edwards"
+     ],
+     "note": "RecWell lists Edwards Track",
+     "source": "https://recwell.berkeley.edu/facilities/"
+    },
+    {
+     "name": "Tilden Regional Park",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "tilden",
+      "tilden park"
+     ],
+     "note": "hiking/running",
+     "source": "https://www.ebparks.org/parks/tilden"
+    },
+    {
+     "name": "Grizzly Peak",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "grizzly peak boulevard",
+      "grizzly peak ride"
+     ],
+     "note": "classic cycling climb",
+     "source": "https://www.openstreetmap.org/search?query=Grizzly%20Peak%20Boulevard%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Berkeley YMCA",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "ymca",
+      "the y"
+     ],
+     "note": "OSM sports_centre, 19 tags",
+     "source": "https://www.openstreetmap.org/search?query=Berkeley%20YMCA%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Equinox",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "equinox berkeley"
+     ],
+     "note": "OSM fitness_centre, Shattuck Ave",
+     "source": "https://www.openstreetmap.org/search?query=Equinox%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Orangetheory Fitness",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "orangetheory",
+      "otf"
+     ],
+     "note": "OSM fitness_centre, Shattuck Ave",
+     "source": "https://www.openstreetmap.org/search?query=Orangetheory%20Fitness%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "CorePower Yoga",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "corepower",
+      "core power yoga"
+     ],
+     "note": "OSM sports_centre yoga",
+     "source": "https://www.openstreetmap.org/search?query=CorePower%20Yoga%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Benchmark Climbing",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "benchmark"
+     ],
+     "note": "OSM sports_centre climbing, 16 tags",
+     "source": "https://www.openstreetmap.org/search?query=Benchmark%20Climbing%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Mosaic Boulders",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "mosaic"
+     ],
+     "note": "OSM sports_centre climbing, Telegraph Ave",
+     "source": "https://www.openstreetmap.org/search?query=Mosaic%20Boulders%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "The Oaks Climbing",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "the oaks",
+      "oaks climbing"
+     ],
+     "note": "OSM sports_centre climbing, Solano Ave",
+     "source": "https://www.openstreetmap.org/search?query=The%20Oaks%20Climbing%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "RecWell Fitness Studio",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "recwell studio",
+      "shattuck fitness studio"
+     ],
+     "note": "RecWell facility on Shattuck",
+     "source": "https://recwell.berkeley.edu/facilities/"
+    },
+    {
+     "name": "Anchor House Fitness Center",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "anchor house gym"
+     ],
+     "note": "RecWell facility",
+     "source": "https://recwell.berkeley.edu/facilities/"
+    },
+    {
+     "name": "UC Aquatic Center",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "cal sailing",
+      "aquatic center",
+      "uc aquatic center at the berkeley marina"
+     ],
+     "note": "RecWell facility at the Marina",
+     "source": "https://recwell.berkeley.edu/facilities/"
+    },
+    {
+     "name": "Cal Tennis Courts",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "hellman tennis center",
+      "tennis courts",
+      "clark kerr tennis courts"
+     ],
+     "note": "RecWell facility",
+     "source": "https://recwell.berkeley.edu/facilities/"
+    },
+    {
+     "name": "Berkeley Marina",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "marina run",
+      "cesar chavez park"
+     ],
+     "note": "flat waterfront running loop",
+     "source": "https://www.openstreetmap.org/search?query=Berkeley%20Marina%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "CycleBar",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "OSM fitness_centre, University Ave",
+     "source": "https://www.openstreetmap.org/search?query=CycleBar%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Pure Barre",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "OSM fitness_centre, Center St",
+     "source": "https://www.openstreetmap.org/search?query=Pure%20Barre%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "The Bar Method",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "bar method"
+     ],
+     "note": "OSM fitness_centre, Rose St",
+     "source": "https://www.openstreetmap.org/search?query=The%20Bar%20Method%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "King Pool",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "king swimming pool"
+     ],
+     "note": "City of Berkeley pool; OSM",
+     "source": "https://www.openstreetmap.org/search?query=King%20Pool%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "West Campus Pool",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "west campus"
+     ],
+     "note": "City of Berkeley pool; OSM",
+     "source": "https://www.openstreetmap.org/search?query=West%20Campus%20Pool%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Berkeley Barbell Club",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "berkeley barbell"
+     ],
+     "note": "OSM fitness_centre, Adeline St",
+     "source": "https://www.openstreetmap.org/search?query=Berkeley%20Barbell%20Club%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Funky Door Yoga",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "funky door"
+     ],
+     "note": "hot yoga; OSM fitness_centre",
+     "source": "https://www.openstreetmap.org/search?query=Funky%20Door%20Yoga%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Anytime Fitness",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "OSM fitness_centre, Solano Ave",
+     "source": "https://www.openstreetmap.org/search?query=Anytime%20Fitness%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Lake Anza",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "anza"
+     ],
+     "note": "open-water swimming in Tilden (summer)",
+     "source": "https://www.ebparks.org/parks/tilden/lake-anza"
+    },
+    {
+     "name": "Claremont Canyon",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "claremont canyon regional preserve",
+      "stonewall panoramic trail"
+     ],
+     "note": "steep hill run",
+     "source": "https://www.ebparks.org/parks/claremont"
+    },
+    {
+     "name": "Berkeley Lawn Bowling Club",
+     "tier": "One in a Krillion",
+     "points": 100,
+     "aliases": [
+      "lawn bowling",
+      "berkeley lawn bowling"
+     ],
+     "note": "public lawn bowling greens on Acton St; OSM sports_centre",
+     "source": "https://www.openstreetmap.org/search?query=Berkeley%20Lawn%20Bowling%20Club%2C%20Berkeley%2C%20California"
+    }
+   ],
+   "rejected": [
+    {
+     "name": "Bridges Rock Gym",
+     "reason": "not found in OSM leisure data for Berkeley (Dec 2026); could not verify open"
+    },
+    {
+     "name": "Berkeley Iceland",
+     "reason": "closed 2007"
+    }
+   ]
+  },
+  "location-way-to-get-around-berkeley": {
+   "text": "Name a way to get around Berkeley",
+   "strategy": "Modes plus named services. AC Transit lines limited to the 14 lines on UC P&T's 'AC Transit Route Info (Effective July 2, 2026)'. Scooter operators per City of Berkeley (Lime, Veo). Bear Transit lines per pt.berkeley.edu. Generic modes Plankton; named lines tier by frequency/usage.",
+   "answers": [
+    {
+     "name": "Walking",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "walk",
+      "on foot",
+      "feet",
+      "by foot"
+     ],
+     "source": "https://pt.berkeley.edu/transit"
+    },
+    {
+     "name": "BART",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "bay area rapid transit",
+      "downtown berkeley bart",
+      "the bart",
+      "north berkeley bart",
+      "ashby bart"
+     ],
+     "source": "https://www.bart.gov/stations/dbrk"
+    },
+    {
+     "name": "AC Transit",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "bus",
+      "the bus",
+      "ac transit bus",
+      "actransit"
+     ],
+     "source": "https://pt.berkeley.edu/actransit"
+    },
+    {
+     "name": "Bike",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "bicycle",
+      "biking",
+      "cycling",
+      "bike riding"
+     ],
+     "source": "https://pt.berkeley.edu/transit"
+    },
+    {
+     "name": "Bear Transit",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "campus shuttle",
+      "bear transit shuttle",
+      "the shuttle",
+      "beartransit"
+     ],
+     "note": "UC shuttle: 4 day lines + 2 night lines",
+     "source": "https://pt.berkeley.edu/public-transportation/bear-transit"
+    },
+    {
+     "name": "Uber",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "rideshare",
+      "ride share"
+     ],
+     "source": "https://www.uber.com/global/en/cities/san-francisco/"
+    },
+    {
+     "name": "Lime scooter",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "lime",
+      "scooter",
+      "e-scooter",
+      "electric scooter",
+      "lime bike"
+     ],
+     "note": "permitted operator per City of Berkeley",
+     "source": "https://berkeleyca.gov/search?search=scooter"
+    },
+    {
+     "name": "Skateboard",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "skateboarding",
+      "skating",
+      "longboard",
+      "board"
+     ],
+     "note": "the 'cool' pick, very common",
+     "source": "https://pt.berkeley.edu/transit"
+    },
+    {
+     "name": "Onewheel",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "one wheel",
+      "electric unicycle",
+      "euc"
+     ],
+     "note": "the Berkeley-meme pick",
+     "source": "https://pt.berkeley.edu/transit"
+    },
+    {
+     "name": "Lyft",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://www.lyft.com/rider/cities/san-francisco-ca"
+    },
+    {
+     "name": "Bay Wheels",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "baywheels",
+      "bike share",
+      "lyft bike",
+      "ford gobike"
+     ],
+     "note": "UC student membership $140/yr",
+     "source": "https://pt.berkeley.edu/active-transport/baywheels-berkeley"
+    },
+    {
+     "name": "Veo scooter",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "veo",
+      "veo bike",
+      "veo ebike"
+     ],
+     "note": "permitted operator per City of Berkeley",
+     "source": "https://berkeleyca.gov/search?search=scooter"
+    },
+    {
+     "name": "51B bus",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "51b",
+      "the 51b",
+      "51 b"
+     ],
+     "note": "Rockridge-Telegraph-Downtown-Marina",
+     "source": "https://pt.berkeley.edu/ac-transit-route-info"
+    },
+    {
+     "name": "Car",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "driving",
+      "drive",
+      "car",
+      "carpool"
+     ],
+     "source": "https://pt.berkeley.edu/transit"
+    },
+    {
+     "name": "E-bike",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "electric bike",
+      "ebike",
+      "e bike"
+     ],
+     "source": "https://pt.berkeley.edu/transit"
+    },
+    {
+     "name": "Night Safety Shuttle",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "night shuttle",
+      "night safety",
+      "night safety north",
+      "night safety south",
+      "n line",
+      "s line"
+     ],
+     "note": "Bear Transit night lines",
+     "source": "https://pt.berkeley.edu/public-transportation/bear-transit"
+    },
+    {
+     "name": "6 bus",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "6",
+      "line 6",
+      "the 6"
+     ],
+     "note": "Downtown-Telegraph-Oakland",
+     "source": "https://pt.berkeley.edu/ac-transit-route-info"
+    },
+    {
+     "name": "52 bus",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "52",
+      "line 52",
+      "the 52"
+     ],
+     "note": "UC Village-University Ave-campus loop",
+     "source": "https://pt.berkeley.edu/ac-transit-route-info"
+    },
+    {
+     "name": "BayPass",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "clipper",
+      "clipper card",
+      "class pass",
+      "easypass"
+     ],
+     "note": "student transit pass on Clipper",
+     "source": "https://pt.berkeley.edu/transit"
+    },
+    {
+     "name": "Safewalk",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "safe walk",
+      "night safety escort",
+      "ucpd safewalk"
+     ],
+     "note": "free escort dusk-3am",
+     "source": "https://pt.berkeley.edu/night-safety"
+    },
+    {
+     "name": "Bear Transit Hill line",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "h line",
+      "hill line",
+      "hill shuttle"
+     ],
+     "note": "to Lawrence Hall/Space Sciences Lab",
+     "source": "https://pt.berkeley.edu/public-transportation/bear-transit"
+    },
+    {
+     "name": "Bear Transit Perimeter line",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "p line",
+      "perimeter",
+      "reverse perimeter",
+      "rp line"
+     ],
+     "source": "https://pt.berkeley.edu/public-transportation/bear-transit"
+    },
+    {
+     "name": "Bear Transit Central Campus line",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "c line",
+      "central campus line"
+     ],
+     "source": "https://pt.berkeley.edu/public-transportation/bear-transit"
+    },
+    {
+     "name": "F bus",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "f",
+      "f transbay",
+      "line f"
+     ],
+     "note": "transbay to SF",
+     "source": "https://pt.berkeley.edu/ac-transit-route-info"
+    },
+    {
+     "name": "18 bus",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "18",
+      "line 18"
+     ],
+     "source": "https://pt.berkeley.edu/ac-transit-route-info"
+    },
+    {
+     "name": "36 bus",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "36",
+      "line 36"
+     ],
+     "source": "https://pt.berkeley.edu/ac-transit-route-info"
+    },
+    {
+     "name": "27 bus",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "27",
+      "line 27"
+     ],
+     "source": "https://pt.berkeley.edu/ac-transit-route-info"
+    },
+    {
+     "name": "88 bus",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "88",
+      "line 88"
+     ],
+     "source": "https://pt.berkeley.edu/ac-transit-route-info"
+    },
+    {
+     "name": "Running",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "run",
+      "jogging",
+      "jog"
+     ],
+     "source": "https://pt.berkeley.edu/transit"
+    },
+    {
+     "name": "Zipcar",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "car share",
+     "source": "https://www.zipcar.com/universities/uc-berkeley"
+    },
+    {
+     "name": "22 bus",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "22",
+      "line 22"
+     ],
+     "source": "https://pt.berkeley.edu/ac-transit-route-info"
+    },
+    {
+     "name": "65 bus",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "65",
+      "line 65"
+     ],
+     "note": "weekday-only to Lawrence Hall of Science",
+     "source": "https://pt.berkeley.edu/ac-transit-route-info"
+    },
+    {
+     "name": "67 bus",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "67",
+      "line 67"
+     ],
+     "note": "weekday-only Berkeley Hills",
+     "source": "https://pt.berkeley.edu/ac-transit-route-info"
+    },
+    {
+     "name": "7 bus",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "7",
+      "line 7"
+     ],
+     "note": "hourly",
+     "source": "https://pt.berkeley.edu/ac-transit-route-info"
+    },
+    {
+     "name": "800 bus",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "800",
+      "all nighter",
+      "line 800"
+     ],
+     "note": "All Nighter",
+     "source": "https://pt.berkeley.edu/ac-transit-route-info"
+    },
+    {
+     "name": "851 bus",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "851",
+      "line 851"
+     ],
+     "note": "All Nighter",
+     "source": "https://pt.berkeley.edu/ac-transit-route-info"
+    },
+    {
+     "name": "Door-to-Door night service",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "door to door",
+      "dtd",
+      "downtowner"
+     ],
+     "note": "3-5:30am on request",
+     "source": "https://pt.berkeley.edu/public-transportation/bear-transit"
+    },
+    {
+     "name": "Amtrak",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "capitol corridor",
+      "berkeley amtrak"
+     ],
+     "note": "Berkeley station at University Ave/3rd St",
+     "source": "https://www.amtrak.com/stations/bky"
+    },
+    {
+     "name": "Rollerblades",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "roller skates",
+      "rollerblading",
+      "inline skates",
+      "roller skating"
+     ],
+     "source": "https://pt.berkeley.edu/transit"
+    },
+    {
+     "name": "The Loop golf cart",
+     "tier": "One in a Krillion",
+     "points": 100,
+     "aliases": [
+      "loop",
+      "the loop",
+      "golf cart",
+      "dac golf cart"
+     ],
+     "note": "free accessibility golf cart on campus",
+     "source": "https://dac.berkeley.edu/wayfinding/loop-golf-cart"
+    }
+   ],
+   "rejected": [
+    {
+     "name": "Bird scooter",
+     "reason": "City of Berkeley lists only Lime and Veo as scooter operators"
+    },
+    {
+     "name": "79 bus",
+     "reason": "not on UC P&T list of AC Transit lines serving campus (effective July 2, 2026)"
+    },
+    {
+     "name": "51A bus",
+     "reason": "not on UC P&T list of lines serving campus (2026)"
+    },
+    {
+     "name": "Gig Car Share",
+     "reason": "service ended 2024"
+    },
+    {
+     "name": "Ferry",
+     "reason": "no Berkeley ferry terminal in service"
+    },
+    {
+     "name": "Waymo",
+     "reason": "could not verify service in Berkeley"
+    }
+   ]
+  },
+  "location-thing-to-do-in-berkeley-on-a-weekend": {
+   "text": "Name a thing to do in Berkeley on a weekend",
+   "strategy": "Activities/places inside Berkeley (plus Tilden, which straddles the line). Hikes and Cal games Plankton; museums, gardens, markets Schooler; Tilden attractions, venues, niche activities Rare; obscure museums/gardens Deep Cut.",
+   "answers": [
+    {
+     "name": "Hike the Big C",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "big c",
+      "the big c",
+      "hike big c",
+      "charter hill"
+     ],
+     "source": "https://www.openstreetmap.org/search?query=Big%20C%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Tilden Regional Park",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "tilden",
+      "tilden park",
+      "hike tilden"
+     ],
+     "source": "https://www.ebparks.org/parks/tilden"
+    },
+    {
+     "name": "Cal football game",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "football game",
+      "cal football",
+      "memorial stadium",
+      "big game",
+      "go to a football game"
+     ],
+     "source": "https://calbears.com/sports/football"
+    },
+    {
+     "name": "Berkeley Marina",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "the marina",
+      "marina"
+     ],
+     "source": "https://berkeleyca.gov/community-recreation/parks-recreation/berkeley-marina"
+    },
+    {
+     "name": "Telegraph Avenue",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "telegraph",
+      "walk telegraph"
+     ],
+     "source": "https://www.openstreetmap.org/search?query=Telegraph%20Avenue%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Indian Rock",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "indian rock park",
+      "sunset at indian rock"
+     ],
+     "source": "https://www.openstreetmap.org/search?query=Indian%20Rock%20Park%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Study at the library",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "study",
+      "studying",
+      "study at moffitt",
+      "study at doe",
+      "go to moffitt",
+      "do homework"
+     ],
+     "note": "the joke answer every Berkeley student makes",
+     "source": "https://www.lib.berkeley.edu/hours"
+    },
+    {
+     "name": "Cheese Board pizza",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "cheese board",
+      "cheeseboard",
+      "cheese board collective",
+      "cheese board pizza line"
+     ],
+     "note": "the 'local' pick everyone says",
+     "source": "https://www.openstreetmap.org/search?query=Cheese%20Board%20Collective%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Berkeley Bowl run",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "berkeley bowl",
+      "grocery shopping",
+      "the bowl"
+     ],
+     "source": "https://www.openstreetmap.org/search?query=Berkeley%20Bowl%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Lawrence Hall of Science",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "lawrence hall",
+      "lhs",
+      "the lawrence"
+     ],
+     "source": "https://lawrencehallofscience.org/"
+    },
+    {
+     "name": "BAMPFA",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "berkeley art museum",
+      "pacific film archive",
+      "bampfa",
+      "art museum"
+     ],
+     "source": "https://bampfa.org/"
+    },
+    {
+     "name": "Berkeley Farmers' Market",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "farmers market",
+      "downtown farmers market",
+      "saturday farmers market"
+     ],
+     "note": "Saturdays on Center St",
+     "source": "https://ecologycenter.org/fm/"
+    },
+    {
+     "name": "Fourth Street",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "4th street",
+      "fourth street shopping"
+     ],
+     "source": "https://www.fourthstreet.com/"
+    },
+    {
+     "name": "Berkeley Rose Garden",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "rose garden"
+     ],
+     "source": "https://www.openstreetmap.org/search?query=Berkeley%20Rose%20Garden%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "UC Botanical Garden",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "botanical garden",
+      "botanic garden",
+      "uc botanical garden"
+     ],
+     "source": "https://botanicalgarden.berkeley.edu/"
+    },
+    {
+     "name": "Greek Theatre concert",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "greek theatre",
+      "the greek",
+      "concert at the greek",
+      "hearst greek theatre"
+     ],
+     "source": "https://thegreekberkeley.com/"
+    },
+    {
+     "name": "Cesar Chavez Park",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "cesar chavez",
+      "fly a kite",
+      "kite flying"
+     ],
+     "source": "https://www.openstreetmap.org/search?query=Cesar%20Chavez%20Park%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Grizzly Peak",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "grizzly peak sunset",
+      "grizzly peak boulevard"
+     ],
+     "note": "sunset/city-lights viewpoint",
+     "source": "https://www.openstreetmap.org/search?query=Grizzly%20Peak%20Boulevard%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Fire Trails",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "fire trail",
+      "strawberry canyon fire trail"
+     ],
+     "source": "https://www.openstreetmap.org/search?query=Strawberry%20Canyon%20Fire%20Trail%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Lake Anza",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "anza"
+     ],
+     "note": "summer swim beach in Tilden",
+     "source": "https://www.ebparks.org/parks/tilden/lake-anza"
+    },
+    {
+     "name": "Cal basketball game",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "basketball game",
+      "haas pavilion",
+      "cal basketball"
+     ],
+     "source": "https://calbears.com/sports/mens-basketball"
+    },
+    {
+     "name": "Solano Avenue",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "solano"
+     ],
+     "source": "https://www.solanoavenueassn.org/"
+    },
+    {
+     "name": "Berkeley Repertory Theatre",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "berkeley rep",
+      "the rep",
+      "see a play"
+     ],
+     "source": "https://www.berkeleyrep.org/"
+    },
+    {
+     "name": "Tilden Little Farm",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "little farm",
+      "tilden farm"
+     ],
+     "source": "https://www.ebparks.org/parks/tilden/little-farm"
+    },
+    {
+     "name": "Tilden Steam Trains",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "steam trains",
+      "redwood valley railway",
+      "tilden train"
+     ],
+     "note": "weekend miniature railway",
+     "source": "https://www.redwoodvalleyrailway.com/"
+    },
+    {
+     "name": "Tilden Merry-Go-Round",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "tilden carousel",
+      "carousel",
+      "merry go round"
+     ],
+     "source": "https://www.ebparks.org/parks/tilden"
+    },
+    {
+     "name": "Berkeley Flea Market",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "flea market",
+      "ashby flea market"
+     ],
+     "note": "weekends at Ashby BART",
+     "source": "https://www.openstreetmap.org/search?query=Berkeley%20Flea%20Market%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Phoebe A. Hearst Museum of Anthropology",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "hearst museum",
+      "anthropology museum"
+     ],
+     "source": "https://hearstmuseum.berkeley.edu/"
+    },
+    {
+     "name": "Freight & Salvage",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "the freight",
+      "freight and salvage"
+     ],
+     "note": "folk music venue",
+     "source": "https://thefreight.org/"
+    },
+    {
+     "name": "The UC Theatre",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "uc theatre",
+      "uc theater"
+     ],
+     "note": "concert venue on University Ave",
+     "source": "https://www.theuctheatre.org/"
+    },
+    {
+     "name": "Adventure Playground",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "build-it-yourself playground at the Marina",
+     "source": "https://berkeleyca.gov/community-recreation/parks-recreation/adventure-playground"
+    },
+    {
+     "name": "Codornices Park slide",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "codornices",
+      "codornices slide",
+      "the concrete slide"
+     ],
+     "source": "https://www.openstreetmap.org/search?query=Codornices%20Park%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Cal Sailing Club",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "sailing",
+      "go sailing",
+      "cal sailing",
+      "windsurfing"
+     ],
+     "note": "free-ish sailing at the Marina",
+     "source": "https://www.cal-sailing.org/"
+    },
+    {
+     "name": "924 Gilman show",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "924 gilman",
+      "gilman",
+      "punk show"
+     ],
+     "note": "all-ages punk club",
+     "source": "https://www.924gilman.org/"
+    },
+    {
+     "name": "Aquatic Park",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "aquatic park berkeley"
+     ],
+     "note": "West Berkeley lagoon loop",
+     "source": "https://www.openstreetmap.org/search?query=Aquatic%20Park%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Regional Parks Botanic Garden",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "tilden botanic garden",
+      "native plant garden"
+     ],
+     "note": "native-plant garden in Tilden",
+     "source": "https://www.ebparks.org/parks/tilden/botanic-garden"
+    },
+    {
+     "name": "Shorebird Park Nature Center",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "shorebird park",
+      "nature center"
+     ],
+     "note": "Marina nature center",
+     "source": "https://berkeleyca.gov/community-recreation/parks-recreation/shorebird-park-nature-center"
+    },
+    {
+     "name": "Essig Museum of Entomology",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "essig museum",
+      "bug museum"
+     ],
+     "note": "open on limited days",
+     "source": "https://essig.berkeley.edu/"
+    },
+    {
+     "name": "Berkeley Path Wanderers stairs",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "berkeley stairs",
+      "berkeley paths",
+      "path wanderers",
+      "stair walk"
+     ],
+     "note": "136 public paths/stairways in the hills",
+     "source": "https://www.berkeleypaths.org/"
+    },
+    {
+     "name": "Takara Sake tasting room",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "takara sake",
+      "sake tasting"
+     ],
+     "note": "OSM shop=alcohol, West Berkeley",
+     "source": "https://www.openstreetmap.org/search?query=Takara%20Sake%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Cragmont Rock",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "cragmont rock park",
+      "cragmont park"
+     ],
+     "note": "hilltop climbing rock/park",
+     "source": "https://www.openstreetmap.org/search?query=Cragmont%20Rock%20Park%2C%20Berkeley%2C%20California"
+    },
+    {
+     "name": "Sunday carillon concert",
+     "tier": "One in a Krillion",
+     "points": 100,
+     "aliases": [
+      "carillon concert",
+      "campanile concert",
+      "sather tower carillon",
+      "carillon recital"
+     ],
+     "note": "carillonneurs play the Campanile bells Sunday afternoons",
+     "source": "https://music.berkeley.edu/carillon/"
+    }
+   ],
+   "rejected": [
+    {
+     "name": "Golden Gate Fields",
+     "reason": "racetrack closed 2024 (and in Albany)"
+    },
+    {
+     "name": "Albany Bulb",
+     "reason": "in Albany"
+    },
+    {
+     "name": "Berkeley Pier",
+     "reason": "closed to the public since 2015"
+    }
+   ]
+  }
+ }
+}

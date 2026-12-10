@@ -42,7 +42,7 @@ describe("matching against the real dataset", () => {
     }
     expect(tried).toBeGreaterThan(1000);
     expect(suggested / tried).toBeLessThan(0.002);
-  });
+  }, 60_000); // ~70k cross-category guesses
 
   it("is fast enough to run on every guess", () => {
     const t = performance.now();
