@@ -22,7 +22,9 @@ function mulberry32(a) {
   };
 }
 const rand = mulberry32(dayIndex * 7919 + 17);
-const order = PROMPTS.map((_, i) => i);
+// Only prompts that have answers are playable (others are still being filled in).
+const PLAYABLE = PROMPTS.filter((p) => p.answers.length > 0);
+const order = PLAYABLE.map((_, i) => i);
 for (let i = order.length - 1; i > 0; i--) {
   const j = Math.floor(rand() * (i + 1));
   [order[i], order[j]] = [order[j], order[i]];
@@ -56,8 +58,8 @@ function keysFor(answer) {
   return keys;
 }
 
-const rounds = order.slice(0, Math.min(ROUNDS, PROMPTS.length)).map((i) => {
-  const p = PROMPTS[i];
+const rounds = order.slice(0, Math.min(ROUNDS, PLAYABLE.length)).map((i) => {
+  const p = PLAYABLE[i];
   return {
     prompt: p.prompt,
     answers: p.answers,
