@@ -5,8 +5,8 @@ import { CornerDownLeft, Lock, X, Zap } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { Entity, Prompt } from "@/data/schema";
 import { ghostTurn, type GhostMatch } from "@/lib/ranked";
-import { matchLocal, READ_LOCK_SECONDS, ROUND_SECONDS, scoreRound, speedBonus, tierInfo, type RoundResult } from "@/lib/resolver";
-import { suggest } from "@/lib/suggest";
+import { judgeGuess } from "@/lib/judge";
+import { READ_LOCK_SECONDS, ROUND_SECONDS, scoreRound, speedBonus, tierInfo, type RoundResult } from "@/lib/resolver";
 import { heartbeat, keyClick, tick, tierChime } from "@/lib/sound";
 import RevealOverlay from "./RevealOverlay";
 import { fmt } from "./ui";
@@ -117,28 +117,35 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
     [prompt, ghost, onScore],
   );
 
-  /** A guess either matches instantly from the local dataset or is a miss: clear it and keep going. */
+  /**
+   * Exact answers send instantly. A near-miss never sends on its own: it asks "Did you mean X?" and
+   * keeps the guess in the box. A plain miss clears the box so the player can try again.
+   */
   const guess = useCallback(
     (raw: string) => {
       if (phaseRef.current !== "active") return;
       const typed = raw.trim();
       if (!typed) return;
-      const hit = matchLocal(prompt, typed);
-      if (hit) {
-        finishRound(typed, hit.entity, false);
+      const verdict = judgeGuess(prompt, typed);
+      if (verdict.kind === "match") {
+        finishRound(typed, verdict.entity, false);
         return;
       }
-      setMiss({ typed, suggestion: suggest(prompt, typed)?.entity ?? null });
-      setValue("");
+      setMiss({ typed, suggestion: verdict.kind === "suggest" ? verdict.entity : null });
+      if (verdict.kind === "miss") setValue("");
       setShakeKey((k) => k + 1);
       inputRef.current?.focus({ preventScroll: true });
     },
     [prompt, finishRound],
   );
 
-  const acceptSuggestion = useCallback(() => {
-    if (miss?.suggestion) finishRound(miss.typed, miss.suggestion, false);
-  }, [miss, finishRound]);
+  /** Tab (or tapping the chip) puts the suggested answer in the box; Enter then sends it. */
+  const fillSuggestion = useCallback(() => {
+    if (!miss?.suggestion) return;
+    setValue(miss.suggestion.name);
+    setMiss(null);
+    inputRef.current?.focus({ preventScroll: true });
+  }, [miss]);
 
   const advance = useCallback(() => {
     if (phaseRef.current !== "reveal") return;
@@ -206,9 +213,9 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
   }, [beginRound, advance]);
 
   const onInputKey = (e: React.KeyboardEvent<HTMLInputElement>) => {
-    if (e.key === "Tab" && phase === "active" && miss?.suggestion && !value.trim()) {
+    if (e.key === "Tab" && phase === "active" && miss?.suggestion) {
       e.preventDefault();
-      acceptSuggestion();
+      fillSuggestion();
       return;
     }
     if (e.key !== "Enter" || e.repeat) return;
@@ -352,16 +359,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                 GO
               </button>
             </div>
-            {phase === "active" && miss && (
-              <div key={shakeKey} className="miss-shake -mt-1 flex flex-wrap items-center gap-2" role="status" aria-live="polite">
-                <p className="text-xs font-semibold text-crimson">“{miss.typed}” isn’t on the list. Keep trying!</p>
-                {miss.suggestion && (
-                  <button type="button" className="btn btn-sm text-xs" onClick={acceptSuggestion}>
-                    Did you mean <span className="font-black">{miss.suggestion.name}</span>?<span className="kbd hidden sm:inline">Tab</span>
-                  </button>
-                )}
-              </div>
-            )}
+            {phase === "active" && miss && <MissFeedback key={shakeKey} miss={miss} onFill={fillSuggestion} compact />}
             {phase === "active" && !miss && live.mult > 1 && (
               <p className="-mt-1 flex items-center gap-1 text-[11px] font-bold text-muted">
                 <Zap size={11} /> Lock in now for +{Math.round((live.mult - 1) * 100)}% · {live.label}
@@ -521,21 +519,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
             </div>
           </div>
 
-          {phase === "active" && miss && (
-            <div key={shakeKey} className="miss-shake flex flex-wrap items-center gap-2" role="status" aria-live="polite">
-              <p className="text-sm font-semibold text-crimson">
-                “{miss.typed}” isn’t on the list. Keep trying!
-              </p>
-              {miss.suggestion && (
-                <button type="button" className="btn text-sm" onClick={acceptSuggestion}>
-                  <span>
-                    Did you mean <span className="font-black">{miss.suggestion.name}</span>?
-                  </span>
-                  <span className="kbd hidden sm:inline">Tab</span>
-                </button>
-              )}
-            </div>
-          )}
+          {phase === "active" && miss && <MissFeedback key={shakeKey} miss={miss} onFill={fillSuggestion} />}
 
           {phase === "reveal" && current && (
             <RevealOverlay
@@ -552,5 +536,27 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
         </>
       )}
     </section>
+  );
+}
+
+/** Feedback under the input after a guess that didn't send. */
+function MissFeedback({ miss, onFill, compact = false }: { miss: Miss; onFill: () => void; compact?: boolean }) {
+  const text = compact ? "text-xs" : "text-sm";
+  return (
+    <div className={`miss-shake flex flex-wrap items-center gap-2 ${compact ? "-mt-1" : ""}`} role="status" aria-live="polite">
+      {miss.suggestion ? (
+        <>
+          <p className={`${text} font-semibold`}>Not quite an exact answer.</p>
+          <button type="button" className={`btn ${compact ? "btn-sm" : ""} ${text}`} onClick={onFill}>
+            <span>
+              Did you mean <span className="font-black">{miss.suggestion.name}</span>?
+            </span>
+            <span className="kbd hidden sm:inline">Tab to fill</span>
+          </button>
+        </>
+      ) : (
+        <p className={`${text} font-semibold text-crimson`}>“{miss.typed}” isn’t on the list. Keep trying!</p>
+      )}
+    </div>
   );
 }
