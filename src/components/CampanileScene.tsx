@@ -1,0 +1,402 @@
+"use client";
+
+/**
+ * Full-screen animated backdrop: a bear climbs Sather Tower as the player scores,
+ * and the camera follows it up.
+ *
+ * Art lives in /public/scene (pixel art, green-screen cut out). Layers move at
+ * different speeds (parallax) as the camera rises:
+ *   sky (fixed) → horizon (0.08×) → clouds (0.55×) → tower + campus (1×) → foreground trees (1.35×)
+ *
+ * Tuning:
+ *   SUMMIT_FEET   game feet (3 ft per point) needed to reach the belfry
+ *   COMPARISONS   height markers beside the tower, in real tower feet
+ */
+
+import { AnimatePresence, motion, useMotionValue, useReducedMotion, useSpring, useTransform } from "framer-motion";
+import { useEffect, useRef, useState } from "react";
+
+export const SUMMIT_FEET = 1500; // 500 pts × 3 ft/pt — a strong run reaches the top
+const TOWER_FT = 307; // real height of Sather Tower
+const PERCH_FT = 245; // the climber stops on the ledge under the belfry
+const TOWER_SCREENS = 3.4; // tower height in viewport heights
+
+// Measured from the art files.
+const TOWER_ASPECT = 542 / 5424; // width / height of tower.webp
+const SHAFT_HALF = 0.405; // shaft half-width as a fraction of the image width
+const GROUND_ASPECT = 3200 / 620; // ground.webp
+const GROUND_GAP = 0.117; // gap between the balustrades, as a fraction of ground width
+const GROUND_STAIRS_TOP = 0.592; // top of the stairs, as a fraction of ground height from the top
+const HORIZON_ASPECT = 3200 / 416;
+const LAWN = "#648f47"; // matches the bottom edge of ground.webp
+
+const ART = "/scene";
+const NIGHT_FILTER = "brightness(0.42) saturate(0.75) hue-rotate(-8deg)";
+
+const COMPARISONS = [
+  { ft: 18, label: "A giraffe" },
+  { ft: 45, label: "The Hollywood sign" },
+  { ft: 151, label: "Statue of Liberty" },
+  { ft: 285, label: "Stanford's Hoover Tower" },
+  { ft: 307, label: "Top of the Campanile" },
+];
+
+function useViewport() {
+  const [size, setSize] = useState({ w: 1200, h: 800 });
+  useEffect(() => {
+    const read = () => setSize({ w: window.innerWidth, h: window.innerHeight });
+    read();
+    window.addEventListener("resize", read);
+    return () => window.removeEventListener("resize", read);
+  }, []);
+  return size;
+}
+
+/** Layout in px, derived from the viewport height so everything stays aligned. */
+function layoutFor(h: number) {
+  const towerH = h * TOWER_SCREENS;
+  const towerW = towerH * TOWER_ASPECT;
+  const groundW = towerW / (GROUND_GAP * 0.97); // tower fits just inside the balustrade gap
+  const groundH = groundW / GROUND_ASPECT;
+  const towerBottom = groundH * (1 - GROUND_STAIRS_TOP) - groundH * 0.015; // tucked behind the top step
+  return { h, towerH, towerW, groundW, groundH, towerBottom };
+}
+type Layout = ReturnType<typeof layoutFor>;
+
+const ftToY = (L: Layout, ft: number) => L.towerBottom + (ft / TOWER_FT) * L.towerH;
+
+/** Dev only: add ?climb=900 to the URL to preview the scene at 900 game feet. */
+function useClimbOverride(): number | null {
+  const [v, setV] = useState<number | null>(null);
+  useEffect(() => {
+    if (process.env.NODE_ENV === "production") return;
+    const read = () => {
+      const raw = new URLSearchParams(window.location.search).get("climb");
+      setV(raw === null || Number.isNaN(Number(raw)) ? null : Number(raw));
+    };
+    read();
+    const id = window.setInterval(read, 500);
+    return () => window.clearInterval(id);
+  }, []);
+  return v;
+}
+
+interface Props {
+  feet: number;
+  night: boolean;
+  /** "run" holds the climber higher on screen (the game panel covers the bottom) and shows the HUD. */
+  mode?: "home" | "run";
+}
+
+export default function CampanileScene({ feet: realFeet, night, mode = "home" }: Props) {
+  const override = useClimbOverride();
+  const feet = override ?? realFeet;
+  const { w, h } = useViewport();
+  const L = layoutFor(h);
+  const reduce = useReducedMotion();
+  const focus = mode === "run" ? 0.64 : 0.42; // climber's height on screen, as a fraction from the bottom
+
+  const target = Math.min(1, Math.max(0, feet / SUMMIT_FEET));
+  const progress = useSpring(target, { stiffness: 38, damping: 16, mass: 1.3 });
+  useEffect(() => progress.set(target), [target, progress]);
+
+  const hMv = useMotionValue(h);
+  const focusMv = useMotionValue(focus);
+  // On the home screen the ground stays pinned to the bottom edge; during a run it lifts above the game panel.
+  const floorMv = useMotionValue(mode === "run" ? -1e6 : 0);
+  useEffect(() => hMv.set(h), [h, hMv]);
+  useEffect(() => focusMv.set(focus), [focus, focusMv]);
+  useEffect(() => floorMv.set(mode === "run" ? -1e6 : 0), [mode, floorMv]);
+
+  const climberY = useTransform([progress, hMv], ([p, hv]: number[]) => ftToY(layoutFor(hv), Math.min(p * TOWER_FT, PERCH_FT)));
+  const cam = useTransform([climberY, hMv, focusMv, floorMv], ([y, hv, f, floor]: number[]) => {
+    const l = layoutFor(hv);
+    const top = l.towerBottom + l.towerH + hv * 0.16 - hv; // spire tip ~16% below the top edge
+    return Math.max(floor, Math.min(y - f * hv, top));
+  });
+  const climberLift = useTransform(climberY, (y) => -y);
+  const yFar = useTransform(cam, (v) => v * 0.08);
+  const yClouds = useTransform(cam, (v) => v * 0.55);
+  const yFront = useTransform(cam, (v) => (v > 0 ? v * 1.35 : v)); // stays planted when the ground is lifted
+  const highSky = useTransform(progress, [0, 1], [0, 1]);
+
+  // Each time the climb goes up: pop the points and animate the climber.
+  const [pop, setPop] = useState<{ id: number; pts: number } | null>(null);
+  const [climbing, setClimbing] = useState(false);
+  const prevFeet = useRef(feet);
+  useEffect(() => {
+    const gained = feet - prevFeet.current;
+    prevFeet.current = feet;
+    if (gained <= 0) return;
+    setPop({ id: Date.now(), pts: Math.round(gained / 3) });
+    setClimbing(true);
+    const id = window.setTimeout(() => setClimbing(false), 2200);
+    return () => window.clearTimeout(id);
+  }, [feet]);
+
+  const climbedFt = Math.round(target * TOWER_FT);
+  const nextUp = COMPARISONS.find((c) => c.ft > climbedFt);
+  const roomForLabels = w > L.towerW + 380;
+  const bearH = Math.max(52, h * 0.1);
+  const bearW = bearH * 0.7;
+  const dim = night ? NIGHT_FILTER : undefined;
+
+  const sky = night
+    ? { low: "linear-gradient(180deg,#070d1f 0%,#13203f 60%,#24345a 100%)", high: "linear-gradient(180deg,#02050d 0%,#0a1430 70%,#16244a 100%)" }
+    : { low: "linear-gradient(180deg,#4a9be6 0%,#8cc8f2 55%,#d6ecfa 100%)", high: "linear-gradient(180deg,#1f6fd1 0%,#5aa6ea 60%,#b3dbf7 100%)" };
+
+  return (
+    <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden" aria-hidden="true">
+      {/* Sky: deepens as you climb */}
+      <div className="absolute inset-0" style={{ background: sky.low }} />
+      <motion.div className="absolute inset-0" style={{ background: sky.high, opacity: highSky }} />
+      {night && <Stars />}
+
+      {/* Horizon: the Bay, SF and the Golden Gate */}
+      <motion.div className="absolute left-1/2" style={{ bottom: L.groundH * 0.25, y: yFar, x: "-50%", width: Math.max(w, h * 0.34 * HORIZON_ASPECT) }}>
+        <img src={`${ART}/horizon.webp`} alt="" className="block w-full" style={{ filter: dim }} draggable={false} />
+        {/* the East Bay hills continue below the image edge */}
+        <div className="absolute inset-x-0 top-full -mt-px" style={{ height: h * 2, background: "#47696f", filter: dim }} />
+      </motion.div>
+
+      {/* Clouds */}
+      <motion.div className="absolute inset-0" style={{ y: yClouds }}>
+        {CLOUDS.map((c, i) => (
+          <Cloud key={i} {...c} h={h} night={night} still={!!reduce} />
+        ))}
+      </motion.div>
+
+      {/* The world: tower, campus, climber */}
+      <motion.div className="absolute inset-0" style={{ y: cam }}>
+        {/* tower (day and night art cross-fade) */}
+        <div className="absolute left-1/2" style={{ bottom: L.towerBottom, width: L.towerW, height: L.towerH, marginLeft: -L.towerW / 2 }}>
+          <img src={`${ART}/tower.webp`} alt="" className="absolute inset-0 h-full w-full transition-opacity duration-700" style={{ opacity: night ? 0 : 1 }} draggable={false} />
+          <img src={`${ART}/tower-night.webp`} alt="" className="absolute inset-0 h-full w-full transition-opacity duration-700" style={{ opacity: night ? 1 : 0 }} draggable={false} />
+        </div>
+
+        {roomForLabels && <HeightTape L={L} />}
+        {roomForLabels && <Comparisons L={L} climbedFt={climbedFt} />}
+
+        {/* campus ground in front of the tower base, with lawn extending below and to the sides */}
+        <div className="absolute inset-x-0 bottom-0" style={{ height: L.groundH * 0.3, background: LAWN, filter: dim }} />
+        <div className="absolute inset-x-0" style={{ top: "100%", height: h, background: LAWN, filter: dim }} />
+        <img
+          src={`${ART}/ground.webp`}
+          alt=""
+          className="absolute bottom-0 left-1/2 block max-w-none"
+          style={{ width: L.groundW, height: L.groundH, marginLeft: -L.groundW / 2, filter: dim }}
+          draggable={false}
+        />
+
+        <Birds bottom={L.towerBottom + L.towerH * 0.78} still={!!reduce} night={night} />
+
+        {/* the climber, hugging the right edge of the shaft */}
+        <motion.div
+          className="absolute bottom-0"
+          style={{ left: `calc(50% + ${L.towerW * SHAFT_HALF - bearW * 0.4}px)`, width: bearW, height: bearH, y: climberLift }}
+        >
+          <ClimberBear climbing={climbing && !reduce} celebrating={target >= 1} night={night} />
+          <AnimatePresence>
+            {pop && (
+              <motion.div
+                key={pop.id}
+                className="absolute left-1/2 whitespace-nowrap font-display font-black text-gold"
+                style={{ bottom: "105%", fontSize: Math.max(28, h * 0.06), WebkitTextStroke: "2px #18181b", textShadow: "3px 3px 0 #18181b" }}
+                initial={{ opacity: 0, y: 20, x: "-50%", scale: 0.5 }}
+                animate={{ opacity: [0, 1, 1, 0], y: -h * 0.12, x: "-50%", scale: 1 }}
+                transition={{ duration: 2, times: [0, 0.15, 0.7, 1], ease: "easeOut" }}
+                onAnimationComplete={() => setPop((p) => (p?.id === pop.id ? null : p))}
+              >
+                +{pop.pts}
+              </motion.div>
+            )}
+          </AnimatePresence>
+        </motion.div>
+      </motion.div>
+
+      {/* Foreground: pollarded plane trees, moving faster than the world */}
+      <motion.div className="absolute inset-0" style={{ y: yFront }}>
+        <img src={`${ART}/tree.webp`} alt="" className="absolute block" style={{ left: -h * 0.12, bottom: -h * 0.05, height: h * 0.62, filter: dim }} draggable={false} />
+        <img
+          src={`${ART}/tree.webp`}
+          alt=""
+          className="absolute block"
+          style={{ right: -h * 0.14, bottom: -h * 0.07, height: h * 0.55, transform: "scaleX(-1)", filter: dim }}
+          draggable={false}
+        />
+      </motion.div>
+
+      {mode === "run" && <Hud climbedFt={climbedFt} nextUp={nextUp} />}
+    </div>
+  );
+}
+
+/* ------------------------------------------------------------------ */
+/* Climber                                                             */
+/* ------------------------------------------------------------------ */
+
+const CLIMB_CYCLE = [1, 2, 3, 2];
+
+/** Sprite frames: 1 left arm up, 2 arms level, 3 right arm up, 4 celebrating. */
+function ClimberBear({ climbing, celebrating, night }: { climbing: boolean; celebrating: boolean; night: boolean }) {
+  const [step, setStep] = useState(0);
+  useEffect(() => {
+    if (!climbing) return;
+    const id = window.setInterval(() => setStep((s) => s + 1), 150);
+    return () => window.clearInterval(id);
+  }, [climbing]);
+  const frame = climbing ? CLIMB_CYCLE[step % CLIMB_CYCLE.length] : celebrating ? 4 : 2;
+  return (
+    <motion.div
+      className="h-full w-full"
+      animate={climbing ? { y: [0, -4, 0] } : { y: [0, -2, 0] }}
+      transition={{ duration: climbing ? 0.3 : 2.4, repeat: Infinity, ease: "easeInOut" }}
+    >
+      {[1, 2, 3, 4].map((f) => (
+        <img
+          key={f}
+          src={`${ART}/bear-${f}.webp`}
+          alt=""
+          className="absolute inset-0 h-full w-full object-contain object-bottom"
+          style={{ opacity: f === frame ? 1 : 0, filter: night ? "brightness(0.8)" : undefined }}
+          draggable={false}
+        />
+      ))}
+    </motion.div>
+  );
+}
+
+/* ------------------------------------------------------------------ */
+/* HUD + markers                                                       */
+/* ------------------------------------------------------------------ */
+
+function Hud({ climbedFt, nextUp }: { climbedFt: number; nextUp?: { ft: number; label: string } }) {
+  return (
+    <>
+      <div className="absolute left-3 top-3 rounded-lg border-2 border-ink bg-surface px-3 py-2 sm:left-5 sm:top-5" style={{ boxShadow: "3px 3px 0 var(--shadow)" }}>
+        <p className="font-display text-lg font-black leading-none">
+          BER<span className="text-crimson">KRILLION</span>
+        </p>
+        <p className="mt-1 text-[10px] font-extrabold uppercase tracking-widest text-muted">
+          {nextUp ? (
+            <>
+              Next up · <span className="text-ink">{nextUp.label}</span> · {nextUp.ft} ft
+            </>
+          ) : (
+            <span className="text-ink">You topped the Campanile!</span>
+          )}
+        </p>
+      </div>
+      <div className="absolute right-3 top-3 min-w-[110px] rounded-lg border-2 border-ink bg-surface px-3 py-2 text-center sm:right-5 sm:top-5" style={{ boxShadow: "3px 3px 0 var(--shadow)" }}>
+        <p className="text-[10px] font-extrabold uppercase tracking-widest text-muted">Climbed</p>
+        <p className="font-mono text-2xl font-extrabold leading-none">{climbedFt}</p>
+        <p className="text-[10px] font-bold text-muted">of {TOWER_FT} ft</p>
+        <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-line">
+          <div className="h-full bg-gold transition-[width] duration-700" style={{ width: `${(climbedFt / TOWER_FT) * 100}%` }} />
+        </div>
+      </div>
+    </>
+  );
+}
+
+/** Real-world things the same height, beside the tower. */
+function Comparisons({ L, climbedFt }: { L: Layout; climbedFt: number }) {
+  return (
+    <>
+      {COMPARISONS.map((c) => {
+        const passed = climbedFt >= c.ft;
+        return (
+          <div key={c.ft} className="absolute flex items-center gap-1.5" style={{ bottom: ftToY(L, c.ft) - 11, left: `calc(50% + ${L.towerW / 2 + 12}px)` }}>
+            <span className="h-0 w-8 border-t-2 border-dashed border-ink/40" />
+            <span
+              className={`rounded-md border-2 border-ink px-2 py-0.5 text-[11px] font-extrabold uppercase tracking-wider ${passed ? "bg-gold text-[#18181B]" : "bg-surface text-ink"}`}
+            >
+              {passed ? "✓ " : ""}
+              {c.label} · {c.ft} ft
+            </span>
+          </div>
+        );
+      })}
+    </>
+  );
+}
+
+/** Tick marks for the tower's real height, 0–307 ft. */
+function HeightTape({ L }: { L: Layout }) {
+  const marks = [0, 50, 100, 150, 200, 250, 307];
+  return (
+    <>
+      {marks.map((ft) => (
+        <div
+          key={ft}
+          className="absolute flex items-center gap-1.5"
+          style={{ bottom: L.towerBottom + (ft / TOWER_FT) * L.towerH - 8, right: `calc(50% + ${L.towerW / 2 + 14}px)` }}
+        >
+          <span className="rounded bg-surface/80 px-1.5 font-mono text-[11px] font-bold text-ink">{ft} ft</span>
+          <span className="h-0.5 w-5 bg-ink/50" />
+        </div>
+      ))}
+    </>
+  );
+}
+
+/* ------------------------------------------------------------------ */
+/* Sky                                                                 */
+/* ------------------------------------------------------------------ */
+
+const CLOUDS = [
+  { x: 4, y: 0.7, s: 1.0, d: 70, img: 1 },
+  { x: 64, y: 0.95, s: 0.7, d: 90, img: 3 },
+  { x: 26, y: 1.4, s: 0.9, d: 80, img: 2 },
+  { x: 76, y: 1.65, s: 1.1, d: 65, img: 1 },
+  { x: 8, y: 2.05, s: 0.8, d: 95, img: 3 },
+  { x: 54, y: 2.3, s: 1.2, d: 75, img: 2 },
+  { x: 82, y: 2.7, s: 0.8, d: 85, img: 3 },
+  { x: 18, y: 2.95, s: 1.0, d: 70, img: 1 },
+  { x: 66, y: 3.25, s: 0.9, d: 100, img: 2 },
+];
+
+function Cloud({ x, y, s, d, img, h, night, still }: (typeof CLOUDS)[number] & { h: number; night: boolean; still: boolean }) {
+  return (
+    <motion.img
+      src={`${ART}/cloud-${img}.webp`}
+      alt=""
+      className="absolute block"
+      style={{ left: `${x}%`, bottom: y * h, width: h * 0.3 * s, opacity: night ? 0.25 : 0.95, filter: night ? "brightness(0.6)" : undefined }}
+      animate={still ? undefined : { x: [-h * 0.06, h * 0.06] }}
+      transition={{ duration: d / 4, repeat: Infinity, repeatType: "mirror", ease: "easeInOut" }}
+      draggable={false}
+    />
+  );
+}
+
+function Birds({ bottom, still, night }: { bottom: number; still: boolean; night: boolean }) {
+  if (still) return null;
+  const color = night ? "#c7d2e6" : "#1f2937";
+  return (
+    <motion.div
+      className="absolute left-0"
+      style={{ bottom, width: 90, height: 40 }}
+      initial={{ x: "-10vw" }}
+      animate={{ x: "110vw", y: [0, -30, 10, -20, 0] }}
+      transition={{ duration: 28, repeat: Infinity, ease: "linear", delay: 4 }}
+    >
+      <svg viewBox="0 0 90 40" width="100%" height="100%" fill="none" stroke={color} strokeWidth="2.2" strokeLinecap="round">
+        <motion.path d="M5 20q7-8 14 0q7-8 14 0" animate={{ d: ["M5 20q7-8 14 0q7-8 14 0", "M5 16q7 6 14 4q7 2 14-4"] }} transition={{ duration: 0.5, repeat: Infinity, repeatType: "mirror" }} />
+        <motion.path d="M50 10q6-7 12 0q6-7 12 0" animate={{ d: ["M50 10q6-7 12 0q6-7 12 0", "M50 7q6 5 12 3q6 2 12-3"] }} transition={{ duration: 0.45, repeat: Infinity, repeatType: "mirror", delay: 0.2 }} />
+        <motion.path d="M38 32q5-6 10 0q5-6 10 0" animate={{ d: ["M38 32q5-6 10 0q5-6 10 0", "M38 29q5 4 10 3q5 1 10-3"] }} transition={{ duration: 0.5, repeat: Infinity, repeatType: "mirror", delay: 0.1 }} />
+      </svg>
+    </motion.div>
+  );
+}
+
+function Stars() {
+  const stars = Array.from({ length: 60 }, (_, i) => ({ x: (i * 53.7) % 100, y: (i * 31.3) % 70, r: i % 7 === 0 ? 2 : 1 }));
+  return (
+    <div className="absolute inset-0">
+      {stars.map((s, i) => (
+        <span key={i} className="absolute rounded-full bg-white" style={{ left: `${s.x}%`, top: `${s.y}%`, width: s.r, height: s.r, opacity: 0.7 }} />
+      ))}
+    </div>
+  );
+}

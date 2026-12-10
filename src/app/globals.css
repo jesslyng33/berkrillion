@@ -65,7 +65,9 @@ body {
 }
 
 .card {
-  background: var(--surface);
+  /* slightly see-through so the Campanile scene shows behind */
+  background: color-mix(in srgb, var(--surface) 90%, transparent);
+  backdrop-filter: blur(8px);
   border: 2px solid var(--ink);
   box-shadow: 4px 4px 0 var(--shadow);
   border-radius: 10px;

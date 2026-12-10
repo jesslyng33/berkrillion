@@ -3,6 +3,7 @@
 import { CalendarDays, Flame, Moon, Sun, Swords, Users, Volume2, VolumeX } from "lucide-react";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import ArchiveModal, { PACKS } from "@/components/ArchiveModal";
+import CampanileScene from "@/components/CampanileScene";
 import BearTrapMode from "@/components/BearTrapMode";
 import { ElevationBar, ElevationRail } from "@/components/ElevationRail";
 import GameArena from "@/components/GameArena";
@@ -162,8 +163,8 @@ export default function Page() {
   }
 
   return (
-    <div className={`mx-auto flex min-h-dvh w-full max-w-6xl flex-col px-3 pb-6 sm:px-5 ${view === "run" ? "pt-2 sm:pt-0" : ""}`}>
-      <header className={`items-center justify-between gap-2 py-3 ${view === "run" ? "hidden sm:flex" : "flex"}`}>
+    <div className={`relative isolate mx-auto flex min-h-dvh w-full max-w-6xl flex-col px-3 pb-6 sm:px-5 ${view === "run" ? "pt-2 sm:pt-0" : ""}`}>
+      <header className={`items-center justify-between gap-2 py-3 ${view === "run" ? "hidden" : "flex"}`}>
         <button className="focusable min-w-0 rounded text-left" onClick={goHome} aria-label="BERKRILLION home">
           <span className="block font-display text-[1.05rem] font-black leading-[0.95] tracking-tight sm:text-3xl">
             BERK
@@ -194,23 +195,30 @@ export default function Page() {
         </nav>
       </header>
 
+      <CampanileScene feet={railFeet} night={theme === "night"} mode={view === "run" ? "run" : "home"} />
+
       <div className="flex flex-1 gap-5">
-        <ElevationRail feet={railFeet} label={railLabel} />
+        {view !== "run" && <ElevationRail feet={railFeet} label={railLabel} />}
 
         <main className="flex min-w-0 flex-1 flex-col gap-3">
-          {view !== "beartrap" && <ElevationBar feet={railFeet} />}
+          {view !== "beartrap" && view !== "run" && <ElevationBar feet={railFeet} />}
 
           {view === "run" && run && (
-            <GameArena
-              key={runId}
-              title={run.title}
-              subtitle={run.subtitle}
-              prompts={run.prompts}
-              ghost={run.ghost}
-              onScore={setLiveScore}
-              onFinish={onFinish}
-              onQuit={goHome}
-            />
+            /* The game panel docks at the bottom so the Campanile climb fills the screen above it. */
+            <div className="fixed inset-x-0 bottom-0 z-20 max-h-[58dvh] overflow-y-auto border-t-4 border-gold bg-[#0d1b2a]/90 px-2 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] backdrop-blur sm:px-4 sm:pt-3">
+              <div className="mx-auto max-w-2xl rounded-xl bg-canvas p-2.5 sm:p-3">
+                <GameArena
+                  key={runId}
+                  title={run.title}
+                  subtitle={run.subtitle}
+                  prompts={run.prompts}
+                  ghost={run.ghost}
+                  onScore={setLiveScore}
+                  onFinish={onFinish}
+                  onQuit={goHome}
+                />
+              </div>
+            </div>
           )}
 
           {view === "receipt" && run && finished && (
