@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BerKrillion · Berkeley</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Start screen -->
+  <section id="intro" class="screen" hidden>
+    <div class="intro-inner">
+      <p class="eyebrow light" id="day-label"></p>
+      <h1 id="game-name">BerKrillion</h1>
+      <p class="tagline">the Berkeley daily</p>
+      <p class="rules"><span id="rule-rounds">7</span> prompts · <span id="rule-seconds">25</span> seconds each · rarer answers score more</p>
+      <button id="start-btn" class="big-btn" type="button">Start today's game</button>
+      <details class="how">
+        <summary>How to play</summary>
+        <ul>
+          <li>You get one prompt at a time, like "Name a BART station."</li>
+          <li>Type <b>one</b> valid answer before the timer runs out. Wrong guesses don't count against you, so keep trying.</li>
+          <li>Every answer is worth its rarity (1–100). Obvious answers score low, obscure ones score high.</li>
+          <li>Each prompt has one rarest answer: the <b>deep cut</b>.</li>
+          <li>Everyone gets the same prompts each day.</li>
+        </ul>
+      </details>
+    </div>
+  </section>
+
+  <!-- Game screen -->
+  <section id="game" class="screen" hidden>
+    <div class="game-inner">
+      <div class="topbar">
+        <span id="round-label"></span>
+        <ol id="pips" aria-label="Progress"></ol>
+        <span id="running-score"></span>
+      </div>
+
+      <div class="prompt-card">
+        <h2 id="prompt"></h2>
+
+        <div id="play-area">
+          <div class="timer">
+            <div class="timer-bar"><div id="timer-fill"></div></div>
+            <span id="timer-num"></span>
+          </div>
+          <form id="guess-form" autocomplete="off">
+            <input id="guess-input" type="text" placeholder="Type an answer…" aria-label="Your answer" autocapitalize="off" spellcheck="false" />
+            <button type="submit">Enter</button>
+          </form>
+          <p id="message" role="status" aria-live="polite"></p>
+        </div>
+
+        <div id="reveal" hidden>
+          <div id="reveal-card"></div>
+          <p id="reveal-deep"></p>
+          <button id="next-btn" class="big-btn" type="button">Next prompt</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Results screen -->
+  <section id="done" class="screen" hidden>
+    <div class="game-inner">
+      <p class="eyebrow light" id="done-day"></p>
+      <p class="eyebrow light">Final score</p>
+      <p id="final-score"></p>
+      <p id="share-grid"></p>
+      <button id="share-btn" class="big-btn" type="button">Copy result</button>
+      <p id="share-msg" role="status" aria-live="polite"></p>
+      <ol id="summary"></ol>
+      <p class="next" id="next-puzzle"></p>
+    </div>
+  </section>
+
+  <script src="puzzles.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
