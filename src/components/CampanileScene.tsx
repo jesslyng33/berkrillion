@@ -33,13 +33,17 @@ const LAWN = "#648f47"; // matches the bottom edge of ground.webp
 const ART = "/scene";
 const NIGHT_FILTER = "brightness(0.42) saturate(0.75) hue-rotate(-8deg)";
 
-const COMPARISONS = [
-  { ft: 18, label: "A giraffe" },
-  { ft: 45, label: "The Hollywood sign" },
-  { ft: 151, label: "Statue of Liberty" },
+// Berkeley landmarks at the same height. approx = estimated from the number of stories, not a published figure.
+type Comparison = { ft: number; label: string; approx?: boolean };
+const COMPARISONS: Comparison[] = [
+  { ft: 60, label: "Wheeler Hall (4 stories)", approx: true },
+  { ft: 100, label: "Doe Library (9 stories)", approx: true },
+  { ft: 195, label: "Tallest building in Berkeley" }, // Residence Inn, downtown
+  { ft: 200, label: "Campanile observation deck" },
   { ft: 285, label: "Stanford's Hoover Tower" },
   { ft: 307, label: "Top of the Campanile" },
 ];
+const ftLabel = (c: Comparison) => `${c.approx ? "≈" : ""}${c.ft} ft`;
 
 function useViewport() {
   const [size, setSize] = useState({ w: 1200, h: 800 });
@@ -103,16 +107,19 @@ export default function CampanileScene({ feet: realFeet, night, mode = "home" }:
   const hMv = useMotionValue(h);
   const focusMv = useMotionValue(focus);
   // On the home screen the ground stays pinned to the bottom edge; during a run it lifts above the game panel.
-  const floorMv = useMotionValue(mode === "run" ? -1e6 : 0);
+  // During a run the ground lifts only by about the game card's height (as a fraction of the screen),
+  // so the campus art still reaches the bottom edge instead of leaving a plain fill below it.
+  const RUN_LIFT = 0.13;
+  const floorMv = useMotionValue(mode === "run" ? -RUN_LIFT : 0);
   useEffect(() => hMv.set(h), [h, hMv]);
   useEffect(() => focusMv.set(focus), [focus, focusMv]);
-  useEffect(() => floorMv.set(mode === "run" ? -1e6 : 0), [mode, floorMv]);
+  useEffect(() => floorMv.set(mode === "run" ? -RUN_LIFT : 0), [mode, floorMv]);
 
   const climberY = useTransform([progress, hMv], ([p, hv]: number[]) => ftToY(layoutFor(hv), Math.min(p * TOWER_FT, PERCH_FT)));
   const cam = useTransform([climberY, hMv, focusMv, floorMv], ([y, hv, f, floor]: number[]) => {
     const l = layoutFor(hv);
     const top = l.towerBottom + l.towerH + hv * 0.16 - hv; // spire tip ~16% below the top edge
-    return Math.max(floor, Math.min(y - f * hv, top));
+    return Math.max(floor * hv, Math.min(y - f * hv, top));
   });
   const climberLift = useTransform(climberY, (y) => -y);
   const yFar = useTransform(cam, (v) => v * 0.08);
@@ -136,7 +143,7 @@ export default function CampanileScene({ feet: realFeet, night, mode = "home" }:
 
   const climbedFt = Math.round(target * TOWER_FT);
   const nextUp = COMPARISONS.find((c) => c.ft > climbedFt);
-  const roomForLabels = w > L.towerW + 380;
+  const roomForLabels = mode === "run" && w > L.towerW + 380; // height markers only during a game
   const bearH = Math.max(52, h * 0.1);
   const bearW = bearH * 0.7;
   const dim = night ? NIGHT_FILTER : undefined;
@@ -180,6 +187,21 @@ export default function CampanileScene({ feet: realFeet, night, mode = "home" }:
         {/* campus ground in front of the tower base, with lawn extending below and to the sides */}
         <div className="absolute inset-x-0 bottom-0" style={{ height: L.groundH * 0.3, background: LAWN, filter: dim }} />
         <div className="absolute inset-x-0" style={{ top: "100%", height: h, background: LAWN, filter: dim }} />
+        {/* mirrored copy of the lawn art just below the ground image, so any lifted edge stays textured */}
+        <div
+          className="absolute left-1/2"
+          style={{
+            top: "100%",
+            width: L.groundW,
+            height: L.groundH * 0.3,
+            marginLeft: -L.groundW / 2,
+            backgroundImage: `url(${ART}/ground.webp)`,
+            backgroundSize: `${L.groundW}px ${L.groundH}px`,
+            backgroundPosition: "center bottom",
+            transform: "scaleY(-1)",
+            filter: dim,
+          }}
+        />
         <img
           src={`${ART}/ground.webp`}
           alt=""
@@ -270,7 +292,7 @@ function ClimberBear({ climbing, celebrating, night }: { climbing: boolean; cele
 /* HUD + markers                                                       */
 /* ------------------------------------------------------------------ */
 
-function Hud({ climbedFt, nextUp }: { climbedFt: number; nextUp?: { ft: number; label: string } }) {
+function Hud({ climbedFt, nextUp }: { climbedFt: number; nextUp?: Comparison }) {
   return (
     <>
       <div className="absolute left-3 top-3 rounded-lg border-2 border-ink bg-surface px-3 py-2 sm:left-5 sm:top-5" style={{ boxShadow: "3px 3px 0 var(--shadow)" }}>
@@ -280,7 +302,7 @@ function Hud({ climbedFt, nextUp }: { climbedFt: number; nextUp?: { ft: number; 
         <p className="mt-1 text-[10px] font-extrabold uppercase tracking-widest text-muted">
           {nextUp ? (
             <>
-              Next up · <span className="text-ink">{nextUp.label}</span> · {nextUp.ft} ft
+              Next up · <span className="text-ink">{nextUp.label}</span> · {ftLabel(nextUp)}
             </>
           ) : (
             <span className="text-ink">You topped the Campanile!</span>
@@ -312,7 +334,7 @@ function Comparisons({ L, climbedFt }: { L: Layout; climbedFt: number }) {
               className={`rounded-md border-2 border-ink px-2 py-0.5 text-[11px] font-extrabold uppercase tracking-wider ${passed ? "bg-gold text-[#18181B]" : "bg-surface text-ink"}`}
             >
               {passed ? "✓ " : ""}
-              {c.label} · {c.ft} ft
+              {c.label} · {ftLabel(c)}
             </span>
           </div>
         );
