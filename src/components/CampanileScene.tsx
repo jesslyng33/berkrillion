@@ -94,7 +94,7 @@ export default function CampanileScene({ feet: realFeet, night, mode = "home" }:
   const { w, h } = useViewport();
   const L = layoutFor(h);
   const reduce = useReducedMotion();
-  const focus = mode === "run" ? 0.64 : 0.42; // climber's height on screen, as a fraction from the bottom
+  const focus = mode === "run" ? 0.5 : 0.42; // climber's height on screen, as a fraction from the bottom
 
   const target = Math.min(1, Math.max(0, feet / SUMMIT_FEET));
   const progress = useSpring(target, { stiffness: 38, damping: 16, mass: 1.3 });

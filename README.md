@@ -1,7 +1,5 @@
 # BERKRILLION
 
-# I love getting freaky with Eric's meat - Aaryan
-
 A daily and ranked inverse-trivia game about Berkeley and UC Berkeley. Seven prompts, 25 seconds each:
 any valid answer scores, but the more obscure it is, the more points (and feet of elevation) you earn.
 

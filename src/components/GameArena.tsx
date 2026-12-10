@@ -48,9 +48,11 @@ interface Props {
   onScore: (score: number) => void;
   onFinish: (results: RoundResult[]) => void;
   onQuit: () => void;
+  /** "dock": compact single-card layout for the bottom of the Campanile climb screen. */
+  variant?: "full" | "dock";
 }
 
-export default function GameArena({ title, subtitle, prompts, ghost, onScore, onFinish, onQuit }: Props) {
+export default function GameArena({ title, subtitle, prompts, ghost, onScore, onFinish, onQuit, variant = "full" }: Props) {
   const [idx, setIdx] = useState(0);
   const [phase, setPhase] = useState<Phase>("ready");
   const [value, setValue] = useState("");
@@ -216,6 +218,147 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
   const live = speedBonus(liveElapsed);
   const urgent = phase === "active" && remaining <= 5;
   const showInput = phase === "read" || phase === "active" || phase === "checking";
+
+  if (variant === "dock") {
+    const t = current ? tierInfo(current.tier) : null;
+    const pct = phase === "read" ? 100 : (remaining / ROUND_SECONDS) * 100;
+    const isLast = idx + 1 >= prompts.length;
+    return (
+      <section className="flex flex-col gap-2" aria-label={title}>
+        {/* header: prompt count, score, clock, quit */}
+        <div className="flex items-center justify-between gap-3">
+          <span className="text-[11px] font-extrabold uppercase tracking-[0.2em] text-crimson">
+            {phase === "ready" ? title : `Prompt ${idx + 1} of ${prompts.length}`}
+          </span>
+          <span className="flex items-center gap-3">
+            <span className="font-mono text-xs font-bold text-muted">
+              <span className="text-ink">{fmt(score)}</span> pts{ghost ? ` · vs ${fmt(ghostScore)}` : ""}
+            </span>
+            {phase !== "ready" && (
+              <span className={`w-[2ch] text-right font-mono text-lg font-extrabold leading-none ${urgent ? "urgent text-crimson" : ""}`} aria-live="off">
+                {phase === "read" ? ROUND_SECONDS : Math.ceil(remaining)}
+              </span>
+            )}
+            <button className="focusable rounded p-0.5 text-muted hover:text-ink" onClick={onQuit} aria-label="Quit run">
+              <X size={16} />
+            </button>
+          </span>
+        </div>
+
+        {phase === "ready" ? (
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <p className="font-display text-lg font-black leading-tight sm:text-xl">
+                {prompts.length} prompts · {ROUND_SECONDS} seconds each
+              </p>
+              <p className="text-xs font-medium text-muted">Rarer answers climb higher. Lock in early for a speed bonus.</p>
+            </div>
+            <button className="btn btn-gold px-6" onClick={beginRound} autoFocus>
+              Start <span className="kbd">Enter</span>
+            </button>
+          </div>
+        ) : (
+          <>
+            <AnimatePresence mode="wait">
+              <motion.h2
+                key={prompt.id}
+                className="font-display text-lg font-black leading-snug sm:text-2xl"
+                initial={{ opacity: 0, y: 8 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0 }}
+                transition={{ duration: 0.2 }}
+              >
+                {prompt.text}
+              </motion.h2>
+            </AnimatePresence>
+
+            <div className="h-1.5 overflow-hidden rounded-full bg-line" role="timer" aria-label={`${Math.ceil(remaining)} seconds left`}>
+              <div className="h-full" style={{ width: `${pct}%`, background: urgent ? "var(--crimson)" : remaining > 13 ? "var(--moss)" : "var(--gold)" }} />
+            </div>
+
+            {phase === "reveal" && current && t && (
+              <motion.button
+                type="button"
+                className="focusable flex w-full items-center gap-3 rounded-lg border-2 border-ink bg-surface p-2 text-left"
+                initial={{ opacity: 0, y: 8 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ type: "spring", stiffness: 420, damping: 30 }}
+                onMouseEnter={() => setPaused(true)}
+                onMouseLeave={() => setPaused(false)}
+                onClick={advance}
+              >
+                <span className="shrink-0 rounded-md border-2 border-ink px-2 py-1 text-center" style={{ background: t.color, color: t.ink }}>
+                  <span className="block text-lg leading-none" aria-hidden>
+                    {t.emoji}
+                  </span>
+                  <span className="block text-[9px] font-black uppercase tracking-wider">{t.label}</span>
+                </span>
+                <span className="min-w-0 flex-1">
+                  <span className="block truncate font-display text-base font-black">
+                    {current.entityName ?? (current.timedOut ? "Time's up" : `“${current.answer}”`)}
+                  </span>
+                  <span className="block truncate text-xs font-medium text-muted">
+                    {current.note ?? (current.timedOut ? "Nothing locked in before the clock ran out." : "Not on the list for this prompt.")}
+                  </span>
+                  {current.ghost && ghost && (
+                    <span className="block truncate text-[11px] font-bold">
+                      {ghost.persona.handle}: {current.ghost.entityName ?? "whiffed"} (+{current.ghost.total})
+                    </span>
+                  )}
+                </span>
+                <span className="shrink-0 text-right">
+                  <span className="block font-mono text-xl font-extrabold leading-none">+{current.total}</span>
+                  <span className="mt-1 block text-[10px] font-bold text-muted">
+                    {paused ? "Paused · " : ""}
+                    {isLast ? "Results" : "Next"} ⏎
+                  </span>
+                </span>
+              </motion.button>
+            )}
+
+            {/* The input stays mounted (and focused) through the reveal so mobile keyboards stay up. */}
+            <div className={showInput ? "flex gap-2" : "h-0 overflow-hidden opacity-0"}>
+              <label className="sr-only" htmlFor="answer">
+                Your answer
+              </label>
+              <input
+                id="answer"
+                ref={inputRef}
+                className="focusable min-w-0 flex-1 rounded-lg border-2 border-ink bg-surface px-3 py-2 font-display text-lg font-bold placeholder:font-sans placeholder:text-base placeholder:font-semibold placeholder:text-muted"
+                value={value}
+                onChange={(e) => {
+                  if (phase !== "active") return;
+                  setValue(e.target.value);
+                  keyClick();
+                }}
+                onKeyDown={onInputKey}
+                readOnly={phase !== "active"}
+                placeholder={phase === "read" ? `Read carefully… ${readLeft.toFixed(1)}` : phase === "checking" ? "Checking…" : "Type an answer…"}
+                autoComplete="off"
+                autoCorrect="off"
+                autoCapitalize="off"
+                spellCheck={false}
+                enterKeyHint="send"
+                inputMode="text"
+                name="berkrillion-answer"
+                data-1p-ignore
+                data-lpignore="true"
+                aria-disabled={phase !== "active"}
+              />
+              <button className="btn btn-gold px-5" disabled={phase !== "active" || !value.trim()} onClick={() => void lockIn(value, false)} aria-label="Lock in answer">
+                GO
+              </button>
+            </div>
+            {phase === "active" && live.mult > 1 && (
+              <p className="-mt-1 flex items-center gap-1 text-[11px] font-bold text-muted">
+                <Zap size={11} /> Lock in now for +{Math.round((live.mult - 1) * 100)}% · {live.label}
+              </p>
+            )}
+          </>
+        )}
+      </section>
+    );
+  }
 
   return (
     <section className="flex flex-col gap-2 sm:gap-3" aria-label={title}>

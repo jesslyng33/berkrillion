@@ -205,8 +205,8 @@ export default function Page() {
 
           {view === "run" && run && (
             /* The game panel docks at the bottom so the Campanile climb fills the screen above it. */
-            <div className="fixed inset-x-0 bottom-0 z-20 max-h-[58dvh] overflow-y-auto border-t-4 border-gold bg-[#0d1b2a]/90 px-2 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] backdrop-blur sm:px-4 sm:pt-3">
-              <div className="mx-auto max-w-2xl rounded-xl bg-canvas p-2.5 sm:p-3">
+            <div className="fixed inset-x-0 bottom-0 z-20 max-h-[50dvh] overflow-y-auto bg-gradient-to-t from-[#0d1b2a] via-[#0d1b2a]/85 to-transparent px-2 pt-8 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-4">
+              <div className="mx-auto max-w-2xl rounded-xl border-2 border-ink bg-canvas px-3 py-2.5 sm:px-4 sm:py-3" style={{ boxShadow: "4px 4px 0 var(--shadow)" }}>
                 <GameArena
                   key={runId}
                   title={run.title}
@@ -216,6 +216,7 @@ export default function Page() {
                   onScore={setLiveScore}
                   onFinish={onFinish}
                   onQuit={goHome}
+                  variant="dock"
                 />
               </div>
             </div>
