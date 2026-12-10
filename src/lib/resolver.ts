@@ -30,14 +30,6 @@ export function tierInfo(pts: number): TierInfo {
   return TIER_LIST.find((t) => t.pts === p) ?? TIER_LIST[0];
 }
 
-/** Snap an arbitrary score (e.g. from the LLM arbiter) to a real tier. */
-export function snapTier(pts: number): 30 | 60 | 85 | 100 {
-  if (pts >= 93) return 100;
-  if (pts >= 75) return 85;
-  if (pts >= 50) return 60;
-  return 30;
-}
-
 /* ---------- Scoring ---------- */
 
 export const ROUND_SECONDS = 25;
@@ -298,54 +290,6 @@ export function matchLocal(prompt: Prompt, raw: string): LocalMatch | null {
     }
   }
   return best ? { entity: best.entity, via: "fuzzy" } : null;
-}
-
-/* ---------- Stage 2: optional arbiter ---------- */
-
-export interface ArbiterVerdict {
-  valid: boolean;
-  canonicalName: string;
-  points: number;
-  note: string;
-}
-
-let arbiterAvailable: boolean | null = null;
-
-export async function checkArbiter(): Promise<boolean> {
-  if (arbiterAvailable !== null) return arbiterAvailable;
-  try {
-    const res = await fetch("/api/validate");
-    const body = (await res.json()) as { available?: boolean };
-    arbiterAvailable = Boolean(body.available);
-  } catch {
-    arbiterAvailable = false;
-  }
-  return arbiterAvailable;
-}
-
-export async function askArbiter(prompt: Prompt, answer: string): Promise<ArbiterVerdict | null> {
-  if (!(await checkArbiter())) return null;
-  const ctrl = new AbortController();
-  const timer = setTimeout(() => ctrl.abort(), 9000);
-  try {
-    const res = await fetch("/api/validate", {
-      method: "POST",
-      headers: { "content-type": "application/json" },
-      body: JSON.stringify({
-        prompt: prompt.text,
-        answer,
-        knownExamples: prompt.entities.slice(0, 8).map((x) => x.name),
-      }),
-      signal: ctrl.signal,
-    });
-    if (!res.ok) return null;
-    const body = (await res.json()) as { verdict?: ArbiterVerdict | null };
-    return body.verdict ?? null;
-  } catch {
-    return null;
-  } finally {
-    clearTimeout(timer);
-  }
 }
 
 /* ---------- Crowd distribution ---------- */

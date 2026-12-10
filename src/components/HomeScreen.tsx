@@ -15,7 +15,6 @@ interface Props {
   division: ReturnType<typeof divisionFor>;
   theme: "day" | "night";
   muted: boolean;
-  arbiter: boolean;
   promptCount: number;
   onStartToday: () => void;
   onGauntlet: () => void;
@@ -95,7 +94,7 @@ export default function HomeScreen(p: Props) {
           <h2 className="font-display text-xl font-black">How it works</h2>
           <ul className="mt-2 grid gap-2 text-sm font-medium leading-snug">
             <li>
-              <b>Name anything Berkeley</b> that fits the prompt. You have 25 seconds.
+              <b>Name anything Berkeley</b> that fits the prompt. Wrong guesses don't end the round, so keep trying until the 25 seconds run out.
             </li>
             <li>
               <b>Rarer climbs higher.</b> Obvious answers barely move you. Deep cuts send your bear up the Campanile.
@@ -135,7 +134,7 @@ export default function HomeScreen(p: Props) {
             BerKrillion #{p.dayNumber} · {p.dateLabel}
           </span>
           <span className="rounded-md border-2 border-ink bg-surface px-2 py-0.5">
-            {p.promptCount} prompts · {p.arbiter ? "AI answer checking on" : "answers checked against our list"}
+            {p.promptCount} prompts · instant matching with typo suggestions
           </span>
         </p>
       </div>

@@ -1,0 +1,1311 @@
+{
+  "category": "clubs",
+  "strategy": {
+    "general": "Only clubs confirmed on official lists: Berkeley Engineering 'Teams and organizations' page and ESC club list (engineering), RecWell 'Meet the Teams' (29 sport clubs) plus the ski team's own site, and official or campus pages for dance. Tier by how visible the club is: Cal Day and Sproul presence, size, press, and whether the prompt hint names it. No individuals listed.",
+    "One in a Krillion": "A real, active club that sounds made up or is delightfully niche (GeoWall paper retaining walls, Equestrian, Bearettes majorettes).",
+    "Deep Cut": "Department-level, tiny or umbrella sub-teams only found on official lists (AREMA, Cal Enviro, club golf, squash).",
+    "Rare": "Real clubs with their own site but low name recognition outside their major or niche.",
+    "Schooler": "Established clubs a regular student in that area knows (STAC, IEEE, Badminton, Table Tennis, Cal Bhangra).",
+    "Too Clever": "The 'sneaky' pick lots of people reach for: Concrete Canoe, OCF, honor societies; club versions of famous varsity teams (Baseball, Water Polo); ballroom as a sport; the TDPS Berkeley Dance Project as a 'team'.",
+    "Plankton": "Top-of-mind names, mostly the examples in the prompt itself (FSAE, CalSol, SWE, EWB, PiE, STAR; AFX, Danceworx, Main Stage, Cal Dance Team; ultimate, volleyball, soccer)."
+  },
+  "prompts": {
+    "clubs-berkeley-engineering-club": {
+      "text": "Name a Berkeley engineering club",
+      "strategy": "Plankton = big design teams and affinity orgs named in the hint (FSAE, CalSol, SWE, EWB, PiE, STAR). Too Clever = Concrete Canoe (the meme pick), OCF and Tau Beta Pi (loophole picks). Schooler = other well-known competition teams and large societies. Rare = smaller build clubs and societies. Deep Cut = ASCE sub-teams and department boards. NSBE and SHPE are aliases of the Berkeley chapters BESSA and HES.",
+      "answers": [
+        {
+          "name": "Berkeley Formula Racing (Formula SAE)",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "fsae",
+            "formula sae",
+            "bfr",
+            "berkeley formula racing",
+            "formula racing",
+            "cal fsae"
+          ],
+          "website": "https://fsae.studentorg.berkeley.edu",
+          "source": "https://fsae.studentorg.berkeley.edu/about",
+          "note": "Internal-combustion FSAE team, founded 2001; site has 2026 posts"
+        },
+        {
+          "name": "CalSol",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "cal sol",
+            "solar vehicle team",
+            "solar car",
+            "cal solar",
+            "calsol solar vehicle"
+          ],
+          "website": "https://calsol.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/",
+          "note": "Berkeley's solar vehicle team"
+        },
+        {
+          "name": "Society of Women Engineers",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "swe",
+            "berkeley swe",
+            "cal swe"
+          ],
+          "website": "https://swe.studentorg.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Engineers Without Borders",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "ewb",
+            "ewb berkeley",
+            "ewb-usa berkeley"
+          ],
+          "website": "https://ewb.studentorg.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Pioneers in Engineering",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "pie",
+            "pie robotics",
+            "pioneers"
+          ],
+          "website": "https://pioneers.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/",
+          "note": "Runs a high-school robotics competition"
+        },
+        {
+          "name": "Space Technologies and Rocketry",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "star",
+            "cal star",
+            "stars",
+            "rocketry",
+            "berkeley rocketry"
+          ],
+          "website": "https://stars.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Concrete Canoe",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "cal concrete canoe",
+            "canoe",
+            "concrete canoe team"
+          ],
+          "website": "https://concretecanoe.studentorg.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/",
+          "note": "The quirky 'a canoe made of concrete!' pick everyone thinks is clever"
+        },
+        {
+          "name": "Open Computing Facility",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "ocf"
+          ],
+          "website": "https://www.ocf.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/",
+          "note": "Listed by Berkeley Engineering as an ASUC service org; loophole pick"
+        },
+        {
+          "name": "Tau Beta Pi",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "tbp",
+            "tau beta pi berkeley"
+          ],
+          "website": "https://tbp.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/",
+          "note": "Engineering honor society, not a build club"
+        },
+        {
+          "name": "Formula Electric at Berkeley",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "feb",
+            "formula electric",
+            "berkeley formula electric",
+            "fsae electric"
+          ],
+          "website": "https://ev.studentorg.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Space Technologies at Cal",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "stac",
+            "space technologies at california"
+          ],
+          "website": "https://stac.studentorg.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Space Enterprise at Berkeley",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "seb",
+            "space enterprise"
+          ],
+          "website": "https://www.berkeleyse.org",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "IEEE Student Branch",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "ieee",
+            "berkeley ieee",
+            "ieee berkeley"
+          ],
+          "website": "https://ieee.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "American Society of Civil Engineers",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "asce",
+            "asce berkeley"
+          ],
+          "website": "https://www.asce.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "American Society of Mechanical Engineers",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "asme",
+            "asme berkeley"
+          ],
+          "website": "https://asme.berkeley.edu",
+          "source": "https://esc.studentorg.berkeley.edu/clubs.html",
+          "note": "Site returned an error when checked Dec 2026; on ESC list"
+        },
+        {
+          "name": "Biomedical Engineering Society",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "bmes",
+            "bmes berkeley"
+          ],
+          "website": "https://bmes.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Steel Bridge Competition Team",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "steel bridge",
+            "cal steel bridge"
+          ],
+          "website": "http://steelbridge.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Combat Robotics at Berkeley",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "crb",
+            "combat robotics",
+            "battlebots club"
+          ],
+          "website": "http://crberkeley.org",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Underwater Robotics at Berkeley",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "urobotics",
+            "urb",
+            "underwater robotics",
+            "ur@b"
+          ],
+          "website": "https://urobotics.studentorg.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Unmanned Aerial Vehicles at Berkeley",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "uav",
+            "uavs@b",
+            "uav@b",
+            "uav at berkeley",
+            "drone club"
+          ],
+          "website": "https://uav.studentorg.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Black Engineering and Science Student Association",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "bessa",
+            "nsbe",
+            "nsbe berkeley",
+            "national society of black engineers"
+          ],
+          "website": "http://ucberkeleybessa.com",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/",
+          "note": "Berkeley's NSBE-affiliated chapter (NSBE accepted as alias)"
+        },
+        {
+          "name": "Hispanic Engineers and Scientists",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "hes",
+            "shpe",
+            "shpe berkeley",
+            "society of hispanic professional engineers"
+          ],
+          "website": "https://hes.studentorg.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/",
+          "note": "Berkeley's SHPE-affiliated chapter (SHPE accepted as alias)"
+        },
+        {
+          "name": "Aerospace SAE",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "asae",
+            "aero sae",
+            "sae aero design"
+          ],
+          "website": "https://asae.studentorg.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "AIAA Design/Build/Fly",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "aiaa",
+            "dbf",
+            "design build fly",
+            "american institute of aeronautics and astronautics"
+          ],
+          "website": "https://berkeleydbf.wordpress.com",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Cal Seismic Design Team",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "seismic",
+            "cal seismic",
+            "seismic design team"
+          ],
+          "website": "https://seismicatberkeley.com",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Eta Kappa Nu",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "hkn",
+            "eta kappa nu mu chapter"
+          ],
+          "website": "https://hkn.eecs.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/",
+          "note": "EECS honor society; runs tutoring"
+        },
+        {
+          "name": "Extended Reality @ Berkeley",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "xr@b",
+            "xrb",
+            "xr at berkeley",
+            "extended reality at berkeley"
+          ],
+          "website": "http://xr.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Bike Builders of Berkeley",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "bbb",
+            "b^3",
+            "bike builders"
+          ],
+          "website": "https://bikebuilders.studentorg.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "EnableTech",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "enable tech"
+          ],
+          "website": "https://enabletech.studentorg.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/",
+          "note": "Builds assistive devices"
+        },
+        {
+          "name": "ChemE Car",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "cheme car",
+            "chemical engineering car",
+            "chem e car"
+          ],
+          "website": "https://chemecar.studentorg.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "American Nuclear Society",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "ans",
+            "ans berkeley"
+          ],
+          "website": "https://ans.nuc.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Institute of Industrial and Systems Engineers",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "iise",
+            "iise berkeley"
+          ],
+          "website": "https://iise.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "iGEM at Berkeley",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "igem",
+            "berkeley igem"
+          ],
+          "website": "https://igem.studentorg.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "NewSpace@Berkeley",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "nsb",
+            "newspace",
+            "newspace at berkeley"
+          ],
+          "website": "https://www.newspaceatberkeley.org",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Society of Engineers, Scientists, and Entrepreneurs",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "sese"
+          ],
+          "website": "https://www.sese-berkeley.org",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Pilipinx Association of Scientists, Architects, and Engineers",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "pasae"
+          ],
+          "website": "https://pasae.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Berkeley Engineers and Mentors",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "beam",
+            "engineers and mentors of berkeley"
+          ],
+          "website": "https://beam.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Out in STEM",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "ostem",
+            "out in science technology engineering and mathematics"
+          ],
+          "website": "https://linktr.ee/ostem.ucb",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Association of Women in EE&CS",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "awe",
+            "association of women in eecs"
+          ],
+          "website": "https://awe.berkeley.edu",
+          "source": "https://esc.studentorg.berkeley.edu/clubs.html"
+        },
+        {
+          "name": "Bioprinting@Berkeley",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "b@b",
+            "bioprinting at berkeley",
+            "bioprinting"
+          ],
+          "website": "https://bioprinting.berkeley.edu",
+          "source": "https://esc.studentorg.berkeley.edu/clubs.html"
+        },
+        {
+          "name": "Transportation Team at Berkeley",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "cal transpo",
+            "transpo"
+          ],
+          "website": "https://transpo.studentorg.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Timber Strong",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "timberstrong",
+            "timber strong team"
+          ],
+          "website": "https://www.asce.berkeley.edu/timber-strong",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Construction Competition Team",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "calcon",
+            "cct",
+            "construction team"
+          ],
+          "website": "https://www.ocf.berkeley.edu/~construction/",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/",
+          "note": "Site errored Dec 2026; still on Berkeley Engineering list"
+        },
+        {
+          "name": "Engineering Student Council",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "esc"
+          ],
+          "website": "https://esc.studentorg.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Chi Epsilon",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "xe",
+            "chi epsilon berkeley"
+          ],
+          "website": "https://xe.studentorg.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/",
+          "note": "Civil engineering honor society"
+        },
+        {
+          "name": "GeoWall at Berkeley",
+          "tier": "One in a Krillion",
+          "points": 100,
+          "aliases": [
+            "geowall",
+            "geo wall",
+            "geo-challenge"
+          ],
+          "website": "https://geowall.studentorg.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/",
+          "note": "ASCE Geo-Challenge team that builds a retaining wall out of paper"
+        },
+        {
+          "name": "AREMA at Berkeley",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "arema",
+            "american railway engineering and maintenance-of-way association"
+          ],
+          "website": "https://transpo.studentorg.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/",
+          "note": "Railway engineering competition team"
+        },
+        {
+          "name": "ASCE Sustainable Solutions",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "sustainable solutions",
+            "cal sustainable solutions"
+          ],
+          "website": "https://sites.google.com/berkeley.edu/cal-sustainable-solutions/home",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Cal Environmental Team",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "cal enviro",
+            "environmental team",
+            "enviro team"
+          ],
+          "website": "https://www.asce.berkeley.edu/environmental",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Academy of Geotechnical Engineering at Berkeley",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "age",
+            "geotechnical engineering club"
+          ],
+          "website": "https://callink.berkeley.edu/organization/academyofgeotechnicalengineering",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Society of Engineering Sciences",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "ses"
+          ],
+          "website": "https://ses.studentorg.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Biofuels Technology Club",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "btc",
+            "biofuels club"
+          ],
+          "website": "https://btc.berkeley.edu",
+          "source": "https://esc.studentorg.berkeley.edu/clubs.html"
+        },
+        {
+          "name": "Sustainable Housing at California",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "shac"
+          ],
+          "website": "https://shac.berkeley.edu",
+          "source": "https://esc.studentorg.berkeley.edu/clubs.html"
+        },
+        {
+          "name": "Institute of Transportation Engineers at Berkeley",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "cal ite",
+            "ite"
+          ],
+          "website": "https://ite.studentorg.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Bioengineering Honor Society",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "bioehs"
+          ],
+          "website": "https://bioehs.studentorg.berkeley.edu",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Berkeley M.E.T. Student Board",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "met student board",
+            "met board",
+            "management entrepreneurship and technology"
+          ],
+          "website": "https://met.berkeley.edu/current-students/student-board/",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Muslim Tech Collaborative",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "mtc"
+          ],
+          "website": "https://mtc.so",
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Cal Super Mileage Vehicle (CalSMV)",
+          "reason": "On old ESC list, but smv.berkeley.edu returned 'Website Unavailable' Dec 2026; not on current Berkeley Engineering list"
+        },
+        {
+          "name": "Human Powered Vehicle (HPV)",
+          "reason": "On old ESC list; site is a dead Wix domain and not on current Berkeley Engineering list"
+        },
+        {
+          "name": "Engineers for a Sustainable World (ESW)",
+          "reason": "esw.berkeley.edu 'Website Unavailable'; not on current Berkeley Engineering list"
+        },
+        {
+          "name": "Materials Science & Engineering Association (MSEA)",
+          "reason": "Site 403; could not confirm active"
+        },
+        {
+          "name": "Cal Hyperloop",
+          "reason": "No live site found; could not confirm active"
+        },
+        {
+          "name": "Robotics @ Berkeley / Cal Robotics",
+          "reason": "No standalone org found on the official lists; 'robotics' answers covered by PiE, Combat Robotics, Underwater Robotics"
+        },
+        {
+          "name": "Innovative Design",
+          "reason": "Graphic/web design service org, not engineering"
+        },
+        {
+          "name": "Blueprint / Codebase / other CS clubs",
+          "reason": "Tech clubs, scored in the tech-club prompt"
+        }
+      ]
+    },
+    "clubs-berkeley-dance-team": {
+      "text": "Name a Berkeley dance team",
+      "strategy": "Plankton = the big hip-hop/jazz orgs and the spirit dance team. Schooler = established cultural and partner-dance teams. Rare = smaller cultural groups. Too Clever = the TDPS Berkeley Dance Project (a class showcase, not a team). OIAK = Bearettes. THIN: web search budget ran out, so several prompt-named teams are listed with verified:false and need owner confirmation.",
+      "answers": [
+        {
+          "name": "AFX",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "afx dance",
+            "aspirations family experience",
+            "afx berkeley"
+          ],
+          "website": null,
+          "source": "https://www.hercampus.com/school/uc-berkeley/afx-showcase/",
+          "note": "Hip-hop org with many teams and semesterly showcases; official site not reached"
+        },
+        {
+          "name": "Danceworx",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "dwx",
+            "dance worx"
+          ],
+          "website": "https://dwx.studentorg.berkeley.edu",
+          "source": "https://visit.berkeley.edu/node/453",
+          "note": "Berkeley's oldest student-run dance org (1988); site returned HTTP 500 Dec 2026"
+        },
+        {
+          "name": "Main Stage",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "mainstage",
+            "main stage dance"
+          ],
+          "website": null,
+          "source": null,
+          "note": "Named in the prompt; could not verify (web search budget exhausted)",
+          "verified": false
+        },
+        {
+          "name": "Cal Dance Team",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "cal dance",
+            "cal spirit dance team"
+          ],
+          "website": null,
+          "source": null,
+          "note": "Named in the prompt; Cal Spirit dance squad; not verified this round",
+          "verified": false
+        },
+        {
+          "name": "Berkeley Dance Project",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "bdp",
+            "tdps dance show"
+          ],
+          "website": null,
+          "source": "https://visit.berkeley.edu/news/dancing-my-blue-gold-heart-out",
+          "note": "TDPS department's annual dance showcase, a class production rather than a team"
+        },
+        {
+          "name": "Cal Ballroom",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "ballroom",
+            "ballroom dancing",
+            "cal ballroom dance"
+          ],
+          "website": "https://ballroom.studentorg.berkeley.edu",
+          "source": "https://recwell.berkeley.edu/competitive-programs/sport-clubs/meet-the-teams/",
+          "note": "Also a RecWell sport club"
+        },
+        {
+          "name": "Cal Salsa",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "salsa",
+            "salsa club",
+            "cal salsa club"
+          ],
+          "website": "https://www.ocf.berkeley.edu/~salsa/",
+          "source": "https://ocf.berkeley.edu/~salsa/come-dance/performance-teams",
+          "note": "Has performance teams; site returned 500 Dec 2026"
+        },
+        {
+          "name": "Cal Bhangra",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "bhangra",
+            "berkeley bhangra"
+          ],
+          "website": null,
+          "source": null,
+          "note": "Named in the prompt; not verified this round",
+          "verified": false
+        },
+        {
+          "name": "BAMN",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "by any means necessary",
+            "bamn dance"
+          ],
+          "website": null,
+          "source": null,
+          "note": "Named in the prompt; not verified this round",
+          "verified": false
+        },
+        {
+          "name": "Garba / Raas team",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "garba",
+            "raas",
+            "cal raas"
+          ],
+          "website": null,
+          "source": null,
+          "note": "Named in the prompt generically; exact team name not verified",
+          "verified": false
+        },
+        {
+          "name": "K-pop dance team",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "kpop",
+            "k-pop",
+            "kpop dance"
+          ],
+          "website": null,
+          "source": null,
+          "note": "Named in the prompt generically; exact team name not verified",
+          "verified": false
+        },
+        {
+          "name": "Ballet Folklórico",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "folklorico",
+            "ballet folklorico",
+            "folklórico"
+          ],
+          "website": null,
+          "source": "https://visit.berkeley.edu/news/dancing-my-blue-gold-heart-out",
+          "note": "Mexican folk dance group; exact org name not confirmed"
+        },
+        {
+          "name": "Fei Tian Dancers",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "ftd",
+            "feitian",
+            "fei tian"
+          ],
+          "website": "https://www.ocf.berkeley.edu/~cdt/",
+          "source": "https://www.ocf.berkeley.edu/~cdt/",
+          "note": "Chinese classical dance; site is a template, so activity unclear"
+        },
+        {
+          "name": "Bearettes",
+          "tier": "One in a Krillion",
+          "points": 100,
+          "aliases": [
+            "cal bearettes",
+            "majorettes"
+          ],
+          "website": null,
+          "source": "https://news.berkeley.edu/2019/06/25/bearettes-sf-ethnic-dance-festival/",
+          "note": "Majorette team performing with the Cal Band at games, founded 2015; 2026 activity not confirmed"
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Cal Raijin Taiko",
+          "reason": "Taiko drumming group, not dance"
+        },
+        {
+          "name": "Main Stage Dance (mainstagedance.com)",
+          "reason": "That domain is a Michigan studio, not the Berkeley team"
+        }
+      ]
+    },
+    "clubs-berkeley-club-sport": {
+      "text": "Name a Berkeley club sport",
+      "strategy": "Universe = RecWell's 29 official sport clubs plus the Ski & Snowboard Team (a student org). Plankton = ultimate, club volleyball, club soccer. Too Clever = club teams whose varsity twin is famous (Baseball, men's Water Polo) and Ballroom ('dance is a sport'). Varsity-only sports and men's rugby are rejected.",
+      "answers": [
+        {
+          "name": "Ultimate - Men's",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "ultimate",
+            "ultimate frisbee",
+            "frisbee",
+            "men's ultimate",
+            "club ultimate",
+            "cal ultimate",
+            "ugmo"
+          ],
+          "website": "https://callink.berkeley.edu/organization/calmensultimate",
+          "source": "https://recwell.berkeley.edu/essential_grid/ultimate-mens/",
+          "note": "Went to Nationals 2019 and 2022"
+        },
+        {
+          "name": "Ultimate - Women's (Pie Queens)",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "pie queens",
+            "women's ultimate",
+            "cal women's ultimate"
+          ],
+          "website": "http://www.piequeens.org",
+          "source": "https://recwell.berkeley.edu/essential_grid/ultimate-womens/"
+        },
+        {
+          "name": "Volleyball - Men's",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "club volleyball",
+            "men's club volleyball",
+            "volleyball",
+            "cal club volleyball"
+          ],
+          "website": "http://www.calclubvball.com",
+          "source": "https://recwell.berkeley.edu/essential_grid/volleyball-mens/"
+        },
+        {
+          "name": "Volleyball - Women's",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "women's club volleyball"
+          ],
+          "website": "https://callink.berkeley.edu/organization/womensclubvolleyball",
+          "source": "https://recwell.berkeley.edu/essential_grid/volleyball-womens/",
+          "note": "Women's volleyball is also an NCAA varsity team; the club team is separate"
+        },
+        {
+          "name": "Soccer - Men's",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "club soccer",
+            "men's club soccer",
+            "soccer"
+          ],
+          "website": "https://callink.berkeley.edu/organization/calmensclubsoccer",
+          "source": "https://recwell.berkeley.edu/essential_grid/soccer-mens/"
+        },
+        {
+          "name": "Soccer - Women's",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "women's club soccer"
+          ],
+          "website": "https://callink.berkeley.edu/organization/calwomensclubsoccer",
+          "source": "https://recwell.berkeley.edu/essential_grid/soccer-womens/"
+        },
+        {
+          "name": "Baseball",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "club baseball",
+            "cal club baseball"
+          ],
+          "website": "https://callink.berkeley.edu/organization/calclubbaseball",
+          "source": "https://recwell.berkeley.edu/essential_grid/baseball/",
+          "note": "Trap: Cal Baseball is NCAA varsity; a separate men's club team exists"
+        },
+        {
+          "name": "Water Polo - Men's",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "club water polo",
+            "men's club water polo",
+            "water polo"
+          ],
+          "website": "https://callink.berkeley.edu/organization/calmensclubwaterpolo",
+          "source": "https://recwell.berkeley.edu/essential_grid/water-polo-mens/",
+          "note": "Trap: Cal men's water polo is an NCAA powerhouse; club team is separate"
+        },
+        {
+          "name": "Ballroom Dancing",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "ballroom",
+            "cal ballroom",
+            "dancesport"
+          ],
+          "website": "https://ballroom.studentorg.berkeley.edu",
+          "source": "https://recwell.berkeley.edu/essential_grid/ballroom-dancing/",
+          "note": "The 'dance counts as a sport' loophole pick"
+        },
+        {
+          "name": "Ski & Snowboard Team",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "ski team",
+            "cal ski team",
+            "ski and snowboard",
+            "snowboarding",
+            "skiing"
+          ],
+          "website": "https://skiteam.studentorg.berkeley.edu",
+          "source": "https://skiteam.studentorg.berkeley.edu",
+          "note": "Student org (not on RecWell's 29-club list); recruiting for 2025-26"
+        },
+        {
+          "name": "Badminton",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "badminton club",
+            "badminton club at berkeley"
+          ],
+          "website": "https://callink.berkeley.edu/organization/badmintonclubatberkeley",
+          "source": "https://recwell.berkeley.edu/essential_grid/badminton/"
+        },
+        {
+          "name": "Table Tennis",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "ping pong",
+            "cal table tennis"
+          ],
+          "website": "https://callink.berkeley.edu/organization/caltabletennis",
+          "source": "https://recwell.berkeley.edu/essential_grid/table-tennis/"
+        },
+        {
+          "name": "Boxing",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "cal boxing"
+          ],
+          "website": "https://callink.berkeley.edu/organization/calboxing",
+          "source": "https://recwell.berkeley.edu/essential_grid/boxing/"
+        },
+        {
+          "name": "Ice Hockey",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "hockey",
+            "cal hockey",
+            "california ice hockey"
+          ],
+          "website": "https://callink.berkeley.edu/organization/californiaicehockey",
+          "source": "https://recwell.berkeley.edu/essential_grid/ice-hockey/"
+        },
+        {
+          "name": "Cycling",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "cal cycling",
+            "road cycling",
+            "mountain biking"
+          ],
+          "website": "https://cycling.berkeley.edu",
+          "source": "https://recwell.berkeley.edu/essential_grid/cycling/"
+        },
+        {
+          "name": "Triathlon",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "cal triathlon",
+            "tri"
+          ],
+          "website": "https://callink.berkeley.edu/organization/caltriathlon",
+          "source": "https://recwell.berkeley.edu/essential_grid/triathlon/"
+        },
+        {
+          "name": "Tennis",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "club tennis",
+            "berkeley tennis association"
+          ],
+          "website": "https://callink.berkeley.edu/organization/berkeleytennisassociation",
+          "source": "https://recwell.berkeley.edu/essential_grid/tennis/",
+          "note": "Tennis is also varsity; club team is the Berkeley Tennis Association"
+        },
+        {
+          "name": "Lacrosse - Men's",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "lacrosse",
+            "men's lacrosse",
+            "club lacrosse",
+            "lax"
+          ],
+          "website": "https://callink.berkeley.edu/organization/calmensclublacrosse",
+          "source": "https://recwell.berkeley.edu/essential_grid/lacrosse-mens/"
+        },
+        {
+          "name": "Fencing",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "cal fencing"
+          ],
+          "website": "https://callink.berkeley.edu/organization/fencing",
+          "source": "https://recwell.berkeley.edu/essential_grid/fencing/"
+        },
+        {
+          "name": "Rugby - Women's",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "women's rugby",
+            "cal women's rugby"
+          ],
+          "website": "https://callink.berkeley.edu/organization/calwomensrugby",
+          "source": "https://recwell.berkeley.edu/essential_grid/rugby-womens/",
+          "note": "National runner-up in 15s and 7s, 2024-25. Men's rugby is varsity, not a club"
+        },
+        {
+          "name": "Lightweight Rowing",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "club rowing",
+            "lightweight crew",
+            "club crew",
+            "rowing"
+          ],
+          "website": "https://callink.berkeley.edu/organization/callightweightrowing",
+          "source": "https://recwell.berkeley.edu/essential_grid/lightweight-rowing/",
+          "note": "Varsity crew is NCAA; this is the club team"
+        },
+        {
+          "name": "Sailing",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "cal sailing team",
+            "sailing team"
+          ],
+          "website": "https://sailing.berkeley.edu",
+          "source": "https://recwell.berkeley.edu/essential_grid/sailing-sport-club/",
+          "note": "Not the same as the Cal Sailing Club community club"
+        },
+        {
+          "name": "Figure Skating",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "cal figure skating",
+            "skating"
+          ],
+          "website": "https://callink.berkeley.edu/organization/calfigureskating",
+          "source": "https://recwell.berkeley.edu/essential_grid/figure-skating/"
+        },
+        {
+          "name": "Lacrosse - Women's",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "women's club lacrosse"
+          ],
+          "website": "https://callink.berkeley.edu/organization/calwomensclublacrosse",
+          "source": "https://recwell.berkeley.edu/essential_grid/lacrosse-womens/",
+          "note": "Women's lacrosse is also NCAA varsity"
+        },
+        {
+          "name": "Water Polo - Women's",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "women's club water polo"
+          ],
+          "website": "https://callink.berkeley.edu/organization/calwomensclubwaterpolo",
+          "source": "https://recwell.berkeley.edu/essential_grid/water-polo-womens/"
+        },
+        {
+          "name": "Softball",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "club softball"
+          ],
+          "website": "https://callink.berkeley.edu/organization/calclubsoftball",
+          "source": "https://recwell.berkeley.edu/essential_grid/softball/",
+          "note": "Softball is also varsity"
+        },
+        {
+          "name": "Golf",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "club golf",
+            "cal club golf"
+          ],
+          "website": "https://callink.berkeley.edu/organization/calclubgolf",
+          "source": "https://recwell.berkeley.edu/essential_grid/golf/",
+          "note": "Plays in the NextGen college club golf circuit"
+        },
+        {
+          "name": "Squash",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "cal squash"
+          ],
+          "website": null,
+          "source": "https://recwell.berkeley.edu/essential_grid/squash/",
+          "note": "Competes in College Squash Association; no club website listed"
+        },
+        {
+          "name": "Archery",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "cal archery"
+          ],
+          "website": "https://www.ocf.berkeley.edu/~archery/",
+          "source": "https://recwell.berkeley.edu/essential_grid/archery-sport-club/"
+        },
+        {
+          "name": "Equestrian",
+          "tier": "One in a Krillion",
+          "points": 100,
+          "aliases": [
+            "horseback riding",
+            "cal equestrian",
+            "horse riding",
+            "ihsa"
+          ],
+          "website": "https://equestrian.berkeley.edu",
+          "source": "https://recwell.berkeley.edu/essential_grid/equestrian/",
+          "note": "Rides in IHSA Zone 8 against Stanford and Davis; ~$1,800/yr dues"
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Rugby (men's)",
+          "reason": "Cal Rugby is a varsity program, not a club sport; plain 'rugby' credited to women's club rugby"
+        },
+        {
+          "name": "Crew / Rowing (varsity)",
+          "reason": "Varsity NCAA; only Lightweight Rowing is a club ('rowing' alias credited there)"
+        },
+        {
+          "name": "Football, Basketball, Swimming, Track",
+          "reason": "Varsity NCAA only; no club team on RecWell list"
+        },
+        {
+          "name": "Quidditch / Quadball, Roundnet, Climbing, Running club",
+          "reason": "Not on RecWell's official 29 sport clubs; could not verify as a current club sport"
+        },
+        {
+          "name": "Intramural sports",
+          "reason": "IM leagues are not club sports"
+        }
+      ]
+    }
+  }
+}

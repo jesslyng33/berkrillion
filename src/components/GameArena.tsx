@@ -3,19 +3,10 @@
 import { AnimatePresence, motion } from "framer-motion";
 import { CornerDownLeft, Lock, X, Zap } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
-import type { Prompt } from "@/data/schema";
+import type { Entity, Prompt } from "@/data/schema";
 import { ghostTurn, type GhostMatch } from "@/lib/ranked";
-import {
-  askArbiter,
-  matchLocal,
-  READ_LOCK_SECONDS,
-  ROUND_SECONDS,
-  scoreRound,
-  snapTier,
-  tierInfo,
-  speedBonus,
-  type RoundResult,
-} from "@/lib/resolver";
+import { matchLocal, READ_LOCK_SECONDS, ROUND_SECONDS, scoreRound, speedBonus, tierInfo, type RoundResult } from "@/lib/resolver";
+import { suggest } from "@/lib/suggest";
 import { heartbeat, keyClick, tick, tierChime } from "@/lib/sound";
 import RevealOverlay from "./RevealOverlay";
 import { fmt } from "./ui";
@@ -37,7 +28,13 @@ export const CATEGORY_LABEL: Record<string, string> = {
   bayarea: "Bay Area",
 };
 
-type Phase = "ready" | "read" | "active" | "checking" | "reveal";
+type Phase = "ready" | "read" | "active" | "reveal";
+
+/** The last wrong guess this round, and the answer it was probably aiming at. */
+interface Miss {
+  typed: string;
+  suggestion: Entity | null;
+}
 const REVEAL_MS = 2200;
 
 interface Props {
@@ -60,6 +57,8 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
   const [readLeft, setReadLeft] = useState(READ_LOCK_SECONDS);
   const [results, setResults] = useState<RoundResult[]>([]);
   const [paused, setPaused] = useState(false);
+  const [miss, setMiss] = useState<Miss | null>(null);
+  const [shakeKey, setShakeKey] = useState(0);
 
   const inputRef = useRef<HTMLInputElement>(null);
   const startRef = useRef(0);
@@ -77,6 +76,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
 
   const beginRound = useCallback(() => {
     setValue("");
+    setMiss(null);
     setRemaining(ROUND_SECONDS);
     setReadLeft(READ_LOCK_SECONDS);
     setPaused(false);
@@ -86,48 +86,23 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
     inputRef.current?.focus({ preventScroll: true });
   }, []);
 
-  const lockIn = useCallback(
-    async (raw: string, timedOut: boolean) => {
+  /** Ends the round: with the matched answer, or with nothing when the clock ran out. */
+  const finishRound = useCallback(
+    (answer: string, entity: Entity | null, timedOut: boolean) => {
       if (phaseRef.current !== "active") return;
       const elapsed = Math.min(ROUND_SECONDS, (performance.now() - startRef.current) / 1000);
-      const answer = raw.trim();
-      let tier = 0;
-      let entityName: string | null = null;
-      let note: string | null = null;
-      let viaArbiter = false;
-
-      if (!timedOut && answer) {
-        const local = matchLocal(prompt, answer);
-        if (local) {
-          tier = local.entity.pts;
-          entityName = local.entity.name;
-          note = local.entity.note;
-        } else {
-          phaseRef.current = "checking";
-          setPhase("checking");
-          const verdict = await askArbiter(prompt, answer);
-          if (verdict?.valid) {
-            tier = snapTier(verdict.points);
-            entityName = verdict.canonicalName;
-            note = verdict.note;
-            viaArbiter = true;
-          } else if (verdict) {
-            note = verdict.note;
-          }
-        }
-      }
-
+      const tier = entity?.pts ?? 0;
       const scored = scoreRound(tier, elapsed);
       const result: RoundResult = {
         promptId: prompt.id,
         answer,
-        entityName,
-        note,
+        entityName: entity?.name ?? null,
+        note: entity?.note ?? null,
         tier,
         ...scored,
         elapsed: Math.round(elapsed * 10) / 10,
         timedOut,
-        viaArbiter,
+        viaArbiter: false,
         ghost: ghost ? ghostTurn(ghost, prompt) : undefined,
       };
       tierChime(tier);
@@ -141,6 +116,29 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
     },
     [prompt, ghost, onScore],
   );
+
+  /** A guess either matches instantly from the local dataset or is a miss: clear it and keep going. */
+  const guess = useCallback(
+    (raw: string) => {
+      if (phaseRef.current !== "active") return;
+      const typed = raw.trim();
+      if (!typed) return;
+      const hit = matchLocal(prompt, typed);
+      if (hit) {
+        finishRound(typed, hit.entity, false);
+        return;
+      }
+      setMiss({ typed, suggestion: suggest(prompt, typed)?.entity ?? null });
+      setValue("");
+      setShakeKey((k) => k + 1);
+      inputRef.current?.focus({ preventScroll: true });
+    },
+    [prompt, finishRound],
+  );
+
+  const acceptSuggestion = useCallback(() => {
+    if (miss?.suggestion) finishRound(miss.typed, miss.suggestion, false);
+  }, [miss, finishRound]);
 
   const advance = useCallback(() => {
     if (phaseRef.current !== "reveal") return;
@@ -177,10 +175,10 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
         lastBeatRef.current = Math.ceil(left);
         heartbeat();
       }
-      if (left <= 0) void lockIn("", true);
+      if (left <= 0) finishRound(miss?.typed ?? "", null, true);
     }, 50);
     return () => window.clearInterval(id);
-  }, [phase, lockIn]);
+  }, [phase, finishRound, miss]);
 
   /* Reveal auto-advance. */
   useEffect(() => {
@@ -208,16 +206,21 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
   }, [beginRound, advance]);
 
   const onInputKey = (e: React.KeyboardEvent<HTMLInputElement>) => {
+    if (e.key === "Tab" && phase === "active" && miss?.suggestion && !value.trim()) {
+      e.preventDefault();
+      acceptSuggestion();
+      return;
+    }
     if (e.key !== "Enter" || e.repeat) return;
     e.preventDefault();
-    if (phase === "active" && value.trim()) void lockIn(value, false);
+    if (phase === "active" && value.trim()) guess(value);
     else if (phase === "reveal") advance();
   };
 
   const liveElapsed = ROUND_SECONDS - remaining;
   const live = speedBonus(liveElapsed);
   const urgent = phase === "active" && remaining <= 5;
-  const showInput = phase === "read" || phase === "active" || phase === "checking";
+  const showInput = phase === "read" || phase === "active";
 
   if (variant === "dock") {
     const t = current ? tierInfo(current.tier) : null;
@@ -333,7 +336,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                 }}
                 onKeyDown={onInputKey}
                 readOnly={phase !== "active"}
-                placeholder={phase === "read" ? `Read carefully… ${readLeft.toFixed(1)}` : phase === "checking" ? "Checking…" : "Type an answer…"}
+                placeholder={phase === "read" ? `Read carefully… ${readLeft.toFixed(1)}` : miss ? "Try again…" : "Type an answer…"}
                 autoComplete="off"
                 autoCorrect="off"
                 autoCapitalize="off"
@@ -345,11 +348,21 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                 data-lpignore="true"
                 aria-disabled={phase !== "active"}
               />
-              <button className="btn btn-gold px-5" disabled={phase !== "active" || !value.trim()} onClick={() => void lockIn(value, false)} aria-label="Lock in answer">
+              <button className="btn btn-gold px-5" disabled={phase !== "active" || !value.trim()} onClick={() => guess(value)} aria-label="Lock in answer">
                 GO
               </button>
             </div>
-            {phase === "active" && live.mult > 1 && (
+            {phase === "active" && miss && (
+              <div key={shakeKey} className="miss-shake -mt-1 flex flex-wrap items-center gap-2" role="status" aria-live="polite">
+                <p className="text-xs font-semibold text-crimson">“{miss.typed}” isn’t on the list. Keep trying!</p>
+                {miss.suggestion && (
+                  <button type="button" className="btn btn-sm text-xs" onClick={acceptSuggestion}>
+                    Did you mean <span className="font-black">{miss.suggestion.name}</span>?<span className="kbd hidden sm:inline">Tab</span>
+                  </button>
+                )}
+              </div>
+            )}
+            {phase === "active" && !miss && live.mult > 1 && (
               <p className="-mt-1 flex items-center gap-1 text-[11px] font-bold text-muted">
                 <Zap size={11} /> Lock in now for +{Math.round((live.mult - 1) * 100)}% · {live.label}
               </p>
@@ -434,8 +447,6 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                   <Zap size={11} />
                   {live.mult > 1 ? `+${Math.round((live.mult - 1) * 100)}% ${live.label}` : live.label}
                 </span>
-              ) : phase === "checking" ? (
-                <span className="pill bg-surface">Arbiter checking…</span>
               ) : (
                 <span className="pill bg-surface">Locked</span>
               )}
@@ -486,7 +497,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                 }}
                 onKeyDown={onInputKey}
                 readOnly={phase !== "active"}
-                placeholder={phase === "read" ? "READ CAREFULLY..." : phase === "checking" ? "Checking…" : "Type your deepest cut"}
+                placeholder={phase === "read" ? "READ CAREFULLY..." : miss ? "Try again" : "Type your deepest cut"}
                 autoComplete="off"
                 autoCorrect="off"
                 autoCapitalize="off"
@@ -501,7 +512,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
               <button
                 className="btn btn-gold"
                 disabled={phase !== "active" || !value.trim()}
-                onClick={() => void lockIn(value, false)}
+                onClick={() => guess(value)}
                 aria-label="Lock in answer"
               >
                 <CornerDownLeft size={18} />
@@ -509,6 +520,22 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
               </button>
             </div>
           </div>
+
+          {phase === "active" && miss && (
+            <div key={shakeKey} className="miss-shake flex flex-wrap items-center gap-2" role="status" aria-live="polite">
+              <p className="text-sm font-semibold text-crimson">
+                “{miss.typed}” isn’t on the list. Keep trying!
+              </p>
+              {miss.suggestion && (
+                <button type="button" className="btn text-sm" onClick={acceptSuggestion}>
+                  <span>
+                    Did you mean <span className="font-black">{miss.suggestion.name}</span>?
+                  </span>
+                  <span className="kbd hidden sm:inline">Tab</span>
+                </button>
+              )}
+            </div>
+          )}
 
           {phase === "reveal" && current && (
             <RevealOverlay

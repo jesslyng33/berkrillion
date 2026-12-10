@@ -15,7 +15,7 @@ import { BERKELEY_PROMPTS } from "@/data/berkeleyPrompts";
 import type { PackId, Prompt } from "@/data/schema";
 import { dayNumber, pacificDateKey, prettyDate, promptsForDate, randomPrompts, ROUNDS_PER_DAY } from "@/lib/dailySeed";
 import { divisionFor, pickGhost, type GhostMatch } from "@/lib/ranked";
-import { checkArbiter, feetFor, type RoundResult } from "@/lib/resolver";
+import { feetFor, type RoundResult } from "@/lib/resolver";
 import { setMuted } from "@/lib/sound";
 import { useGameStore, type RunMode, type RunSummary } from "@/store/useGameStore";
 
@@ -42,14 +42,12 @@ export default function Page() {
   const [finished, setFinished] = useState<{ results: RoundResult[]; summary: RunSummary } | null>(null);
   const [rankedOpen, setRankedOpen] = useState(false);
   const [archiveOpen, setArchiveOpen] = useState(false);
-  const [arbiter, setArbiter] = useState(false);
 
   const { mmr, streak, muted, theme, history, toggleMute, toggleTheme, recordRun } = useGameStore();
 
   useEffect(() => {
     setMounted(true);
     setTodayKey(pacificDateKey());
-    void checkArbiter().then(setArbiter);
     // Roll over to the new puzzle at Pacific midnight without a reload.
     const id = window.setInterval(() => setTodayKey(pacificDateKey()), 30000);
     return () => window.clearInterval(id);
@@ -202,7 +200,6 @@ export default function Page() {
           division={div}
           theme={theme}
           muted={muted}
-          arbiter={arbiter}
           promptCount={BERKELEY_PROMPTS.length}
           onStartToday={() => startDate(todayKey)}
           onGauntlet={startGauntlet}

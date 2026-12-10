@@ -1,0 +1,474 @@
+[
+ {
+  "name": "Invention Corps of Berkeley",
+  "website": "https://inventioncorps.org",
+  "kind": "official",
+  "team_page": "https://inventioncorps.framer.website/team",
+  "active": true,
+  "note": "Framer site (inventioncorps.org iframes inventioncorps.framer.website); 'Invention Corps of Berkeley'; apply page references Fall 2026; team page lists exec board + design leads."
+ },
+ {
+  "name": "Chec Consulting",
+  "website": null,
+  "kind": "none",
+  "team_page": null,
+  "active": null,
+  "note": "chec.berkeley.edu redirects to chec.studentorg.berkeley.edu which shows 'Website Unavailable'; no other site found. Possibly defunct."
+ },
+ {
+  "name": "Innovative Design",
+  "website": "https://innovativedesign.club",
+  "kind": "official",
+  "team_page": "https://innovativedesign.club/teams",
+  "active": true,
+  "note": "Innovative Design at Cal; footer (c) 2026; teams page by design/web/photo."
+ },
+ {
+  "name": "Design for America",
+  "website": "https://dfa.studentorg.berkeley.edu",
+  "kind": "berkeley.edu",
+  "team_page": "https://dfa.studentorg.berkeley.edu/#the-team",
+  "active": null,
+  "note": "DFA Berkeley site with team bios section, but no dates anywhere; bios look old. Recency unconfirmed."
+ },
+ {
+  "name": "Upsilon Pi Epsilon",
+  "website": "https://upe.cs.berkeley.edu",
+  "kind": "berkeley.edu",
+  "team_page": "https://upe.cs.berkeley.edu/officers/",
+  "active": null,
+  "note": "upe.berkeley.edu -> upe.cs.berkeley.edu; officers page latest board is Fall 2023 (stale). EECS also lists callink.berkeley.edu/organization/upe."
+ },
+ {
+  "name": "Eta Kappa Nu",
+  "website": "https://hkn.eecs.berkeley.edu",
+  "kind": "berkeley.edu",
+  "team_page": "https://hkn.eecs.berkeley.edu/about/officers",
+  "active": true,
+  "note": "HKN Mu Chapter; officers page shows Fall 2026; also /about/cmembers for committee members."
+ },
+ {
+  "name": "Computer Science Mentors",
+  "website": "https://csmentors.berkeley.edu",
+  "kind": "berkeley.edu",
+  "team_page": "https://csmentors.studentorg.berkeley.edu/#/team",
+  "active": true,
+  "note": "Redirects to csmentors.studentorg.berkeley.edu (JS app); Team page has Spring 2026 / Fall 2025 rosters."
+ },
+ {
+  "name": "Women in Computer Science and Electrical Engineering",
+  "website": "https://wicse.eecs.berkeley.edu",
+  "kind": "berkeley.edu",
+  "team_page": "https://wicse.eecs.berkeley.edu",
+  "active": true,
+  "note": "Graduate-student group; homepage lists 'Current Board (2026-27)' with co-presidents etc. (no separate team page). Cloudflare blocks curl; loads in a browser."
+ },
+ {
+  "name": "ANova",
+  "website": "https://www.berkeleyanova.org",
+  "kind": "official",
+  "team_page": "https://www.berkeleyanova.org/officer-team",
+  "active": true,
+  "note": "Berkeley ANova; 'Meet the team ... Fall 2026' exec board page."
+ },
+ {
+  "name": "Computer Science KickStart",
+  "website": "https://www.cskickstart.com",
+  "kind": "official",
+  "team_page": "https://www.cskickstart.com/about",
+  "active": true,
+  "note": "cs-kickstart.berkeley.edu is a dead studentorg site; current site cskickstart.com (via cskickstart.github.io redirect); About page lists lead directors/committees with class years 2028/2029."
+ },
+ {
+  "name": "Robotics@Berkeley",
+  "website": null,
+  "kind": "none",
+  "team_page": null,
+  "active": false,
+  "note": "EECS lists rab.berkeley.edu, which redirects to rab.studentorg.berkeley.edu 'Website Unavailable'. No current site found. Looks defunct."
+ },
+ {
+  "name": "FEMTech",
+  "website": "https://linktr.ee/femtechberkeley",
+  "kind": "linktree",
+  "team_page": null,
+  "active": null,
+  "note": "femtechberkeley.com now just redirects to Facebook page; Linktree's newest content is a Spring 2023 board application. Likely inactive."
+ },
+ {
+  "name": "Cloud at Cal",
+  "website": "https://sites.google.com/berkeley.edu/cloudatcal",
+  "kind": "official",
+  "team_page": null,
+  "active": null,
+  "note": "Club-run Google Site (berkeley.edu workspace). Events page's latest entries are FA23 retreats; no team page. Activity after 2023 not confirmed."
+ },
+ {
+  "name": "Generative AI at Berkeley",
+  "website": "https://linktr.ee/berkeleygenai",
+  "kind": "linktree",
+  "team_page": null,
+  "active": true,
+  "note": "Linktree ('Berkeley's largest Generative AI student organization') with application forms; it links berkeleygenai.com, which resolves but would not load (timeouts), so I could not check team page."
+ },
+ {
+  "name": "Association of Women in EE & CS",
+  "website": "https://awe.studentorg.berkeley.edu",
+  "kind": "berkeley.edu",
+  "team_page": "https://awe.studentorg.berkeley.edu/officers/",
+  "active": true,
+  "note": "awe.berkeley.edu -> studentorg site; 'Spring 2026 AWE-fficers' page."
+ },
+ {
+  "name": "Code the Change",
+  "website": "https://callink.berkeley.edu/organization/codethechange",
+  "kind": "callink",
+  "team_page": null,
+  "active": false,
+  "note": "Only a CalLink link (from EECS orgs page); Berkeley chapter coverage dates to 2014. linktr.ee/codethechange is Diablo Valley College, not Berkeley. Looks defunct."
+ },
+ {
+  "name": "Game Design and Development Club",
+  "website": "https://gamedesign.studentorg.berkeley.edu",
+  "kind": "berkeley.edu",
+  "team_page": "https://gamedesign.studentorg.berkeley.edu/staff",
+  "active": true,
+  "note": "gamedesign.berkeley.edu -> studentorg site 'GDD At Berkeley'; staff page lists Fall 2025 officers/decal staff."
+ },
+ {
+  "name": "Unmanned Aerial Vehicles at Berkeley",
+  "website": "https://uav.studentorg.berkeley.edu",
+  "kind": "berkeley.edu",
+  "team_page": null,
+  "active": null,
+  "note": "uav.berkeley.edu -> studentorg site 'UAVs at Berkeley'; no team page found (engineering-team 404) and no dates on site."
+ },
+ {
+  "name": "Formula Electric at Berkeley",
+  "website": "https://ev.studentorg.berkeley.edu",
+  "kind": "berkeley.edu",
+  "team_page": "https://ev.studentorg.berkeley.edu/leadership/",
+  "active": true,
+  "note": "ev.berkeley.edu -> studentorg site; (c) 2026; leadership + /teams pages."
+ },
+ {
+  "name": "Design Engineering Collaborative",
+  "website": "https://dec.studentorg.berkeley.edu",
+  "kind": "berkeley.edu",
+  "team_page": "https://dec.studentorg.berkeley.edu/about.html#team",
+  "active": null,
+  "note": "Site has an 'Our team' section but no dates at all (founding story from 2012). Recency unconfirmed."
+ },
+ {
+  "name": "Berkeley Business Society",
+  "website": "https://www.berkeleybusinesssociety.com",
+  "kind": "official",
+  "team_page": null,
+  "active": true,
+  "note": "BBS consulting club (est. 2005); Fall 2026 recruitment timeline. No public team/members page found."
+ },
+ {
+  "name": "Phi Beta Lambda",
+  "website": "https://pbl.studentorg.berkeley.edu",
+  "kind": "berkeley.edu",
+  "team_page": "https://pbl.studentorg.berkeley.edu/leadership.html",
+  "active": true,
+  "note": "Berkeley PBL (pbl.berkeley.edu redirects here); leadership page lists co-presidents etc.; 2026 dates on site."
+ },
+ {
+  "name": "Entrepreneurs at Berkeley",
+  "website": "https://www.entrepreneursatberkeley.com",
+  "kind": "official",
+  "team_page": null,
+  "active": true,
+  "note": "Entrepreneurs @ Berkeley; Spring/Fall 2026 content. /founders and /directory are startup/founder listings, not an exec roster; no team page."
+ },
+ {
+  "name": "Latin Business Student Association",
+  "website": "https://linktr.ee/ucblbsa",
+  "kind": "linktree",
+  "team_page": null,
+  "active": null,
+  "note": "Only find was the Linktree, whose newest item is a 2021-22 calendar; ucblbsa.com is a domain for sale. Haas still lists LBSA as a current HSO. Recency unconfirmed."
+ },
+ {
+  "name": "Middle Eastern Business Association",
+  "website": "https://www.middleeasternbusinessassociation.org",
+  "kind": "official",
+  "team_page": "https://www.middleeasternbusinessassociation.org/exec",
+  "active": true,
+  "note": "Found via linktr.ee/ucbmeba; 'Spring '26 class' post; exec page."
+ },
+ {
+  "name": "Haas Undergrad Black Business Association",
+  "website": "https://linktr.ee/ucbhubba",
+  "kind": "linktree",
+  "team_page": null,
+  "active": true,
+  "note": "Linktree has SP26 consulting fellowship + content team applications. ucbhubba.com exists but rendered blank. No team page."
+ },
+ {
+  "name": "Pride Business Association",
+  "website": "https://linktr.ee/ucbpba",
+  "kind": "linktree",
+  "team_page": null,
+  "active": null,
+  "note": "Linktree ucbpba only; links are Spring 2024 intramural sign-ups. No website/team page. Recency after 2024 unconfirmed."
+ },
+ {
+  "name": "Berkeley Entrepreneurs Association",
+  "website": null,
+  "kind": "none",
+  "team_page": null,
+  "active": null,
+  "note": "Source domain bea.berkeley.edu does not resolve; no other site found. (This is a Haas MBA club; search budget ran out before I could look further.)"
+ },
+ {
+  "name": "Diversity and Inclusion in Real Estate",
+  "website": null,
+  "kind": "none",
+  "team_page": null,
+  "active": null,
+  "note": "No site found (domain guesses failed; Linktree rate-limited). Haas lists it as a current HSO."
+ },
+ {
+  "name": "Muslims of Haas",
+  "website": "https://muslimsofhaas.org",
+  "kind": "official",
+  "team_page": null,
+  "active": true,
+  "note": "Club site (also muslimsofhaas.com, (c) 2026); Linktree has Luma events (Bain fireside chat). Membership page but no team page."
+ },
+ {
+  "name": "Partnership for Pre-Professional Pilipinxs",
+  "website": null,
+  "kind": "none",
+  "team_page": null,
+  "active": null,
+  "note": "No site found (domain guesses failed; Linktree rate-limited). Haas lists it as a current HSO."
+ },
+ {
+  "name": "ImagiCal",
+  "website": null,
+  "kind": "none",
+  "team_page": null,
+  "active": null,
+  "note": "No site found. linktr.ee/imagical is an unrelated marketing agency. Haas lists it as a current HSO."
+ },
+ {
+  "name": "Sigma Eta Pi",
+  "website": null,
+  "kind": "none",
+  "team_page": null,
+  "active": null,
+  "note": "Input source sepwebsite.vercel.app is SEP at UC Irvine, NOT Berkeley. I found no Berkeley SEP chapter site; it may have no Berkeley chapter."
+ },
+ {
+  "name": "Berkeley Venture Capital",
+  "website": "https://linktr.ee/berkeleyvc",
+  "kind": "linktree",
+  "team_page": null,
+  "active": true,
+  "note": "Linktree 'Berkeley Venture Capital' (demo day RSVP, info sessions); it links berkeleyventurecapital.org, which no longer resolves (DNS). No team page."
+ },
+ {
+  "name": "Startup@Berkeley",
+  "website": "https://startup.studentorg.berkeley.edu",
+  "kind": "berkeley.edu",
+  "team_page": null,
+  "active": null,
+  "note": "startup.berkeley.edu -> studentorg site; static resource directory (incubators, clubs), undated, with old links. Looks unmaintained."
+ },
+ {
+  "name": "American Medical Student Association",
+  "website": "https://linktr.ee/berkeleyamsa",
+  "kind": "linktree",
+  "team_page": null,
+  "active": true,
+  "note": "Berkeley Premedical Chapter; Linktree created 2025 with project links. CalLink: https://callink.berkeley.edu/organization/amsa . No team page."
+ },
+ {
+  "name": "Global Medical Brigades",
+  "website": "https://gmb.studentorg.berkeley.edu",
+  "kind": "berkeley.edu",
+  "team_page": null,
+  "active": null,
+  "note": "Studentorg site currently returns a WordPress error (HTTP 500). Recency unconfirmed. Possibly merged into Global Health Brigades."
+ },
+ {
+  "name": "Pre-Medical Honor Society",
+  "website": "https://ucbpmhs.org",
+  "kind": "official",
+  "team_page": "https://www.ucbpmhs.org/team",
+  "active": true,
+  "note": "Found via linktr.ee/ucbpmhs; Linktree has a Spring 2027 prospective member form; /team and /members pages."
+ },
+ {
+  "name": "Cal Pre-Dental Society",
+  "website": null,
+  "kind": "none",
+  "team_page": null,
+  "active": null,
+  "note": "No site found; studentorg/OCF/domain guesses all failed and Linktree was rate-limited."
+ },
+ {
+  "name": "PILLS",
+  "website": "https://www.ocf.berkeley.edu/~pills",
+  "kind": "berkeley.edu",
+  "team_page": "https://www.ocf.berkeley.edu/~pills/officers.html",
+  "active": true,
+  "note": "OCF-hosted club site; officers page has 2025-2026 exec board, with archived past boards."
+ },
+ {
+  "name": "American Medical Women's Association",
+  "website": "https://www.amwaberkeley.org",
+  "kind": "official",
+  "team_page": "https://www.amwaberkeley.org/meet-our-team",
+  "active": true,
+  "note": "Found via linktr.ee/amwaberkeley (Fall 2026 feedback form); team page lists officers + committee heads."
+ },
+ {
+  "name": "Pilipino Association for Health Careers",
+  "website": "https://linktr.ee/ucbpahc",
+  "kind": "linktree",
+  "team_page": null,
+  "active": true,
+  "note": "Linktree 'UCB PAHC' (PAHCtillion 2026). No website or team page found. CalLink: https://callink.berkeley.edu/organization/pahc"
+ },
+ {
+  "name": "Cal Undergraduate Public Health Coalition",
+  "website": "https://linktr.ee/caluphc",
+  "kind": "linktree",
+  "team_page": null,
+  "active": true,
+  "note": "Linktree @calUPHC with a current coffee-chat link. Old site caluphc.com is now a parked domain. No team page."
+ },
+ {
+  "name": "Global Public Health Brigades",
+  "website": "https://callink.berkeley.edu/organization/globalhealthbrigadesatberk",
+  "kind": "callink",
+  "team_page": null,
+  "active": null,
+  "note": "No separate Public Health Brigades site found. The Berkeley Global Brigades chapter appears on CalLink as 'Global Health Brigades at Berkeley'. CalLink needs login, so not verified."
+ },
+ {
+  "name": "Project RISHI",
+  "website": "https://ucbprojectrishi.org",
+  "kind": "official",
+  "team_page": "https://ucbprojectrishi.org/about",
+  "active": true,
+  "note": "'Project RISHI, The Berkeley Chapter' (c) 2026; About page has an 'Our Team' section."
+ },
+ {
+  "name": "GlobeMed",
+  "website": "https://callink.berkeley.edu/organization/globemed",
+  "kind": "callink",
+  "team_page": null,
+  "active": null,
+  "note": "Only CalLink found (from UCGHI list). CalLink needs login, so recency not verified."
+ },
+ {
+  "name": "Pre-Nursing Society at Cal",
+  "website": "http://berkeleypns.weebly.com",
+  "kind": "official",
+  "team_page": "http://berkeleypns.weebly.com/board-members.html",
+  "active": true,
+  "note": "Weebly site linked from linktr.ee/prenursingsociety (Linktree active with biweekly meetings). Board page newest roster is 2024-2025."
+ },
+ {
+  "name": "Cal Pre-Vet Club",
+  "website": "https://sites.google.com/view/calpvc/home",
+  "kind": "official",
+  "team_page": "https://sites.google.com/view/calpvc/officers",
+  "active": true,
+  "note": "Club Google Site linked from linktr.ee/calprevet; 2026-2027 officer board."
+ },
+ {
+  "name": "Foresight Pre-Optometry Club",
+  "website": "https://foresight.studentorg.berkeley.edu",
+  "kind": "berkeley.edu",
+  "team_page": "https://foresight.studentorg.berkeley.edu/officers/",
+  "active": true,
+  "note": "foresight.berkeley.edu -> studentorg WordPress site, 2026 content; officers page exists (sparse text, may be images). Linktree: linktr.ee/ucbforesight."
+ },
+ {
+  "name": "Student Health Advisory Committee",
+  "website": "https://uhs.berkeley.edu/shac",
+  "kind": "berkeley.edu",
+  "team_page": "https://uhs.berkeley.edu/shac",
+  "active": true,
+  "note": "UHS-run committee page; lists 2026-27 SHAC members and meeting dates. NOTE: 'SHAC' in the UCGHI source PDF is actually Sustainable Housing at California, a different club."
+ },
+ {
+  "name": "Asian Community Health",
+  "website": "https://ach.studentorg.berkeley.edu",
+  "kind": "berkeley.edu",
+  "team_page": "https://ach.studentorg.berkeley.edu/#our%20team",
+  "active": true,
+  "note": "Founded 2023; Spring 2026 content; 'Our Team' section on homepage."
+ },
+ {
+  "name": "Partners In Health Engage Berkeley",
+  "website": "https://callink.berkeley.edu/organization/pih-engage-berkeley",
+  "kind": "callink",
+  "team_page": null,
+  "active": null,
+  "note": "Only CalLink found (UCGHI list). Linktree rate-limited. CalLink needs login, so not verified."
+ },
+ {
+  "name": "Berkeley Medical Journal",
+  "website": "https://callink.berkeley.edu/organization/berkeleymedicaljournal",
+  "kind": "callink",
+  "team_page": null,
+  "active": null,
+  "note": "bmj.berkeley.edu -> bmj.studentorg.berkeley.edu 'Website Unavailable'. Only CalLink remains (listed as 'Issues: Berkeley Medical Journal' DeCal). Not verified."
+ },
+ {
+  "name": "Students vs Pandemics",
+  "website": "https://www.studentsvspandemics.com/berkeley-chapter",
+  "kind": "official",
+  "team_page": null,
+  "active": true,
+  "note": "Berkeley chapter page on the national SvP site (Fall 2026 schedule), linked from linktr.ee/berkeleysvp. That site's leadership page is UCLA's, so there's no Berkeley team page."
+ },
+ {
+  "name": "Black Advocates for Equity in Health",
+  "website": "https://callink.berkeley.edu/organization/blackadvocatesforequityinhealth",
+  "kind": "callink",
+  "team_page": null,
+  "active": null,
+  "note": "School of Public Health group (founded 2018); only CalLink found. Not verified."
+ },
+ {
+  "name": "Minorities in Health Conference",
+  "website": "https://callink.berkeley.edu/organization/minoritiesinhealthconference",
+  "kind": "callink",
+  "team_page": null,
+  "active": null,
+  "note": "Annual conference co-hosted by BSHA/CHE/PAHC/AAPIHRG/Cal UPHC; only CalLink found. Not verified."
+ },
+ {
+  "name": "United for Health",
+  "website": "https://callink.berkeley.edu/organization/unitedforhealthberkeley",
+  "kind": "callink",
+  "team_page": null,
+  "active": null,
+  "note": "'United for Health at Berkeley' (Hope on the Go clinics); only CalLink found. Not verified."
+ },
+ {
+  "name": "Global Health Brigades",
+  "website": "https://callink.berkeley.edu/organization/globalhealthbrigadesatberk",
+  "kind": "callink",
+  "team_page": null,
+  "active": null,
+  "note": "Only CalLink found (same chapter as the Global Public Health Brigades entry). Not verified."
+ },
+ {
+  "name": "The Period Project",
+  "website": "https://callink.berkeley.edu/organization/theperiodprojectatberkeley",
+  "kind": "callink",
+  "team_page": null,
+  "active": null,
+  "note": "Only CalLink found. theperiodproject.org is not the Berkeley chapter. Not verified."
+ }
+]
