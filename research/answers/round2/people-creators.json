@@ -1,0 +1,539 @@
+{
+  "category": "people",
+  "strategy": {
+    "general": "Public figures only. Tier by how fast a typical current Cal undergrad would name them in 25 seconds: national fame plus a recent Cal tie means Plankton; known on campus means Schooler/Rare; office-holders and history means Deep Cut. Search budget ran out mid-task, so verification leans on Wikipedia and official sites.",
+    "One in a Krillion": "A fun, genuinely obscure insider pick (e.g. the Squelch humor mag).",
+    "Deep Cut": "Names only campus insiders or history buffs know: ASUC presidents, small creators, historic students.",
+    "Rare": "Real coverage but not top-of-mind: niche creators, mid-profile athletes, city-council students.",
+    "Schooler": "Well-known creators or athletes a sports/online-savvy student knows.",
+    "Too Clever": "The 'gotcha, they went to Cal' flex (Huberman) or the textbook-history pick (Mario Savio).",
+    "Plankton": "The first answers out of everyone's mouth (Daily Cal, DougDoug, Fernando Mendoza)."
+  },
+  "prompts": {
+    "people-berkeley-microinfluencer": {
+      "text": "Name a Berkeley microinfluencer",
+      "strategy": "The real universe is current students and recent alumni with 10k–500k followers posting Berkeley content. Few of them have coverage a fetcher can verify: Daily Cal and Berkeleyside returned 429, TikTok/Instagram can't be read, and the web-search budget was exhausted. The pool is deliberately thin. The owner should add creators the community actually names, each with a profile link showing follower scale.",
+      "answers": [
+        {
+          "name": "Angelica Song",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "Berkeley student TikToker; ~100K TikTok followers as a junior (2020), later ~110K. Source page returned 403 to the fetcher, so the details come from the search result snippet.",
+          "source": "https://www.collegemagazine.com/?p=118649"
+        },
+        {
+          "name": "Aimee La Joie",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "aimee lajoie"
+          ],
+          "note": "Actress and TikToker (~122K TikTok followers, 2026). Cal film studies BA 2012. Her content isn't Berkeley-specific, so she's a stretch for 'micro'.",
+          "source": "https://en.wikipedia.org/wiki/Aimee_La_Joie"
+        },
+        {
+          "name": "ZDoggMD",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "zdogg",
+            "zdoggmd",
+            "zubin damania",
+            "dr. zdogg"
+          ],
+          "note": "Zubin Damania, Cal BS 1994. Doctor-comedian YouTuber with ~481K subscribers: technically 'micro' scale, but an old alum, not a college-life creator.",
+          "source": "https://en.wikipedia.org/wiki/ZDoggMD"
+        }
+      ],
+      "rejected": [
+        {
+          "name": "DougDoug",
+          "reason": "3M+ followers; far beyond micro scale (counted under content creator)"
+        },
+        {
+          "name": "Hannah Hart",
+          "reason": "2M+ subscribers; not micro (counted under content creator)"
+        },
+        {
+          "name": "Spencer (@spencerwuah)",
+          "reason": "Listed in a Her Campus Berkeley 'TikTokers to follow' piece, but no full name, follower count or confirmed Berkeley tie could be verified"
+        },
+        {
+          "name": "Grace Tulevech (@tulevech)",
+          "reason": "Same Her Campus list; follower scale and Berkeley tie unverified"
+        }
+      ]
+    },
+    "people-berkeley-content-creator": {
+      "text": "Name a Berkeley content creator",
+      "strategy": "Any public creator with a verified Cal tie, plus campus media. Plankton = the Daily Cal and the biggest alum creator. Schooler = other big alum YouTubers and campus media. Rare = niche alumni creators and student publications. Deep Cut = small creators. OiK = the Squelch. Too Clever = Huberman (people love that he went to Cal).",
+      "answers": [
+        {
+          "name": "The Daily Californian",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "daily cal",
+            "the daily cal",
+            "dailycal",
+            "daily californian"
+          ],
+          "note": "Independent student newspaper of UC Berkeley, independent since 1971.",
+          "source": "https://en.wikipedia.org/wiki/The_Daily_Californian"
+        },
+        {
+          "name": "DougDoug",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "doug doug",
+            "doug wreden",
+            "douglas wreden"
+          ],
+          "note": "Twitch/YouTube streamer (~3.15M YT, 1.2M Twitch). Cal CS BA.",
+          "source": "https://en.wikipedia.org/wiki/DougDoug"
+        },
+        {
+          "name": "Andrew Huberman",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "huberman",
+            "huberman lab"
+          ],
+          "note": "Huberman Lab podcast. MA in psychology from Berkeley (2000). The 'actually he went to Cal' flex.",
+          "source": "https://en.wikipedia.org/wiki/Andrew_Huberman"
+        },
+        {
+          "name": "Hannah Hart",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "harto",
+            "my drunk kitchen"
+          ],
+          "note": "YouTube 'My Drunk Kitchen' / Harto (~2.15M subs). Cal BA 2009.",
+          "source": "https://en.wikipedia.org/wiki/Hannah_Hart"
+        },
+        {
+          "name": "Robert Reich",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "reich",
+            "inequality media"
+          ],
+          "note": "Goldman School professor emeritus. Substack with 1M+ subscribers, YouTube ~1.4M.",
+          "source": "https://en.wikipedia.org/wiki/Robert_Reich"
+        },
+        {
+          "name": "The Daily Clog",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "clog",
+            "the clog",
+            "daily clog"
+          ],
+          "note": "The Daily Cal's student-life blog, launched 2006.",
+          "source": "https://en.wikipedia.org/wiki/The_Daily_Californian"
+        },
+        {
+          "name": "KALX",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "kalx 90.7",
+            "kalx radio",
+            "90.7 kalx"
+          ],
+          "note": "Student/community radio on 90.7 FM, licensed to the university.",
+          "source": "https://en.wikipedia.org/wiki/KALX"
+        },
+        {
+          "name": "Samin Nosrat",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "salt fat acid heat",
+            "samin"
+          ],
+          "note": "Cal English alum. Netflix's Salt Fat Acid Heat and the Home Cooking podcast.",
+          "source": "https://en.wikipedia.org/wiki/Samin_Nosrat"
+        },
+        {
+          "name": "Berkeley Political Review",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "bpr",
+            "berkeley political review"
+          ],
+          "note": "Student political magazine.",
+          "source": "https://berkeleypoliticalreview.org/"
+        },
+        {
+          "name": "The Berkeley Forum",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "berkeley forum"
+          ],
+          "note": "Student-run speaker series that livestreams its talks.",
+          "source": "https://berkeleyforum.org/"
+        },
+        {
+          "name": "ZDoggMD",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "zdogg",
+            "zdoggmd",
+            "zubin damania"
+          ],
+          "note": "Doctor-comedian YouTuber (~481K). Cal BS 1994.",
+          "source": "https://en.wikipedia.org/wiki/ZDoggMD"
+        },
+        {
+          "name": "Aimee La Joie",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "aimee lajoie"
+          ],
+          "note": "Actress and TikToker (~122K). Cal 2012.",
+          "source": "https://en.wikipedia.org/wiki/Aimee_La_Joie"
+        },
+        {
+          "name": "Angelica Song",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "Berkeley student TikToker, ~100K followers (2020).",
+          "source": "https://www.collegemagazine.com/?p=118649"
+        },
+        {
+          "name": "The Heuristic Squelch",
+          "tier": "One in a Krillion",
+          "points": 100,
+          "aliases": [
+            "squelch",
+            "heuristic squelch",
+            "the squelch"
+          ],
+          "note": "Cal's student humor magazine, hosted by the OCF. Fun, deep insider pick.",
+          "source": "https://www.squelched.com/"
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Michelle Khare",
+          "reason": "Dartmouth, not Berkeley"
+        },
+        {
+          "name": "Cody Ko",
+          "reason": "Duke"
+        },
+        {
+          "name": "Disguised Toast",
+          "reason": "Waterloo"
+        },
+        {
+          "name": "Scarra",
+          "reason": "Texas A&M"
+        },
+        {
+          "name": "Hrishikesh Hirway",
+          "reason": "Yale (Samin Nosrat's co-host)"
+        },
+        {
+          "name": "UC Berkeley Memes for Edgy Teens",
+          "reason": "Very likely valid (famous Cal meme Facebook group) but no source could be fetched; add once sourced"
+        },
+        {
+          "name": "Berkeley Barb",
+          "reason": "1960s–70s Berkeley city counterculture paper, not a UC Berkeley outlet"
+        }
+      ]
+    },
+    "people-berkeley-student-everyone-knows": {
+      "text": "Name a Berkeley student everyone knows",
+      "strategy": "Students or recent students (about 2018 onward) with press coverage. Plankton = star football players of the last few years. Schooler = basketball/swim/golf stars with pro or Olympic profiles. Rare = less-famous athletes, two-term ASUC president, youngest councilmember. Deep Cut = other recent ASUC presidents and historic students who had national coverage. Too Clever = Mario Savio. No OiK: the 'Naked Guy' was considered but kept in Deep Cut because of his tragic end.",
+      "answers": [
+        {
+          "name": "Fernando Mendoza",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "mendoza",
+            "nando mendoza"
+          ],
+          "note": "Cal QB 2022–24. Transferred to Indiana and won the 2025 Heisman.",
+          "source": "https://en.wikipedia.org/wiki/Fernando_Mendoza"
+        },
+        {
+          "name": "Jaydn Ott",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "ott"
+          ],
+          "note": "Cal RB 2022–24. Led the Pac-12 in rushing in 2023, then transferred to Oklahoma.",
+          "source": "https://en.wikipedia.org/wiki/Jaydn_Ott"
+        },
+        {
+          "name": "Jaylon Tyson",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "tyson"
+          ],
+          "note": "Cal basketball 2023–24, then 20th pick to the Cavaliers.",
+          "source": "https://en.wikipedia.org/wiki/Jaylon_Tyson"
+        },
+        {
+          "name": "Andrej Stojaković",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "andrej stojakovic",
+            "stojakovic"
+          ],
+          "note": "Cal basketball 2024–25 (17.9 ppg). Transferred from Stanford, then left for Illinois.",
+          "source": "https://en.wikipedia.org/wiki/Andrej_Stojakovi%C4%87"
+        },
+        {
+          "name": "Justin Pippen",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "pippen"
+          ],
+          "note": "Cal guard 2025–26, son of Scottie Pippen.",
+          "source": "https://en.wikipedia.org/wiki/Justin_Pippen"
+        },
+        {
+          "name": "Jaron-Keawe Sagapolutele",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "jaron sagapolutele",
+            "sagapolutele",
+            "jks"
+          ],
+          "note": "Cal's 2025 starting QB, an Oregon transfer.",
+          "source": "https://en.wikipedia.org/wiki/2025_California_Golden_Bears_football_team"
+        },
+        {
+          "name": "Jack Alexy",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "alexy"
+          ],
+          "note": "Cal swimmer 2023–24. Olympic gold in the 4x100 free relay, Paris 2024.",
+          "source": "https://en.wikipedia.org/wiki/Jack_Alexy"
+        },
+        {
+          "name": "Jaylen Brown",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "jaylen"
+          ],
+          "note": "One season at Cal (2015–16); 2024 NBA Finals MVP. Borderline 'recent'.",
+          "source": "https://en.wikipedia.org/wiki/Jaylen_Brown"
+        },
+        {
+          "name": "Collin Morikawa",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "morikawa"
+          ],
+          "note": "Cal golf 2015–19; won the 2020 PGA Championship and the 2021 Open.",
+          "source": "https://en.wikipedia.org/wiki/Collin_Morikawa"
+        },
+        {
+          "name": "Rigel Robinson",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "rigel"
+          ],
+          "note": "Former ASUC external affairs VP. Elected at 22 as the youngest Berkeley councilmember (2018–24).",
+          "source": "https://en.wikipedia.org/wiki/Rigel_Robinson"
+        },
+        {
+          "name": "Nohl Williams",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "nohl"
+          ],
+          "note": "Cal DB 2024: kick-return TD and a pick-six vs Miami.",
+          "source": "https://en.wikipedia.org/wiki/2024_California_Golden_Bears_football_team"
+        },
+        {
+          "name": "Kendrick Raphael",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "raphael"
+          ],
+          "note": "Cal's lead RB in 2025.",
+          "source": "https://en.wikipedia.org/wiki/2025_California_Golden_Bears_football_team"
+        },
+        {
+          "name": "Dai Dai Ames",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "daidai ames",
+            "dai-dai ames"
+          ],
+          "note": "Cal's leading scorer in 2025–26.",
+          "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_California_Golden_Bears_men%27s_basketball_team"
+        },
+        {
+          "name": "Ryan Murphy",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "murphy"
+          ],
+          "note": "Cal backstroker; NCAA champion 2014–17 and 5x Olympic gold medalist.",
+          "source": "https://en.wikipedia.org/wiki/Ryan_Murphy_(swimmer)"
+        },
+        {
+          "name": "Chaka Tellem",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "tellem"
+          ],
+          "note": "Two-term ASUC President (2021–23).",
+          "source": "https://en.wikipedia.org/wiki/Associated_Students_of_the_University_of_California"
+        },
+        {
+          "name": "Sydney Roberts",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "ASUC President 2023–24.",
+          "source": "https://en.wikipedia.org/wiki/Associated_Students_of_the_University_of_California"
+        },
+        {
+          "name": "Shri Gopal",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "ASUC President 2024–25.",
+          "source": "https://en.wikipedia.org/wiki/Associated_Students_of_the_University_of_California"
+        },
+        {
+          "name": "Abigail Verino",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "ASUC President 2025–26.",
+          "source": "https://en.wikipedia.org/wiki/Associated_Students_of_the_University_of_California"
+        },
+        {
+          "name": "Margaret Solomon",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "ASUC President 2026–27.",
+          "source": "https://en.wikipedia.org/wiki/Associated_Students_of_the_University_of_California"
+        },
+        {
+          "name": "Victoria Vera",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "ASUC President 2020–21.",
+          "source": "https://en.wikipedia.org/wiki/Associated_Students_of_the_University_of_California"
+        },
+        {
+          "name": "Amma Sarkodee-Adoo",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "amma sarkodee adoo"
+          ],
+          "note": "ASUC President 2019–20.",
+          "source": "https://en.wikipedia.org/wiki/Associated_Students_of_the_University_of_California"
+        },
+        {
+          "name": "Patty Hearst",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "patricia hearst"
+          ],
+          "note": "Berkeley art-history sophomore when the SLA kidnapped her in 1974. A historical pick.",
+          "source": "https://en.wikipedia.org/wiki/Patty_Hearst"
+        },
+        {
+          "name": "Ed Roberts",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "edward roberts"
+          ],
+          "note": "Admitted 1962, lived in Cowell Hospital, led the 'Rolling Quads'; father of the independent living movement.",
+          "source": "https://en.wikipedia.org/wiki/Ed_Roberts_(activist)"
+        },
+        {
+          "name": "Andrew Martinez",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "the naked guy",
+            "naked guy"
+          ],
+          "note": "'The Naked Guy' (1992). His case led to UC's 1992 public-nudity ban; he was parodied in PCU. Died 2006.",
+          "source": "https://en.wikipedia.org/wiki/The_Naked_Guy"
+        },
+        {
+          "name": "Mario Savio",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "savio"
+          ],
+          "note": "Free Speech Movement leader (1964); the Sproul steps are named for him. The history-buff 'clever' pick.",
+          "source": "https://en.wikipedia.org/wiki/Mario_Savio"
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Aaron Rodgers / Marshawn Lynch / Jared Goff",
+          "reason": "Alumni from 2004–2015, not recent students; they belong to the famous-alum and football prompts"
+        },
+        {
+          "name": "Oski",
+          "reason": "Mascot, not a student"
+        },
+        {
+          "name": "Cecilia Lunaparra",
+          "reason": "Confirmed as District 7 councilmember, but her student status couldn't be verified (Berkeleyside rate-limited); likely valid, add once sourced"
+        },
+        {
+          "name": "Jaskaran Singh",
+          "reason": "2022 Jeopardy! College Champion attended UT Austin, not Berkeley"
+        },
+        {
+          "name": "Wally Adeyemo",
+          "reason": "ASUC President 2001–02; not a recent student"
+        },
+        {
+          "name": "Aravind Srinivas",
+          "reason": "Berkeley PhD not confirmed on the fetched page; also more of a famous founder than a 'student'"
+        }
+      ]
+    }
+  }
+}

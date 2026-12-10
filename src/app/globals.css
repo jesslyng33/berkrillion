@@ -190,3 +190,16 @@ body {
   .urgent { animation: none; }
   * { scroll-behavior: auto !important; }
 }
+
+/* Wrong guess: a quick shake on the feedback line (the input itself never remounts). */
+@keyframes miss-shake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-6px); }
+  40%, 80% { transform: translateX(6px); }
+}
+.miss-shake {
+  animation: miss-shake 0.32s ease-in-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .miss-shake { animation: none; }
+}

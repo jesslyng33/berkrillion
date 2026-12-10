@@ -1,0 +1,4405 @@
+{
+ "prompts": {
+  "people-famous-berkeley-alum": {
+   "new_answers": [
+    {
+     "name": "Andrew Ng",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "ng"
+     ],
+     "note": "Co-founder of Coursera, Google Brain, Landing AI; PhD CS Berkeley 2002",
+     "source": "https://en.wikipedia.org/wiki/Andrew_Ng"
+    },
+    {
+     "name": "Andy Grove",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "andrew grove",
+      "grove"
+     ],
+     "note": "Intel CEO/chairman (3rd employee); PhD chem eng 1963",
+     "source": "https://en.wikipedia.org/wiki/Andrew_Grove"
+    },
+    {
+     "name": "Yahya Abdul-Mateen II",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "yahya abdul-mateen",
+      "abdul-mateen"
+     ],
+     "note": "Actor (Aquaman's Black Manta, Watchmen); B.Arch.; Cal track & field",
+     "source": "https://en.wikipedia.org/wiki/Yahya_Abdul-Mateen_II"
+    },
+    {
+     "name": "Brenda Song",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "note": "Actress (Suite Life of Zack & Cody); B.A. 2009",
+     "source": "https://en.wikipedia.org/wiki/Brenda_Song"
+    },
+    {
+     "name": "Louis Sachar",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "sachar"
+     ],
+     "note": "Author of Holes and Wayside School; B.A. economics 1976",
+     "source": "https://en.wikipedia.org/wiki/Louis_Sachar"
+    },
+    {
+     "name": "Tony Gonzalez",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "note": "Hall of Fame NFL tight end; played Cal football and basketball 1994–96",
+     "source": "https://en.wikipedia.org/wiki/Tony_Gonzalez"
+    },
+    {
+     "name": "Jann Wenner",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "wenner",
+      "rolling stone"
+     ],
+     "note": "Co-founder of Rolling Stone; attended Berkeley, dropped out 1966",
+     "source": "https://en.wikipedia.org/wiki/Jann_Wenner"
+    },
+    {
+     "name": "Michael Milken",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "milken"
+     ],
+     "note": "Junk-bond financier; founded Milken Institute; B.S. 1968",
+     "source": "https://en.wikipedia.org/wiki/Michael_Milken"
+    },
+    {
+     "name": "Sanjay Mehrotra",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "mehrotra",
+      "sandisk"
+     ],
+     "note": "SanDisk co-founder, Micron CEO; B.S./M.S. EECS",
+     "source": "https://en.wikipedia.org/wiki/Sanjay_Mehrotra"
+    },
+    {
+     "name": "Mitchell Baker",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "mozilla"
+     ],
+     "note": "Co-founder/chair of Mozilla Foundation & Corp; B.A. 1979, J.D. 1987",
+     "source": "https://en.wikipedia.org/wiki/Mitchell_Baker"
+    },
+    {
+     "name": "J. Paul Getty",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "paul getty",
+      "getty",
+      "getty oil"
+     ],
+     "note": "Founder of Getty Oil; attended Berkeley before Oxford",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_business"
+    },
+    {
+     "name": "Shantanu Narayen",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "narayen"
+     ],
+     "note": "Adobe CEO; MBA Haas 1993",
+     "source": "https://en.wikipedia.org/wiki/Shantanu_Narayen"
+    },
+    {
+     "name": "Paul Otellini",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "otellini"
+     ],
+     "note": "Intel CEO 2005–13; MBA Haas 1974",
+     "source": "https://en.wikipedia.org/wiki/Paul_Otellini"
+    },
+    {
+     "name": "Ashley Judd",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "judd"
+     ],
+     "note": "Actress; enrolled in Goldman School of Public Policy PhD program 2016",
+     "source": "https://en.wikipedia.org/wiki/Ashley_Judd"
+    },
+    {
+     "name": "Sanaa Lathan",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "lathan"
+     ],
+     "note": "Actress (Love & Basketball); B.A. 1992",
+     "source": "https://en.wikipedia.org/wiki/Sanaa_Lathan"
+    },
+    {
+     "name": "Philip K. Dick",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "philip k dick",
+      "philip dick",
+      "pkd"
+     ],
+     "note": "Sci-fi author (Blade Runner source); attended Berkeley briefly",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_arts_and_media"
+    },
+    {
+     "name": "Terry McMillan",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "mcmillan"
+     ],
+     "note": "Author of Waiting to Exhale; B.A. 1986",
+     "source": "https://en.wikipedia.org/wiki/Terry_McMillan"
+    },
+    {
+     "name": "Allen Ginsberg",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "ginsberg"
+     ],
+     "note": "Beat poet (Howl); did graduate study at UC Berkeley",
+     "source": "https://en.wikipedia.org/wiki/Allen_Ginsberg"
+    },
+    {
+     "name": "Amy Tan",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Author of The Joy Luck Club; took doctoral courses in linguistics at Berkeley",
+     "source": "https://en.wikipedia.org/wiki/Amy_Tan"
+    },
+    {
+     "name": "Scott Adams",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Dilbert cartoonist; MBA 1986",
+     "source": "https://en.wikipedia.org/wiki/Scott_Adams"
+    },
+    {
+     "name": "Edith Head",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "8-time Oscar-winning costume designer; B.A. 1919",
+     "source": "https://en.wikipedia.org/wiki/Edith_Head"
+    },
+    {
+     "name": "Adam Duritz",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "duritz"
+     ],
+     "note": "Counting Crows lead singer; attended Berkeley",
+     "source": "https://en.wikipedia.org/wiki/Adam_Duritz"
+    },
+    {
+     "name": "Stephan Jenkins",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Third Eye Blind frontman; B.A. English 1987",
+     "source": "https://en.wikipedia.org/wiki/Stephan_Jenkins"
+    },
+    {
+     "name": "Susanna Hoffs",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "hoffs"
+     ],
+     "note": "The Bangles lead singer; B.A. 1980",
+     "source": "https://en.wikipedia.org/wiki/Susanna_Hoffs"
+    },
+    {
+     "name": "Phil Lesh",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "lesh"
+     ],
+     "note": "Grateful Dead bassist; transferred to Berkeley 1961",
+     "source": "https://en.wikipedia.org/wiki/Phil_Lesh"
+    },
+    {
+     "name": "Stewart Copeland",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Drummer of The Police; enrolled at UC Berkeley",
+     "source": "https://en.wikipedia.org/wiki/Stewart_Copeland"
+    },
+    {
+     "name": "Greg Gutfeld",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "gutfeld"
+     ],
+     "note": "Fox News host; B.A. 1987",
+     "source": "https://en.wikipedia.org/wiki/Greg_Gutfeld"
+    },
+    {
+     "name": "Nicolle Wallace",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "MSNBC host, Bush White House communications director; B.A.",
+     "source": "https://en.wikipedia.org/wiki/Nicolle_Wallace"
+    },
+    {
+     "name": "Jennifer Granholm",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "granholm"
+     ],
+     "note": "Governor of Michigan, U.S. Energy Secretary; B.A. 1984",
+     "source": "https://en.wikipedia.org/wiki/Jennifer_Granholm"
+    },
+    {
+     "name": "Norman Mineta",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "mineta"
+     ],
+     "note": "U.S. Secretary of Commerce & Transportation; B.S. 1953",
+     "source": "https://en.wikipedia.org/wiki/Norman_Mineta"
+    },
+    {
+     "name": "Pete Wilson",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "California governor & U.S. senator; J.D. 1962",
+     "source": "https://en.wikipedia.org/wiki/Pete_Wilson"
+    },
+    {
+     "name": "Kevin Johnson",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "kj"
+     ],
+     "note": "NBA All-Star (Suns), Cal basketball, Sacramento mayor; B.A. 1997",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_politics_and_government"
+    },
+    {
+     "name": "Matt Biondi",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "biondi"
+     ],
+     "note": "11-time Olympic medalist swimmer; Cal swimmer",
+     "source": "https://en.wikipedia.org/wiki/Matt_Biondi"
+    },
+    {
+     "name": "Zulfikar Ali Bhutto",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "bhutto"
+     ],
+     "note": "President & Prime Minister of Pakistan; B.A. 1950",
+     "source": "https://en.wikipedia.org/wiki/Zulfikar_Ali_Bhutto"
+    },
+    {
+     "name": "Haakon VIII",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "haakon",
+      "crown prince haakon",
+      "haakon magnus"
+     ],
+     "note": "King of Norway (formerly Crown Prince Haakon); B.A. 1999",
+     "source": "https://en.wikipedia.org/wiki/Haakon_VIII"
+    },
+    {
+     "name": "DeWitt Wallace",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "reader's digest",
+      "readers digest"
+     ],
+     "note": "Founder of Reader's Digest; attended Berkeley two years",
+     "source": "https://en.wikipedia.org/wiki/DeWitt_Wallace"
+    },
+    {
+     "name": "Chris Wright",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "liberty energy"
+     ],
+     "note": "Founder of Liberty Energy; U.S. Secretary of Energy (2025–); attended Berkeley (grad study)",
+     "source": "https://en.wikipedia.org/wiki/Chris_Wright"
+    },
+    {
+     "name": "Peter Chernin",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "chernin",
+      "the chernin group"
+     ],
+     "note": "Founder of The Chernin Group/Chernin Entertainment; ex-News Corp president; B.A. 1974",
+     "source": "https://en.wikipedia.org/wiki/Peter_Chernin"
+    },
+    {
+     "name": "Charles H. Ferguson",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "charles ferguson",
+      "vermeer"
+     ],
+     "note": "Co-founder of Vermeer Technologies (FrontPage); Oscar for Inside Job; B.A. 1978",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_business"
+    },
+    {
+     "name": "Zubin Damania",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "zdoggmd",
+      "zdogg"
+     ],
+     "note": "ZDoggMD; founder of Turntable Health; B.S. 1994",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_science_and_technology"
+    },
+    {
+     "name": "John Riccitiello",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "riccitiello"
+     ],
+     "note": "CEO of Electronic Arts and Unity; B.S. 1981",
+     "source": "https://en.wikipedia.org/wiki/John_Riccitiello"
+    },
+    {
+     "name": "Howard Lincoln",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Nintendo of America chairman, Seattle Mariners CEO; B.A. 1962, J.D. 1965",
+     "source": "https://en.wikipedia.org/wiki/Howard_Lincoln"
+    },
+    {
+     "name": "Viet Thanh Nguyen",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Pulitzer-winning author of The Sympathizer; B.A., PhD 1997",
+     "source": "https://en.wikipedia.org/wiki/Viet_Thanh_Nguyen"
+    },
+    {
+     "name": "Rebecca Solnit",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "solnit"
+     ],
+     "note": "Author/essayist (Men Explain Things to Me); M.A. journalism",
+     "source": "https://en.wikipedia.org/wiki/Rebecca_Solnit"
+    },
+    {
+     "name": "Robert Penn Warren",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "First U.S. Poet Laureate, All the King's Men; M.A. Berkeley",
+     "source": "https://en.wikipedia.org/wiki/Robert_Penn_Warren"
+    },
+    {
+     "name": "Errol Morris",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "Documentarian (The Thin Blue Line, Fog of War); philosophy doctoral student",
+     "source": "https://en.wikipedia.org/wiki/Errol_Morris"
+    },
+    {
+     "name": "Stacy Keach",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "keach"
+     ],
+     "note": "Actor (Mike Hammer); B.A. 1963",
+     "source": "https://en.wikipedia.org/wiki/Stacy_Keach"
+    },
+    {
+     "name": "Jerry Mathers",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "beaver"
+     ],
+     "note": "Leave It to Beaver star; B.A. 1974",
+     "source": "https://en.wikipedia.org/wiki/Jerry_Mathers"
+    },
+    {
+     "name": "Davey Havok",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "havok"
+     ],
+     "note": "AFI lead singer; attended Berkeley",
+     "source": "https://en.wikipedia.org/wiki/Davey_Havok"
+    },
+    {
+     "name": "Jade Puget",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "puget"
+     ],
+     "note": "AFI guitarist; B.A. Berkeley",
+     "source": "https://en.wikipedia.org/wiki/Jade_Puget"
+    },
+    {
+     "name": "Brianna Keilar",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "keilar"
+     ],
+     "note": "CNN anchor; B.A. 2001",
+     "source": "https://en.wikipedia.org/wiki/Brianna_Keilar"
+    },
+    {
+     "name": "Michele Tafoya",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "tafoya"
+     ],
+     "note": "Sports broadcaster (NBC Sunday Night Football); B.A. 1988",
+     "source": "https://en.wikipedia.org/wiki/Michele_Tafoya"
+    },
+    {
+     "name": "Ed Lee",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "43rd mayor of San Francisco; J.D. 1978",
+     "source": "https://en.wikipedia.org/wiki/Ed_Lee"
+    },
+    {
+     "name": "Dean Rusk",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "rusk"
+     ],
+     "note": "U.S. Secretary of State 1961–69; LL.B. Berkeley",
+     "source": "https://en.wikipedia.org/wiki/Dean_Rusk"
+    },
+    {
+     "name": "J. Christopher Stevens",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "chris stevens"
+     ],
+     "note": "U.S. Ambassador to Libya killed in Benghazi; B.A. 1982",
+     "source": "https://en.wikipedia.org/wiki/J._Christopher_Stevens"
+    },
+    {
+     "name": "Leroy Chiao",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "chiao"
+     ],
+     "note": "NASA astronaut, ISS commander; B.S. chemical engineering",
+     "source": "https://en.wikipedia.org/wiki/Leroy_Chiao"
+    },
+    {
+     "name": "John Martinis",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "john m. martinis",
+      "martinis"
+     ],
+     "note": "2025 Nobel Prize in Physics (quantum computing); B.S., PhD Berkeley",
+     "source": "https://en.wikipedia.org/wiki/John_M._Martinis"
+    },
+    {
+     "name": "Saul Perlmutter",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "perlmutter"
+     ],
+     "note": "2011 Nobel in Physics (dark energy); PhD Berkeley",
+     "source": "https://en.wikipedia.org/wiki/Saul_Perlmutter"
+    },
+    {
+     "name": "Andrew Fire",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "2006 Nobel in Medicine (RNAi); B.A. math Berkeley",
+     "source": "https://en.wikipedia.org/wiki/Andrew_Fire"
+    },
+    {
+     "name": "Frances Arnold",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "2018 Nobel in Chemistry; M.S., PhD Berkeley",
+     "source": "https://en.wikipedia.org/wiki/Frances_Arnold"
+    },
+    {
+     "name": "Barbara Liskov",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "liskov"
+     ],
+     "note": "Turing Award winner (Liskov substitution); B.A. Berkeley",
+     "source": "https://en.wikipedia.org/wiki/Barbara_Liskov"
+    },
+    {
+     "name": "Douglas Engelbart",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "doug engelbart",
+      "engelbart"
+     ],
+     "note": "Inventor of the computer mouse; M.S., PhD Berkeley",
+     "source": "https://en.wikipedia.org/wiki/Douglas_Engelbart"
+    },
+    {
+     "name": "Harold Urey",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "urey"
+     ],
+     "note": "Nobel chemist (deuterium), Miller–Urey experiment; PhD Berkeley 1923",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni"
+    },
+    {
+     "name": "Willard Libby",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "libby"
+     ],
+     "note": "Nobel chemist, inventor of radiocarbon dating; B.S., PhD Berkeley",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni"
+    },
+    {
+     "name": "Leonard Adleman",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "adleman"
+     ],
+     "note": "The 'A' in RSA, Turing Award; B.A. and PhD Berkeley",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni"
+    },
+    {
+     "name": "Andrew Tanenbaum",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "tanenbaum"
+     ],
+     "note": "Creator of MINIX; PhD 1971",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_science_and_technology"
+    },
+    {
+     "name": "John McCone",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "mccone"
+     ],
+     "note": "CIA director 1961–65; B.S. 1922",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_politics_and_government"
+    },
+    {
+     "name": "Ann Veneman",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "veneman"
+     ],
+     "note": "U.S. Agriculture Secretary, UNICEF head; M.P.P. 1971",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_politics_and_government"
+    },
+    {
+     "name": "Rex Walheim",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "walheim"
+     ],
+     "note": "NASA astronaut (final shuttle flight STS-135); B.S. 1984",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni"
+    },
+    {
+     "name": "Margaret Rhea Seddon",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "rhea seddon"
+     ],
+     "note": "NASA astronaut; B.A. 1968",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni"
+    },
+    {
+     "name": "Thomas Sargent",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "thomas j. sargent"
+     ],
+     "note": "2011 Nobel in Economics; B.A. Berkeley",
+     "source": "https://en.wikipedia.org/wiki/Thomas_J._Sargent"
+    },
+    {
+     "name": "Shafi Goldwasser",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "goldwasser"
+     ],
+     "note": "Turing Award cryptographer; M.S., PhD Berkeley",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni"
+    },
+    {
+     "name": "Thomas Schelling",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "schelling"
+     ],
+     "note": "Nobel economist (game theory); B.A. 1944",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni"
+    },
+    {
+     "name": "Michio Kaku",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "kaku"
+     ],
+     "note": "Physicist and TV science popularizer; PhD 1972",
+     "source": "https://en.wikipedia.org/wiki/Michio_Kaku"
+    },
+    {
+     "name": "George Takei",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "takei"
+     ],
+     "note": "Star Trek's Sulu; studied architecture at Berkeley before transferring to UCLA",
+     "source": "https://en.wikipedia.org/wiki/George_Takei"
+    },
+    {
+     "name": "Charles Martinet",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "martinet",
+      "voice of mario"
+     ],
+     "note": "Longtime voice of Mario; attended Berkeley",
+     "source": "https://en.wikipedia.org/wiki/Charles_Martinet"
+    },
+    {
+     "name": "William Hung",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [],
+     "note": "American Idol 'She Bangs' contestant; was a Berkeley civil engineering student",
+     "source": "https://en.wikipedia.org/wiki/William_Hung"
+    },
+    {
+     "name": "Hannah Hart",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [],
+     "note": "YouTuber, My Drunk Kitchen; B.A. 2009",
+     "source": "https://en.wikipedia.org/wiki/Hannah_Hart"
+    }
+   ],
+   "flag_existing": []
+  },
+  "people-berkeley-founder": {
+   "new_answers": [
+    {
+     "name": "Michael Milken",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "milken"
+     ],
+     "note": "Junk-bond financier; founded Milken Institute; B.S. 1968",
+     "source": "https://en.wikipedia.org/wiki/Michael_Milken"
+    },
+    {
+     "name": "Sanjay Mehrotra",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "mehrotra",
+      "sandisk"
+     ],
+     "note": "SanDisk co-founder, Micron CEO; B.S./M.S. EECS",
+     "source": "https://en.wikipedia.org/wiki/Sanjay_Mehrotra"
+    },
+    {
+     "name": "Mitchell Baker",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "mozilla"
+     ],
+     "note": "Co-founder/chair of Mozilla Foundation & Corp; B.A. 1979, J.D. 1987",
+     "source": "https://en.wikipedia.org/wiki/Mitchell_Baker"
+    },
+    {
+     "name": "J. Paul Getty",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "paul getty",
+      "getty",
+      "getty oil"
+     ],
+     "note": "Founder of Getty Oil; attended Berkeley before Oxford",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_business"
+    },
+    {
+     "name": "Victor Ho",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "fivestars"
+     ],
+     "note": "Fivestars co-founder, YC W11; bio: \"...and holds three degrees from the University of California, Berkeley, where he triple majored in I...\"",
+     "source": "https://www.ycombinator.com/companies/fivestars"
+    },
+    {
+     "name": "Mendel Rosenblum",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "rosenblum",
+      "vmware"
+     ],
+     "note": "VMware co-founder; PhD CS Berkeley",
+     "source": "https://en.wikipedia.org/wiki/Mendel_Rosenblum"
+    },
+    {
+     "name": "Spencer Kimball",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "cockroach labs",
+      "cockroachdb",
+      "gimp"
+     ],
+     "note": "Cockroach Labs co-founder; co-created GIMP as a Berkeley student; B.A. CS",
+     "source": "https://en.wikipedia.org/wiki/Spencer_Kimball_(computer_programmer)"
+    },
+    {
+     "name": "Peter Mattis",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "mattis",
+      "cockroach labs",
+      "cockroachdb"
+     ],
+     "note": "Cockroach Labs co-founder; co-created GIMP/GTK; B.S. EECS",
+     "source": "https://en.wikipedia.org/wiki/Peter_Mattis"
+    },
+    {
+     "name": "Chelsea Finn",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "finn",
+      "physical intelligence"
+     ],
+     "note": "Co-founder of Physical Intelligence; Berkeley PhD (EECS)",
+     "source": "https://en.wikipedia.org/wiki/Chelsea_Finn"
+    },
+    {
+     "name": "Brian Behlendorf",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "behlendorf",
+      "apache"
+     ],
+     "note": "Co-founder of the Apache Software Foundation; attended Berkeley early 1990s",
+     "source": "https://en.wikipedia.org/wiki/Brian_Behlendorf"
+    },
+    {
+     "name": "John Battelle",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "battelle",
+      "wired"
+     ],
+     "note": "Co-founder of Wired magazine; B.A. 1987, M.J. 1992",
+     "source": "https://en.wikipedia.org/wiki/John_Battelle"
+    },
+    {
+     "name": "DeWitt Wallace",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "reader's digest",
+      "readers digest"
+     ],
+     "note": "Founder of Reader's Digest; attended Berkeley two years",
+     "source": "https://en.wikipedia.org/wiki/DeWitt_Wallace"
+    },
+    {
+     "name": "Larry Hillblom",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "hillblom",
+      "dhl"
+     ],
+     "note": "Co-founder of DHL (the 'H'); J.D. Boalt Hall",
+     "source": "https://en.wikipedia.org/wiki/Larry_Hillblom"
+    },
+    {
+     "name": "Daniel Loeb",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "dan loeb",
+      "loeb",
+      "third point",
+      "daniel s. loeb"
+     ],
+     "note": "Founder of hedge fund Third Point; attended Berkeley 2 yrs before Columbia",
+     "source": "https://en.wikipedia.org/wiki/Daniel_S._Loeb"
+    },
+    {
+     "name": "David Chaum",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "chaum",
+      "digicash"
+     ],
+     "note": "Founder of DigiCash (eCash); PhD CS 1982",
+     "source": "https://en.wikipedia.org/wiki/David_Chaum"
+    },
+    {
+     "name": "Tiffany Shlain",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "shlain",
+      "webby awards",
+      "webbys"
+     ],
+     "note": "Founder of the Webby Awards; filmmaker; Berkeley alumna",
+     "source": "https://en.wikipedia.org/wiki/Tiffany_Shlain"
+    },
+    {
+     "name": "George Crow",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "crow",
+      "next"
+     ],
+     "note": "NeXT co-founder, original Macintosh hardware designer; B.S. EE 1966",
+     "source": "https://en.wikipedia.org/wiki/George_Crow"
+    },
+    {
+     "name": "Ralph Ungermann",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "ungermann",
+      "zilog"
+     ],
+     "note": "Co-founder of Zilog and Ungermann-Bass; B.S. EE Berkeley",
+     "source": "https://en.wikipedia.org/wiki/Ralph_Ungermann"
+    },
+    {
+     "name": "Roger Sippl",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "sippl",
+      "informix"
+     ],
+     "note": "Founder of Informix; transferred to and studied at UC Berkeley",
+     "source": "https://en.wikipedia.org/wiki/Roger_Sippl"
+    },
+    {
+     "name": "Brian Dougherty",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "brian p. dougherty",
+      "berkeley softworks",
+      "geoworks"
+     ],
+     "note": "Founder of Berkeley Softworks/GeoWorks (GEOS), co-founder of Imagic; Berkeley alum",
+     "source": "https://en.wikipedia.org/wiki/Brian_P._Dougherty"
+    },
+    {
+     "name": "Bob Epstein",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "robert epstein",
+      "sybase"
+     ],
+     "note": "Co-founder of Sybase (founded in his Berkeley home) and Britton Lee; Berkeley EECS PhD, ran INGRES project",
+     "source": "https://computerhistory.org/profile/bob-epstein"
+    },
+    {
+     "name": "Lars Rasmussen",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "where2",
+      "google maps"
+     ],
+     "note": "Co-founder of Where 2 Technologies (became Google Maps); PhD 1998",
+     "source": "https://en.wikipedia.org/wiki/Lars_Rasmussen_(software_developer)"
+    },
+    {
+     "name": "Chris Wright",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "liberty energy"
+     ],
+     "note": "Founder of Liberty Energy; U.S. Secretary of Energy (2025–); attended Berkeley (grad study)",
+     "source": "https://en.wikipedia.org/wiki/Chris_Wright"
+    },
+    {
+     "name": "Peter Chernin",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "chernin",
+      "the chernin group"
+     ],
+     "note": "Founder of The Chernin Group/Chernin Entertainment; ex-News Corp president; B.A. 1974",
+     "source": "https://en.wikipedia.org/wiki/Peter_Chernin"
+    },
+    {
+     "name": "Cher Wang",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "htc",
+      "via technologies"
+     ],
+     "note": "Co-founder of HTC and VIA Technologies; M.A. 1981",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_business"
+    },
+    {
+     "name": "Warren Hellman",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "hellman",
+      "hellman & friedman",
+      "hardly strictly bluegrass"
+     ],
+     "note": "Founder of Hellman & Friedman, Hardly Strictly Bluegrass festival; B.A. 1955",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_business"
+    },
+    {
+     "name": "Jess Jackson",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "kendall-jackson",
+      "kendall jackson"
+     ],
+     "note": "Founder of Kendall-Jackson wines; J.D. Berkeley",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_business"
+    },
+    {
+     "name": "Cornelius Vander Starr",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "c.v. starr",
+      "cv starr",
+      "aig"
+     ],
+     "note": "Founder of AIG; attended Berkeley",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_business"
+    },
+    {
+     "name": "Warren Robinett",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "robinett",
+      "the learning company"
+     ],
+     "note": "Co-founder of The Learning Company; created Atari's Adventure (first Easter egg); M.S. CS 1976",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_business"
+    },
+    {
+     "name": "Charles H. Ferguson",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "charles ferguson",
+      "vermeer"
+     ],
+     "note": "Co-founder of Vermeer Technologies (FrontPage); Oscar for Inside Job; B.A. 1978",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_business"
+    },
+    {
+     "name": "Zubin Damania",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "zdoggmd",
+      "zdogg"
+     ],
+     "note": "ZDoggMD; founder of Turntable Health; B.S. 1994",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_science_and_technology"
+    },
+    {
+     "name": "Richard Blum",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "blum",
+      "blum capital"
+     ],
+     "note": "Founder of Blum Capital, American Himalayan Foundation; B.S. 1958, MBA 1959; husband of Dianne Feinstein",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_business"
+    },
+    {
+     "name": "Michael Heinrich",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "garten"
+     ],
+     "note": "garten co-founder, YC S16; bio: \"...ld Venture Fellow, OnTrack Innovation Scholar), Harvard, UC Berkeley (summa cum Laude, Phi Beta Ka...\"",
+     "source": "https://www.ycombinator.com/companies/garten"
+    },
+    {
+     "name": "Jin Chang",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "fieldguide"
+     ],
+     "note": "Fieldguide co-founder, YC S20; bio: \"...ocurrency tax automation company while in grad school at UC Berkeley. 5 years at EY in audit & adv...\"",
+     "source": "https://www.ycombinator.com/companies/fieldguide"
+    },
+    {
+     "name": "Abhi Arora",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "fleek"
+     ],
+     "note": "Fleek co-founder, YC W22; bio: \"...owth to 300M users (acquired by Reddit). Abhi has a BS from Berkeley and an MBA from Cambridge....\"",
+     "source": "https://www.ycombinator.com/companies/fleek"
+    },
+    {
+     "name": "Raj Patel",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "human archive"
+     ],
+     "note": "Human Archive co-founder, YC W26; bio: \"...g the structure of human interaction in the physical world. Berkeley dropout and previous farmer (...\" (Berkeley dropout)",
+     "source": "https://www.ycombinator.com/companies/human-archive"
+    },
+    {
+     "name": "Rushil Agarwal",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "human archive"
+     ],
+     "note": "Human Archive co-founder, YC W26; bio: \"...gineering and Operations Research along with Business at UC Berkeley's highly selective MET progra...\"",
+     "source": "https://www.ycombinator.com/companies/human-archive"
+    },
+    {
+     "name": "Eric Steen",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "lygos"
+     ],
+     "note": "Lygos co-founder, YC W16; bio: \"...ng from Brown and a PhD in Bioengineering from the joint UC Berkeley–UCSF program, and completed t...\"",
+     "source": "https://www.ycombinator.com/companies/lygos"
+    },
+    {
+     "name": "Isabella Maceda-Ali",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "taxgpt"
+     ],
+     "note": "TaxGPT co-founder, YC S24; bio: \"...Co-Founder & CTO of TaxGPT UC Berkeley Alum Focused on A.I. in Finte...\"",
+     "source": "https://www.ycombinator.com/companies/taxgpt"
+    },
+    {
+     "name": "Russell Nibbelink",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "overview"
+     ],
+     "note": "Overview co-founder, YC W19; bio: \"...o upgraded hardware with no downtime.  I studied EECS at UC Berkeley, where I was also the head te...\"",
+     "source": "https://www.ycombinator.com/companies/overview"
+    },
+    {
+     "name": "Alexandra Griffon",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "bluecargo"
+     ],
+     "note": "BlueCargo co-founder, YC S18; bio: \"...After graduating from ESSEC Business School and UC Berkeley, Alexandra started to work as...\"",
+     "source": "https://www.ycombinator.com/companies/bluecargo"
+    },
+    {
+     "name": "Abhinav Ayalur",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "sieve"
+     ],
+     "note": "Sieve co-founder, YC W22; bio: \"...Spectrum, NVIDIA, Microsoft, and Niantic. Abhi graduated UC Berkeley with a B.S. in Electrical Eng...\"",
+     "source": "https://www.ycombinator.com/companies/sieve"
+    },
+    {
+     "name": "Mokshith Voodarla",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "sieve"
+     ],
+     "note": "Sieve co-founder, YC W22; bio: \"...-based analytics systems. Before that, he graduated from UC Berkeley with a B.S. Electrical Engine...\"",
+     "source": "https://www.ycombinator.com/companies/sieve"
+    },
+    {
+     "name": "Scott Milliken",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "mixrank"
+     ],
+     "note": "MixRank co-founder, YC S11; bio: \"...led in college at 14. He finished a BA in Mathematics at UC Berkeley in 4 semesters, starting busi...\"",
+     "source": "https://www.ycombinator.com/companies/mixrank"
+    },
+    {
+     "name": "Sriharsha Guduguntla",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "hyperbound"
+     ],
+     "note": "Hyperbound co-founder, YC S23; bio: \"...YC W21), engineering @ Salesforce Einstein, researcher @ UC Berkeley RISE Lab, and I'm a UC Berkel...\"",
+     "source": "https://www.ycombinator.com/companies/hyperbound"
+    },
+    {
+     "name": "Sindhuja Jeyabal",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "dost education"
+     ],
+     "note": "Dost Education co-founder, YC W17; bio: \"...at make learning fun. Sindhuja received her Masters from UC Berkeley, where she specialized in tec...\"",
+     "source": "https://www.ycombinator.com/companies/dost-education"
+    },
+    {
+     "name": "Victor Koo",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "koo",
+      "youku"
+     ],
+     "note": "Founder of Chinese video site Youku; Berkeley graduate",
+     "source": "https://en.wikipedia.org/wiki/Victor_Koo"
+    },
+    {
+     "name": "Nick McKeown",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "mckeown",
+      "nicira",
+      "barefoot networks"
+     ],
+     "note": "Co-founder of Nicira, Barefoot Networks, Abrizio; MS 1992, PhD 1995",
+     "source": "https://en.wikipedia.org/wiki/Nick_McKeown"
+    },
+    {
+     "name": "Dawn Song",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "oasis labs"
+     ],
+     "note": "Founder of Oasis Labs; Berkeley PhD, now professor",
+     "source": "https://en.wikipedia.org/wiki/Dawn_Song"
+    },
+    {
+     "name": "Paul Merage",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "merage",
+      "hot pockets",
+      "chef america"
+     ],
+     "note": "Co-founder of Chef America (Hot Pockets); B.S. 1966, MBA 1968",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_business"
+    },
+    {
+     "name": "Sally Schmitt",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "french laundry"
+     ],
+     "note": "Founder of The French Laundry restaurant; B.S. 1952",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_business"
+    },
+    {
+     "name": "Ed Crane",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "cato institute"
+     ],
+     "note": "Founder of the Cato Institute; B.S. 1967",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_business"
+    },
+    {
+     "name": "Edward Ginzton",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "ginzton",
+      "varian"
+     ],
+     "note": "Co-founder of Varian Associates; B.S. 1936, M.S. 1937",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_business"
+    },
+    {
+     "name": "James Solomon",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "sda systems",
+      "cadence"
+     ],
+     "note": "Founder of SDA Systems (became Cadence Design Systems); B.S./M.S. EE",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_business"
+    },
+    {
+     "name": "Gary Chevsky",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "chevsky",
+      "ask jeeves"
+     ],
+     "note": "Co-founder/chief architect of Ask Jeeves; attended Berkeley 1990–94",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_business"
+    },
+    {
+     "name": "Richard Bolt",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "bbn",
+      "bolt beranek and newman"
+     ],
+     "note": "Co-founder of BBN (built ARPANET); B.A., M.A., PhD Berkeley",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_business"
+    },
+    {
+     "name": "E. Morris Cox",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "dodge & cox",
+      "dodge and cox"
+     ],
+     "note": "Co-founder of Dodge & Cox; B.S. 1924",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_business"
+    },
+    {
+     "name": "Norm Winningstad",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "lattice semiconductor",
+      "thrustmaster"
+     ],
+     "note": "Founder of Lattice Semiconductor and Thrustmaster; BSEE 1948",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_business"
+    },
+    {
+     "name": "David Hon",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "dahon"
+     ],
+     "note": "Founder of Dahon folding bicycles; B.S. 1964",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_business"
+    },
+    {
+     "name": "Barr Rosenberg",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "barra"
+     ],
+     "note": "Founder of Barra Inc.; B.A. 1963",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_business"
+    },
+    {
+     "name": "Michael Malin",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "malin space science systems"
+     ],
+     "note": "Founder of Malin Space Science Systems; B.A. physics 1967",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_science_and_technology"
+    },
+    {
+     "name": "Timothy Springer",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "springer"
+     ],
+     "note": "Biotech founder (LeukoSite, Scholar Rock), early Moderna investor; B.A. biochemistry 1971",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_business"
+    },
+    {
+     "name": "Zuzana Licko",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "licko",
+      "emigre"
+     ],
+     "note": "Co-founder of Emigre magazine/type foundry; B.A. 1984",
+     "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_arts_and_media"
+    },
+    {
+     "name": "Andrew Ng",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "ng"
+     ],
+     "note": "Co-founder of Coursera, Google Brain, Landing AI; PhD CS Berkeley 2002",
+     "source": "https://en.wikipedia.org/wiki/Andrew_Ng"
+    },
+    {
+     "name": "Jann Wenner",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "wenner",
+      "rolling stone"
+     ],
+     "note": "Co-founder of Rolling Stone; attended Berkeley, dropped out 1966",
+     "source": "https://en.wikipedia.org/wiki/Jann_Wenner"
+    },
+    {
+     "name": "Anthony Levandowski",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "levandowski",
+      "otto",
+      "510 systems"
+     ],
+     "note": "Co-founder of 510 Systems and Otto (self-driving); B.S./M.S. IEOR",
+     "source": "https://en.wikipedia.org/wiki/Anthony_Levandowski"
+    }
+   ],
+   "flag_existing": [
+    {
+     "name": "Pierre Omidyar",
+     "problem": "Degree is from Tufts (B.S. CS 1988); Wikipedia only categorizes him in UC Berkeley College of Engineering alumni and the alumni list says he 'attended to complete his undergraduate degree' — weak/disputed Berkeley tie; consider keeping only if comfortable with 'attended'."
+    }
+   ]
+  },
+  "people-yc-berkeley-founder": {
+   "new_answers": [
+    {
+     "name": "Victor Ho",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "fivestars"
+     ],
+     "note": "Fivestars co-founder, YC W11; bio: \"...and holds three degrees from the University of California, Berkeley, where he triple majored in I...\"",
+     "source": "https://www.ycombinator.com/companies/fivestars"
+    },
+    {
+     "name": "Michael Heinrich",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "garten"
+     ],
+     "note": "garten co-founder, YC S16; bio: \"...ld Venture Fellow, OnTrack Innovation Scholar), Harvard, UC Berkeley (summa cum Laude, Phi Beta Ka...\"",
+     "source": "https://www.ycombinator.com/companies/garten"
+    },
+    {
+     "name": "Jin Chang",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "fieldguide"
+     ],
+     "note": "Fieldguide co-founder, YC S20; bio: \"...ocurrency tax automation company while in grad school at UC Berkeley. 5 years at EY in audit & adv...\"",
+     "source": "https://www.ycombinator.com/companies/fieldguide"
+    },
+    {
+     "name": "Abhi Arora",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "fleek"
+     ],
+     "note": "Fleek co-founder, YC W22; bio: \"...owth to 300M users (acquired by Reddit). Abhi has a BS from Berkeley and an MBA from Cambridge....\"",
+     "source": "https://www.ycombinator.com/companies/fleek"
+    },
+    {
+     "name": "Raj Patel",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "human archive"
+     ],
+     "note": "Human Archive co-founder, YC W26; bio: \"...g the structure of human interaction in the physical world. Berkeley dropout and previous farmer (...\" (Berkeley dropout)",
+     "source": "https://www.ycombinator.com/companies/human-archive"
+    },
+    {
+     "name": "Rushil Agarwal",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "human archive"
+     ],
+     "note": "Human Archive co-founder, YC W26; bio: \"...gineering and Operations Research along with Business at UC Berkeley's highly selective MET progra...\"",
+     "source": "https://www.ycombinator.com/companies/human-archive"
+    },
+    {
+     "name": "Eric Steen",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "lygos"
+     ],
+     "note": "Lygos co-founder, YC W16; bio: \"...ng from Brown and a PhD in Bioengineering from the joint UC Berkeley–UCSF program, and completed t...\"",
+     "source": "https://www.ycombinator.com/companies/lygos"
+    },
+    {
+     "name": "Isabella Maceda-Ali",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "taxgpt"
+     ],
+     "note": "TaxGPT co-founder, YC S24; bio: \"...Co-Founder & CTO of TaxGPT UC Berkeley Alum Focused on A.I. in Finte...\"",
+     "source": "https://www.ycombinator.com/companies/taxgpt"
+    },
+    {
+     "name": "Russell Nibbelink",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "overview"
+     ],
+     "note": "Overview co-founder, YC W19; bio: \"...o upgraded hardware with no downtime.  I studied EECS at UC Berkeley, where I was also the head te...\"",
+     "source": "https://www.ycombinator.com/companies/overview"
+    },
+    {
+     "name": "Alexandra Griffon",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "bluecargo"
+     ],
+     "note": "BlueCargo co-founder, YC S18; bio: \"...After graduating from ESSEC Business School and UC Berkeley, Alexandra started to work as...\"",
+     "source": "https://www.ycombinator.com/companies/bluecargo"
+    },
+    {
+     "name": "Abhinav Ayalur",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "sieve"
+     ],
+     "note": "Sieve co-founder, YC W22; bio: \"...Spectrum, NVIDIA, Microsoft, and Niantic. Abhi graduated UC Berkeley with a B.S. in Electrical Eng...\"",
+     "source": "https://www.ycombinator.com/companies/sieve"
+    },
+    {
+     "name": "Mokshith Voodarla",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "sieve"
+     ],
+     "note": "Sieve co-founder, YC W22; bio: \"...-based analytics systems. Before that, he graduated from UC Berkeley with a B.S. Electrical Engine...\"",
+     "source": "https://www.ycombinator.com/companies/sieve"
+    },
+    {
+     "name": "Scott Milliken",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "mixrank"
+     ],
+     "note": "MixRank co-founder, YC S11; bio: \"...led in college at 14. He finished a BA in Mathematics at UC Berkeley in 4 semesters, starting busi...\"",
+     "source": "https://www.ycombinator.com/companies/mixrank"
+    },
+    {
+     "name": "Sriharsha Guduguntla",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "hyperbound"
+     ],
+     "note": "Hyperbound co-founder, YC S23; bio: \"...YC W21), engineering @ Salesforce Einstein, researcher @ UC Berkeley RISE Lab, and I'm a UC Berkel...\"",
+     "source": "https://www.ycombinator.com/companies/hyperbound"
+    },
+    {
+     "name": "Sindhuja Jeyabal",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "dost education"
+     ],
+     "note": "Dost Education co-founder, YC W17; bio: \"...at make learning fun. Sindhuja received her Masters from UC Berkeley, where she specialized in tec...\"",
+     "source": "https://www.ycombinator.com/companies/dost-education"
+    },
+    {
+     "name": "Sneha Sheth",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "dost education"
+     ],
+     "note": "Dost Education co-founder, YC W17; bio: \"...the world. She started Dost while completing her MBA at UC Berkeley. She has experience designing...\"",
+     "source": "https://www.ycombinator.com/companies/dost-education"
+    },
+    {
+     "name": "Santiago Pezzoni",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "digi"
+     ],
+     "note": "digi co-founder, YC W22; bio: \"...bre and Evolution Partners (McKinsey & co spin-off) alumni. Berkeley graduate....\"",
+     "source": "https://www.ycombinator.com/companies/digi"
+    },
+    {
+     "name": "Maciej Szymczyk",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "salespatriot"
+     ],
+     "note": "SalesPatriot co-founder, YC W25; bio: \"...nternational Baccalaureate Diploma Program. He then came to Berkeley on a full scholarship from Ra...\"",
+     "source": "https://www.ycombinator.com/companies/salespatriot"
+    },
+    {
+     "name": "Tony Yang",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "syntheticfi"
+     ],
+     "note": "SyntheticFi co-founder, YC S23; bio: \"...ny graduated as a double major in CS and Philosophy from UC Berkeley....\"",
+     "source": "https://www.ycombinator.com/companies/syntheticfi"
+    },
+    {
+     "name": "Sid Manchkanti",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "note": "Pulse co-founder, YC S24; bio: \"...Co-Founder/CEO of Pulse (S24). Prev NVIDIA, D.E. Shaw, Berkeley CS...\"",
+     "source": "https://www.ycombinator.com/companies/pulse-3"
+    },
+    {
+     "name": "Anuja Verma",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "truva"
+     ],
+     "note": "Truva co-founder, YC S22; bio: \"...d AWS organizations for about a decade. She has an MBA from Haas School of Business, the Unive...\"",
+     "source": "https://www.ycombinator.com/companies/truva"
+    },
+    {
+     "name": "Sol Eun",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "uiflow"
+     ],
+     "note": "Uiflow co-founder, YC W21; bio: \"...M Manager, Analytics - MEng Industrial Engineering '20 @ UC Berkeley - Previously at Pega leading...\"",
+     "source": "https://www.ycombinator.com/companies/uiflow"
+    },
+    {
+     "name": "Yuxin Zhu",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "replo"
+     ],
+     "note": "Replo co-founder, YC S21; bio: \"...Co-founder of Replo (YC S21). Previously EM @ Uber, UC Berkeley...\"",
+     "source": "https://www.ycombinator.com/companies/replo"
+    },
+    {
+     "name": "Steven Walentino",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "materee"
+     ],
+     "note": "Materee co-founder, YC S22; bio: \"...he earned his Bachelor's Degree in Computer Science from UC Berkeley....\"",
+     "source": "https://www.ycombinator.com/companies/materee"
+    },
+    {
+     "name": "Edward Tiong",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "readily"
+     ],
+     "note": "Readily co-founder, YC S23; bio: \"...CEO at Readily. Studied AI at Berkeley. Ex-Microsoft AI. 3x founder....\"",
+     "source": "https://www.ycombinator.com/companies/readily"
+    },
+    {
+     "name": "Reinaldo Tendean",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "finku"
+     ],
+     "note": "Finku co-founder, YC W22; bio: \"...rowing up in Indonesia and having the privilege to study at Berkeley, I've grown to be passionate...\"",
+     "source": "https://www.ycombinator.com/companies/finku"
+    },
+    {
+     "name": "Amir Zohrenejad",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "dataherald"
+     ],
+     "note": "Dataherald co-founder, YC W21; bio: \"...ily business. He studied EECS and Applied Mathematics at UC Berkeley....\"",
+     "source": "https://www.ycombinator.com/companies/dataherald"
+    },
+    {
+     "name": "Anuj Saigal",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "dataherald"
+     ],
+     "note": "Dataherald co-founder, YC W21; bio: \"...C W21), revenue lead at Nauto. Northwestern Kellogg MBA, UC Berkeley Economics....\"",
+     "source": "https://www.ycombinator.com/companies/dataherald"
+    },
+    {
+     "name": "Alice Deng",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "slope"
+     ],
+     "note": "Slope co-founder, YC S21; bio: \"...listen, she was a product manager at Dropbox. Alice is a UC Berkeley grad, where she led Blueprint...\"",
+     "source": "https://www.ycombinator.com/companies/slope"
+    },
+    {
+     "name": "Bennett Cohen",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "maintouch"
+     ],
+     "note": "Maintouch co-founder, YC S23; bio: \"...----  Prev Founder @ Camber.   End-to-End Machine Learning. Berkeley IEOR (2x)  Previous: 250+% se...\"",
+     "source": "https://www.ycombinator.com/companies/maintouch"
+    },
+    {
+     "name": "Daniel Hensley",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "driver"
+     ],
+     "note": "Driver co-founder, YC W24; bio: \"...firm Edge Analytics. In 2017, Daniel completed a PhD at UC Berkeley, developing methods for Magne...\"",
+     "source": "https://www.ycombinator.com/companies/driver"
+    },
+    {
+     "name": "Nitish Sahni",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "paasa"
+     ],
+     "note": "Paasa co-founder, YC S24; bio: \"...e building simple fintech products. Previously SWE at SoFi. Berkeley EECS '23....\"",
+     "source": "https://www.ycombinator.com/companies/paasa"
+    },
+    {
+     "name": "Tim Hermes",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "tabula"
+     ],
+     "note": "Tabula co-founder, YC S24; bio: \"...le millions ARR in under 12 Months. He studied Economics at Berkeley and Ludwig-Maximilians Univer...\"",
+     "source": "https://www.ycombinator.com/companies/tabula"
+    },
+    {
+     "name": "Eduardo Faraday",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "aivideo.com"
+     ],
+     "note": "AIVideo.com co-founder, YC S23; bio: \"...sers. Prev. Product lead at Oasis, first AI Video Avatars. @BerkeleySkydeck | StanfordLB...\"",
+     "source": "https://www.ycombinator.com/companies/aivideo-com"
+    },
+    {
+     "name": "Inigo Lenderking",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Luel co-founder, YC W26; bio: \"...Co-Founder & COO, Luel | Berkeley CS...\"",
+     "source": "https://www.ycombinator.com/companies/luel"
+    },
+    {
+     "name": "William Namgyal",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Luel co-founder, YC W26; bio: \"...Co-Founder & CEO, Luel | Berkeley MET Dropout...\" (Berkeley dropout)",
+     "source": "https://www.ycombinator.com/companies/luel"
+    },
+    {
+     "name": "Anu Sridharan",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "nextdrop"
+     ],
+     "note": "NextDrop co-founder, YC S17; bio: \"...iously NextDrop Co-Founder, CEO (YC S17), COO WELL Labs, UC Berkeley Engineer...\"",
+     "source": "https://www.ycombinator.com/companies/nextdrop"
+    },
+    {
+     "name": "Emir Karabeg",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Sim co-founder, YC X25; bio: \"...udio. Emir studied Data Science and Cognitive Science at UC Berkeley, where he conducted NLP resea...\"",
+     "source": "https://www.ycombinator.com/companies/sim"
+    },
+    {
+     "name": "Waleed Latif",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Sim co-founder, YC X25; bio: \"...d CTO of Sim. Waleed studied CS and Cognitive Science at UC Berkeley, where he led engineering and...\"",
+     "source": "https://www.ycombinator.com/companies/sim"
+    },
+    {
+     "name": "Lisha Li",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "rosebud ai"
+     ],
+     "note": "Rosebud AI co-founder, YC S19; bio: \"...Building Rosebud AI.  Machine Learning PhD UC Berkeley, turned AI investor (principa...\"",
+     "source": "https://www.ycombinator.com/companies/rosebud-ai"
+    },
+    {
+     "name": "Sahil Hasan",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "dots 💸"
+     ],
+     "note": "Dots 💸 co-founder, YC S21; bio: \"...ously at Google X and Google Research.  EECS + Regents @ UC Berkeley, MSCS @ Carnegie Mellon....\"",
+     "source": "https://www.ycombinator.com/companies/dots-2"
+    },
+    {
+     "name": "Arjun Sahai",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "surface labs"
+     ],
+     "note": "Surface Labs co-founder, YC S23; bio: \"...Arjun is a UC Berkeley EECS alum.   He joined Snowfl...\"",
+     "source": "https://www.ycombinator.com/companies/surface-labs"
+    },
+    {
+     "name": "Saharsh Agrawal",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "surface labs"
+     ],
+     "note": "Surface Labs co-founder, YC S23; bio: \"...he systems they already use.  B.S. and M.S. in EECS from UC Berkeley, where my Master's focused on...\"",
+     "source": "https://www.ycombinator.com/companies/surface-labs"
+    },
+    {
+     "name": "Bora Mutluoglu",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "reacher"
+     ],
+     "note": "Reacher co-founder, YC S25; bio: \"...upertino High School -> UC Santa Cruz -> UC San Diego -> UC Berkeley -> Palo Alto Networks -> Reac...\"",
+     "source": "https://www.ycombinator.com/companies/reacher"
+    },
+    {
+     "name": "Chirag Mahapatra",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "blaze"
+     ],
+     "note": "Blaze co-founder, YC W22; bio: \"...a ML startup, Trooly. Chirag has a graduate degree from UC Berkeley and undergraduate degree from...\"",
+     "source": "https://www.ycombinator.com/companies/blaze"
+    },
+    {
+     "name": "Brad Brenner",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "joon health"
+     ],
+     "note": "Joon Health co-founder, YC W22; bio: \"...orecasting. Originally from Romania, Brad graduated from UC Berkeley with a degree in Business Adm...\"",
+     "source": "https://www.ycombinator.com/companies/joon-health"
+    },
+    {
+     "name": "Isaac Eaves",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "joon health"
+     ],
+     "note": "Joon Health co-founder, YC W22; bio: \"...ees in Computer Science and Business Administration from UC Berkeley....\"",
+     "source": "https://www.ycombinator.com/companies/joon-health"
+    },
+    {
+     "name": "Kevin Bunarjo",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "joon health"
+     ],
+     "note": "Joon Health co-founder, YC W22; bio: \"...kids to be productive in real life. Kevin graduated from UC Berkeley with degrees in Computer Scie...\"",
+     "source": "https://www.ycombinator.com/companies/joon-health"
+    },
+    {
+     "name": "Victor Santos",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "onyx private"
+     ],
+     "note": "Onyx Private co-founder, YC W22; bio: \"...100M of TPV/year before being acquired by Citizens Bank. UC Berkeley graduate, Wharton MBA....\"",
+     "source": "https://www.ycombinator.com/companies/onyx-private"
+    },
+    {
+     "name": "Abhinav Gopal",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "rubbrband"
+     ],
+     "note": "Rubbrband co-founder, YC W23; bio: \"...bbrband. Prior to Rubbrband, I was a graduate student in UC Berkeley, studying deep reinforcement...\"",
+     "source": "https://www.ycombinator.com/companies/rubbrband"
+    },
+    {
+     "name": "Darren Hsu",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "rubbrband"
+     ],
+     "note": "Rubbrband co-founder, YC W23; bio: \"...COO, Co-Founder Rubbrband, UC Berkeley. Building creativity at Rubbr...\"",
+     "source": "https://www.ycombinator.com/companies/rubbrband"
+    },
+    {
+     "name": "Jeremy Lee",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "rubbrband"
+     ],
+     "note": "Rubbrband co-founder, YC W23; bio: \"...CEO at Rubbrband. Previously: UC Berkeley, Cape Analytics...\"",
+     "source": "https://www.ycombinator.com/companies/rubbrband"
+    },
+    {
+     "name": "Steve Roger",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "scanbase"
+     ],
+     "note": "Scanbase co-founder, YC W23; bio: \"...evel APIs, and products. Steve holds a degree in CS from UC Berkeley. Ex-LinkedIn....\"",
+     "source": "https://www.ycombinator.com/companies/scanbase"
+    },
+    {
+     "name": "Shelby Bons",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "feldy"
+     ],
+     "note": "Feldy co-founder, YC W24; bio: \"...nce and Engineering degree at the University of California, Berkeley.   Prior to founding Feldy, S...\"",
+     "source": "https://www.ycombinator.com/companies/feldy"
+    },
+    {
+     "name": "Zayne Sagar",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "feldy"
+     ],
+     "note": "Feldy co-founder, YC W24; bio: \"...an Applied Math/CS and Philosophy bachelor's degree from UC Berkeley, and attended graduate school...\"",
+     "source": "https://www.ycombinator.com/companies/feldy"
+    },
+    {
+     "name": "Gatik Trivedi",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "lance"
+     ],
+     "note": "Lance co-founder, YC W26; bio: \"...nguage research at Stanford, and studied EECS + Business in Berkeley M.E.T. Built agent infrastruc...\"",
+     "source": "https://www.ycombinator.com/companies/lance"
+    },
+    {
+     "name": "Ray Liu",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "vena vitals"
+     ],
+     "note": "Vena Vitals co-founder, YC S20; bio: \"...ol - MS Electrical Engineering, University of California at Berkeley  - BS Electrical Engineering,...\"",
+     "source": "https://www.ycombinator.com/companies/vena-vitals"
+    },
+    {
+     "name": "Zubin Koticha",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "raindrop"
+     ],
+     "note": "Raindrop co-founder, YC W24; bio: \"...rgest DeFi options platform, with $15 + billion volume.  UC Berkeley...\"",
+     "source": "https://www.ycombinator.com/companies/raindrop"
+    },
+    {
+     "name": "Richard Meng",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "ROE co-founder, YC W24; bio: \"...Graph & Generative Skill Assessment at LinkedIn 2014-18 UC Berkeley CS & Stats...\"",
+     "source": "https://www.ycombinator.com/companies/roe"
+    },
+    {
+     "name": "Anas Bouassami",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "bravi"
+     ],
+     "note": "Bravi co-founder, YC F25; bio: \"...ts acquisition in 2024.  Anas holds a Master Degree from UC Berkeley and a Bachelor of Science in...\"",
+     "source": "https://www.ycombinator.com/companies/bravi"
+    },
+    {
+     "name": "David Pastewka",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "drapr"
+     ],
+     "note": "Drapr co-founder, YC S20; bio: \"...Previously co-founded Drapr (S20), acquired by Gap Inc. UC Berkeley, Business & Computer Science....\"",
+     "source": "https://www.ycombinator.com/companies/drapr"
+    },
+    {
+     "name": "Will Drevno",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "drapr"
+     ],
+     "note": "Drapr co-founder, YC S20; bio: \"...Gap Inc.) and Twindom (acquired). Studied engineering at UC Berkeley....\"",
+     "source": "https://www.ycombinator.com/companies/drapr"
+    },
+    {
+     "name": "Marco Lobba",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "catena biosciences"
+     ],
+     "note": "Catena Biosciences co-founder, YC S21; bio: \"...nder at Catena Biosciences. Marco completed his Ph.D. at UC Berkeley jointly between the labs of M...\"",
+     "source": "https://www.ycombinator.com/companies/catena-biosciences"
+    },
+    {
+     "name": "Geoffrey Negiar",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "the forecasting company"
+     ],
+     "note": "The Forecasting Company co-founder, YC S24; bio: \"...improve their operational decision making. PhD grad from UC Berkeley's BAIR. I spent time with Ama...\"",
+     "source": "https://www.ycombinator.com/companies/the-forecasting-company"
+    },
+    {
+     "name": "Adith Sundram",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "tensr"
+     ],
+     "note": "Tensr co-founder, YC S26; bio: \"...Founder @ Tensr. Robotics, ML and Controls @ UC Berkeley...\"",
+     "source": "https://www.ycombinator.com/companies/tensr"
+    },
+    {
+     "name": "C.K. Wolfe",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "tensr"
+     ],
+     "note": "Tensr co-founder, YC S26; bio: \"...Founder, Tensr. CS PhD (AI, Robotics), UC Berkeley. Former Technical Program Man...\"",
+     "source": "https://www.ycombinator.com/companies/tensr"
+    },
+    {
+     "name": "Vivek Nair",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "multifactor"
+     ],
+     "note": "Multifactor co-founder, YC F25; bio: \"...CIA & DOD. Youngest ever Ph.D. in Computer Science from UC Berkeley. NSF, NPSC, and Hertz fellow....\"",
+     "source": "https://www.ycombinator.com/companies/multifactor"
+    },
+    {
+     "name": "Shehbaz Virk",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "cair health"
+     ],
+     "note": "Cair Health co-founder, YC S23; bio: \"...Co-Founder @ Cair Health, Public Health & Biochemistry @ UC Berkeley...\"",
+     "source": "https://www.ycombinator.com/companies/cair-health"
+    },
+    {
+     "name": "Roshan Kumaraswamy",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "apten"
+     ],
+     "note": "Apten co-founder, YC S24; bio: \"...W13) as one of their first interns, and studied EECS at UC Berkeley for 3 years....\"",
+     "source": "https://www.ycombinator.com/companies/apten"
+    },
+    {
+     "name": "Kamal Nahas",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "serve ai"
+     ],
+     "note": "Serve AI co-founder, YC S24; bio: \"....S. in Electrical Engineering and Computer Sciences from UC Berkeley, worked at Apple as a Securit...\"",
+     "source": "https://www.ycombinator.com/companies/serve-ai"
+    },
+    {
+     "name": "Abdullah Al Zandani",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "abdullah zandani",
+      "coperniq"
+     ],
+     "note": "Coperniq co-founder, YC W23; bio: \"...efficiency building auditor @ ADM | B.S. Energy Engineering Cal '21...\"",
+     "source": "https://www.ycombinator.com/companies/coperniq"
+    },
+    {
+     "name": "Max Kazakov",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "coperniq"
+     ],
+     "note": "Coperniq co-founder, YC W23; bio: \"...Skills: Software, Data, UX/UI; Edu: CS & Philosophy @ UC Berkeley...\"",
+     "source": "https://www.ycombinator.com/companies/coperniq"
+    },
+    {
+     "name": "Aakash Prasad",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "inspectmind ai"
+     ],
+     "note": "InspectMind AI co-founder, YC W24; bio: \"...and grew it to a $15M revenue run rate. Studied EECS at UC Berkeley, conducted research at Google...\"",
+     "source": "https://www.ycombinator.com/companies/inspectmind-ai"
+    },
+    {
+     "name": "Luofei Chen",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "Oki co-founder, YC W25; bio: \"...co founder and ceo at Oki UC Berkeley M.E.T. - dual degree in Engin...\"",
+     "source": "https://www.ycombinator.com/companies/oki"
+    },
+    {
+     "name": "Ghita Houir Alami",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "ghita alami",
+      "zeroentropy"
+     ],
+     "note": "ZeroEntropy co-founder, YC W25; bio: \"...2 masters in applied maths from École Polytechnique and UC Berkeley...\"",
+     "source": "https://www.ycombinator.com/companies/zeroentropy"
+    },
+    {
+     "name": "Dylan Ma",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "polymath"
+     ],
+     "note": "Polymath co-founder, YC W26; bio: \"...Co-Founder / CEO @ Polymath. Previously @ Hume AI, AWS, UC Berkeley...\"",
+     "source": "https://www.ycombinator.com/companies/polymath"
+    },
+    {
+     "name": "Naren Yenuganti",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "polymath"
+     ],
+     "note": "Polymath co-founder, YC W26; bio: \"...Co-Founder / CTO @ Polymath. Previously @ Plaid, Amazon, UC Berkeley...\"",
+     "source": "https://www.ycombinator.com/companies/polymath"
+    },
+    {
+     "name": "Sam Kanner",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "aikido technologies"
+     ],
+     "note": "Aikido Technologies co-founder, YC F26; bio: \"...ind power generation. PhD in Mechanical Engineering from UC Berkeley. Interested in all things oce...\"",
+     "source": "https://www.ycombinator.com/companies/aikido-technologies"
+    },
+    {
+     "name": "Jeffrey Dietrich",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "rarebird"
+     ],
+     "note": "Rarebird co-founder, YC S20; bio: \"...ffrey Dietrich received his Ph.D. in BioEngineering from UC-Berkeley working in Jay Keasling’s lab...\"",
+     "source": "https://www.ycombinator.com/companies/rarebird"
+    },
+    {
+     "name": "David Winer",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "ciro"
+     ],
+     "note": "Ciro co-founder, YC S22; bio: \"...Master's in Electrical Engineering & Computer Science from Berkeley, and an MBA from Stanford....\"",
+     "source": "https://www.ycombinator.com/companies/ciro"
+    },
+    {
+     "name": "Abhay Kalra",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "avent"
+     ],
+     "note": "Avent co-founder, YC S25; bio: \"...y studied Electrical Engineering and Computer Science at UC Berkeley, where he conducted computer...\"",
+     "source": "https://www.ycombinator.com/companies/avent"
+    },
+    {
+     "name": "Paul Shin",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "f4 industries"
+     ],
+     "note": "F4 Industries co-founder, YC S25; bio: \"...| Earlier, pioneered liquid bipropellant rocketry @ UA & UC Berkeley...\"",
+     "source": "https://www.ycombinator.com/companies/f4-industries"
+    },
+    {
+     "name": "Steven Segawa",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "wedge"
+     ],
+     "note": "Wedge co-founder, YC S25; bio: \"...Co-founder & CTO at Wedge. Ex-Berkeley CS; built out ML models and f...\"",
+     "source": "https://www.ycombinator.com/companies/wedge"
+    },
+    {
+     "name": "George McLean",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "applied electrodynamics, inc."
+     ],
+     "note": "Applied Electrodynamics, Inc. co-founder, YC S26; bio: \"...of the Ai Pin. He holds degrees in physics from MIT and UC Berkeley....\"",
+     "source": "https://www.ycombinator.com/companies/applied-electrodynamics-inc"
+    },
+    {
+     "name": "Paul Leutheuser",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "applied electrodynamics, inc."
+     ],
+     "note": "Applied Electrodynamics, Inc. co-founder, YC S26; bio: \"...1 patents and holds a Mechanical Engineering degree from UC Berkeley....\"",
+     "source": "https://www.ycombinator.com/companies/applied-electrodynamics-inc"
+    },
+    {
+     "name": "Peter Flo",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "audun"
+     ],
+     "note": "Audun co-founder, YC S26; bio: \"...Harvard. MS in Data Science from Harvard, dual B.S. from UC Berkeley. More at pflo.org....\"",
+     "source": "https://www.ycombinator.com/companies/audun"
+    },
+    {
+     "name": "Robert Qiu",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "Mochi co-founder, YC S26; bio: \"...uc berkeley alum, ex-faang. scaled game s...\"",
+     "source": "https://www.ycombinator.com/companies/mochi"
+    },
+    {
+     "name": "Rushil Srivastava",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "simplify"
+     ],
+     "note": "Simplify co-founder, YC W21; bio: \"...CS @ Berkeley | Sneakerhead...\"",
+     "source": "https://www.ycombinator.com/companies/simplify"
+    },
+    {
+     "name": "Aamir Hudda",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "attain"
+     ],
+     "note": "Attain co-founder, YC W22; bio: \"...ttain Ex-Product @ Meta, eBay Computer Science & Business @ Berkeley Passionate sneakerhead and tr...\"",
+     "source": "https://www.ycombinator.com/companies/attain"
+    },
+    {
+     "name": "Joseph Yeh",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "attain"
+     ],
+     "note": "Attain co-founder, YC W22; bio: \"...azon, Shell, Soma, 3x YC Companies Compute Science & Math @ Berkeley Hobbies: Working out + poker...\"",
+     "source": "https://www.ycombinator.com/companies/attain"
+    }
+   ],
+   "flag_existing": []
+  },
+  "people-berkeley-cal-athlete": {
+   "new_answers": [
+    {
+     "name": "Shareef Abdur-Rahim",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "abdur-rahim",
+      "shareef"
+     ],
+     "note": "Cal MBB 1995-96; NBA; 2000 Sydney gold",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Joe Roth",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "roth"
+     ],
+     "note": "Cal QB 1975-76; All-American, No. 12 retired; died of melanoma 1977",
+     "source": "https://en.wikipedia.org/wiki/Joe_Roth_(American_football)"
+    },
+    {
+     "name": "Scott Fujita",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "fujita"
+     ],
+     "note": "Cal LB; 2002 draft; Super Bowl XLIV champion with Saints",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Chase Garbers",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "garbers"
+     ],
+     "note": "Cal QB 2018-21; NFL (Raiders) 2022",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Joy Fawcett",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "joy biefeld",
+      "joy biefeld fawcett",
+      "fawcett"
+     ],
+     "note": "Cal soccer 1987-89; Olympic gold 1996, 2004",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Mary T. Meagher",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "mary meagher",
+      "madame butterfly",
+      "meagher"
+     ],
+     "note": "Cal swimmer; 3 golds at 1984 LA",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Kathleen Baker",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "note": "Cal swimmer 2016-18; Rio gold + silver",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Helen Wills",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "helen wills moody",
+      "helen moody"
+     ],
+     "note": "Tennis legend, attended Cal; 1924 Olympic gold x2",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Jonny Moseley",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "johnny moseley",
+      "jonny mosely",
+      "moseley"
+     ],
+     "note": "Freestyle skier listed as Cal Olympian; 1998 Nagano moguls gold",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Sean Marks",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "marks"
+     ],
+     "note": "Cal MBB 1995-98; New Zealand at 2000/2004 Olympics; Nets GM",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Harold \"Brick\" Muller",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "brick muller",
+      "harold muller"
+     ],
+     "note": "Cal football All-American; 1920 Olympic high jump silver",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Sam Chapman",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "note": "Cal halfback 1935-37, All-American; MLB Philadelphia A's CF",
+     "source": "https://en.wikipedia.org/wiki/Sam_Chapman"
+    },
+    {
+     "name": "Pete Schabarum",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "schabarum"
+     ],
+     "note": "Cal football/baseball; 49ers 1951; later LA County Supervisor",
+     "source": "https://en.wikipedia.org/wiki/Pete_Schabarum"
+    },
+    {
+     "name": "Ken Harvey",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal LB; 1988 1st-round pick; 4x Pro Bowl (Washington)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Ed White",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal G; 1969 draft; 4x Pro Bowl (Vikings/Chargers)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Rich Campbell",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal QB; 1981 1st-round pick (Packers)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Jim Breech",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "breech"
+     ],
+     "note": "Cal K; 1978 draft; Bengals kicker",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Matt Hazeltine",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "hazeltine"
+     ],
+     "note": "Cal C/LB; 1955 draft; 49ers Hall of Fame LB",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Paul Larson",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal QB/HB; 1954 draft",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Sean Dawkins",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal WR; 1993 1st-round pick (Colts)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Chidi Ahanotu",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "ahanotu"
+     ],
+     "note": "Cal DT; 1993 draft (Buccaneers)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Todd Steussie",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "steussie"
+     ],
+     "note": "Cal T; 1994 1st-round pick; 2x Pro Bowl (Vikings)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Doug Brien",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal K; 1994 draft",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Regan Upshaw",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "upshaw"
+     ],
+     "note": "Cal DE; 1996 1st-round pick (Buccaneers)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Bobby Shaw",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal WR; 1998 draft",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Tully Banta-Cain",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "banta-cain",
+      "tully banta cain"
+     ],
+     "note": "Cal DE; 2003 draft (Patriots)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Mary Harvey",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal soccer GK 1983-86; 1996 Olympic gold",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Hazel Hotchkiss Wightman",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "hazel wightman",
+      "hazel hotchkiss"
+     ],
+     "note": "Cal 1911; tennis 1924 Olympic gold x2; Wightman Cup",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Connie Carpenter-Phinney",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "connie carpenter",
+      "connie carpenter phinney"
+     ],
+     "note": "Cal; speed skating 1972, cycling road race gold 1984",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Heather Petri",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "petri"
+     ],
+     "note": "Cal water polo 1997-2001; 4 Olympic medals incl. 2012 gold",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Elsie Windes",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "windes"
+     ],
+     "note": "Cal water polo 2004-07; 2008 silver, 2012 gold",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Holly McPeak",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "mcpeak"
+     ],
+     "note": "Cal volleyball 1987-89; beach volleyball 2004 bronze",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Carli Lloyd",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "carli lloyd"
+     ],
+     "note": "Cal volleyball setter 2007-10; 2012 silver, 2016 bronze (not the soccer player)",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Chris Huffins",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "huffins"
+     ],
+     "note": "Cal T&F 1991-93; decathlon bronze 2000",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Eddie Hart",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "Cal sprinter; 1972 4x100 relay gold",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Leamon King",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "Cal sprinter; 1956 4x100 relay gold",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Don Bowden",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "bowden"
+     ],
+     "note": "Cal miler (first American sub-4); 1956 Olympian",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Caitlin Leverenz",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "leverenz"
+     ],
+     "note": "Cal swimmer 2010-13; 2012 bronze 200 IM",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Rachel Bootsma",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "bootsma"
+     ],
+     "note": "Cal swimmer; 2012 medley relay gold (prelims)",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Emily Silver",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "Cal swimmer 2005-08; 2008 relay silver",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Staciana Stitts",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "stitts"
+     ],
+     "note": "Cal swimmer 2000-03; 2000 medley relay gold",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Ann Curtis",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "ann curtis cuneo"
+     ],
+     "note": "Cal swimmer; 1948 London 2 golds + silver",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Pär Arvidsson",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "par arvidsson",
+      "arvidsson"
+     ],
+     "note": "Cal swimmer (Sweden); 1980 100m fly gold",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Bengt Baron",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "begnt baron"
+     ],
+     "note": "Cal swimmer (Sweden); 1980 100m back gold",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Lauren Boyle",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "Cal swimmer 2007-10; New Zealand Olympian 2008-16",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Toni-Ann Williams",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "Cal gymnast 2014-18; Jamaica's first Olympic gymnast (2016)",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Vicky Galindo",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "galindo"
+     ],
+     "note": "Cal softball 2003-05; 2008 silver",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Erin Cafaro",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "cafaro"
+     ],
+     "note": "Cal rower 2002-06; eight gold 2008, 2012",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Jake Wetzel",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "wetzel"
+     ],
+     "note": "Cal rower; Canada 2008 eight gold",
+     "source": "https://calcrew.com/olympians"
+    },
+    {
+     "name": "Johnny Olszewski",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "olszewski"
+     ],
+     "note": "Cal RB; 1953 draft",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Bob Herwig",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "herwig"
+     ],
+     "note": "Cal C, 1938 draft; also basketball All-American 1936",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Peter Rocca",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "rocca"
+     ],
+     "note": "Cal swimmer; 2 silvers 1976",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Mark Henderson",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "Cal swimmer; 1996 medley relay gold",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Yahya Abdul-Mateen II",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "yahya abdul-mateen",
+      "abdul-mateen"
+     ],
+     "note": "Actor (Aquaman's Black Manta, Watchmen); B.Arch.; Cal track & field",
+     "source": "https://en.wikipedia.org/wiki/Yahya_Abdul-Mateen_II"
+    },
+    {
+     "name": "Brandi Chastain",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "chastain"
+     ],
+     "note": "Cal soccer 1986 before transferring to Santa Clara; 1996 gold, 2000 silver",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    }
+   ],
+   "flag_existing": []
+  },
+  "people-cal-football-player": {
+   "new_answers": [
+    {
+     "name": "Joe Roth",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "roth"
+     ],
+     "note": "Cal QB 1975-76; All-American, No. 12 retired; died of melanoma 1977",
+     "source": "https://en.wikipedia.org/wiki/Joe_Roth_(American_football)"
+    },
+    {
+     "name": "Scott Fujita",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "fujita"
+     ],
+     "note": "Cal LB; 2002 draft; Super Bowl XLIV champion with Saints",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Ashtyn Davis",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "note": "Cal S/hurdler; 2020 draft (Jets)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Chase Garbers",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "garbers"
+     ],
+     "note": "Cal QB 2018-21; NFL (Raiders) 2022",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Pete Schabarum",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "schabarum"
+     ],
+     "note": "Cal football/baseball; 49ers 1951; later LA County Supervisor",
+     "source": "https://en.wikipedia.org/wiki/Pete_Schabarum"
+    },
+    {
+     "name": "Ken Harvey",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "note": "Cal LB; 1988 1st-round pick; 4x Pro Bowl (Washington)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Ed White",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "note": "Cal G; 1969 draft; 4x Pro Bowl (Vikings/Chargers)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Rich Campbell",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "note": "Cal QB; 1981 1st-round pick (Packers)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Jim Breech",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "breech"
+     ],
+     "note": "Cal K; 1978 draft; Bengals kicker",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Matt Hazeltine",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "hazeltine"
+     ],
+     "note": "Cal C/LB; 1955 draft; 49ers Hall of Fame LB",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Paul Larson",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "note": "Cal QB/HB; 1954 draft",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Sean Dawkins",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "note": "Cal WR; 1993 1st-round pick (Colts)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Chidi Ahanotu",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "ahanotu"
+     ],
+     "note": "Cal DT; 1993 draft (Buccaneers)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Todd Steussie",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "steussie"
+     ],
+     "note": "Cal T; 1994 1st-round pick; 2x Pro Bowl (Vikings)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Doug Brien",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal K; 1994 draft",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Regan Upshaw",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "upshaw"
+     ],
+     "note": "Cal DE; 1996 1st-round pick (Buccaneers)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Bobby Shaw",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal WR; 1998 draft",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Tully Banta-Cain",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "banta-cain",
+      "tully banta cain"
+     ],
+     "note": "Cal DE; 2003 draft (Patriots)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "J. J. Arrington",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "jj arrington",
+      "j.j. arrington",
+      "arrington"
+     ],
+     "note": "Cal RB (2,000-yard season 2004); 2005 draft",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Thomas DeCoud",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "decoud"
+     ],
+     "note": "Cal S; 2008 draft; Pro Bowl (Falcons)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Lavelle Hawkins",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal WR; 2008 draft",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Chris Conte",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "conte"
+     ],
+     "note": "Cal S; 2011 draft (Bears)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Mike Mohamed",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal LB; 2011 draft",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Bryan Anger",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "anger"
+     ],
+     "note": "Cal P; 2012 3rd-round pick; Pro Bowl",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Brian Schwenke",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "schwenke"
+     ],
+     "note": "Cal C; 2013 draft (Titans)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Trevor Davis",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal WR; 2016 draft (Packers)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Daniel Lasco",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "lasco"
+     ],
+     "note": "Cal RB; 2016 draft",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Kenny Lawler",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "lawler"
+     ],
+     "note": "Cal WR; 2016 draft",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Chad Hansen",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal WR; 2017 draft (Jets)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Jaylinn Hawkins",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal S; 2020 draft (Falcons)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Cameron Goode",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal LB; 2022 draft",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Elijah Hicks",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal DB; 2022 draft (Bears)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Daniel Scott",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal DB; 2023 draft (Colts)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Patrick McMorris",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "mcmorris"
+     ],
+     "note": "Cal DB; 2024 draft",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Nohl Williams",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "Cal CB; 2025 draft (Chiefs)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Craig Woodson",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "woodson"
+     ],
+     "note": "Cal S; 2025 draft (Patriots)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Teddye Buchanan",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "buchanan"
+     ],
+     "note": "Cal LB; 2025 draft (Ravens)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Hezekiah Masses",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "masses"
+     ],
+     "note": "Cal CB; 2026 draft",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Brian de la Puente",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "de la puente",
+      "brian delapuente"
+     ],
+     "note": "Cal C; NFL debut 2008 (Saints)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Jeremy Ross",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "Cal WR/returner; NFL debut 2011",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Gary Plummer",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "Cal LB; NFL 1986- (Chargers, 49ers)",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Mike Pawlawski",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "pawlawski"
+     ],
+     "note": "Cal QB; 1992 draft",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Dave Barr",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "Cal QB; 1995 draft",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Ray Wersching",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "wersching"
+     ],
+     "note": "Cal K; NFL debut 1973; 49ers Super Bowl kicker",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Johnny Olszewski",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "olszewski"
+     ],
+     "note": "Cal RB; 1953 draft",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Bob Herwig",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "herwig"
+     ],
+     "note": "Cal C, 1938 draft; also basketball All-American 1936",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Robert Jordan",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "Cal WR; NFL debut 2008",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Jim Hanifan",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "hanifan"
+     ],
+     "note": "Cal E; 1955 draft; later NFL coach",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Sam Chapman",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [],
+     "note": "Cal halfback 1935-37, All-American; MLB Philadelphia A's CF",
+     "source": "https://en.wikipedia.org/wiki/Sam_Chapman"
+    },
+    {
+     "name": "Richard Rodgers",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [],
+     "note": "Cal TE; 2014 draft (Packers); Hail Mary catch",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Troy Taylor",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [],
+     "note": "Cal QB; 1990 draft; later Stanford head coach",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    }
+   ],
+   "flag_existing": []
+  },
+  "people-cal-basketball-player": {
+   "new_answers": [
+    {
+     "name": "Ed Gray",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "note": "Cal G 1995-97, All-American; NBA Hawks",
+     "source": "https://en.wikipedia.org/wiki/California_Golden_Bears_men%27s_basketball"
+    },
+    {
+     "name": "Francisco Elson",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "elson"
+     ],
+     "note": "Cal 1997-99 (NIT champs); NBA (Spurs title 2007)",
+     "source": "https://en.wikipedia.org/wiki/Francisco_Elson"
+    },
+    {
+     "name": "Al Grigsby",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "alfred grigsby",
+      "grigsby"
+     ],
+     "note": "Cal 1991-97; No. 4 retired",
+     "source": "https://en.wikipedia.org/wiki/California_Golden_Bears_men%27s_basketball"
+    },
+    {
+     "name": "Charlie Moore",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "note": "Cal G 2016-17",
+     "source": "https://en.wikipedia.org/wiki/Charlie_Moore_(basketball)"
+    },
+    {
+     "name": "Geno Carlisle",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "note": "Cal G; NBA 2005",
+     "source": "https://www.basketball-reference.com/friv/colleges.fcgi?college=california"
+    },
+    {
+     "name": "Tremaine Fowlkes",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "fowlkes"
+     ],
+     "note": "Cal F; NBA 2002-05",
+     "source": "https://www.basketball-reference.com/friv/colleges.fcgi?college=california"
+    },
+    {
+     "name": "Dominic McGuire",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "note": "Cal F (later Fresno St); NBA 2008-13",
+     "source": "https://www.basketball-reference.com/friv/colleges.fcgi?college=california"
+    },
+    {
+     "name": "Michael Stewart",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "note": "Cal C; NBA 1998-2005",
+     "source": "https://www.basketball-reference.com/friv/colleges.fcgi?college=california"
+    },
+    {
+     "name": "Jamal Sampson",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "note": "Cal C; NBA 2003-07",
+     "source": "https://www.basketball-reference.com/friv/colleges.fcgi?college=california"
+    },
+    {
+     "name": "Colleen Galloway",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "note": "Cal C 1978-81; only retired No. (13) in women's program",
+     "source": "https://en.wikipedia.org/wiki/California_Golden_Bears_women%27s_basketball"
+    },
+    {
+     "name": "Ashley Walker",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "note": "Cal F through 2008-09; WNBA 2009-",
+     "source": "https://www.basketball-reference.com/friv/colleges.fcgi?college=california"
+    },
+    {
+     "name": "Gennifer Brandon",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "note": "Cal F; WNBA 2014",
+     "source": "https://www.basketball-reference.com/friv/colleges.fcgi?college=california"
+    },
+    {
+     "name": "Jaelyn Brown",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal; WNBA 2024-25",
+     "source": "https://www.basketball-reference.com/friv/colleges.fcgi?college=california"
+    },
+    {
+     "name": "Ugonne Onyiah",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal; WNBA 2026",
+     "source": "https://www.basketball-reference.com/friv/colleges.fcgi?college=california"
+    },
+    {
+     "name": "Kianna Smith",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal G; WNBA 2022",
+     "source": "https://www.basketball-reference.com/friv/colleges.fcgi?college=california"
+    },
+    {
+     "name": "Marta Suárez",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "marta suarez",
+      "suarez"
+     ],
+     "note": "Cal F 2023-25; WNBA 2026",
+     "source": "https://www.basketball-reference.com/friv/colleges.fcgi?college=california"
+    },
+    {
+     "name": "McKenzie Forbes",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal 2018-19 (later USC); 2024 WNBA draft",
+     "source": "https://en.wikipedia.org/wiki/McKenzie_Forbes"
+    },
+    {
+     "name": "Lulu Twidale",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "twidale"
+     ],
+     "note": "Cal women's basketball 2026-27 roster (Sr)",
+     "source": "https://en.wikipedia.org/wiki/California_Golden_Bears_women%27s_basketball"
+    },
+    {
+     "name": "Max Zhang",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "zhang zhaoxu"
+     ],
+     "note": "Cal MBB 2008-10; China basketball 2012",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Bob Herwig",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "herwig"
+     ],
+     "note": "Cal C, 1938 draft; also basketball All-American 1936",
+     "source": "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft"
+    },
+    {
+     "name": "Andy Wolfe",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal All-American 1946, 1948",
+     "source": "https://en.wikipedia.org/wiki/California_Golden_Bears_men%27s_basketball"
+    },
+    {
+     "name": "Bob McKeen",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "mckeen"
+     ],
+     "note": "Cal All-American 1955",
+     "source": "https://en.wikipedia.org/wiki/California_Golden_Bears_men%27s_basketball"
+    },
+    {
+     "name": "Larry Friend",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal All-American 1957; NBA 1958",
+     "source": "https://www.basketball-reference.com/friv/colleges.fcgi?college=california"
+    },
+    {
+     "name": "George Dixon",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal All-American 1926-27",
+     "source": "https://en.wikipedia.org/wiki/California_Golden_Bears_men%27s_basketball"
+    },
+    {
+     "name": "Bob Matheny",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "matheny"
+     ],
+     "note": "Cal All-American 1954",
+     "source": "https://en.wikipedia.org/wiki/California_Golden_Bears_men%27s_basketball"
+    },
+    {
+     "name": "Vern Corbin",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "corbin"
+     ],
+     "note": "Cal All-American 1929",
+     "source": "https://en.wikipedia.org/wiki/California_Golden_Bears_men%27s_basketball"
+    },
+    {
+     "name": "Butch Hays",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal 1981-84; Australian NBL",
+     "source": "https://en.wikipedia.org/wiki/California_Golden_Bears_men%27s_basketball"
+    },
+    {
+     "name": "Shahar Gordon",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal; Israeli national team",
+     "source": "https://en.wikipedia.org/wiki/California_Golden_Bears_men%27s_basketball"
+    },
+    {
+     "name": "Jelani Gardner",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal recruit mid-1990s",
+     "source": "https://en.wikipedia.org/wiki/California_Golden_Bears_men%27s_basketball"
+    },
+    {
+     "name": "Charles Johnson",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "Cal G; NBA 1973-79 (Warriors title)",
+     "source": "https://www.basketball-reference.com/friv/colleges.fcgi?college=california"
+    },
+    {
+     "name": "Ansley Truitt",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "truitt"
+     ],
+     "note": "Cal F; NBA 1973",
+     "source": "https://www.basketball-reference.com/friv/colleges.fcgi?college=california"
+    },
+    {
+     "name": "Jackie Ridgle",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "ridgle"
+     ],
+     "note": "Cal G; NBA 1972",
+     "source": "https://www.basketball-reference.com/friv/colleges.fcgi?college=california"
+    },
+    {
+     "name": "Rock Lee",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "Cal; NBA 1982",
+     "source": "https://www.basketball-reference.com/friv/colleges.fcgi?college=california"
+    },
+    {
+     "name": "John Coughran",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "coughran"
+     ],
+     "note": "Cal; NBA 1980",
+     "source": "https://www.basketball-reference.com/friv/colleges.fcgi?college=california"
+    },
+    {
+     "name": "Russ Critchfield",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "critchfield"
+     ],
+     "note": "Cal; NBA 1969",
+     "source": "https://www.basketball-reference.com/friv/colleges.fcgi?college=california"
+    },
+    {
+     "name": "Leonard Taylor",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "Cal; NBA 1990",
+     "source": "https://www.basketball-reference.com/friv/colleges.fcgi?college=california"
+    },
+    {
+     "name": "Chet Carlisle",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "Cal; BAA 1947",
+     "source": "https://www.basketball-reference.com/friv/colleges.fcgi?college=california"
+    },
+    {
+     "name": "Don Henriksen",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "henriksen"
+     ],
+     "note": "Cal; NBA 1953-55",
+     "source": "https://www.basketball-reference.com/friv/colleges.fcgi?college=california"
+    },
+    {
+     "name": "Jack Rocker",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "Cal; BAA 1948",
+     "source": "https://www.basketball-reference.com/friv/colleges.fcgi?college=california"
+    },
+    {
+     "name": "Trisha Stafford-Odom",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "trisha stafford"
+     ],
+     "note": "Cal; WNBA 2001-02",
+     "source": "https://www.basketball-reference.com/friv/colleges.fcgi?college=california"
+    },
+    {
+     "name": "Milica Vukadinovic",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "vukadinovic"
+     ],
+     "note": "Cal; WNBA 1997",
+     "source": "https://www.basketball-reference.com/friv/colleges.fcgi?college=california"
+    },
+    {
+     "name": "Sean Marks",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "marks"
+     ],
+     "note": "Cal 1994-98; NBA; Nets GM; New Zealand Olympian 2000/2004",
+     "source": "https://en.wikipedia.org/wiki/Sean_Marks"
+    },
+    {
+     "name": "Solomon Hughes",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [],
+     "note": "Cal 1998-2002 captain; actor (Kareem in Winning Time)",
+     "source": "https://en.wikipedia.org/wiki/Solomon_Hughes_(actor)"
+    }
+   ],
+   "flag_existing": []
+  },
+  "people-cal-olympian": {
+   "new_answers": [
+    {
+     "name": "Shareef Abdur-Rahim",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "abdur-rahim",
+      "shareef"
+     ],
+     "note": "Cal MBB 1995-96; NBA; 2000 Sydney gold",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Brandi Chastain",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "chastain"
+     ],
+     "note": "Cal soccer 1986 before transferring to Santa Clara; 1996 gold, 2000 silver",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Sean Marks",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "marks"
+     ],
+     "note": "Cal 1994-98; NBA; Nets GM; New Zealand Olympian 2000/2004",
+     "source": "https://en.wikipedia.org/wiki/Sean_Marks"
+    },
+    {
+     "name": "Joy Fawcett",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "joy biefeld",
+      "joy biefeld fawcett",
+      "fawcett"
+     ],
+     "note": "Cal soccer 1987-89; Olympic gold 1996, 2004",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Mary T. Meagher",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "mary meagher",
+      "madame butterfly",
+      "meagher"
+     ],
+     "note": "Cal swimmer; 3 golds at 1984 LA",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Kathleen Baker",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "note": "Cal swimmer 2016-18; Rio gold + silver",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Georgia Bell",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "note": "Former Cal runner; GB 1500m bronze Paris 2024",
+     "source": "https://www.si.com/college/cal/other-sports/capsule-reports-on-all-57-cal-affiliated-athletes-at-2024-olympics-01j3dw7xewxj"
+    },
+    {
+     "name": "Mary Harvey",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "note": "Cal soccer GK 1983-86; 1996 Olympic gold",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Hazel Hotchkiss Wightman",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "hazel wightman",
+      "hazel hotchkiss"
+     ],
+     "note": "Cal 1911; tennis 1924 Olympic gold x2; Wightman Cup",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Connie Carpenter-Phinney",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "connie carpenter",
+      "connie carpenter phinney"
+     ],
+     "note": "Cal; speed skating 1972, cycling road race gold 1984",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Heather Petri",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "petri"
+     ],
+     "note": "Cal water polo 1997-2001; 4 Olympic medals incl. 2012 gold",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Elsie Windes",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "windes"
+     ],
+     "note": "Cal water polo 2004-07; 2008 silver, 2012 gold",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Holly McPeak",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "mcpeak"
+     ],
+     "note": "Cal volleyball 1987-89; beach volleyball 2004 bronze",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Carli Lloyd",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "carli lloyd"
+     ],
+     "note": "Cal volleyball setter 2007-10; 2012 silver, 2016 bronze (not the soccer player)",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Chris Huffins",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "huffins"
+     ],
+     "note": "Cal T&F 1991-93; decathlon bronze 2000",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Eddie Hart",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "note": "Cal sprinter; 1972 4x100 relay gold",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Leamon King",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "note": "Cal sprinter; 1956 4x100 relay gold",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Don Bowden",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "bowden"
+     ],
+     "note": "Cal miler (first American sub-4); 1956 Olympian",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Caitlin Leverenz",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "leverenz"
+     ],
+     "note": "Cal swimmer 2010-13; 2012 bronze 200 IM",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Rachel Bootsma",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "bootsma"
+     ],
+     "note": "Cal swimmer; 2012 medley relay gold (prelims)",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Emily Silver",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal swimmer 2005-08; 2008 relay silver",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Staciana Stitts",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "stitts"
+     ],
+     "note": "Cal swimmer 2000-03; 2000 medley relay gold",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Ann Curtis",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "ann curtis cuneo"
+     ],
+     "note": "Cal swimmer; 1948 London 2 golds + silver",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Pär Arvidsson",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "par arvidsson",
+      "arvidsson"
+     ],
+     "note": "Cal swimmer (Sweden); 1980 100m fly gold",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Bengt Baron",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "begnt baron"
+     ],
+     "note": "Cal swimmer (Sweden); 1980 100m back gold",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Lauren Boyle",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal swimmer 2007-10; New Zealand Olympian 2008-16",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Toni-Ann Williams",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal gymnast 2014-18; Jamaica's first Olympic gymnast (2016)",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Vicky Galindo",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "galindo"
+     ],
+     "note": "Cal softball 2003-05; 2008 silver",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Erin Cafaro",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "cafaro"
+     ],
+     "note": "Cal rower 2002-06; eight gold 2008, 2012",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Jake Wetzel",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "wetzel"
+     ],
+     "note": "Cal rower; Canada 2008 eight gold",
+     "source": "https://calcrew.com/olympians"
+    },
+    {
+     "name": "Magdalena Lewy Boulet",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "magdalena boulet",
+      "lewy boulet"
+     ],
+     "note": "Cal runner; 2008 marathon",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "David Torrence",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "torrence"
+     ],
+     "note": "Cal runner 2004-08; Peru 2016 5000m",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Max Zhang",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "zhang zhaoxu"
+     ],
+     "note": "Cal MBB 2008-10; China basketball 2012",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Christian Tabash",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "tabash"
+     ],
+     "note": "Cal rower; USA eight bronze Paris 2024",
+     "source": "https://www.si.com/college/cal/other-sports/capsule-reports-on-all-57-cal-affiliated-athletes-at-2024-olympics-01j3dw7xewxj"
+    },
+    {
+     "name": "Caileigh Filmer",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "filmer"
+     ],
+     "note": "Cal rower 2014-17; Canada, Tokyo eight gold",
+     "source": "https://www.si.com/college/cal/other-sports/capsule-reports-on-all-57-cal-affiliated-athletes-at-2024-olympics-01j3dw7xewxj"
+    },
+    {
+     "name": "Sydney Collins",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Former Cal soccer; Canada at Paris 2024",
+     "source": "https://www.si.com/college/cal/other-sports/capsule-reports-on-all-57-cal-affiliated-athletes-at-2024-olympics-01j3dw7xewxj"
+    },
+    {
+     "name": "Peter Rocca",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "rocca"
+     ],
+     "note": "Cal swimmer; 2 silvers 1976",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Mark Henderson",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal swimmer; 1996 medley relay gold",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Joel Thomas",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal swimmer; 1992 relay gold",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Sue Gossick",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "gossick"
+     ],
+     "note": "Cal diver; 1968 springboard gold",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Gillian Boxx",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "boxx"
+     ],
+     "note": "Cal softball 1992-95; 1996 gold",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Michelle Granger",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal softball pitcher; 1996 gold",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Kevin Robertson",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Cal water polo; 1984 and 1988 silver",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Sebastian Bea",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "bea"
+     ],
+     "note": "Cal rower; 2000 pair silver",
+     "source": "https://calcrew.com/olympians"
+    },
+    {
+     "name": "Inika McPherson",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "mcpherson"
+     ],
+     "note": "Cal high jumper; 2016 Rio",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Atlee Mahorn",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "mahorn"
+     ],
+     "note": "Cal sprinter; Canada 1984/88",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Olav Molenaar",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "molenaar"
+     ],
+     "note": "Cal rower; Netherlands eight silver 2024",
+     "source": "https://calcrew.com/olympians"
+    },
+    {
+     "name": "Ollie Maclean",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "maclean"
+     ],
+     "note": "Cal rower; New Zealand four silver 2024",
+     "source": "https://calcrew.com/olympians"
+    },
+    {
+     "name": "Ifeoma Onunonu",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "onunonu"
+     ],
+     "note": "Former Cal soccer; Nigeria at Paris 2024",
+     "source": "https://www.si.com/college/cal/other-sports/capsule-reports-on-all-57-cal-affiliated-athletes-at-2024-olympics-01j3dw7xewxj"
+    },
+    {
+     "name": "Megan Rodgers Valzonis",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "megan valzonis",
+      "megan rodgers"
+     ],
+     "note": "Former Cal field hockey; USA 2024",
+     "source": "https://www.si.com/college/cal/other-sports/capsule-reports-on-all-57-cal-affiliated-athletes-at-2024-olympics-01j3dw7xewxj"
+    },
+    {
+     "name": "Annie Xu",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "Former Cal; USA badminton 2024",
+     "source": "https://www.si.com/college/cal/other-sports/capsule-reports-on-all-57-cal-affiliated-athletes-at-2024-olympics-01j3dw7xewxj"
+    },
+    {
+     "name": "Kerry Xu",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "Former Cal; USA badminton 2024",
+     "source": "https://www.si.com/college/cal/other-sports/capsule-reports-on-all-57-cal-affiliated-athletes-at-2024-olympics-01j3dw7xewxj"
+    },
+    {
+     "name": "Vincent Chiu",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "Former Cal; USA badminton 2024",
+     "source": "https://www.si.com/college/cal/other-sports/capsule-reports-on-all-57-cal-affiliated-athletes-at-2024-olympics-01j3dw7xewxj"
+    },
+    {
+     "name": "Stephanie Au",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "Cal swimmer 2011-14; Hong Kong 2012/16/24",
+     "source": "https://www.si.com/college/cal/other-sports/capsule-reports-on-all-57-cal-affiliated-athletes-at-2024-olympics-01j3dw7xewxj"
+    },
+    {
+     "name": "Keaton Jones",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "Cal swimmer; USA Paris 2024",
+     "source": "https://www.si.com/college/cal/other-sports/capsule-reports-on-all-57-cal-affiliated-athletes-at-2024-olympics-01j3dw7xewxj"
+    },
+    {
+     "name": "Lucas Henveaux",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "henveaux"
+     ],
+     "note": "Former Cal swimmer; Belgium 2024",
+     "source": "https://www.si.com/college/cal/other-sports/capsule-reports-on-all-57-cal-affiliated-athletes-at-2024-olympics-01j3dw7xewxj"
+    },
+    {
+     "name": "Kindred Paul",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "Former Cal water polo; Canada 2024",
+     "source": "https://www.si.com/college/cal/other-sports/capsule-reports-on-all-57-cal-affiliated-athletes-at-2024-olympics-01j3dw7xewxj"
+    },
+    {
+     "name": "Nikolaos Papanikolaou",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "papanikolaou"
+     ],
+     "note": "Former Cal water polo; Greece 2024",
+     "source": "https://www.si.com/college/cal/other-sports/capsule-reports-on-all-57-cal-affiliated-athletes-at-2024-olympics-01j3dw7xewxj"
+    },
+    {
+     "name": "Jack Cleary",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "Cal rower; Australia quad bronze Tokyo",
+     "source": "https://calcrew.com/olympians"
+    },
+    {
+     "name": "Joachim Sutton",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "Cal rower; Denmark pair bronze Tokyo",
+     "source": "https://calcrew.com/olympians"
+    },
+    {
+     "name": "Olivier Siegelaar",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "siegelaar"
+     ],
+     "note": "Cal rower; Netherlands eight bronze 2016",
+     "source": "https://calcrew.com/olympians"
+    },
+    {
+     "name": "Betsy Hassett",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "hassett"
+     ],
+     "note": "Cal soccer 2009-12; New Zealand 2012/2016",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Helen Wills",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "helen wills moody",
+      "helen moody"
+     ],
+     "note": "Tennis legend, attended Cal; 1924 Olympic gold x2",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Jonny Moseley",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "johnny moseley",
+      "jonny mosely",
+      "moseley"
+     ],
+     "note": "Freestyle skier listed as Cal Olympian; 1998 Nagano moguls gold",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    },
+    {
+     "name": "Harold \"Brick\" Muller",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "brick muller",
+      "harold muller"
+     ],
+     "note": "Cal football All-American; 1920 Olympic high jump silver",
+     "source": "https://calbears.com/sports/2015/7/10/210201159.aspx"
+    }
+   ],
+   "flag_existing": []
+  }
+ }
+}

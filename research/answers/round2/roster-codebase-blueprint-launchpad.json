@@ -1,0 +1,4514 @@
+{
+ "clubs": {
+  "Codebase": {
+   "website": "https://codebase.berkeley.edu (redirects to https://codebase.studentorg.berkeley.edu/)",
+   "team_pages": [
+    "https://codebase.studentorg.berkeley.edu/about/"
+   ],
+   "roster_found": true,
+   "note": "About page lists the current team (President, VPs, Project Managers, Developers, Social) and an 'Our Alumni' section with graduation year and roles held. No year label on the current team."
+  },
+  "Blueprint": {
+   "website": "https://calblueprint.org",
+   "team_pages": [
+    "https://calblueprint.org/about"
+   ],
+   "roster_found": true,
+   "note": "About page 'The Team' lists current members by role, plus a long 'Alumni' section (role only, no years) going back to the founders. No year label on the current team; footer says © Blueprint 2025."
+  },
+  "Launchpad": {
+   "website": "https://callaunchpad.org (redirects to https://www.callaunchpad.org)",
+   "team_pages": [
+    "https://www.callaunchpad.org/about"
+   ],
+   "roster_found": true,
+   "note": "About page shows the 'F26 Team': 11 executives with roles, 4 project leaders, 37 members. No alumni/past-team page on the site."
+  }
+ },
+ "prompts": {
+  "clubs-person-in-codebase-blueprint-or-launchpad": {
+   "text": "Name a person in Codebase, Blueprint, or Launchpad",
+   "strategy": "Built only from each club's own official team page (name + club + role). Plankton = current presidents. Schooler = current exec board (VPs, Blueprint External Directors, Launchpad Heads of Education/VP of Finance). Rare = current project leads/PMs, plus past VPs/directors/advisors listed on the clubs' alumni sections. Deep Cut = current general members (developers, designers, social members, Launchpad members) and past non-exec members on alumni lists. Too Clever = past presidents and Blueprint co-founders listed on the clubs' own alumni sections (the 'I know an alum' pick). One in a Krillion = Kevin Gong, listed as Blueprint President / Founder. Names appearing on more than one club page are merged into one answer at their most prominent role. Aliases: lowercase full name, accent-stripped form, and middle-name-free or nickname forms only where the page shows them. Pool is roster-driven, so it is much heavier in Deep Cut than the brief's target distribution.",
+   "answers": [
+    {
+     "name": "Kevin Gong",
+     "tier": "One in a Krillion",
+     "points": 100,
+     "aliases": [
+      "kevin gong"
+     ],
+     "note": "Blueprint — alumni: President / Founder (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Anamika Bawa",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "anamika bawa"
+     ],
+     "note": "Codebase — Developer (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Annabella Nguyen",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "annabella nguyen"
+     ],
+     "note": "Codebase — Developer (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Arianne de Guzman",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "arianne de guzman"
+     ],
+     "note": "Codebase — Developer (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Christian Tomas Ocampo",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "christian ocampo",
+      "christian tomas ocampo"
+     ],
+     "note": "Codebase — Developer (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Eleyn Xiong",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "eleyn xiong"
+     ],
+     "note": "Codebase — Developer (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Eugene Cho",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "eugene cho"
+     ],
+     "note": "Codebase — Developer (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Evelyn Salazar",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "evelyn salazar"
+     ],
+     "note": "Codebase — Developer (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Irene Chung",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "irene chung"
+     ],
+     "note": "Codebase — Developer (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Isael Larios",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "isael larios"
+     ],
+     "note": "Codebase — Developer (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Jonny Luo",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "jonny luo"
+     ],
+     "note": "Codebase — Developer (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Kate Yang",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "kate yang"
+     ],
+     "note": "Codebase — Developer (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Kathleen Zhu",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "kathleen zhu"
+     ],
+     "note": "Codebase — Developer (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Parth Chhabra",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "parth chhabra"
+     ],
+     "note": "Codebase — Developer (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Ria Sethi",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "ria sethi"
+     ],
+     "note": "Codebase — Developer (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Sriya Sthanikam",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "sriya sthanikam"
+     ],
+     "note": "Codebase — Developer (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Vedanth Aggarwal",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "vedanth aggarwal"
+     ],
+     "note": "Codebase — Developer (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Wynston Phan",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "wynston phan"
+     ],
+     "note": "Codebase — Developer (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Angie Zhu",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "angie zhu"
+     ],
+     "note": "Codebase — Social (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Anika Sikka",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "anika sikka"
+     ],
+     "note": "Codebase — Social (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Ashwarye Yadav",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "ashwarye yadav"
+     ],
+     "note": "Codebase — Social (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Christy Huang",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "christy huang"
+     ],
+     "note": "Codebase — Social (current team); Launchpad — Member (Fall 2026) [same name listed on more than one page; tier set by the most prominent role]",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Ethelyn Huang",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "ethelyn huang"
+     ],
+     "note": "Codebase — Social (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Frederic Wu",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "frederic wu"
+     ],
+     "note": "Codebase — Social (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Habeeb Tiamiyu",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "habeeb tiamiyu"
+     ],
+     "note": "Codebase — Social (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Jaansi Parsa",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "jaansi parsa"
+     ],
+     "note": "Codebase — Social (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Kenneth Llontop",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "kenneth llontop"
+     ],
+     "note": "Codebase — Social (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Kinton Duong",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "kinton duong"
+     ],
+     "note": "Codebase — Social (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Kourosh Salahi",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "kourosh salahi"
+     ],
+     "note": "Codebase — Social (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Manya Sinvhal",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "manya sinvhal"
+     ],
+     "note": "Codebase — Social (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Michael Liu",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "michael liu"
+     ],
+     "note": "Codebase — Social (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Nishant Malpani",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "nishant malpani"
+     ],
+     "note": "Codebase — Social (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Renata Martinez Camargo",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "renata martinez camargo"
+     ],
+     "note": "Codebase — Social (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Samion Suwito",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "samion suwito"
+     ],
+     "note": "Codebase — Social (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Sashank Balusu",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "sashank balusu"
+     ],
+     "note": "Codebase — Social (current team); Blueprint — Social (current team) [same name listed on more than one page; tier set by the most prominent role]",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Shweta Surendar",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "shweta surendar"
+     ],
+     "note": "Codebase — Social (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Ani Pai",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "ani pai"
+     ],
+     "note": "Codebase — alumnus/alumna: Client Dev, Client PM (class of 2026)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Brandon Wu",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "brandon wu"
+     ],
+     "note": "Codebase — alumnus/alumna: Mentored Dev, Client Dev, Client PM, Mentored PM (class of 2025)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Dominic Charles",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "dominic charles"
+     ],
+     "note": "Codebase — alumnus/alumna: Mentored Dev, Client Dev, Client PM (class of 2025)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Dylan Nguyen",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "dylan nguyen"
+     ],
+     "note": "Codebase — alumnus/alumna: Client Dev (class of 2025)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Eugene Han",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "eugene han"
+     ],
+     "note": "Codebase — alumnus/alumna: Client Dev (class of 2025)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Jc Sun",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "jc sun"
+     ],
+     "note": "Codebase — alumnus/alumna: Mentored PM, Client PM, Client Dev (class of 2025)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Justin Hong",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "justin hong"
+     ],
+     "note": "Codebase — alumnus/alumna: Mentored Dev, Client Dev, Mentored PM, Client PM (class of 2025)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Brian Santoso",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "brian santoso"
+     ],
+     "note": "Codebase — alumnus/alumna: Client Dev (class of 2023)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Laryn Qi",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "laryn qi"
+     ],
+     "note": "Codebase — alumnus/alumna: Mentored PM, Client PM, Client Dev (class of 2023)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Sahil Thakur",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "sahil thakur"
+     ],
+     "note": "Codebase — alumnus/alumna: Mentored Dev, Client Dev, Client PM (class of 2023)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Chuning Shang",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "chuning shang"
+     ],
+     "note": "Blueprint — Designer (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Jesslyn Ruswan",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "jesslyn ruswan"
+     ],
+     "note": "Blueprint — Designer (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Melissa Co",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "melissa co"
+     ],
+     "note": "Blueprint — Designer (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Philip Park",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "philip park"
+     ],
+     "note": "Blueprint — Designer (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Yash Saswade",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "yash saswade"
+     ],
+     "note": "Blueprint — Designer (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Abhi Bellapu",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "abhi bellapu"
+     ],
+     "note": "Blueprint — Project Developer (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Adam Kamal",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "adam kamal"
+     ],
+     "note": "Blueprint — Project Developer (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Anh Vo",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "anh vo"
+     ],
+     "note": "Blueprint — Project Developer (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Carolyn Zhuang",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "carolyn zhuang"
+     ],
+     "note": "Blueprint — Project Developer (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Chelsy Zhu",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "chelsy zhu"
+     ],
+     "note": "Blueprint — Project Developer (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Emily Markova",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "emily markova"
+     ],
+     "note": "Blueprint — Project Developer (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Emily Peng",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "emily peng"
+     ],
+     "note": "Blueprint — Project Developer (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Justin Keyo",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "justin keyo"
+     ],
+     "note": "Blueprint — Developer (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Lucas Han",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "lucas han"
+     ],
+     "note": "Blueprint — Project Developer (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Lucas Ng",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "lucas ng"
+     ],
+     "note": "Blueprint — Project Developer (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Manya Dhingra",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "manya dhingra"
+     ],
+     "note": "Blueprint — Project Developer (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Mike Morales",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "mike morales"
+     ],
+     "note": "Blueprint — Project Developer (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Niranjana Sankar",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "niranjana sankar"
+     ],
+     "note": "Blueprint — Project Developer (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Nishka Jain",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "nishka jain"
+     ],
+     "note": "Blueprint — Project Developer (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Pranav Sant",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "pranav sant"
+     ],
+     "note": "Blueprint — Project Developer (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Ronald Li",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "ronald li"
+     ],
+     "note": "Blueprint — Project Developer (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Stephen Hung",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "stephen hung"
+     ],
+     "note": "Blueprint — Project Developer (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Tanay Pant",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "tanay pant"
+     ],
+     "note": "Blueprint — Project Developer (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Wenhao Yu",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "max yu",
+      "wenhao max yu",
+      "wenhao yu"
+     ],
+     "note": "Blueprint — Project Developer (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "William Lin",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "william lin"
+     ],
+     "note": "Blueprint — Project Developer (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Alex Wang",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "alex wang"
+     ],
+     "note": "Blueprint — Social (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Austin Wu",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "austin wu"
+     ],
+     "note": "Blueprint — Social (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Avani Kulshreshtha",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "avani kulshreshtha"
+     ],
+     "note": "Blueprint — Social (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Creighton Tucker",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "creighton tucker"
+     ],
+     "note": "Blueprint — Social (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Deena Sun",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "deena sun"
+     ],
+     "note": "Blueprint — Social (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Inaya Yusuf",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "inaya yusuf"
+     ],
+     "note": "Blueprint — Social (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Jeannine Ruiz",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "jeannine ruiz"
+     ],
+     "note": "Blueprint — Social (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Joshua Huang",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "joshua huang"
+     ],
+     "note": "Blueprint — Social (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Madison Lee",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "madison lee"
+     ],
+     "note": "Blueprint — Social (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Nathan Tam",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "nathan tam"
+     ],
+     "note": "Blueprint — Social (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Saahil Sukhija",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "saahil sukhija"
+     ],
+     "note": "Blueprint — Social (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Samuel Hudson",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "samuel hudson"
+     ],
+     "note": "Blueprint — Social (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Sarah Mou",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "sarah mou"
+     ],
+     "note": "Blueprint — Social (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Torin Nayak",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "torin nayak"
+     ],
+     "note": "Blueprint — Social (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Arfa Momin",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "arfa momin"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Cody Garcia",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "cody garcia"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Dion Chia",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "dion chia"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Jinkang Fang",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "jinkang fang"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Justin Lee",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "justin lee"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Justin Xue",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "justin xue"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Kevin Solorio",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "kevin solorio"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Monique Mabasa Cheng",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "monique mabasa cheng"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Nathan Huynh",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "nathan huynh"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Nishat Kazi",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "nishat kazi"
+     ],
+     "note": "Blueprint — alumni: Designer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Philip Ye",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "philip ye"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Angeline Tu",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "angeline tu"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Christopher Torres",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "christopher torres"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Kaleen Chen",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "kaleen chen"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Alvaro Ortiz",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "alvaro ortiz"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Andrei Tan",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "andrei tan"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Buyankhuu Tsolmonkhuu",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "buyankhuu tsolmonkhuu"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Ethan Auyeung",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "ethan auyeung"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Marcos Hernandez",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "marcos hernandez"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Mia Chou",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "mia chou"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Brenda Vuong",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "brenda vuong"
+     ],
+     "note": "Blueprint — alumni: Designer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Stephanie Wong",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "stephanie wong"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Emily Sunaryo",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "emily sunaryo"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Rahi Hazra",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "rahi hazra"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Folasade Oloye",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "folasade oloye"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Kevin Cai",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "kevin cai"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Selene Huang",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "selene huang"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Akshay Thakur",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "akshay thakur"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Casey Lei",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "casey lei"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Gregoria Millensifer",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "gregoria millensifer"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Albert Liu",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "albert liu"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Sami Oh",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "sami oh"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Kenneth Martinez",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "kenneth martinez"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Kenny Chi",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "kenny chi"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Sofia Howard-Jimenez",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "sofia howard-jimenez"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Cecilia Gao",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "cecilia gao"
+     ],
+     "note": "Blueprint — alumni: Designer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "James Gersbach",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "james gersbach"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Grace Ng",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "grace ng"
+     ],
+     "note": "Blueprint — alumni: Designer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Andi Halim",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "andi halim"
+     ],
+     "note": "Blueprint — alumni: Project Manager (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Bryanna Gavino",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "bryanna gavino"
+     ],
+     "note": "Blueprint — alumni: Technical Lead (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Sydney Bui",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "sydney bui"
+     ],
+     "note": "Blueprint — alumni: Project Manager (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "William Huang",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "william huang"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Sandra Zavala",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "sandra zavala"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Nerissa Hsieh",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "nerissa hsieh"
+     ],
+     "note": "Blueprint — alumni: Designer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Yulin Li",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "yulin li"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Manaal Siddiqui",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "manaal siddiqui"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Gabe Tiu",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "gabe tiu"
+     ],
+     "note": "Blueprint — alumni: Technical Lead (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Kenneth Lien",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "kenneth lien"
+     ],
+     "note": "Blueprint — alumni: Project Manager (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Stefania Gherca",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "stefania gherca"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Phoebe Li",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "phoebe li"
+     ],
+     "note": "Blueprint — alumni: Technical Lead (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Joyce Guo",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "joyce guo"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Susan Lin",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "susan lin"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Jinsu Elhance",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "jinsu elhance"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Kyle Hua",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "kyle hua"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Christopher Grey",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "christopher grey"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Fang Shuo Deng",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "fang shuo deng"
+     ],
+     "note": "Blueprint — alumni: Project Manager (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Shannon Hong",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "shannon hong"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Ashley Kim",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "ashley kim"
+     ],
+     "note": "Blueprint — alumni: Designer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Julian Kung",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "julian kung"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Joy Dong",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "joy dong"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Alice Zhao",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "alice zhao"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Cassandra Melax",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "cassandra melax"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Claire Lin",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "claire lin"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Emma Stephan",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "emma stephan"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Maria Terrenal",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "maria terrenal"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Annie Ro",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "annie ro"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Annie Zheng",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "annie zheng"
+     ],
+     "note": "Blueprint — alumni: Designer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Ashley Nguyen",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "ashley nguyen"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Asli Akalin",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "asli akalin"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Avery Yip",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "avery yip"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Cathleen Jia",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "cathleen jia"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Iris Hou",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "iris hou"
+     ],
+     "note": "Blueprint — alumni: Designer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Johnathan Zhou",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "johnathan zhou"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Justin Mi",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "justin mi"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Suhas Rao",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "suhas rao"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Thu Nguyen",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "thu nguyen"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Tommy Poa",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "tommy poa"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Wilson Wang",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "wilson wang"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Melody Wei",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "melody wei"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Barbara Yang",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "barbara yang"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Steve Shi",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "steve shi"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Tony Yang",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "tony yang"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Amy Shan",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "amy shan"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Jason Bao",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "jason bao"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Florence Lau",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "florence lau"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Mukil Loganathan",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "mukil loganathan"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Kevin Deguzman",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "kevin deguzman"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Michelle Kwon",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "michelle kwon"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Michael Do",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "michael do"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Nhi Quach",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "nhi quach"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Helen Che",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "helen che"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Greta Huang",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "greta huang"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Eric Liang",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "eric liang"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Casey Takahashi",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "casey takahashi"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Steven Zheng",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "steven zheng"
+     ],
+     "note": "Blueprint — alumni: Mentor (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Nikita Rau",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "nikita rau"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Kelsey Lam",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "kelsey lam"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Kenneth Steele",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "kenneth steele"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Micah Carroll",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "micah carroll"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Allan Wu",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "allan wu"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Charles Xue",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "charles xue"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Warren Shen",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "warren shen"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Soo Song",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "soo song"
+     ],
+     "note": "Blueprint — alumni: Mentor (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Sam Lau",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "sam lau"
+     ],
+     "note": "Blueprint — alumni: Mentor (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Eric Chang",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "eric chang"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Grace Noh",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "grace noh"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Jeff Gong",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "jeff gong"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Ying Luo",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "ying luo"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Garrett Tan",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "garrett tan"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Nishant Desai",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "nishant desai"
+     ],
+     "note": "Blueprint — alumni: Mentor (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Sameera Vemulapalli",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "sameera vemulapalli"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Aleks Kamko",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "aleks kamko"
+     ],
+     "note": "Blueprint — alumni: Mentor (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Derrick Mar",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "derrick mar"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Anthony Huang",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "anthony huang"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Shannon Chu",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "shannon chu"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Andy Qin",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "andy qin"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Unzi Park",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "unzi park"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Eric Shen",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "eric shen"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Max Wolffe",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "max wolffe"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Ethan Chiou",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "ethan chiou"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Erica Yin",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "erica yin"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Tricia Fu",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "tricia fu"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Quinn Romanek",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "quinn romanek"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Joey Pereira",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "joey pereira"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Byron Zhang",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "byron zhang"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Varun Rau",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "varun rau"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Atsunori Kakitani",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "atsunori kakitani"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Elizabeth Lin",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "elizabeth lin"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Jason Won",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "jason won"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Noah Gilmore",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "noah gilmore"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Harrison Tsai",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "harrison tsai"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Kevin Shieh",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "kevin shieh"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Will Tang",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "will tang"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Anthony Sutardja",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "anthony sutardja"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Deepak Warrier",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "deepak warrier"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "John Du",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "john du"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Brian Liou",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "brian liou"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Alton Zheng",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "alton zheng"
+     ],
+     "note": "Blueprint — alumni: Project Developer (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Alli Leong",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "alli leong"
+     ],
+     "note": "Blueprint — alumni: Project Leader (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Abhishek Dandekar",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "abhishek dandekar"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Aditya Anantaraman",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "aditya anantaraman"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Alena Subach",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "alena subach"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Aniket Mittal",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "aniket mittal"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Arz Bshara",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "arz bshara"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Caden Li",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "caden li"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Carter Capetz",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "carter capetz"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Catherine Zhang",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "catherine zhang"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Charmi Buddaluru",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "charmi buddaluru"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "David Kim",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "david kim"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Devin Mills Fitzpatrick",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "devin mills fitzpatrick"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Dhilen Mistry",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "dhilen mistry"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Divit Rawal",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "divit rawal"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Dominic Bankovitch",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "dominic bankovitch"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Emilio Rafael Calderón de la Torre",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "emilio calderon de la torre",
+      "emilio calderón de la torre",
+      "emilio rafael calderon de la torre",
+      "emilio rafael calderón de la torre"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Haasini Paparaju",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "haasini paparaju"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Indraja Babu",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "indraja babu"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Ishir Garg",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "ishir garg"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Jesslyn Gunadi",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "jesslyn gunadi"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Jiawei Tang",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "jiawei tang"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Kathryn Sun",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "kathryn sun"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Manav Aggarwal",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "manav aggarwal"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Mohul Shukla",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "mohul shukla"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Neha Ravikumar",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "neha ravikumar"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Oliver Chen",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "oliver chen"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Pranav Subbarayan",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "pranav subbarayan"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Preena Maruthavelu",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "preena maruthavelu"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Rohan Gopalam",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "rohan gopalam"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Ronak Lal Sinha",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "ronak lal sinha"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Saksham Jain",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "saksham jain"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Spencer Kim",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "spencer kim"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Sunith Vallabhaneni",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "sunith vallabhaneni"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Vikram Bhamre",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "vikram bhamre"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Xuan Zhang",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "xuan zhang"
+     ],
+     "note": "Launchpad — Member (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Albert Gonzales",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "albert gonzales"
+     ],
+     "note": "Codebase — Project Manager (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Arjun Mathu",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "arjun mathu"
+     ],
+     "note": "Codebase — Project Manager (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Frida Arriaga",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "frida arriaga"
+     ],
+     "note": "Codebase — Project Manager (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Katia Jacoby",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "katia jacoby"
+     ],
+     "note": "Codebase — Project Manager (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Miguel Contreras",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "miguel contreras"
+     ],
+     "note": "Codebase — Project Manager (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Ruhi Batchu",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "ruhi batchu"
+     ],
+     "note": "Codebase — Project Manager (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Sophia Carazo-Ortiz",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "sophia carazo-ortiz"
+     ],
+     "note": "Codebase — Project Manager (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Valerie Eng",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "valerie eng"
+     ],
+     "note": "Codebase — Project Manager (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Kenny Chen",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "kenny chen"
+     ],
+     "note": "Codebase — alumnus/alumna: Mentored Dev, Client Dev, Client PM, Internal VP, Advisor (class of 2026)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Gargi Deshpande",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "gargi deshpande"
+     ],
+     "note": "Codebase — alumnus/alumna: Client Dev, Mentored Dev, VP of Projects (class of 2025)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Joel Cisneros",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "joel cisneros"
+     ],
+     "note": "Codebase — alumnus/alumna: Client Dev, Internal VP (class of 2025)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Lizbeth Torres Madrigal",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "lizbeth torres madrigal"
+     ],
+     "note": "Codebase — alumnus/alumna: Client Dev, Client PM, VP of Projects (class of 2025)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Patrick Mendoza",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "patrick mendoza"
+     ],
+     "note": "Codebase — alumnus/alumna: VP of Education, Client Dev (class of 2025)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Rachel Hu",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "rachel hu"
+     ],
+     "note": "Codebase — alumnus/alumna: Client Dev, Client PM, Internal VP (class of 2025)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "William Zeng",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "william zeng"
+     ],
+     "note": "Codebase — alumnus/alumna: Client Dev, Client PM, Operations, VP of Projects (class of 2025)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Anthony Lu",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "anthony lu"
+     ],
+     "note": "Codebase — alumnus/alumna: Mentored Dev, Client Dev, Client PM, VP of Projects, Mentored PM (class of 2024)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Kieron Ong",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "kieron ong"
+     ],
+     "note": "Codebase — alumnus/alumna: Mentored Dev, Client Dev, Client PM, External VP, Operations, Advisor (class of 2024)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Rithu Paramesh",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "rithu paramesh"
+     ],
+     "note": "Codebase — alumnus/alumna: VP of Projects, Client PM, Client Dev (class of 2024)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Connie Shi",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "connie shi"
+     ],
+     "note": "Codebase — alumnus/alumna: Client Dev, Client PM, VP of Projects (class of 2023)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Connor Lien",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "connor lien"
+     ],
+     "note": "Codebase — alumnus/alumna: Client Dev, Client PM, VP of Projects (class of 2023)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Emily Su",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "emily su"
+     ],
+     "note": "Codebase — alumnus/alumna: Client Dev, Client PM, External VP, VP of Projects (class of 2023)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Kalea Chu",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "kalea chu"
+     ],
+     "note": "Codebase — alumnus/alumna: Mentored Dev, Client Dev, VP of Projects, Operations (class of 2023)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Stephanie Xiao",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "stephanie xiao"
+     ],
+     "note": "Codebase — alumnus/alumna: Mentored Dev, Client Dev, Client PM, External VP (class of 2023)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Zaid Mamsa",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "zaid mamsa"
+     ],
+     "note": "Codebase — alumnus/alumna: Mentored Dev, Client Dev, Client PM, Internal VP, VP of Projects (class of 2023)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Francesca Song",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "francesca song"
+     ],
+     "note": "Codebase — alumnus/alumna: Mentored Dev, Client PM, Client Dev, VP of Projects (class of 2022)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Kathleen Kong",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "kathleen kong"
+     ],
+     "note": "Codebase — alumnus/alumna: Mentored Dev, Client Dev, Internal VP, External VP (class of 2022)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "William Zhou",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "william zhou"
+     ],
+     "note": "Codebase — alumnus/alumna: Mentored Dev, Client Dev, Client PM, Internal VP, External VP (class of 2021)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Lang Tran",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "lang tran"
+     ],
+     "note": "Codebase — alumnus/alumna: Client Dev, Client PM, Internal VP (class of 2019)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Charlotte Law",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "charlotte law"
+     ],
+     "note": "Blueprint — Project Leader (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Dhruva Bhat",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "dhruva bhat"
+     ],
+     "note": "Blueprint — Project Leader (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Ethan Gu",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "ethan gu"
+     ],
+     "note": "Blueprint — Project Leader (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Nataliia Kulieshova",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "nataliia kulieshova"
+     ],
+     "note": "Blueprint — Project Leader (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Sai Tunguturu",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "sai tunguturu"
+     ],
+     "note": "Blueprint — Project Leader (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Aida Abay",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "aida abay"
+     ],
+     "note": "Blueprint — alumni: VP of External (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Brian Wen",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "brian wen"
+     ],
+     "note": "Blueprint — alumni: External Director (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Carys Atmodjo",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "carys atmodjo"
+     ],
+     "note": "Blueprint — alumni: VP of Design (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Catherine Tan",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "catherine tan"
+     ],
+     "note": "Blueprint — alumni: VP of Projects (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Ethan Tam",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "ethan tam"
+     ],
+     "note": "Blueprint — alumni: VP of Technology (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Joshua Chou",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "joshua chou"
+     ],
+     "note": "Blueprint — alumni: VP of Design (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Kyrene Tam",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "kyrene tam"
+     ],
+     "note": "Blueprint — alumni: VP of Design (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Melissa Liu",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "melissa liu"
+     ],
+     "note": "Blueprint — alumni: VP of Projects (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Rohin Juneja",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "rohin juneja"
+     ],
+     "note": "Blueprint — alumni: VP of Operations (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Ronnie Beggs",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "ronnie beggs"
+     ],
+     "note": "Blueprint — alumni: VP of Technology (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Claire Wang",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "claire wang"
+     ],
+     "note": "Blueprint — alumni: VP of Design (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Iris Myung",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "iris myung"
+     ],
+     "note": "Blueprint — alumni: VP of External (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Katy Nguyen",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "katy nguyen"
+     ],
+     "note": "Blueprint — alumni: Internal VP (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Pragya Kallanagoudar",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "pragya kallanagoudar"
+     ],
+     "note": "Blueprint — alumni: VP of Projects (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Danielle Wong",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "danielle wong"
+     ],
+     "note": "Blueprint — alumni: VP of Design (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Sauhard Jain",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "sauhard jain"
+     ],
+     "note": "Blueprint — alumni: VP of Projects (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Miha Bhaskaran",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "miha bhaskaran"
+     ],
+     "note": "Blueprint — alumni: VP of Operations (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Noah Hernandez",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "noah hernandez"
+     ],
+     "note": "Blueprint — alumni: VP of Technology (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Esther Lee",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "esther lee"
+     ],
+     "note": "Blueprint — alumni: VP of Design (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Kabir Goel",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "kabir goel"
+     ],
+     "note": "Blueprint — alumni: VP of Projects (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Tiffany Wang",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "tiffany wang"
+     ],
+     "note": "Blueprint — alumni: VP of Technology (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Suraj Rao",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "suraj rao"
+     ],
+     "note": "Blueprint — alumni: VP of Technology (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Annie Huo",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "annie huo"
+     ],
+     "note": "Blueprint — alumni: Internal VP (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Danashi Messele",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "danashi messele"
+     ],
+     "note": "Blueprint — alumni: Internal VP (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Steven Huang",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "steven huang"
+     ],
+     "note": "Blueprint — alumni: VP of Operations (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Charles Ming",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "charles ming"
+     ],
+     "note": "Blueprint — alumni: VP of Operations (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Jacob Kim",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "jacob kim"
+     ],
+     "note": "Blueprint — alumni: VP of Technology (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Annie Wang",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "annie wang"
+     ],
+     "note": "Blueprint — alumni: VP of Technology (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Jared Keating",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "jared keating"
+     ],
+     "note": "Blueprint — alumni: Internal VP (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Evan Quan",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "evan quan"
+     ],
+     "note": "Blueprint — alumni: VP of Design (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Anu Thirunarayanan",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "anu thirunarayanan"
+     ],
+     "note": "Blueprint — alumni: External Director (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Jay Kudva",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "jay kudva"
+     ],
+     "note": "Blueprint — alumni: External Director (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Jenny Jiang",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "jenny jiang"
+     ],
+     "note": "Blueprint — alumni: Internal VP (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Franco Monterrosa",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "franco monterrosa"
+     ],
+     "note": "Blueprint — alumni: External Director (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Nick Wong",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "nick wong"
+     ],
+     "note": "Blueprint — alumni: External VP (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Cindy Zhang",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "cindy zhang"
+     ],
+     "note": "Blueprint — alumni: Internal VP (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Divi Schmidt",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "divi schmidt"
+     ],
+     "note": "Blueprint — alumni: VP of Projects (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Micah Yong",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "micah yong"
+     ],
+     "note": "Blueprint — alumni: VP of Technology (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Eileen Liu",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "eileen liu"
+     ],
+     "note": "Blueprint — alumni: External Director (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Tanya Krishan",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "tanya krishan"
+     ],
+     "note": "Blueprint — alumni: External Director (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Karina Nguyen",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "karina nguyen"
+     ],
+     "note": "Blueprint — alumni: External VP (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Jen Hoang",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "jen hoang"
+     ],
+     "note": "Blueprint — alumni: VP of Projects (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Myles Domingo",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "myles domingo"
+     ],
+     "note": "Blueprint — alumni: VP of Design (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Calvin Chen",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "calvin chen"
+     ],
+     "note": "Blueprint — alumni: External Director (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Ally Novales",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "ally novales"
+     ],
+     "note": "Blueprint — alumni: External VP (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Erin Song",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "erin song"
+     ],
+     "note": "Blueprint — alumni: VP of Projects (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Rachel He",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "rachel he"
+     ],
+     "note": "Blueprint — alumni: External VP (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Joelene Latief",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "joelene latief"
+     ],
+     "note": "Blueprint — alumni: VP of Design (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Spring Ma",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "spring ma"
+     ],
+     "note": "Blueprint — alumni: External VP (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Kevin Li",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "kevin li"
+     ],
+     "note": "Blueprint — alumni: VP of Technology (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Gibson Chu",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "gibson chu"
+     ],
+     "note": "Blueprint — alumni: External VP (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Ivee Zhou",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "ivee zhou"
+     ],
+     "note": "Blueprint — alumni: External Director (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Lucy Song",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "lucy song"
+     ],
+     "note": "Blueprint — alumni: External Director (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Tanthai Pongstien",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "tanthai pongstien"
+     ],
+     "note": "Blueprint — alumni: Content Director (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Arpan Pal",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "arpan pal"
+     ],
+     "note": "Blueprint — alumni: Internal VP (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Emily Zhong",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "emily zhong"
+     ],
+     "note": "Blueprint — alumni: VP of Design (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Noah Alcus",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "noah alcus"
+     ],
+     "note": "Blueprint — alumni: Internal VP (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Peter Veerman",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "peter veerman"
+     ],
+     "note": "Blueprint — alumni: VP of Projects (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Pooja Nagpal",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "pooja nagpal"
+     ],
+     "note": "Blueprint — alumni: VP of Projects (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Calvin Dong",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "calvin dong"
+     ],
+     "note": "Blueprint — alumni: VP of Projects (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Grant Kalasky",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "grant kalasky"
+     ],
+     "note": "Blueprint — alumni: External VP (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Jemma Kwak",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "jemma kwak"
+     ],
+     "note": "Blueprint — alumni: Design Director (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Vanessa Ng",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "vanessa ng"
+     ],
+     "note": "Blueprint — alumni: Design Director (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Tao Ong",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "tao ong"
+     ],
+     "note": "Blueprint — alumni: External VP (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Neel Somani",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "neel somani"
+     ],
+     "note": "Blueprint — alumni: External Advisor (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Vivian Yao",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "vivian yao"
+     ],
+     "note": "Blueprint — alumni: Director of Expansion (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Jimmy Liu",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "jimmy liu"
+     ],
+     "note": "Blueprint — alumni: Operations Director (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Alice Deng",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "alice deng"
+     ],
+     "note": "Blueprint — alumni: External VP (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Sonia Yang",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "sonia yang"
+     ],
+     "note": "Blueprint — alumni: Internal VP (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Jason Xie",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "jason xie"
+     ],
+     "note": "Blueprint — alumni: VP of Projects (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Andrew Millman",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "andrew millman"
+     ],
+     "note": "Blueprint — alumni: VP of Projects (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Pamela Hu",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "pamela hu"
+     ],
+     "note": "Blueprint — alumni: Design Director (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Jason Wang",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "jason wang"
+     ],
+     "note": "Blueprint — alumni: Operations Director (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Isaiah Yoon",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "isaiah yoon"
+     ],
+     "note": "Blueprint — alumni: Historian (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Shreya Shanbhag",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "shreya shanbhag"
+     ],
+     "note": "Blueprint — alumni: External VP (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Vivek Raghuram",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "vivek raghuram"
+     ],
+     "note": "Blueprint — alumni: Director of Expansion (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Quinton Dang",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "quinton dang"
+     ],
+     "note": "Blueprint — alumni: Internal VP (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Jordeen Chang",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "jordeen chang"
+     ],
+     "note": "Blueprint — alumni: VP of Projects (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Nikhil Narayen",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "nikhil narayen"
+     ],
+     "note": "Blueprint — alumni: VP of Technology (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Alice Oh",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "alice oh"
+     ],
+     "note": "Blueprint — alumni: External VP (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Mark Miyashita",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "mark miyashita"
+     ],
+     "note": "Blueprint — alumni: VP of Technology (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Jessica Shen",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "jessica shen"
+     ],
+     "note": "Blueprint — alumni: Corporate Relations Director (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Michelle Chow",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "michelle chow"
+     ],
+     "note": "Blueprint — alumni: VP of Technology (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Tony Wu",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "tony wu"
+     ],
+     "note": "Blueprint — alumni: VP of Projects (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Chen-Chen Huo",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "chen-chen huo"
+     ],
+     "note": "Blueprint — alumni: Sponsor (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Annie Zhang",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "annie zhang"
+     ],
+     "note": "Launchpad — Project Leader (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Abhi Nambiar",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "abhi nambiar"
+     ],
+     "note": "Launchpad — Project Leader (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Heng Yang",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "heng yang"
+     ],
+     "note": "Launchpad — Project Leader (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Anika Bhandarkar",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "anika bhandarkar"
+     ],
+     "note": "Launchpad — Project Leader (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Adam Hacker",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "adam hacker"
+     ],
+     "note": "Codebase — VP of Education (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Adelina Chau",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "adelina chau"
+     ],
+     "note": "Codebase — VP of Education (current team); Launchpad — Member (Fall 2026) [same name listed on more than one page; tier set by the most prominent role]",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Ben Pham",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "ben pham"
+     ],
+     "note": "Codebase — VP of Internal (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Deven Mittal",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "deven mittal"
+     ],
+     "note": "Codebase — VP of Projects (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Nitya Bhartiya",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "nitya bhartiya"
+     ],
+     "note": "Codebase — VP of External (current team); Launchpad — Member (Fall 2026) [same name listed on more than one page; tier set by the most prominent role]",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "SangJun Lee",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "sangjun lee"
+     ],
+     "note": "Codebase — VP of Operations (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Taran Brown",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "taran brown"
+     ],
+     "note": "Codebase — VP of External (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Tayler Nguyen",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "tayler nguyen"
+     ],
+     "note": "Codebase — VP of Internal (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Yash Thapliyal",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "yash thapliyal"
+     ],
+     "note": "Codebase — VP of Projects (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Aiden Mathew",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "aiden mathew"
+     ],
+     "note": "Blueprint — VP of Projects (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Dylan Toh",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "dylan toh"
+     ],
+     "note": "Blueprint — VP of External (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Esha Bansiya",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "esha bansiya"
+     ],
+     "note": "Blueprint — VP of Operations (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Kevin Yamashita",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "kevin yamashita"
+     ],
+     "note": "Blueprint — VP of Design (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Neha Hussain",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "neha hussain"
+     ],
+     "note": "Blueprint — VP of Technology (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Rachael Chen",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "rachael chen"
+     ],
+     "note": "Blueprint — Internal VP (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Ann James",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "ann james"
+     ],
+     "note": "Blueprint — External Director (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Bhavita Peddi",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "bhavita peddi"
+     ],
+     "note": "Blueprint — External Director (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Haeum Lee",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "haeum lee"
+     ],
+     "note": "Blueprint — External Director (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Justin Fu",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "justin fu"
+     ],
+     "note": "Blueprint — External Director (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Liana Kong",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "liana kong"
+     ],
+     "note": "Blueprint — External Director (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Kyle Ramachandran",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "kyle ramachandran"
+     ],
+     "note": "Blueprint — External Director (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Piper Yu",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "piper yu"
+     ],
+     "note": "Blueprint — External Director (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Sania Bidurukontam",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "sania bidurukontam"
+     ],
+     "note": "Launchpad — VP of Finance (Fall 2026); Blueprint — Project Developer (current team) [same name listed on more than one page; tier set by the most prominent role]",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Marla Tumenjargal",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "marla tumenjargal"
+     ],
+     "note": "Launchpad — VP of Operations (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Anaisha Das",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "anaisha das"
+     ],
+     "note": "Launchpad — Internal VP (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Zoya Brahimzadeh",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "zoya brahimzadeh"
+     ],
+     "note": "Launchpad — Internal VP (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Rushil Saraf",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "rushil saraf"
+     ],
+     "note": "Launchpad — External VP (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Neil Saji",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "neil saji"
+     ],
+     "note": "Launchpad — External VP (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Mischa Mikami",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "mischa mikami"
+     ],
+     "note": "Launchpad — VP of Membership (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Andrea Dao",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "andrea dao"
+     ],
+     "note": "Launchpad — VP of Membership (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Andy Peng",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "andy peng"
+     ],
+     "note": "Launchpad — Head of Education (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "Neel Kolhe",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "neel kolhe"
+     ],
+     "note": "Launchpad — Head of Education (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    },
+    {
+     "name": "María Fernanda Romano Silva",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "maria fernanda romano silva",
+      "maria romano silva",
+      "maría fernanda romano silva"
+     ],
+     "note": "Codebase — alumnus/alumna: Client Dev, Client PM, VP of Projects, President (class of 2025)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Ritik Sinha",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "ritik sinha"
+     ],
+     "note": "Codebase — alumnus/alumna: Client Dev, Client PM, President (class of 2025)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Surbhi Jain",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "surbhi jain"
+     ],
+     "note": "Codebase — alumnus/alumna: Client Dev, Client PM, External VP, President, Advisor (class of 2024)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Ryan Zhao",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "ryan zhao"
+     ],
+     "note": "Codebase — alumnus/alumna: Mentored PM, Client Dev, Client PM, President (class of 2023)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Abhishyant Khare",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "abhishyant khare"
+     ],
+     "note": "Codebase — alumnus/alumna: President, Advisor (class of 2019)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Parth Shah",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "parth shah"
+     ],
+     "note": "Codebase — alumnus/alumna: Mentored PM, Client Dev, President (class of 2019)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Celine Choi",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "celine choi"
+     ],
+     "note": "Blueprint — alumni: President (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Sarah Peng",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "sarah peng"
+     ],
+     "note": "Blueprint — alumni: President (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Allison Hong",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "allison hong"
+     ],
+     "note": "Blueprint — alumni: President (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "David Qing",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "david qing"
+     ],
+     "note": "Blueprint — alumni: President (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Andrew Wang",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "andrew wang"
+     ],
+     "note": "Blueprint — alumni: President (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Kelly Hu",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "kelly hu"
+     ],
+     "note": "Blueprint — alumni: President (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Shannon Bonet",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "shannon bonet"
+     ],
+     "note": "Blueprint — alumni: President (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Elizabeth Wu",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "elizabeth wu"
+     ],
+     "note": "Blueprint — alumni: President (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Sonja Johanson",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "sonja johanson"
+     ],
+     "note": "Blueprint — alumni: President (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Ace Chen",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "ace chen"
+     ],
+     "note": "Blueprint — alumni: President (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Frederick Kim",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "frederick kim"
+     ],
+     "note": "Blueprint — alumni: President (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Ethan Lee",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "ethan lee"
+     ],
+     "note": "Blueprint — alumni: President (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Alison Dowski",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "alison dowski"
+     ],
+     "note": "Blueprint — alumni: President (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Aivant Goyal",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "aivant goyal"
+     ],
+     "note": "Blueprint — alumni: President (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Audrey Ku",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "audrey ku"
+     ],
+     "note": "Blueprint — alumni: President (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Lois Chang",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "lois chang"
+     ],
+     "note": "Blueprint — alumni: President (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Ken Chen",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "ken chen"
+     ],
+     "note": "Blueprint — alumni: President (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Jonathan Chu",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "jonathan chu"
+     ],
+     "note": "Blueprint — alumni: President (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Daniel Li",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "daniel li"
+     ],
+     "note": "Blueprint — alumni: President (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Kevin Wu",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "kevin wu"
+     ],
+     "note": "Blueprint — alumni: President (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Howard Chen",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "howard chen"
+     ],
+     "note": "Blueprint — alumni: President (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Jessica Lin",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "jessica lin"
+     ],
+     "note": "Blueprint — alumni: President (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Melissa Huang",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "melissa huang"
+     ],
+     "note": "Blueprint — alumni: President (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Wonjun Jeong",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "wonjun jeong"
+     ],
+     "note": "Blueprint — alumni: President (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Noel Moldvai",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "noel moldvai"
+     ],
+     "note": "Blueprint — alumni: Co-Founder (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Jae Ryoo",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "jae ryoo"
+     ],
+     "note": "Blueprint — alumni: President / Founder (year not listed)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Laura Guo",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "laura guo"
+     ],
+     "note": "Codebase — President (current team)",
+     "source": "https://codebase.studentorg.berkeley.edu/about/"
+    },
+    {
+     "name": "Aditya Pawar",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "aditya pawar"
+     ],
+     "note": "Blueprint — President (current team)",
+     "source": "https://calblueprint.org/about"
+    },
+    {
+     "name": "Erica Liu",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "erica liu"
+     ],
+     "note": "Launchpad — President (Fall 2026)",
+     "source": "https://www.callaunchpad.org/about"
+    }
+   ]
+  }
+ }
+}

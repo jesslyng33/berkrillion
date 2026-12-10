@@ -15,7 +15,7 @@ import { BERKELEY_PROMPTS, TOTAL_ENTITIES } from "@/data/berkeleyPrompts";
 import type { PackId, Prompt } from "@/data/schema";
 import { dayNumber, pacificDateKey, prettyDate, promptsForDate, randomPrompts, ROUNDS_PER_DAY } from "@/lib/dailySeed";
 import { divisionFor, pickGhost, type GhostMatch } from "@/lib/ranked";
-import { checkArbiter, feetFor, tierInfo, TIER_LIST, type RoundResult } from "@/lib/resolver";
+import { feetFor, tierInfo, TIER_LIST, type RoundResult } from "@/lib/resolver";
 import { setMuted } from "@/lib/sound";
 import { useGameStore, type RunMode, type RunSummary } from "@/store/useGameStore";
 
@@ -42,14 +42,12 @@ export default function Page() {
   const [finished, setFinished] = useState<{ results: RoundResult[]; summary: RunSummary } | null>(null);
   const [rankedOpen, setRankedOpen] = useState(false);
   const [archiveOpen, setArchiveOpen] = useState(false);
-  const [arbiter, setArbiter] = useState(false);
 
   const { mmr, streak, muted, theme, history, toggleMute, toggleTheme, recordRun } = useGameStore();
 
   useEffect(() => {
     setMounted(true);
     setTodayKey(pacificDateKey());
-    void checkArbiter().then(setArbiter);
     // Roll over to the new puzzle at Pacific midnight without a reload.
     const id = window.setInterval(() => setTodayKey(pacificDateKey()), 30000);
     return () => window.clearInterval(id);
@@ -326,12 +324,13 @@ export default function Page() {
                 </ul>
                 <p className="mt-3 text-xs font-medium text-muted">
                   Speed bonus on top: lock in by 3s for +35% (Express 51B), 6s for +20% (Downhill on Hearst), 12s for
-                  +10% (Sather Dash). If the clock reaches 0.0 the prompt is Out of Bounds.
+                  +10% (Sather Dash). Wrong guesses don't end the round: keep trying until the clock reaches 0.0, or it's
+                  Out of Bounds.
                 </p>
                 <p className="mt-2 text-xs font-medium text-muted">
                   {BERKELEY_PROMPTS.length} prompts · {fmt(TOTAL_ENTITIES)} scored answers ·{" "}
                   {PACKS.map((p) => `${packCounts.get(p.id) ?? 0} ${p.emoji}`).join(" · ")} ·{" "}
-                  {arbiter ? "LLM arbiter on for unlisted answers" : "local dictionary only (no API key set)"}
+                  instant matching with typo suggestions
                 </p>
               </section>
             </>

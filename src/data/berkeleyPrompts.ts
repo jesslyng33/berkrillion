@@ -24,6 +24,8 @@ export interface RawAnswer {
   aliases?: string[];
   /** URL that confirms the answer (not shown in the game). */
   source?: string;
+  /** Official website, for clubs and other organizations. */
+  website?: string;
 }
 
 type AnswerFile = Record<string, unknown>;
@@ -59,6 +61,7 @@ function isRawAnswer(a: unknown): a is RawAnswer {
     r.name.trim() !== "" &&
     isTierName(r.tier) &&
     (r.source === undefined || typeof r.source === "string") &&
+    (r.website === undefined || typeof r.website === "string") &&
     (r.note === undefined || typeof r.note === "string") &&
     (r.aliases === undefined || (Array.isArray(r.aliases) && r.aliases.every((s) => typeof s === "string")))
   );
