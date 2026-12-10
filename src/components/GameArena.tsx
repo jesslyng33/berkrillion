@@ -1,0 +1,378 @@
+"use client";
+
+import { AnimatePresence, motion } from "framer-motion";
+import { CornerDownLeft, Lock, X, Zap } from "lucide-react";
+import { useCallback, useEffect, useRef, useState } from "react";
+import type { Prompt } from "@/data/schema";
+import { ghostTurn, type GhostMatch } from "@/lib/ranked";
+import {
+  askArbiter,
+  matchLocal,
+  READ_LOCK_SECONDS,
+  ROUND_SECONDS,
+  scoreRound,
+  snapTier,
+  speedBonus,
+  type RoundResult,
+} from "@/lib/resolver";
+import { heartbeat, keyClick, tick, tierChime } from "@/lib/sound";
+import RevealOverlay from "./RevealOverlay";
+import { fmt } from "./ui";
+
+export const CATEGORY_LABEL: Record<string, string> = {
+  eats: "Eats",
+  coffee: "Coffee & Bakeries",
+  campus: "Campus",
+  lore: "Cal Lore",
+  outdoors: "Parks & Hills",
+  culture: "Culture",
+  life: "Berkeley Life",
+};
+
+type Phase = "ready" | "read" | "active" | "checking" | "reveal";
+const REVEAL_MS = 2200;
+
+interface Props {
+  title: string;
+  subtitle: string;
+  prompts: Prompt[];
+  ghost?: GhostMatch;
+  onScore: (score: number) => void;
+  onFinish: (results: RoundResult[]) => void;
+  onQuit: () => void;
+}
+
+export default function GameArena({ title, subtitle, prompts, ghost, onScore, onFinish, onQuit }: Props) {
+  const [idx, setIdx] = useState(0);
+  const [phase, setPhase] = useState<Phase>("ready");
+  const [value, setValue] = useState("");
+  const [remaining, setRemaining] = useState(ROUND_SECONDS);
+  const [readLeft, setReadLeft] = useState(READ_LOCK_SECONDS);
+  const [results, setResults] = useState<RoundResult[]>([]);
+  const [paused, setPaused] = useState(false);
+
+  const inputRef = useRef<HTMLInputElement>(null);
+  const startRef = useRef(0);
+  const revealAtRef = useRef(0);
+  const mountedAtRef = useRef(0);
+  const resultsRef = useRef<RoundResult[]>([]);
+  const lastBeatRef = useRef(99);
+  const phaseRef = useRef<Phase>("ready");
+  phaseRef.current = phase;
+
+  const prompt = prompts[idx];
+  const score = results.reduce((acc, r) => acc + r.total, 0);
+  const ghostScore = results.reduce((acc, r) => acc + (r.ghost?.total ?? 0), 0);
+  const current = results[idx];
+
+  const beginRound = useCallback(() => {
+    setValue("");
+    setRemaining(ROUND_SECONDS);
+    setReadLeft(READ_LOCK_SECONDS);
+    setPaused(false);
+    lastBeatRef.current = 99;
+    startRef.current = performance.now();
+    setPhase("read");
+    inputRef.current?.focus({ preventScroll: true });
+  }, []);
+
+  const lockIn = useCallback(
+    async (raw: string, timedOut: boolean) => {
+      if (phaseRef.current !== "active") return;
+      const elapsed = Math.min(ROUND_SECONDS, (performance.now() - startRef.current) / 1000);
+      const answer = raw.trim();
+      let tier = 0;
+      let entityName: string | null = null;
+      let note: string | null = null;
+      let viaArbiter = false;
+
+      if (!timedOut && answer) {
+        const local = matchLocal(prompt, answer);
+        if (local) {
+          tier = local.entity.pts;
+          entityName = local.entity.name;
+          note = local.entity.note;
+        } else {
+          phaseRef.current = "checking";
+          setPhase("checking");
+          const verdict = await askArbiter(prompt, answer);
+          if (verdict?.valid) {
+            tier = snapTier(verdict.points);
+            entityName = verdict.canonicalName;
+            note = verdict.note;
+            viaArbiter = true;
+          } else if (verdict) {
+            note = verdict.note;
+          }
+        }
+      }
+
+      const scored = scoreRound(tier, elapsed);
+      const result: RoundResult = {
+        promptId: prompt.id,
+        answer,
+        entityName,
+        note,
+        tier,
+        ...scored,
+        elapsed: Math.round(elapsed * 10) / 10,
+        timedOut,
+        viaArbiter,
+        ghost: ghost ? ghostTurn(ghost, prompt) : undefined,
+      };
+      tierChime(tier);
+      revealAtRef.current = performance.now();
+      const next = [...resultsRef.current, result];
+      resultsRef.current = next;
+      setResults(next);
+      onScore(next.reduce((acc, r) => acc + r.total, 0));
+      phaseRef.current = "reveal";
+      setPhase("reveal");
+    },
+    [prompt, ghost, onScore],
+  );
+
+  const advance = useCallback(() => {
+    if (phaseRef.current !== "reveal") return;
+    // Ignore the same Enter press that locked the answer.
+    if (performance.now() - revealAtRef.current < 280) return;
+    if (idx + 1 >= prompts.length) {
+      phaseRef.current = "ready";
+      onFinish(results);
+      return;
+    }
+    setIdx(idx + 1);
+    beginRound();
+  }, [idx, prompts.length, results, onFinish, beginRound]);
+
+  /* 2.5s read lock, then the 25.0s clock. Timestamps, not tick counts, so it never drifts. */
+  useEffect(() => {
+    if (phase !== "read" && phase !== "active") return;
+    const id = window.setInterval(() => {
+      const el = (performance.now() - startRef.current) / 1000;
+      if (phaseRef.current === "read") {
+        const left = READ_LOCK_SECONDS - el;
+        if (left <= 0) {
+          startRef.current = performance.now();
+          phaseRef.current = "active";
+          setPhase("active");
+          tick();
+          inputRef.current?.focus({ preventScroll: true });
+        } else setReadLeft(left);
+        return;
+      }
+      const left = Math.max(0, ROUND_SECONDS - el);
+      setRemaining(left);
+      if (left <= 5 && Math.ceil(left) < lastBeatRef.current && left > 0) {
+        lastBeatRef.current = Math.ceil(left);
+        heartbeat();
+      }
+      if (left <= 0) void lockIn("", true);
+    }, 50);
+    return () => window.clearInterval(id);
+  }, [phase, lockIn]);
+
+  /* Reveal auto-advance. */
+  useEffect(() => {
+    if (phase !== "reveal" || paused) return;
+    const id = window.setTimeout(advance, REVEAL_MS);
+    return () => window.clearTimeout(id);
+  }, [phase, paused, advance]);
+
+  useEffect(() => {
+    mountedAtRef.current = performance.now();
+  }, []);
+
+  /* Enter works even when focus has wandered off the input. */
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Enter" || e.repeat || e.target === inputRef.current) return;
+      if (e.target instanceof HTMLButtonElement) return;
+      // Skip the keypress that launched this run from the home screen.
+      if (phaseRef.current === "ready") {
+        if (performance.now() - mountedAtRef.current > 280) beginRound();
+      } else if (phaseRef.current === "reveal") advance();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [beginRound, advance]);
+
+  const onInputKey = (e: React.KeyboardEvent<HTMLInputElement>) => {
+    if (e.key !== "Enter" || e.repeat) return;
+    e.preventDefault();
+    if (phase === "active" && value.trim()) void lockIn(value, false);
+    else if (phase === "reveal") advance();
+  };
+
+  const liveElapsed = ROUND_SECONDS - remaining;
+  const live = speedBonus(liveElapsed);
+  const urgent = phase === "active" && remaining <= 5;
+  const showInput = phase === "read" || phase === "active" || phase === "checking";
+
+  return (
+    <section className="flex flex-col gap-2 sm:gap-3" aria-label={title}>
+      <div className="flex items-center justify-between gap-2">
+        <div className="min-w-0">
+          <p className="truncate font-display text-base font-black leading-tight sm:text-lg">{title}</p>
+          <p className="hidden truncate text-xs font-semibold text-muted sm:block">{subtitle}</p>
+        </div>
+        <div className="flex shrink-0 items-center gap-2">
+          <div className="text-right">
+            <p className="font-mono text-xl font-extrabold leading-none">{fmt(score)}</p>
+            <p className="text-[10px] font-bold uppercase tracking-wider text-muted">
+              {ghost ? `vs ${fmt(ghostScore)}` : "points"}
+            </p>
+          </div>
+          <button className="btn btn-icon" onClick={onQuit} aria-label="Quit run">
+            <X size={18} />
+          </button>
+        </div>
+      </div>
+
+      {/* round pips */}
+      <ol className="flex gap-1.5" aria-label={`Prompt ${idx + 1} of ${prompts.length}`}>
+        {prompts.map((p, i) => {
+          const r = results[i];
+          return (
+            <li
+              key={p.id}
+              className={`flex h-5 flex-1 items-center text-xs sm:h-7 sm:text-sm justify-center rounded-md border-2 border-ink ${i === idx ? "bg-gold" : "bg-surface"}`}
+            >
+              {r ? (
+                <span aria-label={`${r.total} points`}>{r.tier === 0 ? "❌" : ["🧳", "🤡", "🚲", "🌲", "🦉", "✨"][[10, 15, 35, 65, 85, 100].indexOf(r.tier)]}</span>
+              ) : (
+                <span className="font-mono text-[11px] font-bold text-muted">{i + 1}</span>
+              )}
+            </li>
+          );
+        })}
+      </ol>
+
+      {phase === "ready" ? (
+        <div className="card p-5 text-center sm:p-8">
+          <p className="font-display text-2xl font-black sm:text-3xl">{prompts.length} prompts. 25 seconds each.</p>
+          <p className="mx-auto mt-2 max-w-md text-sm font-medium text-muted">
+            You get 2.5 seconds to read, then the clock starts. Name the most obscure answer that still counts. Lock in
+            early for a speed bonus.
+          </p>
+          {ghost && (
+            <p className="mx-auto mt-3 max-w-md rounded-lg border-2 border-ink bg-canvas p-2 text-sm font-semibold">
+              Rival: <span className="font-mono">{ghost.persona.handle}</span> ({fmt(ghost.mmr)} MMR)
+              <span className="block text-xs font-medium text-muted">{ghost.persona.blurb}</span>
+            </p>
+          )}
+          <button className="btn btn-gold mt-5 px-8 text-base" onClick={beginRound} autoFocus>
+            Start <span className="kbd">Enter</span>
+          </button>
+        </div>
+      ) : (
+        <>
+          {/* clock */}
+          <div className="card px-3 py-2 sm:p-3">
+            <div className="flex items-center justify-between gap-3">
+              <span className={`font-mono text-2xl font-extrabold leading-none sm:text-4xl ${urgent ? "urgent" : ""}`} aria-live="off">
+                {phase === "read" ? ROUND_SECONDS.toFixed(1) : remaining.toFixed(1)}
+                <span className="text-base">s</span>
+              </span>
+              {phase === "read" ? (
+                <span className="pill bg-ink text-surface">
+                  <Lock size={11} /> Read carefully… {readLeft.toFixed(1)}
+                </span>
+              ) : phase === "active" ? (
+                <span className={`pill ${live.mult > 1 ? "bg-gold text-[#18181B]" : "bg-surface"}`}>
+                  <Zap size={11} />
+                  {live.mult > 1 ? `+${Math.round((live.mult - 1) * 100)}% ${live.label}` : live.label}
+                </span>
+              ) : phase === "checking" ? (
+                <span className="pill bg-surface">Arbiter checking…</span>
+              ) : (
+                <span className="pill bg-surface">Locked</span>
+              )}
+            </div>
+            <div className="mt-1.5 h-3 overflow-hidden rounded-full border-2 border-ink bg-canvas sm:mt-2" role="timer" aria-label={`${Math.ceil(remaining)} seconds left`}>
+              <div
+                className="h-full"
+                style={{
+                  width: `${phase === "read" ? 100 : (remaining / ROUND_SECONDS) * 100}%`,
+                  background: urgent ? "var(--crimson)" : remaining > 13 ? "var(--moss)" : "var(--gold)",
+                }}
+              />
+            </div>
+          </div>
+
+          {/* prompt */}
+          <AnimatePresence mode="wait">
+            <motion.div
+              key={prompt.id}
+              className="card p-3 sm:p-5"
+              initial={{ rotateX: -70, opacity: 0 }}
+              animate={{ rotateX: 0, opacity: 1 }}
+              exit={{ opacity: 0 }}
+              transition={{ type: "spring", stiffness: 260, damping: 24 }}
+              style={{ transformPerspective: 900 }}
+            >
+              <span className="pill bg-blue text-white">{CATEGORY_LABEL[prompt.category] ?? prompt.category}</span>
+              <h2 className="mt-1.5 font-display text-[1.2rem] font-black leading-[1.15] sm:mt-2 sm:text-3xl">{prompt.text}</h2>
+            </motion.div>
+          </AnimatePresence>
+
+          {/* The input stays mounted (and focused) through the reveal so mobile keyboards stay up. */}
+          <div className={showInput ? "" : "h-0 overflow-hidden opacity-0"}>
+            <label className="sr-only" htmlFor="answer">
+              Your answer
+            </label>
+            <div className="flex gap-2">
+              <input
+                id="answer"
+                ref={inputRef}
+                className="focusable min-w-0 flex-1 rounded-lg border-2 border-ink bg-surface px-3 py-2.5 font-display text-lg font-bold sm:py-3 sm:text-xl placeholder:font-sans placeholder:text-base placeholder:font-semibold placeholder:text-muted"
+                style={{ boxShadow: "4px 4px 0 var(--shadow)" }}
+                value={value}
+                onChange={(e) => {
+                  if (phase !== "active") return;
+                  setValue(e.target.value);
+                  keyClick();
+                }}
+                onKeyDown={onInputKey}
+                readOnly={phase !== "active"}
+                placeholder={phase === "read" ? "READ CAREFULLY..." : phase === "checking" ? "Checking…" : "Type your deepest cut"}
+                autoComplete="off"
+                autoCorrect="off"
+                autoCapitalize="off"
+                spellCheck={false}
+                enterKeyHint="send"
+                inputMode="text"
+                name="berkrillion-answer"
+                data-1p-ignore
+                data-lpignore="true"
+                aria-disabled={phase !== "active"}
+              />
+              <button
+                className="btn btn-gold"
+                disabled={phase !== "active" || !value.trim()}
+                onClick={() => void lockIn(value, false)}
+                aria-label="Lock in answer"
+              >
+                <CornerDownLeft size={18} />
+                <span className="hidden sm:inline">Lock in</span>
+              </button>
+            </div>
+          </div>
+
+          {phase === "reveal" && current && (
+            <RevealOverlay
+              prompt={prompt}
+              result={current}
+              ghostHandle={ghost?.persona.handle}
+              isLast={idx + 1 >= prompts.length}
+              autoMs={REVEAL_MS}
+              paused={paused}
+              onPause={setPaused}
+              onNext={advance}
+            />
+          )}
+        </>
+      )}
+    </section>
+  );
+}

@@ -1,0 +1,190 @@
+@import "tailwindcss";
+
+:root {
+  --canvas: #f6f4ee;
+  --surface: #ffffff;
+  --ink: #18181b;
+  --muted: #5b6472;
+  --line: #d9d5c9;
+  --accent: #003262;
+  --shadow: #18181b;
+  --gold: #fdb515;
+  --blue: #003262;
+  --crimson: #d9381e;
+  --moss: #2e6f40;
+  --mist: #64748b;
+}
+
+[data-theme="night"] {
+  --canvas: #11151c;
+  --surface: #1a202c;
+  --ink: #e2e8f0;
+  --muted: #94a3b8;
+  --line: #2c3545;
+  --accent: #fdb515;
+  --shadow: #05070a;
+  --crimson: #f0573f;
+  --moss: #4fa368;
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-gold: var(--gold);
+  --color-blue: var(--blue);
+  --color-crimson: var(--crimson);
+  --color-moss: var(--moss);
+  --color-mist: var(--mist);
+  --font-display: "Fraunces Variable", "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", "JetBrains Mono", ui-monospace, monospace;
+}
+
+html {
+  background: var(--canvas);
+  color: var(--ink);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  min-height: 100dvh;
+  background-color: var(--canvas);
+  /* faint topo-map grain */
+  background-image: radial-gradient(color-mix(in srgb, var(--ink) 9%, transparent) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.font-mono,
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+.card {
+  background: var(--surface);
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--shadow);
+  border-radius: 10px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.55rem 1rem;
+  font-weight: 700;
+  font-size: 0.925rem;
+  background: var(--surface);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  box-shadow: 4px 4px 0 var(--shadow);
+  cursor: pointer;
+  transition: transform 60ms ease, box-shadow 60ms ease, background-color 120ms ease;
+  user-select: none;
+}
+.btn:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--gold) 22%, var(--surface));
+}
+.btn:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 var(--shadow);
+}
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.btn:focus-visible,
+.focusable:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+.btn-gold {
+  background: var(--gold);
+  color: #18181b;
+}
+.btn-gold:hover:not(:disabled) {
+  background: #ffc63a;
+}
+.btn-blue {
+  background: var(--blue);
+  color: #fff;
+}
+.btn-blue:hover:not(:disabled) {
+  background: #0a4a8a;
+}
+.btn-sm {
+  min-height: 36px;
+  padding: 0.3rem 0.65rem;
+  font-size: 0.8rem;
+  box-shadow: 3px 3px 0 var(--shadow);
+}
+.btn-icon {
+  width: 38px;
+  min-height: 38px;
+  padding: 0;
+  box-shadow: 3px 3px 0 var(--shadow);
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.15rem 0.6rem;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.kbd {
+  display: inline-block;
+  padding: 0 0.35rem;
+  border: 1.5px solid currentColor;
+  border-bottom-width: 3px;
+  border-radius: 5px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.receipt {
+  background: #fffdf6;
+  color: #18181b;
+  font-family: var(--font-mono);
+  --zig: 10px;
+  mask:
+    conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom / var(--zig) 51% repeat-x,
+    conic-gradient(from 135deg at top, #0000, #000 1deg 89deg, #0000 90deg) top / var(--zig) 51% repeat-x;
+}
+.receipt-rule {
+  border-top: 2px dashed #18181b;
+}
+
+@keyframes urgency {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+}
+.urgent {
+  animation: urgency 0.5s ease-in-out infinite;
+  color: var(--crimson);
+}
+
+.scroll-thin {
+  scrollbar-width: thin;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .urgent { animation: none; }
+  * { scroll-behavior: auto !important; }
+}
