@@ -1,0 +1,4569 @@
+{
+  "category": "bayarea",
+  "strategy": {
+    "general": "Bay Area = the 9 counties (Alameda, Contra Costa, Marin, Napa, San Francisco, San Mateo, Santa Clara, Solano, Sonoma); Santa Cruz County is also accepted for beaches and day trips because students treat it as Bay Area. Every place was checked against OpenStreetMap (Overpass, 9-county bounding box) and/or its Wikipedia article. Ranked by the measured signal: English Wikipedia pageviews over the last 60 days (action=query&prop=pageviews, batched; the per-article yearly REST endpoint was rate-limited for this session). Notes give it as 'pv Nk/60d'. Places with no dedicated article were placed by judgment and the note says so. The non-curated pool was cut by rank into Plankton (top ~22%), Schooler (~36%), Rare (~27%) and Deep Cut (~15%). Then a few tiers were adjusted by judgment where pageviews measure general fame rather than what a student blurts out; those notes say so. Too Clever and One in a Krillion were hand-picked.",
+    "One in a Krillion": "0-1 per prompt: a real, verifiable place that is fun and obscure (an odd airstrip, a drawbridge, a tiny beach).",
+    "Deep Cut": "Bottom ~15% of the pageview ranking: local-only places that need insider or regional knowledge.",
+    "Rare": "Next ~27% up: real places a trivia-minded or outdoorsy student might know.",
+    "Schooler": "Middle ~36%: well-known places beyond the first few that come to mind.",
+    "Too Clever": "Trap picks: answers that feel like a loophole or an insider flex (outside the 9 counties, an air force base, a campus landmark, a festival instead of a venue) but that many players reach for.",
+    "Plankton": "Top ~22% by pageviews: the obvious first answers."
+  },
+  "prompts": {
+    "bayarea-bay-area-day-trip": {
+      "text": "Name a Bay Area day trip",
+      "strategy": "Radius: anywhere a student can drive (or take transit) to from Berkeley, see, and get back from the same day, about 4 hours one way at most. That covers the 9 counties plus Santa Cruz, Monterey/Carmel, Big Sur, Sacramento/Davis, Gold Country, Lake Tahoe and Yosemite. Tahoe and Yosemite are accepted but put in Too Clever: they feel like a sneaky stretch and many students say them (ski day trips). Destinations inside the Bay Area that are usually a few hours rather than a 'trip' (like Alcatraz) count too. Pageviews of the destination's article rank them, and towns are ranked on their town article.",
+      "answers": [
+        {
+          "name": "Big Sur",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [],
+          "note": "pv 45k/60d",
+          "source": "https://en.wikipedia.org/wiki/Big_Sur"
+        },
+        {
+          "name": "Carmel-by-the-Sea",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "carmel",
+            "carmel by the sea"
+          ],
+          "note": "pv 37k/60d",
+          "source": "https://en.wikipedia.org/wiki/Carmel-by-the-Sea,_California"
+        },
+        {
+          "name": "Half Moon Bay",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "hmb"
+          ],
+          "note": "pv 8.8k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Half_Moon_Bay,_California"
+        },
+        {
+          "name": "Monterey",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "monterey bay"
+          ],
+          "note": "pv 33k/60d",
+          "source": "https://en.wikipedia.org/wiki/Monterey,_California"
+        },
+        {
+          "name": "Muir Woods",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "muir woods national monument",
+            "muir woods"
+          ],
+          "note": "pv 10k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Muir_Woods_National_Monument"
+        },
+        {
+          "name": "Napa Valley",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "napa",
+            "napa wine country"
+          ],
+          "note": "pv 5.1k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Napa_Valley_AVA"
+        },
+        {
+          "name": "Point Reyes",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "point reyes national seashore",
+            "pt reyes"
+          ],
+          "note": "pv 7.2k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore"
+        },
+        {
+          "name": "Santa Cruz",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "santa cruz beach boardwalk trip",
+            "sc"
+          ],
+          "note": "pv 28k/60d",
+          "source": "https://en.wikipedia.org/wiki/Santa_Cruz,_California"
+        },
+        {
+          "name": "Sausalito",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [],
+          "note": "pv 16k/60d",
+          "source": "https://en.wikipedia.org/wiki/Sausalito,_California"
+        },
+        {
+          "name": "Alcatraz",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "alcatraz island"
+          ],
+          "note": "pv 50k/60d; Inside SF; it's a half-day outing, not a road trip, so it's the trap pick",
+          "source": "https://en.wikipedia.org/wiki/Alcatraz_Island"
+        },
+        {
+          "name": "Lake Tahoe",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "tahoe",
+            "south lake tahoe",
+            "north lake tahoe"
+          ],
+          "note": "pv 71k/60d; 3-3.5 h drive; accepted as a ski day trip but it's the 'not really Bay Area' stretch pick",
+          "source": "https://en.wikipedia.org/wiki/Lake_Tahoe"
+        },
+        {
+          "name": "Yosemite",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "yosemite national park",
+            "yosemite valley"
+          ],
+          "note": "pv 46k/60d; ~4 h each way: the edge of the stated radius",
+          "source": "https://en.wikipedia.org/wiki/Yosemite_National_Park"
+        },
+        {
+          "name": "Angel Island",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "angel island state park"
+          ],
+          "note": "pv 8.1k/60d",
+          "source": "https://en.wikipedia.org/wiki/Angel_Island_(California)"
+        },
+        {
+          "name": "Bodega Bay",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "bodega"
+          ],
+          "note": "pv 6.1k/60d",
+          "source": "https://en.wikipedia.org/wiki/Bodega_Bay,_California"
+        },
+        {
+          "name": "California's Great America",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "great america"
+          ],
+          "note": "pv 25k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/California's_Great_America"
+        },
+        {
+          "name": "Filoli",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 8.2k/60d",
+          "source": "https://en.wikipedia.org/wiki/Filoli"
+        },
+        {
+          "name": "Gilroy",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "gilroy outlets",
+            "gilroy gardens"
+          ],
+          "note": "pv 7.3k/60d",
+          "source": "https://en.wikipedia.org/wiki/Gilroy,_California"
+        },
+        {
+          "name": "Healdsburg",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 7.1k/60d",
+          "source": "https://en.wikipedia.org/wiki/Healdsburg,_California"
+        },
+        {
+          "name": "Monterey Bay Aquarium",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 9.3k/60d",
+          "source": "https://en.wikipedia.org/wiki/Monterey_Bay_Aquarium"
+        },
+        {
+          "name": "Mount Diablo",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "mt diablo"
+          ],
+          "note": "pv 7.1k/60d",
+          "source": "https://en.wikipedia.org/wiki/Mount_Diablo"
+        },
+        {
+          "name": "Mount Tamalpais",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "mt tam",
+            "mount tam"
+          ],
+          "note": "pv 8.8k/60d",
+          "source": "https://en.wikipedia.org/wiki/Mount_Tamalpais"
+        },
+        {
+          "name": "Pinnacles National Park",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "pinnacles"
+          ],
+          "note": "pv 9.2k/60d",
+          "source": "https://en.wikipedia.org/wiki/Pinnacles_National_Park"
+        },
+        {
+          "name": "Russian River",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "guerneville"
+          ],
+          "note": "pv 5.2k/60d",
+          "source": "https://en.wikipedia.org/wiki/Russian_River_(California)"
+        },
+        {
+          "name": "Santa Cruz Beach Boardwalk",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "boardwalk",
+            "the boardwalk"
+          ],
+          "note": "pv 3.0k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Santa_Cruz_Beach_Boardwalk"
+        },
+        {
+          "name": "Six Flags Discovery Kingdom",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "six flags",
+            "six flags vallejo"
+          ],
+          "note": "pv 6.8k/60d",
+          "source": "https://en.wikipedia.org/wiki/Six_Flags_Discovery_Kingdom"
+        },
+        {
+          "name": "Sonoma",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "sonoma valley",
+            "sonoma wine country"
+          ],
+          "note": "pv 9.7k/60d",
+          "source": "https://en.wikipedia.org/wiki/Sonoma,_California"
+        },
+        {
+          "name": "Stinson Beach",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "stinson"
+          ],
+          "note": "pv 2.8k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Stinson_Beach,_California"
+        },
+        {
+          "name": "Tiburon",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 7.8k/60d",
+          "source": "https://en.wikipedia.org/wiki/Tiburon,_California"
+        },
+        {
+          "name": "17-Mile Drive",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "17 mile drive"
+          ],
+          "note": "pv 3.2k/60d",
+          "source": "https://en.wikipedia.org/wiki/17-Mile_Drive"
+        },
+        {
+          "name": "Big Basin Redwoods",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "big basin"
+          ],
+          "note": "pv 1.8k/60d",
+          "source": "https://en.wikipedia.org/wiki/Big_Basin_Redwoods_State_Park"
+        },
+        {
+          "name": "Bolinas",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "pv 4.8k/60d",
+          "source": "https://en.wikipedia.org/wiki/Bolinas,_California"
+        },
+        {
+          "name": "Calistoga",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "pv 4.1k/60d",
+          "source": "https://en.wikipedia.org/wiki/Calistoga,_California"
+        },
+        {
+          "name": "Capitola",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "pv 4.0k/60d",
+          "source": "https://en.wikipedia.org/wiki/Capitola,_California"
+        },
+        {
+          "name": "Davis",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "pv 14k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Davis,_California"
+        },
+        {
+          "name": "Glen Ellen",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "pv 2.9k/60d",
+          "source": "https://en.wikipedia.org/wiki/Glen_Ellen,_California"
+        },
+        {
+          "name": "Marin Headlands",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "headlands"
+          ],
+          "note": "pv 1.9k/60d",
+          "source": "https://en.wikipedia.org/wiki/Marin_Headlands"
+        },
+        {
+          "name": "Mendocino",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "pv 9.1k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Mendocino,_California"
+        },
+        {
+          "name": "Pacifica",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "pv 21k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Pacifica,_California"
+        },
+        {
+          "name": "Pescadero",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "pv 2.1k/60d",
+          "source": "https://en.wikipedia.org/wiki/Pescadero,_California"
+        },
+        {
+          "name": "Petaluma",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "pv 17k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Petaluma,_California"
+        },
+        {
+          "name": "Pigeon Point Lighthouse",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "pigeon point"
+          ],
+          "note": "pv 2.8k/60d",
+          "source": "https://en.wikipedia.org/wiki/Pigeon_Point_Lighthouse"
+        },
+        {
+          "name": "Point Lobos",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "point lobos state natural reserve"
+          ],
+          "note": "pv 3.7k/60d",
+          "source": "https://en.wikipedia.org/wiki/Point_Lobos"
+        },
+        {
+          "name": "Point Reyes Lighthouse",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "pv 2.0k/60d",
+          "source": "https://en.wikipedia.org/wiki/Point_Reyes_Lighthouse"
+        },
+        {
+          "name": "Sacramento",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "sac",
+            "sactown"
+          ],
+          "note": "pv 87k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Sacramento,_California"
+        },
+        {
+          "name": "Armstrong Redwoods",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "armstrong woods"
+          ],
+          "note": "pv 1.1k/60d",
+          "source": "https://en.wikipedia.org/wiki/Armstrong_Redwoods_State_Natural_Reserve"
+        },
+        {
+          "name": "Año Nuevo State Park",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "ano nuevo",
+            "año nuevo"
+          ],
+          "note": "pv 735/60d",
+          "source": "https://en.wikipedia.org/wiki/Año_Nuevo_State_Park"
+        },
+        {
+          "name": "Henry Cowell Redwoods",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "henry cowell",
+            "roaring camp"
+          ],
+          "note": "pv 913/60d",
+          "source": "https://en.wikipedia.org/wiki/Henry_Cowell_Redwoods_State_Park"
+        },
+        {
+          "name": "Hollister",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "pv 8.2k/60d; pageviews inflated by the clothing brand; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Hollister,_California"
+        },
+        {
+          "name": "Jack London State Historic Park",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "pv 1.2k/60d",
+          "source": "https://en.wikipedia.org/wiki/Jack_London_State_Historic_Park"
+        },
+        {
+          "name": "Jenner",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "goat rock"
+          ],
+          "note": "pv 982/60d",
+          "source": "https://en.wikipedia.org/wiki/Jenner,_California"
+        },
+        {
+          "name": "Livermore wine country",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "livermore",
+            "livermore valley"
+          ],
+          "note": "pv 284/60d",
+          "source": "https://en.wikipedia.org/wiki/Livermore_Valley_AVA"
+        },
+        {
+          "name": "Lodi",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "pv 12k/60d; pageviews inflated by the CCR song; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Lodi,_California"
+        },
+        {
+          "name": "Sutter Creek",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "gold country"
+          ],
+          "note": "pv 1.8k/60d",
+          "source": "https://en.wikipedia.org/wiki/Sutter_Creek,_California"
+        },
+        {
+          "name": "Tomales Bay",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "tomales"
+          ],
+          "note": "pv 1.7k/60d",
+          "source": "https://en.wikipedia.org/wiki/Tomales_Bay"
+        },
+        {
+          "name": "Sea Ranch",
+          "tier": "One in a Krillion",
+          "points": 100,
+          "aliases": [
+            "the sea ranch"
+          ],
+          "note": "pv 7.2k/60d; Iconic 1960s coastal architecture community on the far Sonoma coast, ~2.5 h",
+          "source": "https://en.wikipedia.org/wiki/Sea_Ranch,_California"
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Los Angeles",
+          "reason": "~6 hours each way; not a day trip"
+        },
+        {
+          "name": "Las Vegas",
+          "reason": "out of state; not a day trip"
+        },
+        {
+          "name": "Crater Lake",
+          "reason": "out of state, ~7 hours"
+        }
+      ]
+    },
+    "bayarea-bay-area-hike": {
+      "text": "Name a Bay Area hike",
+      "strategy": "Named trails, peaks, parks or preserves in the 9 counties (plus Big Basin/Castle Rock just over the Santa Cruz line). Ranked by article pageviews. The Big C and the Fire Trails are Berkeley-campus hikes that every Cal student knows, so they are Plankton by judgment even though they have weak or shared articles. Indian Rock is a scramble spot more than a hike, so it's Too Clever.",
+      "answers": [
+        {
+          "name": "Big C",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "the big c",
+            "charter hill",
+            "big c trail"
+          ],
+          "note": "no dedicated article; tiered by judgment; Berkeley's own Big C on Charter Hill; the default Cal hike; no dedicated article (listed in Hillside letters); tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Hillside_letters"
+        },
+        {
+          "name": "Fire Trails",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "fire trail",
+            "the fire trails",
+            "berkeley fire trails"
+          ],
+          "note": "no dedicated article; tiered by judgment; Berkeley's Fire Trails above Strawberry Canyon; article is generic 'Fire trail'; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Fire_trail"
+        },
+        {
+          "name": "Lands End",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "lands end trail",
+            "land's end"
+          ],
+          "note": "pv 1.2k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Lands_End_(San_Francisco)"
+        },
+        {
+          "name": "Marin Headlands",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "headlands",
+            "hawk hill"
+          ],
+          "note": "pv 1.9k/60d",
+          "source": "https://en.wikipedia.org/wiki/Marin_Headlands"
+        },
+        {
+          "name": "Mission Peak",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "mission"
+          ],
+          "note": "pv 1.4k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Mission_Peak"
+        },
+        {
+          "name": "Mount Diablo",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "mt diablo"
+          ],
+          "note": "pv 7.1k/60d",
+          "source": "https://en.wikipedia.org/wiki/Mount_Diablo"
+        },
+        {
+          "name": "Mount Tamalpais",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "mt tam",
+            "mount tam",
+            "mt tamalpais",
+            "east peak",
+            "mt tam east peak"
+          ],
+          "note": "pv 8.8k/60d",
+          "source": "https://en.wikipedia.org/wiki/Mount_Tamalpais"
+        },
+        {
+          "name": "Muir Woods",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "muir woods"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://en.wikipedia.org/wiki/Muir_Woods_National_Monument"
+        },
+        {
+          "name": "Point Reyes",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "point reyes"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore"
+        },
+        {
+          "name": "Tennessee Valley",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "tennessee valley trail"
+          ],
+          "note": "pv 4.5k/60d",
+          "source": "https://en.wikipedia.org/wiki/Tennessee_Valley"
+        },
+        {
+          "name": "Tilden Regional Park",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "tilden",
+            "tilden park"
+          ],
+          "note": "pv 947/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Tilden_Regional_Park"
+        },
+        {
+          "name": "Twin Peaks",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [],
+          "note": "pv 3.0k/60d",
+          "source": "https://en.wikipedia.org/wiki/Twin_Peaks_(San_Francisco)"
+        },
+        {
+          "name": "Crissy Field",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [],
+          "note": "pv 1.6k/60d; A flat promenade walk, the 'does this count' pick",
+          "source": "https://en.wikipedia.org/wiki/Crissy_Field"
+        },
+        {
+          "name": "Indian Rock",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "indian rock park"
+          ],
+          "note": "pv 1.1k/60d; A bouldering/sunset spot in North Berkeley more than a hike",
+          "source": "https://en.wikipedia.org/wiki/Indian_Rock_Park"
+        },
+        {
+          "name": "Strawberry Canyon",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "strawberry canyon trail"
+          ],
+          "note": "no dedicated article; tiered by judgment; The canyon itself is the campus backyard; the actual hike is the Fire Trails",
+          "source": "https://www.openstreetmap.org/search?query=Strawberry%20Canyon%20California"
+        },
+        {
+          "name": "Alamere Falls",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 657/60d",
+          "source": "https://en.wikipedia.org/wiki/Alamere_Falls"
+        },
+        {
+          "name": "Almaden Quicksilver",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "almaden quicksilver"
+          ],
+          "note": "pv 342/60d",
+          "source": "https://en.wikipedia.org/wiki/Almaden_Quicksilver_County_Park"
+        },
+        {
+          "name": "Angel Island (Mount Livermore)",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "angel island",
+            "mount livermore"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://en.wikipedia.org/wiki/Angel_Island_(California)"
+        },
+        {
+          "name": "Bay Area Ridge Trail",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "ridge trail"
+          ],
+          "note": "pv 328/60d",
+          "source": "https://en.wikipedia.org/wiki/Bay_Area_Ridge_Trail"
+        },
+        {
+          "name": "Big Basin Redwoods",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "big basin",
+            "berry creek falls"
+          ],
+          "note": "pv 1.8k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Big_Basin_Redwoods_State_Park"
+        },
+        {
+          "name": "Castle Rock State Park",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "castle rock"
+          ],
+          "note": "pv 348/60d",
+          "source": "https://en.wikipedia.org/wiki/Castle_Rock_State_Park_(California)"
+        },
+        {
+          "name": "Coyote Hills",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "coyote hills regional park"
+          ],
+          "note": "pv 352/60d",
+          "source": "https://en.wikipedia.org/wiki/Coyote_Hills_Regional_Park"
+        },
+        {
+          "name": "Dipsea Trail",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "dipsea",
+            "the dipsea"
+          ],
+          "note": "pv 413/60d",
+          "source": "https://en.wikipedia.org/wiki/Dipsea_Trail"
+        },
+        {
+          "name": "Glen Canyon Park",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "glen canyon"
+          ],
+          "note": "pv 428/60d",
+          "source": "https://en.wikipedia.org/wiki/Glen_Canyon_Park"
+        },
+        {
+          "name": "Grizzly Peak",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "grizzly peak blvd"
+          ],
+          "note": "no dedicated article; tiered by judgment; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Grizzly_Peak_(Berkeley_Hills)"
+        },
+        {
+          "name": "Henry W. Coe State Park",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "henry coe",
+            "coe park"
+          ],
+          "note": "pv 748/60d",
+          "source": "https://en.wikipedia.org/wiki/Henry_W._Coe_State_Park"
+        },
+        {
+          "name": "Jack London State Park",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 1.2k/60d",
+          "source": "https://en.wikipedia.org/wiki/Jack_London_State_Historic_Park"
+        },
+        {
+          "name": "Joaquin Miller Park",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "joaquin miller"
+          ],
+          "note": "pv 339/60d",
+          "source": "https://en.wikipedia.org/wiki/Joaquin_Miller_Park"
+        },
+        {
+          "name": "Lake Chabot",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "anthony chabot",
+            "chabot"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://en.wikipedia.org/wiki/Lake_Chabot_Regional_Park"
+        },
+        {
+          "name": "Montara Mountain",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "north peak montara"
+          ],
+          "note": "pv 423/60d",
+          "source": "https://en.wikipedia.org/wiki/Montara_Mountain"
+        },
+        {
+          "name": "Mori Point",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 500/60d",
+          "source": "https://en.wikipedia.org/wiki/Mori_Point"
+        },
+        {
+          "name": "Mount Hamilton",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "mt hamilton",
+            "lick observatory"
+          ],
+          "note": "pv 2.1k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Mount_Hamilton_(California)"
+        },
+        {
+          "name": "Mount Sutro",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "sutro forest"
+          ],
+          "note": "pv 986/60d",
+          "source": "https://en.wikipedia.org/wiki/Mount_Sutro"
+        },
+        {
+          "name": "Mount Umunhum",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "mt umunhum",
+            "umunhum"
+          ],
+          "note": "pv 2.3k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Mount_Umunhum"
+        },
+        {
+          "name": "Rancho San Antonio",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "rancho"
+          ],
+          "note": "pv 342/60d",
+          "source": "https://en.wikipedia.org/wiki/Rancho_San_Antonio_County_Park"
+        },
+        {
+          "name": "Redwood Regional Park",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "redwood park",
+            "stream trail"
+          ],
+          "note": "pv 374/60d",
+          "source": "https://en.wikipedia.org/wiki/Dr._Aurelia_Reinhardt_Redwood_Regional_Park"
+        },
+        {
+          "name": "San Bruno Mountain",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "san bruno mountain state park"
+          ],
+          "note": "pv 1.1k/60d",
+          "source": "https://en.wikipedia.org/wiki/San_Bruno_Mountain"
+        },
+        {
+          "name": "Sibley Volcanic Preserve",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "sibley",
+            "sibley volcanic",
+            "sibley preserve"
+          ],
+          "note": "pv 365/60d",
+          "source": "https://en.wikipedia.org/wiki/Robert_Sibley_Volcanic_Regional_Preserve"
+        },
+        {
+          "name": "Sweeney Ridge",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 332/60d",
+          "source": "https://en.wikipedia.org/wiki/Sweeney_Ridge"
+        },
+        {
+          "name": "Annadel State Park",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "annadel"
+          ],
+          "note": "pv 221/60d",
+          "source": "https://en.wikipedia.org/wiki/Trione-Annadel_State_Park"
+        },
+        {
+          "name": "Bernal Heights",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "bernal hill",
+            "bernal heights park"
+          ],
+          "note": "pv 283/60d",
+          "source": "https://en.wikipedia.org/wiki/Bernal_Heights_Summit"
+        },
+        {
+          "name": "Briones Regional Park",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "briones"
+          ],
+          "note": "pv 215/60d",
+          "source": "https://en.wikipedia.org/wiki/Briones_Regional_Park"
+        },
+        {
+          "name": "Cataract Falls",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "cataract trail"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Cataract%20Falls%20California"
+        },
+        {
+          "name": "Huckleberry Botanic Preserve",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "huckleberry"
+          ],
+          "note": "pv 128/60d",
+          "source": "https://en.wikipedia.org/wiki/Huckleberry_Botanic_Regional_Preserve"
+        },
+        {
+          "name": "Lake Temescal",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "temescal"
+          ],
+          "note": "pv 293/60d",
+          "source": "https://en.wikipedia.org/wiki/Lake_Temescal"
+        },
+        {
+          "name": "Las Trampas",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "las trampas wilderness"
+          ],
+          "note": "pv 172/60d",
+          "source": "https://en.wikipedia.org/wiki/Las_Trampas_Regional_Wilderness"
+        },
+        {
+          "name": "Matt Davis Trail",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "matt davis"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Matt%20Davis%20Trail%20California"
+        },
+        {
+          "name": "Mount Davidson",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://en.wikipedia.org/wiki/Mount_Davidson"
+        },
+        {
+          "name": "Mount Saint Helena",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "mt st helena",
+            "mount st helena"
+          ],
+          "note": "pv 2.7k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Mount_Saint_Helena"
+        },
+        {
+          "name": "Point Pinole",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "point pinole"
+          ],
+          "note": "pv 215/60d",
+          "source": "https://en.wikipedia.org/wiki/Point_Pinole_Regional_Shoreline"
+        },
+        {
+          "name": "Purisima Creek Redwoods",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "purisima creek",
+            "purisima"
+          ],
+          "note": "pv 173/60d",
+          "source": "https://en.wikipedia.org/wiki/Purisima_Creek_Redwoods_Open_Space_Preserve"
+        },
+        {
+          "name": "Round Top",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "round top peak"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://en.wikipedia.org/wiki/List_of_summits_named_Round_Top"
+        },
+        {
+          "name": "Steep Ravine Trail",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "steep ravine"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Steep%20Ravine%20Trail%20California"
+        },
+        {
+          "name": "Sugarloaf Ridge",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "sugarloaf",
+            "bald mountain"
+          ],
+          "note": "pv 203/60d",
+          "source": "https://en.wikipedia.org/wiki/Sugarloaf_Ridge_State_Park"
+        },
+        {
+          "name": "Sunol Regional Wilderness",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "sunol",
+            "little yosemite"
+          ],
+          "note": "pv 151/60d",
+          "source": "https://en.wikipedia.org/wiki/Sunol_Regional_Wilderness"
+        },
+        {
+          "name": "Uvas Canyon",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "uvas canyon"
+          ],
+          "note": "pv 129/60d",
+          "source": "https://en.wikipedia.org/wiki/Uvas_Canyon_County_Park"
+        },
+        {
+          "name": "Wildcat Canyon",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "wildcat canyon regional park",
+            "wildcat peak"
+          ],
+          "note": "pv 140/60d",
+          "source": "https://en.wikipedia.org/wiki/Wildcat_Canyon_Regional_Park"
+        },
+        {
+          "name": "Black Mountain",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Black%20Mountain%20California"
+        },
+        {
+          "name": "Claremont Canyon",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "claremont canyon"
+          ],
+          "note": "pv 107/60d",
+          "source": "https://en.wikipedia.org/wiki/Claremont_Canyon_Regional_Preserve"
+        },
+        {
+          "name": "East Bay Skyline Trail",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "skyline trail"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=East%20Bay%20Skyline%20Trail%20California"
+        },
+        {
+          "name": "Mount Burdell",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "pv 75/60d",
+          "source": "https://en.wikipedia.org/wiki/Mount_Burdell_Open_Space_Preserve"
+        },
+        {
+          "name": "Mount Wittenberg",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Mount%20Wittenberg%20California"
+        },
+        {
+          "name": "Ohlone Wilderness Trail",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "ohlone wilderness",
+            "ohlone trail"
+          ],
+          "note": "pv 87/60d",
+          "source": "https://en.wikipedia.org/wiki/Ohlone_Wilderness"
+        },
+        {
+          "name": "Ring Mountain",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "pv 9/60d",
+          "source": "https://en.wikipedia.org/wiki/Ring_Mountain"
+        },
+        {
+          "name": "Tomales Point",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "tomales point trail",
+            "tule elk reserve"
+          ],
+          "note": "pv 109/60d",
+          "source": "https://en.wikipedia.org/wiki/Tomales_Point"
+        },
+        {
+          "name": "Vollmer Peak",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://en.wikipedia.org/wiki/Berkeley_Hills"
+        },
+        {
+          "name": "Windy Hill",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "pv 106/60d",
+          "source": "https://en.wikipedia.org/wiki/Windy_Hill_Open_Space_Preserve"
+        },
+        {
+          "name": "Mount Wanda",
+          "tier": "One in a Krillion",
+          "points": 100,
+          "aliases": [],
+          "note": "no dedicated article; tiered by judgment; Small peak behind the John Muir National Historic Site in Martinez",
+          "source": "https://www.openstreetmap.org/search?query=Mount%20Wanda%20California"
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Half Dome",
+          "reason": "Yosemite, not Bay Area"
+        },
+        {
+          "name": "Golden Gate Park",
+          "reason": "a park for walking, not a hike; Lands End or Twin Peaks are the SF hikes"
+        }
+      ]
+    },
+    "bayarea-bay-area-beach": {
+      "text": "Name a Bay Area beach",
+      "strategy": "Ocean and bay beaches in the 9 counties plus Santa Cruz County (student usage counts Santa Cruz). Every beach is on OSM as natural=beach or is a state beach with an article. Ranked by pageviews of its article. Beaches with no own article (they are covered in a park article) are placed by judgment. Albany Bulb and the Berkeley-area lake beaches (Lake Anza, Lake Temescal) are Too Clever, the 'local beach' flex.",
+      "answers": [
+        {
+          "name": "Baker Beach",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "baker"
+          ],
+          "note": "pv 2.3k/60d",
+          "source": "https://en.wikipedia.org/wiki/Baker_Beach"
+        },
+        {
+          "name": "Capitola Beach",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "capitola"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://en.wikipedia.org/wiki/Capitola,_California"
+        },
+        {
+          "name": "Half Moon Bay State Beach",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "half moon bay",
+            "francis beach",
+            "dunes beach",
+            "venice beach hmb"
+          ],
+          "note": "no dedicated article; tiered by judgment; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Half_Moon_Bay_State_Beach"
+        },
+        {
+          "name": "Muir Beach",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [],
+          "note": "pv 1.1k/60d",
+          "source": "https://en.wikipedia.org/wiki/Muir_Beach,_California"
+        },
+        {
+          "name": "Natural Bridges State Beach",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "natural bridges"
+          ],
+          "note": "pv 1.0k/60d",
+          "source": "https://en.wikipedia.org/wiki/Natural_Bridges_State_Beach"
+        },
+        {
+          "name": "Ocean Beach",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "ob",
+            "ocean beach sf"
+          ],
+          "note": "pv 2.1k/60d",
+          "source": "https://en.wikipedia.org/wiki/Ocean_Beach,_San_Francisco"
+        },
+        {
+          "name": "Santa Cruz Main Beach",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "santa cruz beach",
+            "main beach",
+            "santa cruz",
+            "cowell beach"
+          ],
+          "note": "no dedicated article; tiered by judgment; Santa Cruz County (accepted area)",
+          "source": "https://en.wikipedia.org/wiki/Santa_Cruz_Beach_Boardwalk"
+        },
+        {
+          "name": "Stinson Beach",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "stinson"
+          ],
+          "note": "pv 2.8k/60d",
+          "source": "https://en.wikipedia.org/wiki/Stinson_Beach,_California"
+        },
+        {
+          "name": "Albany Beach",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "albany bulb"
+          ],
+          "note": "pv 670/60d; Small bay beach by the Albany Bulb, the 'Berkeley has a beach' flex",
+          "source": "https://en.wikipedia.org/wiki/Albany_Bulb"
+        },
+        {
+          "name": "Crissy Field East Beach",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "crissy field",
+            "crissy field beach",
+            "east beach"
+          ],
+          "note": "pv 1.6k/60d",
+          "source": "https://en.wikipedia.org/wiki/Crissy_Field"
+        },
+        {
+          "name": "Lake Anza",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "lake anza beach"
+          ],
+          "note": "pv 143/60d; Swimming beach in Tilden; a lake beach",
+          "source": "https://en.wikipedia.org/wiki/Lake_Anza"
+        },
+        {
+          "name": "Lake Temescal Beach",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "lake temescal"
+          ],
+          "note": "pv 293/60d; Lake beach in Oakland",
+          "source": "https://en.wikipedia.org/wiki/Lake_Temescal"
+        },
+        {
+          "name": "Aquatic Park Beach",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "aquatic park"
+          ],
+          "note": "pv 513/60d",
+          "source": "https://en.wikipedia.org/wiki/Aquatic_Park_Historic_District"
+        },
+        {
+          "name": "Bodega Head",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 334/60d",
+          "source": "https://en.wikipedia.org/wiki/Bodega_Head"
+        },
+        {
+          "name": "Bolinas Beach",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "bolinas"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://en.wikipedia.org/wiki/Bolinas,_California"
+        },
+        {
+          "name": "China Beach",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 403/60d",
+          "source": "https://en.wikipedia.org/wiki/China_Beach,_San_Francisco"
+        },
+        {
+          "name": "Coyote Point",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "coyote point beach"
+          ],
+          "note": "pv 252/60d",
+          "source": "https://en.wikipedia.org/wiki/Coyote_Point_Recreation_Area"
+        },
+        {
+          "name": "Dillon Beach",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 1.1k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Dillon_Beach,_California"
+        },
+        {
+          "name": "Drakes Beach",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "drake's beach"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Drakes%20Beach%20California"
+        },
+        {
+          "name": "Fort Funston",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 956/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Fort_Funston"
+        },
+        {
+          "name": "Goat Rock Beach",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "goat rock"
+          ],
+          "note": "pv 1.0k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Goat_Rock_Beach"
+        },
+        {
+          "name": "Gray Whale Cove",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "gray whale cove state beach",
+            "grey whale cove"
+          ],
+          "note": "pv 234/60d",
+          "source": "https://en.wikipedia.org/wiki/Gray_Whale_Cove_State_Beach"
+        },
+        {
+          "name": "Kirby Cove",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "kirby beach"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Kirby%20Cove%20California"
+        },
+        {
+          "name": "Limantour Beach",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "limantour"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Limantour%20Beach%20California"
+        },
+        {
+          "name": "Marshall's Beach",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "marshall beach"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Marshall%27s%20Beach%20California"
+        },
+        {
+          "name": "Mavericks",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "mavericks beach"
+          ],
+          "note": "pv 28k/60d; Famous big-wave surf break more than a beach; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Mavericks_Beach"
+        },
+        {
+          "name": "Montara State Beach",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "montara"
+          ],
+          "note": "pv 461/60d",
+          "source": "https://en.wikipedia.org/wiki/Montara_State_Beach"
+        },
+        {
+          "name": "Pacifica State Beach",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "linda mar",
+            "linda mar beach",
+            "pacifica beach"
+          ],
+          "note": "pv 585/60d",
+          "source": "https://en.wikipedia.org/wiki/Pacifica_State_Beach"
+        },
+        {
+          "name": "Panther Beach",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://en.wikipedia.org/wiki/Coast_Dairies_State_Park"
+        },
+        {
+          "name": "Pleasure Point",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 387/60d",
+          "source": "https://en.wikipedia.org/wiki/Pleasure_Point,_California"
+        },
+        {
+          "name": "Point Reyes Beach",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "great beach",
+            "point reyes north beach",
+            "point reyes south beach"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Point%20Reyes%20Beach%20California"
+        },
+        {
+          "name": "Rockaway Beach",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "rockaway"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://en.wikipedia.org/wiki/Rockaway_Beach,_Pacifica,_California"
+        },
+        {
+          "name": "Rodeo Beach",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 286/60d",
+          "source": "https://en.wikipedia.org/wiki/Rodeo_Beach"
+        },
+        {
+          "name": "San Gregorio State Beach",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "san gregorio"
+          ],
+          "note": "pv 193/60d",
+          "source": "https://en.wikipedia.org/wiki/San_Gregorio_State_Beach"
+        },
+        {
+          "name": "Seabright Beach",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "seabright"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Seabright%20Beach%20California"
+        },
+        {
+          "name": "Shark Fin Cove",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "shark fin"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Shark%20Fin%20Cove%20California"
+        },
+        {
+          "name": "Tennessee Beach",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "tennessee valley beach"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://en.wikipedia.org/wiki/Tennessee_Valley"
+        },
+        {
+          "name": "Thornton State Beach",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "thornton beach"
+          ],
+          "note": "pv 194/60d",
+          "source": "https://en.wikipedia.org/wiki/Thornton_State_Beach"
+        },
+        {
+          "name": "Bean Hollow State Beach",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "bean hollow",
+            "pebble beach (bean hollow)"
+          ],
+          "note": "pv 158/60d",
+          "source": "https://en.wikipedia.org/wiki/Bean_Hollow_State_Beach"
+        },
+        {
+          "name": "Black Sands Beach",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Black%20Sands%20Beach%20California"
+        },
+        {
+          "name": "Bonny Doon Beach",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Bonny%20Doon%20Beach%20California"
+        },
+        {
+          "name": "Crane Cove Beach",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "crane cove park"
+          ],
+          "note": "pv 98/60d",
+          "source": "https://en.wikipedia.org/wiki/Crane_Cove_Park"
+        },
+        {
+          "name": "Crown Memorial State Beach",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "crown beach",
+            "alameda beach",
+            "robert crown beach"
+          ],
+          "note": "pv 125/60d",
+          "source": "https://en.wikipedia.org/wiki/Crown_Memorial_State_Beach"
+        },
+        {
+          "name": "Heart's Desire Beach",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "hearts desire",
+            "tomales bay state park"
+          ],
+          "note": "pv 162/60d",
+          "source": "https://en.wikipedia.org/wiki/Tomales_Bay_State_Park"
+        },
+        {
+          "name": "Kehoe Beach",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Kehoe%20Beach%20California"
+        },
+        {
+          "name": "Martins Beach",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "martin's beach"
+          ],
+          "note": "pv 1.1k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Martins_Beach"
+        },
+        {
+          "name": "McClures Beach",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "mcclure's beach"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=McClures%20Beach%20California"
+        },
+        {
+          "name": "Miramar Beach",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://en.wikipedia.org/wiki/Miramar,_Half_Moon_Bay,_California"
+        },
+        {
+          "name": "Mori Point Beach",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://en.wikipedia.org/wiki/Mori_Point"
+        },
+        {
+          "name": "Pescadero State Beach",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "pescadero beach"
+          ],
+          "note": "pv 187/60d",
+          "source": "https://en.wikipedia.org/wiki/Pescadero_State_Beach"
+        },
+        {
+          "name": "Red Rock Beach",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Red%20Rock%20Beach%20California"
+        },
+        {
+          "name": "Shadow Cliffs",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "shadow cliffs lake"
+          ],
+          "note": "pv 148/60d",
+          "source": "https://en.wikipedia.org/wiki/Shadow_Cliffs_Regional_Recreation_Area"
+        },
+        {
+          "name": "Sharp Park Beach",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "sharp park"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Sharp%20Park%20Beach%20California"
+        },
+        {
+          "name": "Tunitas Creek Beach",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "tunitas"
+          ],
+          "note": "pv 138/60d",
+          "source": "https://en.wikipedia.org/wiki/Tunitas_Creek"
+        },
+        {
+          "name": "Waddell Beach",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "waddell creek"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://en.wikipedia.org/wiki/Big_Basin_Redwoods_State_Park"
+        },
+        {
+          "name": "Wildcat Beach",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Wildcat%20Beach%20California"
+        },
+        {
+          "name": "Agate Beach (Bolinas)",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "agate beach"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Agate%20Beach%20(Bolinas)%20California"
+        },
+        {
+          "name": "Doran Beach",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "doran park"
+          ],
+          "note": "pv 71/60d",
+          "source": "https://en.wikipedia.org/wiki/Doran_Regional_Park"
+        },
+        {
+          "name": "Its Beach",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "it's beach"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Its%20Beach%20California"
+        },
+        {
+          "name": "Keller Beach",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "miller knox",
+            "keller beach richmond"
+          ],
+          "note": "pv 93/60d",
+          "source": "https://en.wikipedia.org/wiki/Miller/Knox_Regional_Shoreline"
+        },
+        {
+          "name": "Mile Rock Beach",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://en.wikipedia.org/wiki/Lands_End_(San_Francisco)"
+        },
+        {
+          "name": "Pirates Cove",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Pirates%20Cove%20California"
+        },
+        {
+          "name": "Pomponio State Beach",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "pomponio"
+          ],
+          "note": "pv 72/60d",
+          "source": "https://en.wikipedia.org/wiki/Pomponio_State_Beach"
+        },
+        {
+          "name": "Sand Beach",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://en.wikipedia.org/wiki/Point_Pinole_Regional_Shoreline"
+        },
+        {
+          "name": "Twin Lakes State Beach",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "twin lakes"
+          ],
+          "note": "pv 91/60d",
+          "source": "https://en.wikipedia.org/wiki/Twin_Lakes_State_Beach"
+        },
+        {
+          "name": "Point Molate Beach",
+          "tier": "One in a Krillion",
+          "points": 100,
+          "aliases": [
+            "point molate"
+          ],
+          "note": "pv 55/60d; Hidden Richmond shoreline beach park reopened 2017",
+          "source": "https://en.wikipedia.org/wiki/Point_Molate"
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Carmel Beach",
+          "reason": "Monterey County, outside the accepted area"
+        },
+        {
+          "name": "Pebble Beach",
+          "reason": "Monterey County golf resort (Bean Hollow's 'Pebble Beach' is accepted as an alias of Bean Hollow)"
+        },
+        {
+          "name": "Venice Beach",
+          "reason": "Los Angeles (the Half Moon Bay Venice Beach is covered by the Half Moon Bay State Beach answer)"
+        }
+      ]
+    },
+    "bayarea-bay-area-tourist-spot": {
+      "text": "Name a Bay Area tourist spot",
+      "strategy": "Landmarks, museums, neighborhoods and attractions that visitors go to across the Bay Area. Ranked by pageviews, with judgment adjustments where an article's fame is not about tourism (e.g., Stanford University and UC Berkeley as articles get huge traffic as universities). Campus landmarks (Sather Tower, UC Berkeley) are Too Clever, the 'my own campus' pick.",
+      "answers": [
+        {
+          "name": "Alcatraz",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "alcatraz island"
+          ],
+          "note": "pv 50k/60d",
+          "source": "https://en.wikipedia.org/wiki/Alcatraz_Island"
+        },
+        {
+          "name": "Cable cars",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "cable car",
+            "sf cable cars"
+          ],
+          "note": "pv 15k/60d",
+          "source": "https://en.wikipedia.org/wiki/San_Francisco_cable_car_system"
+        },
+        {
+          "name": "Chinatown",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "sf chinatown"
+          ],
+          "note": "pv 11k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Chinatown,_San_Francisco"
+        },
+        {
+          "name": "Coit Tower",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [],
+          "note": "pv 8.6k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Coit_Tower"
+        },
+        {
+          "name": "Ferry Building",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "ferry building marketplace"
+          ],
+          "note": "pv 3.3k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/San_Francisco_Ferry_Building"
+        },
+        {
+          "name": "Fisherman's Wharf",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "fishermans wharf",
+            "the wharf"
+          ],
+          "note": "pv 3.7k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Fisherman's_Wharf,_San_Francisco"
+        },
+        {
+          "name": "Golden Gate Bridge",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "ggb",
+            "golden gate"
+          ],
+          "note": "pv 104k/60d",
+          "source": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge"
+        },
+        {
+          "name": "Golden Gate Park",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "ggp"
+          ],
+          "note": "pv 15k/60d",
+          "source": "https://en.wikipedia.org/wiki/Golden_Gate_Park"
+        },
+        {
+          "name": "Haight-Ashbury",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "haight ashbury",
+            "the haight"
+          ],
+          "note": "pv 12k/60d",
+          "source": "https://en.wikipedia.org/wiki/Haight-Ashbury"
+        },
+        {
+          "name": "Lombard Street",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "lombard",
+            "crookedest street"
+          ],
+          "note": "pv 14k/60d",
+          "source": "https://en.wikipedia.org/wiki/Lombard_Street_(San_Francisco)"
+        },
+        {
+          "name": "Muir Woods",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [],
+          "note": "no dedicated article; tiered by judgment; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Muir_Woods_National_Monument"
+        },
+        {
+          "name": "Painted Ladies",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "alamo square",
+            "full house houses"
+          ],
+          "note": "pv 12k/60d",
+          "source": "https://en.wikipedia.org/wiki/Painted_ladies"
+        },
+        {
+          "name": "Pier 39",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "pier39"
+          ],
+          "note": "pv 3.1k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Pier_39"
+        },
+        {
+          "name": "Winchester Mystery House",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "winchester house"
+          ],
+          "note": "pv 44k/60d",
+          "source": "https://en.wikipedia.org/wiki/Winchester_Mystery_House"
+        },
+        {
+          "name": "Golden Gate Fortune Cookie Factory",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "fortune cookie factory"
+          ],
+          "note": "no dedicated article; tiered by judgment; Chinatown alley shop that every 'hidden SF' list mentions",
+          "source": "https://en.wikipedia.org/wiki/Golden_Gate_Fortune_Cookie_Company"
+        },
+        {
+          "name": "Sather Tower",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "the campanile",
+            "campanile"
+          ],
+          "note": "pv 1.8k/60d",
+          "source": "https://en.wikipedia.org/wiki/Sather_Tower"
+        },
+        {
+          "name": "Seward Street Slides",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "seward slides",
+            "seward street slide"
+          ],
+          "note": "no dedicated article; tiered by judgment; Concrete slides in the Castro, a classic 'hidden gem' list pick",
+          "source": "https://www.openstreetmap.org/search?query=Seward%20Street%20Slides%20California"
+        },
+        {
+          "name": "UC Berkeley",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "cal",
+            "berkeley campus"
+          ],
+          "note": "pv 84k/60d",
+          "source": "https://en.wikipedia.org/wiki/University_of_California,_Berkeley"
+        },
+        {
+          "name": "Angel Island",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 8.1k/60d",
+          "source": "https://en.wikipedia.org/wiki/Angel_Island_(California)"
+        },
+        {
+          "name": "Apple Park",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "apple park visitor center",
+            "apple spaceship"
+          ],
+          "note": "pv 47k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Apple_Park"
+        },
+        {
+          "name": "California Academy of Sciences",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "cal academy",
+            "academy of sciences"
+          ],
+          "note": "pv 3.6k/60d",
+          "source": "https://en.wikipedia.org/wiki/California_Academy_of_Sciences"
+        },
+        {
+          "name": "Children's Fairyland",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "fairyland"
+          ],
+          "note": "pv 4.1k/60d",
+          "source": "https://en.wikipedia.org/wiki/Children's_Fairyland"
+        },
+        {
+          "name": "City Lights Bookstore",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "city lights"
+          ],
+          "note": "pv 3.9k/60d",
+          "source": "https://en.wikipedia.org/wiki/City_Lights_Bookstore"
+        },
+        {
+          "name": "Computer History Museum",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 5.4k/60d",
+          "source": "https://en.wikipedia.org/wiki/Computer_History_Museum"
+        },
+        {
+          "name": "Dolores Park",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "mission dolores park"
+          ],
+          "note": "pv 1.9k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Mission_Dolores_Park"
+        },
+        {
+          "name": "Exploratorium",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 3.9k/60d",
+          "source": "https://en.wikipedia.org/wiki/Exploratorium"
+        },
+        {
+          "name": "Fort Point",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 3.6k/60d",
+          "source": "https://en.wikipedia.org/wiki/Fort_Point_National_Historic_Site"
+        },
+        {
+          "name": "Ghirardelli Square",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "ghirardelli"
+          ],
+          "note": "pv 2.3k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Ghirardelli_Square"
+        },
+        {
+          "name": "Googleplex",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "google campus"
+          ],
+          "note": "pv 33k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Googleplex"
+        },
+        {
+          "name": "Grace Cathedral",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 5.8k/60d",
+          "source": "https://en.wikipedia.org/wiki/Grace_Cathedral,_San_Francisco"
+        },
+        {
+          "name": "Lake Merritt",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 3.0k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Lake_Merritt"
+        },
+        {
+          "name": "Legion of Honor",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "palace of the legion of honor"
+          ],
+          "note": "pv 3.7k/60d",
+          "source": "https://en.wikipedia.org/wiki/Legion_of_Honor_(museum)"
+        },
+        {
+          "name": "Lick Observatory",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 3.9k/60d",
+          "source": "https://en.wikipedia.org/wiki/Lick_Observatory"
+        },
+        {
+          "name": "Mission Dolores",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "mission san francisco de asis"
+          ],
+          "note": "pv 7.6k/60d",
+          "source": "https://en.wikipedia.org/wiki/Mission_San_Francisco_de_Asís"
+        },
+        {
+          "name": "North Beach",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "little italy"
+          ],
+          "note": "pv 4.4k/60d",
+          "source": "https://en.wikipedia.org/wiki/North_Beach,_San_Francisco"
+        },
+        {
+          "name": "Oracle Park",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "at&t park",
+            "giants stadium"
+          ],
+          "note": "pv 13k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Oracle_Park"
+        },
+        {
+          "name": "Palace of Fine Arts",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 11k/60d",
+          "source": "https://en.wikipedia.org/wiki/Palace_of_Fine_Arts"
+        },
+        {
+          "name": "Presidio",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "the presidio"
+          ],
+          "note": "pv 17k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Presidio_of_San_Francisco"
+        },
+        {
+          "name": "SFMOMA",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "sf moma",
+            "museum of modern art"
+          ],
+          "note": "pv 4.1k/60d",
+          "source": "https://en.wikipedia.org/wiki/San_Francisco_Museum_of_Modern_Art"
+        },
+        {
+          "name": "SS Jeremiah O'Brien",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "jeremiah o'brien"
+          ],
+          "note": "pv 4.6k/60d",
+          "source": "https://en.wikipedia.org/wiki/SS_Jeremiah_O'Brien"
+        },
+        {
+          "name": "Salesforce Tower",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 17k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Salesforce_Tower"
+        },
+        {
+          "name": "Stanford University",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "stanford",
+            "stanford campus"
+          ],
+          "note": "pv 163k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Stanford_University"
+        },
+        {
+          "name": "Sutro Baths",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 10k/60d",
+          "source": "https://en.wikipedia.org/wiki/Sutro_Baths"
+        },
+        {
+          "name": "Sutro Tower",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 5.1k/60d",
+          "source": "https://en.wikipedia.org/wiki/Sutro_Tower"
+        },
+        {
+          "name": "The Castro",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "castro"
+          ],
+          "note": "pv 8.9k/60d",
+          "source": "https://en.wikipedia.org/wiki/Castro_District,_San_Francisco"
+        },
+        {
+          "name": "Transamerica Pyramid",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "transamerica building"
+          ],
+          "note": "pv 17k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Transamerica_Pyramid"
+        },
+        {
+          "name": "Treasure Island",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 11k/60d",
+          "source": "https://en.wikipedia.org/wiki/Treasure_Island,_San_Francisco"
+        },
+        {
+          "name": "Twin Peaks",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 3.0k/60d",
+          "source": "https://en.wikipedia.org/wiki/Twin_Peaks_(San_Francisco)"
+        },
+        {
+          "name": "USS Pampanito",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 5.9k/60d",
+          "source": "https://en.wikipedia.org/wiki/USS_Pampanito"
+        },
+        {
+          "name": "Union Square",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 3.0k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Union_Square,_San_Francisco"
+        },
+        {
+          "name": "de Young Museum",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "de young",
+            "the de young"
+          ],
+          "note": "pv 3.8k/60d",
+          "source": "https://en.wikipedia.org/wiki/De_Young_Museum"
+        },
+        {
+          "name": "Asian Art Museum",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "pv 1.1k/60d",
+          "source": "https://en.wikipedia.org/wiki/Asian_Art_Museum_(San_Francisco)"
+        },
+        {
+          "name": "Chabot Space & Science Center",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "chabot"
+          ],
+          "note": "pv 840/60d",
+          "source": "https://en.wikipedia.org/wiki/Chabot_Space_and_Science_Center"
+        },
+        {
+          "name": "Chase Center",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "pv 35k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Chase_Center"
+        },
+        {
+          "name": "Conservatory of Flowers",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "pv 1.2k/60d",
+          "source": "https://en.wikipedia.org/wiki/Conservatory_of_Flowers"
+        },
+        {
+          "name": "Crissy Field",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "pv 1.6k/60d",
+          "source": "https://en.wikipedia.org/wiki/Crissy_Field"
+        },
+        {
+          "name": "Hoover Tower",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "pv 1.3k/60d",
+          "source": "https://en.wikipedia.org/wiki/Hoover_Tower"
+        },
+        {
+          "name": "Hyde Street Pier",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "maritime museum"
+          ],
+          "note": "pv 1.0k/60d",
+          "source": "https://en.wikipedia.org/wiki/San_Francisco_Maritime_National_Historical_Park"
+        },
+        {
+          "name": "Jack London Square",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "pv 1.6k/60d",
+          "source": "https://en.wikipedia.org/wiki/Jack_London_Square"
+        },
+        {
+          "name": "Japanese Tea Garden",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "tea garden"
+          ],
+          "note": "pv 1.2k/60d",
+          "source": "https://en.wikipedia.org/wiki/Japanese_Tea_Garden_(San_Francisco)"
+        },
+        {
+          "name": "Japantown",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "japan town",
+            "japan center"
+          ],
+          "note": "pv 2.4k/60d",
+          "source": "https://en.wikipedia.org/wiki/Japantown,_San_Francisco"
+        },
+        {
+          "name": "Lands End",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "lands end"
+          ],
+          "note": "pv 1.2k/60d",
+          "source": "https://en.wikipedia.org/wiki/Lands_End_(San_Francisco)"
+        },
+        {
+          "name": "Lawrence Hall of Science",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "lhs"
+          ],
+          "note": "pv 607/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Lawrence_Hall_of_Science"
+        },
+        {
+          "name": "Levi's Stadium",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "levis stadium"
+          ],
+          "note": "pv 35k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Levi's_Stadium"
+        },
+        {
+          "name": "Musée Mécanique",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "musee mecanique"
+          ],
+          "note": "pv 1.6k/60d",
+          "source": "https://en.wikipedia.org/wiki/Musée_Mécanique"
+        },
+        {
+          "name": "Oakland Museum of California",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "omca"
+          ],
+          "note": "pv 955/60d",
+          "source": "https://en.wikipedia.org/wiki/Oakland_Museum_of_California"
+        },
+        {
+          "name": "Oakland Zoo",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "pv 1.4k/60d",
+          "source": "https://en.wikipedia.org/wiki/Oakland_Zoo"
+        },
+        {
+          "name": "Point Reyes Lighthouse",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "pv 2.0k/60d",
+          "source": "https://en.wikipedia.org/wiki/Point_Reyes_Lighthouse"
+        },
+        {
+          "name": "Salesforce Park",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "salesforce transit center park"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Salesforce%20Park%20California"
+        },
+        {
+          "name": "San Francisco Zoo",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "sf zoo"
+          ],
+          "note": "pv 2.5k/60d",
+          "source": "https://en.wikipedia.org/wiki/San_Francisco_Zoo"
+        },
+        {
+          "name": "USS Hornet Museum",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "uss hornet"
+          ],
+          "note": "pv 2.5k/60d",
+          "source": "https://en.wikipedia.org/wiki/USS_Hornet_Sea,_Air_&_Space_Museum"
+        },
+        {
+          "name": "Walt Disney Family Museum",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "disney museum"
+          ],
+          "note": "pv 2.4k/60d",
+          "source": "https://en.wikipedia.org/wiki/Walt_Disney_Family_Museum"
+        },
+        {
+          "name": "16th Avenue Tiled Steps",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "moraga steps",
+            "tiled steps"
+          ],
+          "note": "pv 516/60d",
+          "source": "https://en.wikipedia.org/wiki/16th_Avenue_Tiled_Steps"
+        },
+        {
+          "name": "Aquarium of the Bay",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "pv 739/60d",
+          "source": "https://en.wikipedia.org/wiki/Aquarium_of_the_Bay"
+        },
+        {
+          "name": "Balmy Alley",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "mission murals"
+          ],
+          "note": "pv 188/60d",
+          "source": "https://en.wikipedia.org/wiki/Balmy_Alley"
+        },
+        {
+          "name": "Berkeley Rose Garden",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "rose garden"
+          ],
+          "note": "pv 147/60d",
+          "source": "https://en.wikipedia.org/wiki/Berkeley_Rose_Garden"
+        },
+        {
+          "name": "Cartoon Art Museum",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "pv 386/60d",
+          "source": "https://en.wikipedia.org/wiki/Cartoon_Art_Museum"
+        },
+        {
+          "name": "Filbert Steps",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "filbert street steps"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Filbert%20Steps%20California"
+        },
+        {
+          "name": "Haas-Lilienthal House",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "pv 738/60d",
+          "source": "https://en.wikipedia.org/wiki/Haas–Lilienthal_House"
+        },
+        {
+          "name": "Mount Davidson Cross",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://en.wikipedia.org/wiki/Mount_Davidson"
+        },
+        {
+          "name": "Rosie the Riveter Memorial",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "rosie the riveter",
+            "rosie the riveter park"
+          ],
+          "note": "pv 395/60d",
+          "source": "https://en.wikipedia.org/wiki/Rosie_the_Riveter_World_War_II_Home_Front_National_Historical_Park"
+        },
+        {
+          "name": "The Tech Interactive",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "tech museum",
+            "the tech"
+          ],
+          "note": "pv 602/60d",
+          "source": "https://en.wikipedia.org/wiki/The_Tech_Interactive"
+        },
+        {
+          "name": "UC Botanical Garden",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "botanical garden"
+          ],
+          "note": "pv 374/60d",
+          "source": "https://en.wikipedia.org/wiki/University_of_California_Botanical_Garden"
+        },
+        {
+          "name": "Wave Organ",
+          "tier": "One in a Krillion",
+          "points": 100,
+          "aliases": [],
+          "note": "pv 900/60d; Acoustic sculpture on a jetty in the Marina",
+          "source": "https://en.wikipedia.org/wiki/Wave_Organ"
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Hollywood Sign",
+          "reason": "Los Angeles"
+        },
+        {
+          "name": "Full House house",
+          "reason": "covered by the Painted Ladies answer (alias); the actual Full House house is on Broderick St and is a private residence"
+        }
+      ]
+    },
+    "bayarea-bay-area-bridge": {
+      "text": "Name a Bay Area bridge",
+      "strategy": "Every vehicle crossing of San Francisco Bay, San Pablo Bay and the Carquinez Strait, plus the Delta bridges inside the 9 counties, rail bridges, and notable small drawbridges (the Alameda estuary bridges and the SF Mission Creek/Islais Creek bascules). Ranked by pageviews. Tunnels (the Posey/Webster Tubes, the Transbay Tube, the Caldecott) are rejected. The Bay Bridge's new eastern span is listed separately as the Too Clever 'technically a different bridge' pick.",
+      "answers": [
+        {
+          "name": "Bay Bridge",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "sf-oakland bay bridge",
+            "san francisco oakland bay bridge",
+            "oakland bay bridge"
+          ],
+          "note": "pv 23k/60d",
+          "source": "https://en.wikipedia.org/wiki/San_Francisco–Oakland_Bay_Bridge"
+        },
+        {
+          "name": "Golden Gate Bridge",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "golden gate",
+            "ggb"
+          ],
+          "note": "pv 104k/60d",
+          "source": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge"
+        },
+        {
+          "name": "Richmond–San Rafael Bridge",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "richmond bridge",
+            "richmond san rafael",
+            "san rafael bridge",
+            "john f mcCarthy bridge"
+          ],
+          "note": "pv 3.5k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Richmond–San_Rafael_Bridge"
+        },
+        {
+          "name": "San Mateo–Hayward Bridge",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "san mateo bridge",
+            "hayward bridge",
+            "san mateo hayward"
+          ],
+          "note": "pv 3.8k/60d",
+          "source": "https://en.wikipedia.org/wiki/San_Mateo–Hayward_Bridge"
+        },
+        {
+          "name": "Bay Bridge Eastern Span",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "eastern span",
+            "new bay bridge",
+            "self-anchored suspension span"
+          ],
+          "note": "pv 2.7k/60d; The 2013 self-anchored span: technically just part of the Bay Bridge",
+          "source": "https://en.wikipedia.org/wiki/Eastern_span_replacement_of_the_San_Francisco–Oakland_Bay_Bridge"
+        },
+        {
+          "name": "Berkeley I-80 Bridge",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "berkeley pedestrian bridge",
+            "i-80 pedestrian bridge",
+            "berkeley bike bridge"
+          ],
+          "note": "pv 69/60d; Pedestrian/bike bridge over I-80 to the Berkeley Marina",
+          "source": "https://en.wikipedia.org/wiki/Berkeley_I-80_bridge"
+        },
+        {
+          "name": "Lefty O'Doul Bridge",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "third street bridge",
+            "3rd street bridge",
+            "lefty odoul"
+          ],
+          "note": "pv 662/60d; Third Street drawbridge next to Oracle Park, the baseball-fan pick",
+          "source": "https://en.wikipedia.org/wiki/Lefty_O'Doul_Bridge"
+        },
+        {
+          "name": "Antioch Bridge",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "senator john a nejedly bridge"
+          ],
+          "note": "pv 2.4k/60d",
+          "source": "https://en.wikipedia.org/wiki/Antioch_Bridge"
+        },
+        {
+          "name": "Benicia–Martinez Bridge",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "benicia bridge",
+            "martinez bridge",
+            "benicia martinez",
+            "george miller jr bridge"
+          ],
+          "note": "pv 1.3k/60d",
+          "source": "https://en.wikipedia.org/wiki/Benicia–Martinez_Bridge"
+        },
+        {
+          "name": "Benicia–Martinez Railroad Bridge",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "union pacific bridge",
+            "benicia railroad bridge",
+            "southern pacific bridge"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://en.wikipedia.org/wiki/Benicia–Martinez_Bridge"
+        },
+        {
+          "name": "Carquinez Bridge",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "carquinez",
+            "al zampa bridge",
+            "alfred zampa memorial bridge",
+            "zampa bridge"
+          ],
+          "note": "pv 2.2k/60d; Two spans incl. the Alfred Zampa Memorial Bridge (2003)",
+          "source": "https://en.wikipedia.org/wiki/Carquinez_Bridge"
+        },
+        {
+          "name": "Dumbarton Bridge",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "dumbarton"
+          ],
+          "note": "pv 1.9k/60d",
+          "source": "https://en.wikipedia.org/wiki/Dumbarton_Bridge_(California)"
+        },
+        {
+          "name": "Dumbarton Rail Bridge",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "dumbarton rail"
+          ],
+          "note": "pv 913/60d",
+          "source": "https://en.wikipedia.org/wiki/Dumbarton_Rail_Bridge"
+        },
+        {
+          "name": "Fruitvale Bridge",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 192/60d",
+          "source": "https://en.wikipedia.org/wiki/Fruitvale_Bridge"
+        },
+        {
+          "name": "Rio Vista Bridge",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "helen madere bridge",
+            "rio vista"
+          ],
+          "note": "pv 299/60d",
+          "source": "https://en.wikipedia.org/wiki/Rio_Vista_Bridge"
+        },
+        {
+          "name": "Fourth Street Bridge",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "4th street bridge",
+            "peter maloney bridge"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Fourth%20Street%20Bridge%20California"
+        },
+        {
+          "name": "High Street Bridge",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "pv 120/60d",
+          "source": "https://en.wikipedia.org/wiki/High_Street_Bridge"
+        },
+        {
+          "name": "Islais Creek Bridge",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "third street islais creek bridge"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://en.wikipedia.org/wiki/Islais_Creek"
+        },
+        {
+          "name": "Miller–Sweeney Bridge",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "bay farm island bridge",
+            "bay farm bridge"
+          ],
+          "note": "pv 192/60d",
+          "source": "https://en.wikipedia.org/wiki/Bay_Farm_Island_Bridge"
+        },
+        {
+          "name": "Park Street Bridge",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "pv 190/60d",
+          "source": "https://en.wikipedia.org/wiki/Park_Street_Bridge"
+        },
+        {
+          "name": "Bay Farm Island Bicycle Bridge",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "bay farm bike bridge"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://en.wikipedia.org/wiki/Bay_Farm_Island_Bridge"
+        },
+        {
+          "name": "Maxwell Bridge",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "napa river bridge",
+            "imola avenue bridge"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Maxwell%20Bridge%20California"
+        },
+        {
+          "name": "Napa River Bridge (Highway 29)",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "butler bridge"
+          ],
+          "note": "pv 44/60d",
+          "source": "https://en.wikipedia.org/wiki/DML_Butler_Bridge"
+        },
+        {
+          "name": "Mare Island Causeway",
+          "tier": "One in a Krillion",
+          "points": 100,
+          "aliases": [
+            "mare island bridge",
+            "tennessee street bridge"
+          ],
+          "note": "no dedicated article; tiered by judgment; Vallejo's vertical-lift bridge to Mare Island (Tennessee St)",
+          "source": "https://www.openstreetmap.org/search?query=Mare%20Island%20Causeway%20California"
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Transbay Tube",
+          "reason": "BART tunnel, not a bridge"
+        },
+        {
+          "name": "Posey Tube / Webster Tube",
+          "reason": "tunnels under the Oakland Estuary"
+        },
+        {
+          "name": "Caldecott Tunnel",
+          "reason": "tunnel"
+        },
+        {
+          "name": "Webster Street Bridge",
+          "reason": "no such bridge; Webster St crosses the estuary by tube (OSM mis-tag)"
+        }
+      ]
+    },
+    "bayarea-bay-area-airport": {
+      "text": "Name a Bay Area airport",
+      "strategy": "Public-use airports, military airfields and general-aviation fields inside the 9 counties, all confirmed in OSM as aeroway=aerodrome. Big commercial airports go by pageviews. Small GA fields with no meaningful article rank by judgment. Travis AFB and Moffett Field are Too Clever (the 'military/NASA field' flex). Closed fields (Alameda NAS, Hamilton) are listed as rejected or noted as closed. SMF, Sacramento Exec and Monterey are outside the 9 counties and rejected.",
+      "answers": [
+        {
+          "name": "Oakland International Airport",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "oak",
+            "oakland airport",
+            "oakland san francisco bay airport",
+            "metropolitan oakland international airport"
+          ],
+          "note": "pv 11k/60d; Renamed 'San Francisco Bay Oakland International Airport' in 2024",
+          "source": "https://en.wikipedia.org/wiki/Oakland_San_Francisco_Bay_Airport"
+        },
+        {
+          "name": "San Francisco International Airport",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "sfo",
+            "sf airport",
+            "san francisco airport"
+          ],
+          "note": "pv 51k/60d",
+          "source": "https://en.wikipedia.org/wiki/San_Francisco_International_Airport"
+        },
+        {
+          "name": "San José Mineta International Airport",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "sjc",
+            "san jose airport",
+            "mineta",
+            "san jose international airport"
+          ],
+          "note": "pv 15k/60d",
+          "source": "https://en.wikipedia.org/wiki/San_Jose_International_Airport"
+        },
+        {
+          "name": "Moffett Federal Airfield",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "moffett field",
+            "moffett",
+            "nuq"
+          ],
+          "note": "pv 8.3k/60d; NASA Ames field leased to Google; the 'technically an airport' pick",
+          "source": "https://en.wikipedia.org/wiki/Moffett_Federal_Airfield"
+        },
+        {
+          "name": "Travis Air Force Base",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "travis afb",
+            "travis",
+            "suu"
+          ],
+          "note": "pv 7.1k/60d; Military; Solano County",
+          "source": "https://en.wikipedia.org/wiki/Travis_Air_Force_Base"
+        },
+        {
+          "name": "Buchanan Field",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "ccr",
+            "concord airport",
+            "buchanan field airport"
+          ],
+          "note": "pv 1.2k/60d",
+          "source": "https://en.wikipedia.org/wiki/Buchanan_Field_Airport"
+        },
+        {
+          "name": "Charles M. Schulz–Sonoma County Airport",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "sts",
+            "sonoma county airport",
+            "santa rosa airport",
+            "charles schulz airport"
+          ],
+          "note": "pv 1.3k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Sonoma_County_Airport"
+        },
+        {
+          "name": "Half Moon Bay Airport",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "haf"
+          ],
+          "note": "pv 268/60d",
+          "source": "https://en.wikipedia.org/wiki/Eddie_Andreini_Sr._Airfield"
+        },
+        {
+          "name": "Hayward Executive Airport",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "hwd",
+            "hayward airport"
+          ],
+          "note": "pv 444/60d",
+          "source": "https://en.wikipedia.org/wiki/Hayward_Executive_Airport"
+        },
+        {
+          "name": "Livermore Municipal Airport",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "lvk",
+            "livermore airport"
+          ],
+          "note": "pv 374/60d",
+          "source": "https://en.wikipedia.org/wiki/Livermore_Municipal_Airport"
+        },
+        {
+          "name": "Napa County Airport",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "apc",
+            "napa airport"
+          ],
+          "note": "pv 1.4k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Napa_County_Airport"
+        },
+        {
+          "name": "Nut Tree Airport",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "vcb",
+            "vacaville airport"
+          ],
+          "note": "pv 254/60d",
+          "source": "https://en.wikipedia.org/wiki/Nut_Tree_Airport"
+        },
+        {
+          "name": "Palo Alto Airport",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "pao",
+            "palo alto airport of santa clara county"
+          ],
+          "note": "pv 607/60d",
+          "source": "https://en.wikipedia.org/wiki/Palo_Alto_Airport"
+        },
+        {
+          "name": "Reid–Hillview Airport",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "rhv",
+            "reid hillview"
+          ],
+          "note": "pv 801/60d",
+          "source": "https://en.wikipedia.org/wiki/Reid–Hillview_Airport"
+        },
+        {
+          "name": "San Carlos Airport",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "sql",
+            "san carlos"
+          ],
+          "note": "pv 795/60d",
+          "source": "https://en.wikipedia.org/wiki/San_Carlos_Airport_(California)"
+        },
+        {
+          "name": "Byron Airport",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "c83"
+          ],
+          "note": "pv 193/60d",
+          "source": "https://en.wikipedia.org/wiki/Byron_Airport"
+        },
+        {
+          "name": "Gnoss Field",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "dvo",
+            "novato airport",
+            "marin county airport"
+          ],
+          "note": "pv 236/60d",
+          "source": "https://en.wikipedia.org/wiki/Marin_County_Airport"
+        },
+        {
+          "name": "Healdsburg Municipal Airport",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "o31"
+          ],
+          "note": "pv 77/60d",
+          "source": "https://en.wikipedia.org/wiki/Healdsburg_Municipal_Airport"
+        },
+        {
+          "name": "Petaluma Municipal Airport",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "o69",
+            "petaluma airport"
+          ],
+          "note": "pv 198/60d",
+          "source": "https://en.wikipedia.org/wiki/Petaluma_Municipal_Airport"
+        },
+        {
+          "name": "Rio Vista Municipal Airport",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "o88"
+          ],
+          "note": "pv 89/60d",
+          "source": "https://en.wikipedia.org/wiki/Rio_Vista_Municipal_Airport"
+        },
+        {
+          "name": "San Martin Airport",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "e16"
+          ],
+          "note": "pv 219/60d",
+          "source": "https://en.wikipedia.org/wiki/San_Martin_Airport"
+        },
+        {
+          "name": "Sonoma Skypark",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "0q9"
+          ],
+          "note": "pv 80/60d",
+          "source": "https://en.wikipedia.org/wiki/Sonoma_Skypark"
+        },
+        {
+          "name": "Cloverdale Municipal Airport",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "o60"
+          ],
+          "note": "pv 62/60d",
+          "source": "https://en.wikipedia.org/wiki/Cloverdale_Municipal_Airport"
+        },
+        {
+          "name": "San Rafael Airport",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "pv 35/60d",
+          "source": "https://en.wikipedia.org/wiki/San_Rafael_Airport"
+        },
+        {
+          "name": "Sonoma Valley Airport",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "0q3"
+          ],
+          "note": "pv 77/60d",
+          "source": "https://en.wikipedia.org/wiki/Sonoma_Valley_Airport"
+        },
+        {
+          "name": "Angwin–Parrett Field",
+          "tier": "One in a Krillion",
+          "points": 100,
+          "aliases": [
+            "parrett field",
+            "angwin airport"
+          ],
+          "note": "pv 75/60d; Tiny Napa hilltop field owned by Pacific Union College",
+          "source": "https://en.wikipedia.org/wiki/Angwin–Parrett_Field"
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Sacramento International Airport (SMF)",
+          "reason": "Sacramento County, outside the 9 counties"
+        },
+        {
+          "name": "Monterey Regional Airport",
+          "reason": "Monterey County"
+        },
+        {
+          "name": "Watsonville Municipal Airport",
+          "reason": "Santa Cruz County, outside the 9 counties"
+        },
+        {
+          "name": "Naval Air Station Alameda",
+          "reason": "closed 1997"
+        },
+        {
+          "name": "Hamilton Field",
+          "reason": "closed as an airfield (1988); now housing and wetlands"
+        },
+        {
+          "name": "Crissy Field",
+          "reason": "former Army airfield, now a park"
+        }
+      ]
+    },
+    "bayarea-bay-area-mall": {
+      "text": "Name a Bay Area mall",
+      "strategy": "Enclosed malls, outdoor lifestyle centers and outlet centers in the 9 counties that are open now, confirmed via OSM shop=mall or their article. Ranked by pageviews. Fourth Street (Berkeley) and the Ferry Building are Too Clever: they are shopping districts or markets rather than malls, and students like to say them. Malls that are closed or demolished (Vallco) are rejected. Hilltop Mall is noted as mostly closed.",
+      "answers": [
+        {
+          "name": "Bay Street Emeryville",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "bay street"
+          ],
+          "note": "pv 397/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Bay_Street_Emeryville"
+        },
+        {
+          "name": "Great Mall",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "great mall of the bay area",
+            "great mall milpitas"
+          ],
+          "note": "pv 1.4k/60d",
+          "source": "https://en.wikipedia.org/wiki/Great_Mall_of_the_Bay_Area"
+        },
+        {
+          "name": "San Francisco Centre",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "westfield sf centre",
+            "westfield san francisco centre",
+            "westfield mall sf",
+            "sf centre"
+          ],
+          "note": "pv 4.5k/60d; Westfield walked away in 2023 and Nordstrom closed; the mall is in receivership and only partly open",
+          "source": "https://en.wikipedia.org/wiki/San_Francisco_Centre"
+        },
+        {
+          "name": "Santana Row",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [],
+          "note": "pv 1.8k/60d",
+          "source": "https://en.wikipedia.org/wiki/Santana_Row"
+        },
+        {
+          "name": "Stanford Shopping Center",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "stanford mall"
+          ],
+          "note": "pv 1.9k/60d",
+          "source": "https://en.wikipedia.org/wiki/Stanford_Shopping_Center"
+        },
+        {
+          "name": "Stoneridge Shopping Center",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "stoneridge",
+            "stoneridge mall"
+          ],
+          "note": "pv 1.0k/60d",
+          "source": "https://en.wikipedia.org/wiki/Stoneridge_Shopping_Center"
+        },
+        {
+          "name": "Stonestown Galleria",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "stonestown"
+          ],
+          "note": "pv 1.8k/60d",
+          "source": "https://en.wikipedia.org/wiki/Stonestown_Galleria"
+        },
+        {
+          "name": "Westfield Valley Fair",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "valley fair"
+          ],
+          "note": "pv 2.4k/60d",
+          "source": "https://en.wikipedia.org/wiki/Westfield_Valley_Fair"
+        },
+        {
+          "name": "Fourth Street Berkeley",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "fourth street",
+            "4th street"
+          ],
+          "note": "no dedicated article; tiered by judgment; A shopping street, not a mall",
+          "source": "https://www.openstreetmap.org/search?query=Fourth%20Street%20Berkeley%20California"
+        },
+        {
+          "name": "Ghirardelli Square",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [],
+          "note": "pv 2.3k/60d; Tourist shopping square, not a mall",
+          "source": "https://en.wikipedia.org/wiki/Ghirardelli_Square"
+        },
+        {
+          "name": "Metreon",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [],
+          "note": "pv 1.2k/60d; Entertainment/retail center; the 'does this count' pick",
+          "source": "https://en.wikipedia.org/wiki/Metreon"
+        },
+        {
+          "name": "Bayfair Center",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "bayfair mall",
+            "bayfair"
+          ],
+          "note": "pv 823/60d",
+          "source": "https://en.wikipedia.org/wiki/Bayfair_Center"
+        },
+        {
+          "name": "Broadway Plaza",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "broadway plaza walnut creek"
+          ],
+          "note": "pv 405/60d",
+          "source": "https://en.wikipedia.org/wiki/Broadway_Plaza_(Walnut_Creek)"
+        },
+        {
+          "name": "Coddingtown Mall",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "coddingtown"
+          ],
+          "note": "pv 396/60d",
+          "source": "https://en.wikipedia.org/wiki/Coddingtown_Mall"
+        },
+        {
+          "name": "Eastmont Town Center",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "eastmont mall"
+          ],
+          "note": "pv 723/60d",
+          "source": "https://en.wikipedia.org/wiki/Eastmont_Town_Center"
+        },
+        {
+          "name": "Eastridge Center",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "eastridge",
+            "eastridge mall"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Eastridge%20Center%20California"
+        },
+        {
+          "name": "Embarcadero Center",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 2.2k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Embarcadero_Center"
+        },
+        {
+          "name": "Gilroy Premium Outlets",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "gilroy outlets"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Gilroy%20Premium%20Outlets%20California"
+        },
+        {
+          "name": "Hillsdale Shopping Center",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "hillsdale mall"
+          ],
+          "note": "pv 732/60d",
+          "source": "https://en.wikipedia.org/wiki/Hillsdale_Shopping_Center"
+        },
+        {
+          "name": "Hilltop Mall",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 995/60d; Richmond; mostly vacant and slated for redevelopment",
+          "source": "https://en.wikipedia.org/wiki/Hilltop_Mall"
+        },
+        {
+          "name": "Japan Center",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "japan center mall"
+          ],
+          "note": "pv 702/60d",
+          "source": "https://en.wikipedia.org/wiki/Japan_Center_(San_Francisco)"
+        },
+        {
+          "name": "NewPark Mall",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "newpark"
+          ],
+          "note": "pv 636/60d; Newark; largely closed, being redeveloped",
+          "source": "https://en.wikipedia.org/wiki/NewPark_Mall"
+        },
+        {
+          "name": "San Francisco Premium Outlets",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "livermore outlets",
+            "sf premium outlets"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=San%20Francisco%20Premium%20Outlets%20California"
+        },
+        {
+          "name": "Serramonte Center",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "serramonte"
+          ],
+          "note": "pv 542/60d",
+          "source": "https://en.wikipedia.org/wiki/Serramonte_Center"
+        },
+        {
+          "name": "Solano Town Center",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "westfield solano"
+          ],
+          "note": "pv 1.3k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Solano_Town_Center"
+        },
+        {
+          "name": "Southland Mall",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "southland"
+          ],
+          "note": "pv 511/60d",
+          "source": "https://en.wikipedia.org/wiki/Southland_Mall_(Hayward,_California)"
+        },
+        {
+          "name": "Sunvalley Shopping Center",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "sun valley mall",
+            "sunvalley mall"
+          ],
+          "note": "pv 1.2k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Sunvalley_Shopping_Center"
+        },
+        {
+          "name": "The Shops at Tanforan",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "tanforan"
+          ],
+          "note": "pv 1.0k/60d",
+          "source": "https://en.wikipedia.org/wiki/The_Shops_at_Tanforan"
+        },
+        {
+          "name": "Vacaville Premium Outlets",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "vacaville outlets"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Vacaville%20Premium%20Outlets%20California"
+        },
+        {
+          "name": "Westgate Center",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "westgate mall"
+          ],
+          "note": "pv 403/60d",
+          "source": "https://en.wikipedia.org/wiki/Westgate_Center"
+        },
+        {
+          "name": "Bridgepointe Shopping Center",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "bridgepointe"
+          ],
+          "note": "pv 300/60d",
+          "source": "https://en.wikipedia.org/wiki/Bridgepointe_Shopping_Center"
+        },
+        {
+          "name": "Capitola Mall",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "pv 248/60d",
+          "source": "https://en.wikipedia.org/wiki/Capitola_Mall"
+        },
+        {
+          "name": "City Center Bishop Ranch",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "bishop ranch"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://en.wikipedia.org/wiki/Bishop_Ranch"
+        },
+        {
+          "name": "Crocker Galleria",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "pv 315/60d",
+          "source": "https://en.wikipedia.org/wiki/Crocker_Galleria"
+        },
+        {
+          "name": "Fremont Hub",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "the hub"
+          ],
+          "note": "pv 166/60d",
+          "source": "https://en.wikipedia.org/wiki/Fremont_Hub"
+        },
+        {
+          "name": "Napa Premium Outlets",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "napa outlets"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Napa%20Premium%20Outlets%20California"
+        },
+        {
+          "name": "Northgate Mall (San Rafael)",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "northgate mall"
+          ],
+          "note": "pv 334/60d",
+          "source": "https://en.wikipedia.org/wiki/Northgate_Mall_(San_Rafael,_California)"
+        },
+        {
+          "name": "Pacific Commons",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "pv 188/60d",
+          "source": "https://en.wikipedia.org/wiki/Pacific_Commons"
+        },
+        {
+          "name": "Santa Rosa Plaza",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "pv 377/60d",
+          "source": "https://en.wikipedia.org/wiki/Santa_Rosa_Plaza"
+        },
+        {
+          "name": "Somersville Towne Center",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "somersville"
+          ],
+          "note": "pv 314/60d",
+          "source": "https://en.wikipedia.org/wiki/Somersville_Towne_Center"
+        },
+        {
+          "name": "The Village at Corte Madera",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "village at corte madera"
+          ],
+          "note": "pv 205/60d",
+          "source": "https://en.wikipedia.org/wiki/The_Village_at_Corte_Madera"
+        },
+        {
+          "name": "Westfield Oakridge",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "oakridge mall"
+          ],
+          "note": "pv 233/60d",
+          "source": "https://en.wikipedia.org/wiki/Oakridge_Mall"
+        },
+        {
+          "name": "Westlake Shopping Center",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "westlake"
+          ],
+          "note": "pv 248/60d",
+          "source": "https://en.wikipedia.org/wiki/Westlake_Shopping_Center"
+        },
+        {
+          "name": "Alameda South Shore Center",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "south shore center",
+            "southshore"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Alameda%20South%20Shore%20Center%20California"
+        },
+        {
+          "name": "Corte Madera Town Center",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "town center corte madera"
+          ],
+          "note": "pv 49/60d",
+          "source": "https://en.wikipedia.org/wiki/Town_Center_Corte_Madera"
+        },
+        {
+          "name": "El Cerrito Plaza",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "pv 162/60d",
+          "source": "https://en.wikipedia.org/wiki/El_Cerrito_Plaza"
+        },
+        {
+          "name": "Emeryville Public Market",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "public market"
+          ],
+          "note": "pv 72/60d",
+          "source": "https://en.wikipedia.org/wiki/Emeryville_Public_Market"
+        },
+        {
+          "name": "Main Street Cupertino",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Main%20Street%20Cupertino%20California"
+        },
+        {
+          "name": "Petaluma Village Premium Outlets",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "petaluma outlets"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Petaluma%20Village%20Premium%20Outlets%20California"
+        },
+        {
+          "name": "The Streets of Brentwood",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "streets of brentwood"
+          ],
+          "note": "pv 153/60d",
+          "source": "https://en.wikipedia.org/wiki/The_Streets_of_Brentwood"
+        },
+        {
+          "name": "Pacific East Mall",
+          "tier": "One in a Krillion",
+          "points": 100,
+          "aliases": [
+            "pacific east"
+          ],
+          "note": "pv 140/60d; Richmond Asian mall with the 99 Ranch; fun and obscure",
+          "source": "https://en.wikipedia.org/wiki/Pacific_East_Mall"
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Vallco Shopping Mall",
+          "reason": "closed and demolished 2020"
+        },
+        {
+          "name": "Telegraph Avenue",
+          "reason": "a street, not a mall"
+        },
+        {
+          "name": "Arden Fair",
+          "reason": "Sacramento"
+        },
+        {
+          "name": "Westfield Galleria at Roseville",
+          "reason": "Placer County"
+        }
+      ]
+    },
+    "bayarea-bay-area-concert-venue": {
+      "text": "Name a Bay Area concert venue",
+      "strategy": "Venues that host concerts in the 9 counties (plus the Catalyst in Santa Cruz), from arenas and stadiums to clubs and campus halls. Every venue is confirmed in OSM or by its article. Ranked by pageviews. Venues without articles are placed by judgment. Too Clever picks are 924 Gilman (the punk-cred answer everyone at Cal reaches for), Sproul Plaza (a campus plaza, not a venue) and Golden Gate Park/Outside Lands (a festival). Slim's (closed 2020) is rejected.",
+      "answers": [
+        {
+          "name": "Bill Graham Civic Auditorium",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "bill graham",
+            "civic auditorium"
+          ],
+          "note": "pv 3.5k/60d",
+          "source": "https://en.wikipedia.org/wiki/Bill_Graham_Civic_Auditorium"
+        },
+        {
+          "name": "Chase Center",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [],
+          "note": "pv 35k/60d",
+          "source": "https://en.wikipedia.org/wiki/Chase_Center"
+        },
+        {
+          "name": "Fox Theater (Oakland)",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "fox theater",
+            "fox oakland",
+            "the fox"
+          ],
+          "note": "pv 1.8k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Fox_Oakland_Theatre"
+        },
+        {
+          "name": "Greek Theatre",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "the greek",
+            "greek theater",
+            "berkeley greek",
+            "hearst greek theatre",
+            "william randolph hearst greek theatre"
+          ],
+          "note": "pv 1.7k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Hearst_Greek_Theatre"
+        },
+        {
+          "name": "Levi's Stadium",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "levis stadium"
+          ],
+          "note": "pv 35k/60d",
+          "source": "https://en.wikipedia.org/wiki/Levi's_Stadium"
+        },
+        {
+          "name": "Oakland Arena",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "oracle arena",
+            "the arena in oakland"
+          ],
+          "note": "pv 12k/60d",
+          "source": "https://en.wikipedia.org/wiki/Oakland_Arena"
+        },
+        {
+          "name": "Oracle Park",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "at&t park"
+          ],
+          "note": "pv 13k/60d",
+          "source": "https://en.wikipedia.org/wiki/Oracle_Park"
+        },
+        {
+          "name": "SAP Center",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "shark tank"
+          ],
+          "note": "pv 12k/60d",
+          "source": "https://en.wikipedia.org/wiki/SAP_Center"
+        },
+        {
+          "name": "Shoreline Amphitheatre",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "shoreline"
+          ],
+          "note": "pv 2.2k/60d",
+          "source": "https://en.wikipedia.org/wiki/Shoreline_Amphitheatre"
+        },
+        {
+          "name": "The Fillmore",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "fillmore",
+            "fillmore auditorium"
+          ],
+          "note": "pv 7.4k/60d",
+          "source": "https://en.wikipedia.org/wiki/The_Fillmore"
+        },
+        {
+          "name": "924 Gilman",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "gilman",
+            "gilman street"
+          ],
+          "note": "pv 7.4k/60d; All-ages punk club (Green Day origin story), the go-to 'cool' answer",
+          "source": "https://en.wikipedia.org/wiki/924_Gilman_Street"
+        },
+        {
+          "name": "Golden Gate Park (Outside Lands)",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "outside lands",
+            "golden gate park"
+          ],
+          "note": "no dedicated article; tiered by judgment; A festival in a park",
+          "source": "https://en.wikipedia.org/wiki/Outside_Lands_(festival)"
+        },
+        {
+          "name": "Sproul Plaza",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "sproul",
+            "upper sproul",
+            "lower sproul"
+          ],
+          "note": "pv 556/60d; Campus plaza that hosts noon concerts, not a venue",
+          "source": "https://en.wikipedia.org/wiki/Sproul_Plaza"
+        },
+        {
+          "name": "1015 Folsom",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 521/60d",
+          "source": "https://en.wikipedia.org/wiki/1015_Folsom"
+        },
+        {
+          "name": "August Hall",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 573/60d",
+          "source": "https://en.wikipedia.org/wiki/August_Hall"
+        },
+        {
+          "name": "Bimbo's 365 Club",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "bimbos"
+          ],
+          "note": "pv 1.1k/60d",
+          "source": "https://en.wikipedia.org/wiki/Bimbo's_365_Club"
+        },
+        {
+          "name": "Bottom of the Hill",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 864/60d",
+          "source": "https://en.wikipedia.org/wiki/Bottom_of_the_Hill"
+        },
+        {
+          "name": "Cornerstone",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "cornerstone berkeley"
+          ],
+          "note": "no dedicated article; tiered by judgment; tier adjusted by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Cornerstone%20California"
+        },
+        {
+          "name": "Cow Palace",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 13k/60d; Daly City arena that still hosts concerts and raves; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Cow_Palace"
+        },
+        {
+          "name": "Davies Symphony Hall",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "davies hall"
+          ],
+          "note": "pv 1.8k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Louise_M._Davies_Symphony_Hall"
+        },
+        {
+          "name": "Freight & Salvage",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "freight and salvage",
+            "the freight"
+          ],
+          "note": "no dedicated article; tiered by judgment; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/The_Freight_&_Salvage"
+        },
+        {
+          "name": "Golden Gate Theatre",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 823/60d",
+          "source": "https://en.wikipedia.org/wiki/Golden_Gate_Theatre"
+        },
+        {
+          "name": "Great American Music Hall",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "gamh",
+            "great american"
+          ],
+          "note": "pv 1.4k/60d",
+          "source": "https://en.wikipedia.org/wiki/Great_American_Music_Hall"
+        },
+        {
+          "name": "Herbst Theatre",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "herbst"
+          ],
+          "note": "pv 645/60d",
+          "source": "https://en.wikipedia.org/wiki/Herbst_Theatre"
+        },
+        {
+          "name": "Mountain Winery",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "pv 558/60d",
+          "source": "https://en.wikipedia.org/wiki/Mountain_Winery"
+        },
+        {
+          "name": "Paramount Theatre (Oakland)",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "paramount theatre",
+            "the paramount"
+          ],
+          "note": "pv 1.3k/60d",
+          "source": "https://en.wikipedia.org/wiki/Paramount_Theatre_(Oakland,_California)"
+        },
+        {
+          "name": "Regency Ballroom",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "the regency"
+          ],
+          "note": "pv 614/60d",
+          "source": "https://en.wikipedia.org/wiki/Regency_Center"
+        },
+        {
+          "name": "Rickshaw Stop",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Rickshaw%20Stop%20California"
+        },
+        {
+          "name": "SFJAZZ Center",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "sf jazz"
+          ],
+          "note": "pv 451/60d",
+          "source": "https://en.wikipedia.org/wiki/SFJAZZ_Center"
+        },
+        {
+          "name": "San Jose Civic",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "sj civic",
+            "civic auditorium san jose"
+          ],
+          "note": "pv 820/60d",
+          "source": "https://en.wikipedia.org/wiki/San_Jose_Civic"
+        },
+        {
+          "name": "Stern Grove",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "stern grove festival"
+          ],
+          "note": "pv 382/60d",
+          "source": "https://en.wikipedia.org/wiki/Sigmund_Stern_Recreation_Grove"
+        },
+        {
+          "name": "The Catalyst",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "catalyst santa cruz"
+          ],
+          "note": "pv 379/60d",
+          "source": "https://en.wikipedia.org/wiki/The_Catalyst_(nightclub)"
+        },
+        {
+          "name": "The Independent",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "the indy"
+          ],
+          "note": "no dedicated article; tiered by judgment; tier adjusted by judgment",
+          "source": "https://www.openstreetmap.org/search?query=The%20Independent%20California"
+        },
+        {
+          "name": "The Masonic",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "sf masonic",
+            "masonic auditorium"
+          ],
+          "note": "no dedicated article; tiered by judgment; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/SF_Masonic_Auditorium"
+        },
+        {
+          "name": "The Warfield",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "warfield"
+          ],
+          "note": "pv 1.5k/60d",
+          "source": "https://en.wikipedia.org/wiki/Warfield_Theatre"
+        },
+        {
+          "name": "Toyota Pavilion at Concord",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "concord pavilion"
+          ],
+          "note": "pv 467/60d",
+          "source": "https://en.wikipedia.org/wiki/Toyota_Pavilion_at_Concord"
+        },
+        {
+          "name": "UC Theatre",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "uc theater",
+            "the uc theatre"
+          ],
+          "note": "pv 368/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/UC_Theatre"
+        },
+        {
+          "name": "War Memorial Opera House",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "sf opera house"
+          ],
+          "note": "pv 2.3k/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/War_Memorial_Opera_House"
+        },
+        {
+          "name": "Yoshi's",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "yoshis"
+          ],
+          "note": "pv 608/60d",
+          "source": "https://en.wikipedia.org/wiki/Yoshi's"
+        },
+        {
+          "name": "Zellerbach Hall",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "zellerbach"
+          ],
+          "note": "pv 396/60d; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Zellerbach_Hall"
+        },
+        {
+          "name": "Bing Concert Hall",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "bing"
+          ],
+          "note": "pv 291/60d",
+          "source": "https://en.wikipedia.org/wiki/Bing_Concert_Hall"
+        },
+        {
+          "name": "Boom Boom Room",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "pv 256/60d",
+          "source": "https://en.wikipedia.org/wiki/Boom_Boom_Room"
+        },
+        {
+          "name": "Brick & Mortar Music Hall",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "brick and mortar"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Brick%20%26%20Mortar%20Music%20Hall%20California"
+        },
+        {
+          "name": "Cafe du Nord",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "café du nord"
+          ],
+          "note": "pv 359/60d",
+          "source": "https://en.wikipedia.org/wiki/Cafe_Du_Nord"
+        },
+        {
+          "name": "California Theatre",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "california theatre san jose"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://en.wikipedia.org/wiki/Opera_San_José"
+        },
+        {
+          "name": "Fox Theatre (Redwood City)",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "fox redwood city"
+          ],
+          "note": "pv 336/60d",
+          "source": "https://en.wikipedia.org/wiki/Fox_Theatre_(Redwood_City,_California)"
+        },
+        {
+          "name": "Frost Amphitheater",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "frost"
+          ],
+          "note": "pv 319/60d",
+          "source": "https://en.wikipedia.org/wiki/Frost_Amphitheater"
+        },
+        {
+          "name": "Hotel Utah",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "hotel utah saloon"
+          ],
+          "note": "pv 245/60d",
+          "source": "https://en.wikipedia.org/wiki/Hotel_Utah_(San_Francisco)"
+        },
+        {
+          "name": "Kezar Stadium",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "pv 15k/60d; pageviews driven by 49ers history; it rarely hosts concerts; tier adjusted by judgment",
+          "source": "https://en.wikipedia.org/wiki/Kezar_Stadium"
+        },
+        {
+          "name": "Public Works",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Public%20Works%20California"
+        },
+        {
+          "name": "Starline Social Club",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "starline"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Starline%20Social%20Club%20California"
+        },
+        {
+          "name": "Sweetwater Music Hall",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "sweetwater"
+          ],
+          "note": "pv 211/60d",
+          "source": "https://en.wikipedia.org/wiki/Sweetwater_Saloon"
+        },
+        {
+          "name": "The Chapel",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=The%20Chapel%20California"
+        },
+        {
+          "name": "The Guild Theatre",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "guild theatre menlo park"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=The%20Guild%20Theatre%20California"
+        },
+        {
+          "name": "The Midway",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "midway sf"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=The%20Midway%20California"
+        },
+        {
+          "name": "The New Parish",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "new parish"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=The%20New%20Parish%20California"
+        },
+        {
+          "name": "Thee Parkside",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "parkside"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Thee%20Parkside%20California"
+        },
+        {
+          "name": "Woodminster Amphitheater",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "woodminster"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Woodminster%20Amphitheater%20California"
+        },
+        {
+          "name": "Ashkenaz",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "ashkenaz music and dance"
+          ],
+          "note": "pv 149/60d",
+          "source": "https://en.wikipedia.org/wiki/Ashkenaz_(music_venue)"
+        },
+        {
+          "name": "Felton Music Hall",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Felton%20Music%20Hall%20California"
+        },
+        {
+          "name": "Golden Bull",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Golden%20Bull%20California"
+        },
+        {
+          "name": "Hertz Hall",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Hertz%20Hall%20California"
+        },
+        {
+          "name": "Ivy Room",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Ivy%20Room%20California"
+        },
+        {
+          "name": "Make-Out Room",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "makeout room"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Make-Out%20Room%20California"
+        },
+        {
+          "name": "Mystic Theatre",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "mcnear's mystic theatre"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Mystic%20Theatre%20California"
+        },
+        {
+          "name": "Neck of the Woods",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Neck%20of%20the%20Woods%20California"
+        },
+        {
+          "name": "Sweet's Ballroom",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "sweets ballroom"
+          ],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=Sweet%27s%20Ballroom%20California"
+        },
+        {
+          "name": "The Lab",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [],
+          "note": "no dedicated article; tiered by judgment",
+          "source": "https://www.openstreetmap.org/search?query=The%20Lab%20California"
+        },
+        {
+          "name": "Craneway Pavilion",
+          "tier": "One in a Krillion",
+          "points": 100,
+          "aliases": [
+            "craneway"
+          ],
+          "note": "pv 454/60d; Converted Ford assembly plant on the Richmond waterfront that hosts shows",
+          "source": "https://en.wikipedia.org/wiki/Ford_Motor_Company_Assembly_Plant"
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Slim's",
+          "reason": "closed 2020"
+        },
+        {
+          "name": "Mezzanine",
+          "reason": "closed 2019"
+        },
+        {
+          "name": "Henry J. Kaiser Convention Center",
+          "reason": "closed as a venue since 2005 (being redeveloped)"
+        },
+        {
+          "name": "Oakland Coliseum",
+          "reason": "stadium concerts are now rare after the A's left in 2024"
+        },
+        {
+          "name": "Ace of Spades",
+          "reason": "Sacramento"
+        },
+        {
+          "name": "Mondavi Center",
+          "reason": "Davis (Yolo County)"
+        }
+      ]
+    }
+  }
+}
