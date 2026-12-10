@@ -22,7 +22,6 @@ export default function RevealOverlay({ prompt, result, ghostHandle, isLast, aut
   const t = tierInfo(result.tier);
   const bars = crowdFor(prompt);
   const maxPct = Math.max(...bars.map((b) => b.pct));
-  const bonus = result.total - result.tier;
 
   return (
     <motion.div
@@ -74,14 +73,7 @@ export default function RevealOverlay({ prompt, result, ghostHandle, isLast, aut
           <p className="mt-2 font-mono text-xs font-semibold">
             {result.tier > 0 ? (
               <>
-                {result.tier} base
-                {bonus > 0 && (
-                  <>
-                    {" "}
-                    + {bonus} <span className="text-moss">{result.bonusLabel}</span>
-                  </>
-                )}{" "}
-                = {result.total} pts · ▲ {fmt(feetFor(result.total))} ft · {result.elapsed.toFixed(1)}s
+                {result.total} pts · ▲ {fmt(feetFor(result.total))} ft · {result.elapsed.toFixed(1)}s
                 {result.viaArbiter && " · arbiter ruling"}
               </>
             ) : (

@@ -14,12 +14,15 @@ export function Modal({
   title,
   children,
   wide = false,
+  compact = false,
 }: {
   open: boolean;
   onClose: () => void;
   title: string;
   children: ReactNode;
   wide?: boolean;
+  /** Small, centered on every screen size, and more see-through (e.g. the date picker). */
+  compact?: boolean;
 }) {
   useEffect(() => {
     if (!open) return;
@@ -34,7 +37,7 @@ export function Modal({
     <AnimatePresence>
       {open && (
         <motion.div
-          className="fixed inset-0 z-50 flex items-end justify-center bg-black/55 p-0 sm:items-center sm:p-4"
+          className={`fixed inset-0 z-50 flex justify-center ${compact ? "items-center bg-black/30 p-4" : "items-end bg-black/55 p-0 sm:items-center sm:p-4"}`}
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
@@ -46,19 +49,20 @@ export function Modal({
             role="dialog"
             aria-modal="true"
             aria-label={title}
-            className={`card flex max-h-[92dvh] w-full flex-col rounded-b-none sm:rounded-b-[10px] ${wide ? "sm:max-w-3xl" : "sm:max-w-xl"}`}
+            className={`card flex max-h-[92dvh] w-full flex-col ${compact ? "max-w-[300px]" : `rounded-b-none sm:rounded-b-[10px] ${wide ? "sm:max-w-3xl" : "sm:max-w-xl"}`}`}
+            style={compact ? { background: "color-mix(in srgb, var(--surface) 75%, transparent)" } : undefined}
             initial={{ y: 40, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             exit={{ y: 40, opacity: 0 }}
             transition={{ type: "spring", stiffness: 380, damping: 30 }}
           >
-            <div className="flex items-center justify-between gap-3 border-b-2 border-ink px-4 py-3">
-              <h2 className="font-display text-xl font-black">{title}</h2>
+            <div className={`flex items-center justify-between gap-3 border-b-2 border-ink ${compact ? "px-3 py-2" : "px-4 py-3"}`}>
+              <h2 className={compact ? "font-mono text-xs font-bold uppercase tracking-widest" : "font-display text-xl font-black"}>{title}</h2>
               <button className="btn btn-icon" onClick={onClose} aria-label="Close">
                 <X size={18} />
               </button>
             </div>
-            <div className="scroll-thin min-h-0 flex-1 overflow-y-auto p-4">{children}</div>
+            <div className={`scroll-thin min-h-0 flex-1 overflow-y-auto ${compact ? "p-3" : "p-4"}`}>{children}</div>
           </motion.div>
         </motion.div>
       )}

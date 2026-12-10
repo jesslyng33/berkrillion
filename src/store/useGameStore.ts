@@ -4,7 +4,7 @@ import { create } from "zustand";
 import { createJSONStorage, persist } from "zustand/middleware";
 import { isYesterday } from "@/lib/dailySeed";
 import { dailyDelta, divisionFor, gauntletDelta, STARTING_MMR, type Faction } from "@/lib/ranked";
-import { feetFor, type RoundResult } from "@/lib/resolver";
+import { feetFor, TOWER_FT, type RoundResult } from "@/lib/resolver";
 
 export type RunMode = "daily" | "archive" | "pack" | "gauntlet";
 
@@ -71,12 +71,16 @@ interface Persisted {
   muted: boolean;
   theme: "day" | "night";
   faction: Faction;
+  /** Name shown on the leaderboard. Empty until the player types one. */
+  playerName: string;
 }
 
 interface Actions {
   toggleMute: () => void;
   toggleTheme: () => void;
+  setTheme: (theme: "day" | "night") => void;
   setFaction: (f: Faction) => void;
+  setPlayerName: (name: string) => void;
   recordRun: (input: RunInput) => RunSummary;
   recordBearTrap: () => string[];
 }
@@ -96,9 +100,20 @@ const DEFAULTS: Persisted = {
   muted: false,
   theme: "day",
   faction: "Southside",
+  playerName: "",
 };
 
+/**
+ * The streak to show today. The saved streak only updates when a daily climb is finished, so after a
+ * missed day it would still show the old number; if the last daily climb was before yesterday, it's broken.
+ */
+export function liveStreak(streak: number, lastDailyDate: string | null, todayKey: string): number {
+  if (!lastDailyDate || !todayKey) return streak;
+  return lastDailyDate === todayKey || isYesterday(lastDailyDate, todayKey) ? streak : 0;
+}
+
 export const STORAGE_KEY = "berkrillion-storage-v1";
+export const PLAYER_NAME_MAX = 20;
 const STORE_VERSION = 1;
 
 export const useGameStore = create<GameState>()(
@@ -107,7 +122,9 @@ export const useGameStore = create<GameState>()(
       ...DEFAULTS,
       toggleMute: () => set((s) => ({ muted: !s.muted })),
       toggleTheme: () => set((s) => ({ theme: s.theme === "day" ? "night" : "day" })),
+      setTheme: (theme) => set({ theme }),
       setFaction: (faction) => set({ faction }),
+      setPlayerName: (name) => set({ playerName: name.slice(0, PLAYER_NAME_MAX) }),
 
       recordRun: (input) => {
         const s = get();
@@ -156,8 +173,7 @@ export const useGameStore = create<GameState>()(
         const earned = new Set<string>();
         if (input.mode === "daily" || input.mode === "archive") earned.add("first-ascent");
         if (input.results.some((r) => r.tier === 100)) earned.add("carillon");
-        if (input.results.some((r) => r.tier > 0 && r.elapsed <= 3)) earned.add("express");
-        if (feet >= 1754) earned.add("above-fog");
+        if (feet >= TOWER_FT) earned.add("above-fog");
         if (input.results.length >= 5 && input.results.every((r) => r.tier > 0)) earned.add("clean-sheet");
         if (streak >= 7) earned.add("berkeley-time");
         if (after > before) earned.add("promoted");
@@ -228,6 +244,7 @@ export const useGameStore = create<GameState>()(
         muted: s.muted,
         theme: s.theme,
         faction: s.faction,
+        playerName: s.playerName,
       }),
       // Any older or partial save is layered over current defaults so new fields always exist.
       migrate: (persisted): Persisted => {

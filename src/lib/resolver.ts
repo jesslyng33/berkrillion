@@ -34,19 +34,10 @@ export function tierInfo(pts: number): TierInfo {
 
 export const ROUND_SECONDS = 25;
 export const READ_LOCK_SECONDS = 2.5;
-export const FEET_PER_POINT = 3;
-
-export interface SpeedBonus {
-  mult: number;
-  label: string;
-}
-
-export function speedBonus(elapsedSec: number): SpeedBonus {
-  if (elapsedSec <= 3) return { mult: 1.35, label: "Express 51B" };
-  if (elapsedSec <= 6) return { mult: 1.2, label: "Downhill on Hearst" };
-  if (elapsedSec <= 12) return { mult: 1.1, label: "Sather Dash" };
-  return { mult: 1, label: "Base Points" };
-}
+/** Real height of Sather Tower (the Campanile): the top of the climb. */
+export const TOWER_FT = 307;
+/** Feet up the Campanile per point. 0.6 → the top takes about 512 points (of 700 possible). */
+export const FEET_PER_POINT = 0.6;
 
 export interface RoundResult {
   promptId: string;
@@ -56,9 +47,7 @@ export interface RoundResult {
   note: string | null;
   /** Rarity tier: 0, 10, 15, 30, 60, 85 or 100. */
   tier: number;
-  mult: number;
-  bonusLabel: string;
-  /** Points actually banked: round(tier * mult). */
+  /** Points banked: equal to the tier (answer speed does not affect score). */
   total: number;
   elapsed: number;
   timedOut: boolean;
@@ -73,12 +62,8 @@ export interface GhostRound {
   elapsed: number;
 }
 
-export function scoreRound(tier: number, elapsedSec: number): { mult: number; bonusLabel: string; total: number } {
-  const b = speedBonus(elapsedSec);
-  return { mult: b.mult, bonusLabel: b.label, total: Math.round(tier * b.mult) };
-}
-
-export const feetFor = (pts: number): number => pts * FEET_PER_POINT;
+/** Feet climbed for a score, capped at the top of the tower. */
+export const feetFor = (pts: number): number => Math.min(TOWER_FT, Math.round(pts * FEET_PER_POINT));
 
 /* ---------- Normalization ---------- */
 
