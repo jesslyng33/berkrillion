@@ -1,508 +1,93 @@
 /**
- * BERKRILLION prompt dataset, generated from legacy/puzzles.js (the team's questions dataset).
- * Every entity is e(name, points, insiderNote, ...aliases). Original 1-100 rarity is bucketed into tiers:
+ * BERKRILLION prompt dataset: questions from ./questions.ts joined with answers from
+ * ./answers/<category>.json (keyed by prompt id).
+ *
+ * Answer files store the original 1–100 rarity; it is bucketed into point tiers here:
  * <=10 -> 10, <=25 -> 15, <=50 -> 35, <=75 -> 65, <=92 -> 85, else 100.
- * UPCOMING_PROMPTS have no answers yet and are not playable; move them up once filled in.
+ * Prompts with no answers go to UPCOMING_PROMPTS and are not playable.
  */
-import { e, type Prompt } from "./schema";
+import type { CategoryId, Entity, Prompt, Tier } from "./schema";
+import { QUESTIONS } from "./questions";
+import academic from "./answers/academic.json";
+import bayarea from "./answers/bayarea.json";
+import clubs from "./answers/clubs.json";
+import greek from "./answers/greek.json";
+import misc from "./answers/misc.json";
+import people from "./answers/people.json";
+import places from "./answers/places.json";
 
-export const BERKELEY_PROMPTS: Prompt[] = [
-  {
-    id: "academic-berkeley-major",
-    category: "academic",
-    pack: "lore",
-    text: "Name a Berkeley major",
-    entities: [
-      e("Computer Science", 10, "", "cs", "compsci"),
-      e("Electrical Engineering & Computer Sciences", 10, "", "eecs"),
-      e("Economics", 10, "", "econ"),
-      e("Data Science", 10, "", "data sci"),
-      e("Business Administration", 10, "", "business", "haas", "ugba"),
-      e("Political Science", 10, "", "poli sci", "polisci"),
-      e("Psychology", 10, "", "psych"),
-      e("Molecular & Cell Biology", 15, "", "mcb", "molecular and cell biology"),
-      e("Cognitive Science", 15, "", "cogsci", "cog sci"),
-      e("Mechanical Engineering", 15, "", "meche", "mech e"),
-      e("Statistics", 15, "", "stats"),
-      e("Mathematics", 15, "", "math", "applied math", "applied mathematics"),
-      e("English", 15, ""),
-      e("History", 15, ""),
-      e("Bioengineering", 15, "", "bioe"),
-      e("Physics", 15, ""),
-      e("Chemistry", 15, "", "chem"),
-      e("Integrative Biology", 15, "", "ib"),
-      e("Sociology", 15, ""),
-      e("Public Health", 15, ""),
-      e("Architecture", 35, ""),
-      e("Civil Engineering", 35, "", "civil"),
-      e("Philosophy", 35, ""),
-      e("Media Studies", 35, ""),
-      e("Legal Studies", 35, ""),
-      e("Chemical Engineering", 35, ""),
-      e("Industrial Engineering & Operations Research", 35, "", "ieor"),
-      e("Linguistics", 35, ""),
-      e("Rhetoric", 35, ""),
-      e("Astrophysics", 35, ""),
-      e("Nutritional Science", 35, ""),
-      e("Gender & Women's Studies", 65, "", "gender and womens studies"),
-      e("Comparative Literature", 65, "", "comp lit"),
-      e("Materials Science & Engineering", 65, "", "materials science"),
-      e("Nuclear Engineering", 65, ""),
-      e("Environmental Economics & Policy", 65, "", "eep"),
-      e("Music", 35, ""),
-      e("American Studies", 65, ""),
-      e("Native American Studies", 65, ""),
-      e("Landscape Architecture", 65, ""),
-      e("Conservation & Resource Studies", 65, ""),
-      e("Microbial Biology", 65, ""),
-      e("Molecular Environmental Biology", 65, ""),
-      e("Genetics & Plant Biology", 65, ""),
-      e("Classical Civilizations", 65, "", "classics"),
-      e("Medieval Studies", 85, ""),
-      e("Scandinavian", 85, "", "scandinavian studies"),
-      e("Celtic Studies", 85, ""),
-    ],
-  },
-  {
-    id: "places-berkeley-library",
-    category: "places",
-    pack: "eats",
-    text: "Name a Berkeley library",
-    entities: [
-      e("Doe Library", 10, "", "doe"),
-      e("Moffitt Library", 10, "", "moffitt", "moffit"),
-      e("Main Stacks", 15, "", "gardner stacks", "gardner main stacks"),
-      e("Bancroft Library", 15, "", "bancroft"),
-      e("East Asian Library", 35, "", "starr library", "c v starr east asian library"),
-      e("Kresge Engineering Library", 35, "", "engineering library", "kresge"),
-      e("Law Library", 35, ""),
-      e("Business Library", 35, ""),
-      e("Music Library", 65, ""),
-      e("Environmental Design Library", 65, "", "ced library", "envi design library"),
-      e("Bioscience & Natural Resources Library", 65, "", "bioscience library", "biosci library"),
-      e("Chemistry Library", 65, "", "chemistry and chemical engineering library"),
-      e("Physics-Astronomy Library", 65, "", "physics library", "astronomy library"),
-      e("Mathematics Statistics Library", 65, "", "math library", "math stats library", "statistics library"),
-      e("Earth Sciences & Map Library", 85, "", "map library", "earth sciences library"),
-      e("Anthropology Library", 85, ""),
-      e("Ethnic Studies Library", 65, ""),
-      e("Social Research Library", 85, ""),
-      e("Optometry and Health Sciences Library", 85, "", "optometry library"),
-    ],
-  },
-  {
-    id: "places-berkeley-building",
-    category: "places",
-    pack: "eats",
-    text: "Name a Berkeley building",
-    entities: [
-      e("Sather Tower", 10, "", "the campanile", "campanile"),
-      e("Sather Gate", 10, ""),
-      e("Doe Library", 10, "", "doe"),
-      e("Sproul Hall", 10, "", "sproul", "sproul plaza"),
-      e("Memorial Glade", 15, "", "the glade"),
-      e("Moffitt Library", 15, "", "moffitt", "moffit"),
-      e("Wheeler Hall", 15, ""),
-      e("Dwinelle Hall", 15, ""),
-      e("Soda Hall", 15, ""),
-      e("Evans Hall", 15, ""),
-      e("Cory Hall", 35, ""),
-      e("California Memorial Stadium", 15, "", "memorial stadium"),
-      e("Recreational Sports Facility", 15, "", "rsf"),
-      e("Haas Pavilion", 35, ""),
-      e("Zellerbach Hall", 35, ""),
-      e("Hearst Greek Theatre", 15, "", "greek theatre", "greek theater", "the greek"),
-      e("Bancroft Library", 35, ""),
-      e("Valley Life Sciences Building", 35, "", "vlsb"),
-      e("MLK Jr. Student Union", 15, "", "mlk", "student union", "martin luther king jr student union"),
-      e("Eshleman Hall", 35, ""),
-      e("Li Ka Shing Center", 35, ""),
-      e("Chou Hall", 35, ""),
-      e("Sutardja Dai Hall", 35, ""),
-      e("Jacobs Hall", 35, ""),
-      e("Etcheverry Hall", 35, ""),
-      e("Hearst Mining Building", 65, ""),
-      e("Le Conte Hall", 65, "", "leconte hall"),
-      e("Pimentel Hall", 35, ""),
-      e("Latimer Hall", 65, ""),
-      e("Kroeber Hall", 65, ""),
-      e("Wurster Hall", 35, ""),
-      e("Hertz Hall", 65, ""),
-      e("Morrison Hall", 65, ""),
-      e("Hearst Memorial Gymnasium", 65, "", "hearst gym"),
-      e("Mulford Hall", 65, ""),
-      e("Giannini Hall", 65, ""),
-      e("Hilgard Hall", 65, ""),
-      e("Haviland Hall", 85, ""),
-      e("South Hall", 85, ""),
-      e("California Hall", 65, ""),
-      e("Stephens Hall", 65, ""),
-      e("Durant Hall", 85, ""),
-      e("Bechtel Engineering Center", 65, "", "bechtel"),
-      e("Koshland Hall", 85, ""),
-      e("Anthony Hall", 85, "", "pelican building"),
-    ],
-  },
-];
+/** One answer as written in an answers/*.json file. */
+export interface RawAnswer {
+  name: string;
+  rarity: number;
+  note?: string;
+  aliases?: string[];
+}
 
-export const UPCOMING_PROMPTS: Prompt[] = [
-  {
-    id: "academic-berkeley-minor",
-    category: "academic",
-    pack: "lore",
-    text: "Name a Berkeley minor",
-    entities: [],
-  },
-  {
-    id: "academic-berkeley-professor",
-    category: "academic",
-    pack: "lore",
-    text: "Name a Berkeley professor",
-    entities: [],
-  },
-  {
-    id: "academic-berkeley-cs-professor",
-    category: "academic",
-    pack: "lore",
-    text: "Name a Berkeley CS professor",
-    entities: [],
-  },
-  {
-    id: "academic-berkeley-haas-professor",
-    category: "academic",
-    pack: "lore",
-    text: "Name a Berkeley Haas professor",
-    entities: [],
-  },
-  {
-    id: "academic-berkeley-class",
-    category: "academic",
-    pack: "lore",
-    text: "Name a Berkeley class",
-    entities: [],
-  },
-  {
-    id: "academic-berkeley-cs-class",
-    category: "academic",
-    pack: "lore",
-    text: "Name a Berkeley CS class",
-    entities: [],
-  },
-  {
-    id: "academic-berkeley-decal",
-    category: "academic",
-    pack: "lore",
-    text: "Name a Berkeley DeCal",
-    entities: [],
-  },
-  {
-    id: "academic-berkeley-college",
-    category: "academic",
-    pack: "lore",
-    text: "Name a Berkeley college",
-    entities: [],
-  },
-  {
-    id: "academic-berkeley-research-lab",
-    category: "academic",
-    pack: "lore",
-    text: "Name a Berkeley research lab",
-    entities: [],
-  },
-  {
-    id: "clubs-berkeley-club",
-    category: "clubs",
-    pack: "lore",
-    text: "Name a Berkeley club",
-    entities: [],
-  },
-  {
-    id: "clubs-berkeley-consulting-club",
-    category: "clubs",
-    pack: "lore",
-    text: "Name a Berkeley consulting club",
-    entities: [],
-  },
-  {
-    id: "clubs-berkeley-tech-consulting-club",
-    category: "clubs",
-    pack: "lore",
-    text: "Name a Berkeley tech consulting club",
-    entities: [],
-  },
-  {
-    id: "clubs-berkeley-tech-club",
-    category: "clubs",
-    pack: "lore",
-    text: "Name a Berkeley tech club",
-    entities: [],
-  },
-  {
-    id: "clubs-berkeley-business-club",
-    category: "clubs",
-    pack: "lore",
-    text: "Name a Berkeley business club",
-    entities: [],
-  },
-  {
-    id: "clubs-berkeley-startup-club",
-    category: "clubs",
-    pack: "lore",
-    text: "Name a Berkeley startup club",
-    entities: [],
-  },
-  {
-    id: "clubs-berkeley-health-club",
-    category: "clubs",
-    pack: "lore",
-    text: "Name a Berkeley health club",
-    entities: [],
-  },
-  {
-    id: "clubs-berkeley-engineering-club",
-    category: "clubs",
-    pack: "lore",
-    text: "Name a Berkeley engineering club",
-    entities: [],
-  },
-  {
-    id: "clubs-berkeley-dance-team",
-    category: "clubs",
-    pack: "lore",
-    text: "Name a Berkeley dance team",
-    entities: [],
-  },
-  {
-    id: "clubs-berkeley-club-sport",
-    category: "clubs",
-    pack: "lore",
-    text: "Name a Berkeley club sport",
-    entities: [],
-  },
-  {
-    id: "clubs-person-in-a-berkeley-consulting-club",
-    category: "clubs",
-    pack: "lore",
-    text: "Name a person in a Berkeley consulting club",
-    entities: [],
-  },
-  {
-    id: "clubs-person-in-a-berkeley-tech-club",
-    category: "clubs",
-    pack: "lore",
-    text: "Name a person in a Berkeley tech club",
-    entities: [],
-  },
-  {
-    id: "clubs-person-in-berkeley-consulting-diversatech-or-voyag",
-    category: "clubs",
-    pack: "lore",
-    text: "Name a person in Berkeley Consulting, DiversaTech, or Voyager",
-    entities: [],
-  },
-  {
-    id: "clubs-person-in-vcg-the-berkeley-group-or-180-degrees-co",
-    category: "clubs",
-    pack: "lore",
-    text: "Name a person in VCG, The Berkeley Group, or 180 Degrees Consulting",
-    entities: [],
-  },
-  {
-    id: "clubs-person-in-codebase-blueprint-or-launchpad",
-    category: "clubs",
-    pack: "lore",
-    text: "Name a person in Codebase, Blueprint, or Launchpad",
-    entities: [],
-  },
-  {
-    id: "people-famous-berkeley-alum",
-    category: "people",
-    pack: "lore",
-    text: "Name a famous Berkeley alum",
-    entities: [],
-  },
-  {
-    id: "people-berkeley-founder",
-    category: "people",
-    pack: "lore",
-    text: "Name a Berkeley founder",
-    entities: [],
-  },
-  {
-    id: "people-yc-berkeley-founder",
-    category: "people",
-    pack: "lore",
-    text: "Name a YC Berkeley founder",
-    entities: [],
-  },
-  {
-    id: "people-berkeley-cal-athlete",
-    category: "people",
-    pack: "lore",
-    text: "Name a Berkeley Cal athlete",
-    entities: [],
-  },
-  {
-    id: "people-cal-football-player",
-    category: "people",
-    pack: "lore",
-    text: "Name a Cal football player",
-    entities: [],
-  },
-  {
-    id: "people-cal-basketball-player",
-    category: "people",
-    pack: "lore",
-    text: "Name a Cal basketball player",
-    entities: [],
-  },
-  {
-    id: "people-cal-olympian",
-    category: "people",
-    pack: "lore",
-    text: "Name a Cal Olympian",
-    entities: [],
-  },
-  {
-    id: "people-berkeley-microinfluencer",
-    category: "people",
-    pack: "lore",
-    text: "Name a Berkeley microinfluencer",
-    entities: [],
-  },
-  {
-    id: "people-berkeley-content-creator",
-    category: "people",
-    pack: "lore",
-    text: "Name a Berkeley content creator",
-    entities: [],
-  },
-  {
-    id: "people-berkeley-student-everyone-knows",
-    category: "people",
-    pack: "lore",
-    text: "Name a Berkeley student everyone knows",
-    entities: [],
-  },
-  {
-    id: "greek-berkeley-frat",
-    category: "greek",
-    pack: "lore",
-    text: "Name a Berkeley frat",
-    entities: [],
-  },
-  {
-    id: "greek-berkeley-sorority",
-    category: "greek",
-    pack: "lore",
-    text: "Name a Berkeley sorority",
-    entities: [],
-  },
-  {
-    id: "greek-berkeley-business-frat",
-    category: "greek",
-    pack: "lore",
-    text: "Name a Berkeley business frat",
-    entities: [],
-  },
-  {
-    id: "greek-berkeley-professional-frat",
-    category: "greek",
-    pack: "lore",
-    text: "Name a Berkeley professional frat",
-    entities: [],
-  },
-  {
-    id: "greek-person-in-a-berkeley-frat",
-    category: "greek",
-    pack: "lore",
-    text: "Name a person in a Berkeley frat",
-    entities: [],
-  },
-  {
-    id: "greek-person-in-a-berkeley-sorority",
-    category: "greek",
-    pack: "lore",
-    text: "Name a person in a Berkeley sorority",
-    entities: [],
-  },
-  {
-    id: "greek-person-in-a-berkeley-business-frat",
-    category: "greek",
-    pack: "lore",
-    text: "Name a person in a Berkeley business frat",
-    entities: [],
-  },
-  {
-    id: "places-berkeley-food-spot",
-    category: "places",
-    pack: "eats",
-    text: "Name a Berkeley food spot",
-    entities: [],
-  },
-  {
-    id: "places-berkeley-restaurant",
-    category: "places",
-    pack: "eats",
-    text: "Name a Berkeley restaurant",
-    entities: [],
-  },
-  {
-    id: "places-berkeley-boba-spot",
-    category: "places",
-    pack: "eats",
-    text: "Name a Berkeley boba spot",
-    entities: [],
-  },
-  {
-    id: "places-berkeley-coffee-shop",
-    category: "places",
-    pack: "eats",
-    text: "Name a Berkeley coffee shop",
-    entities: [],
-  },
-  {
-    id: "places-berkeley-late-night-food-spot",
-    category: "places",
-    pack: "eats",
-    text: "Name a Berkeley late night food spot",
-    entities: [],
-  },
-  {
-    id: "places-berkeley-dining-hall",
-    category: "places",
-    pack: "eats",
-    text: "Name a Berkeley dining hall",
-    entities: [],
-  },
-  {
-    id: "places-berkeley-bar",
-    category: "places",
-    pack: "eats",
-    text: "Name a Berkeley bar",
-    entities: [],
-  },
-  {
-    id: "places-berkeley-study-spot",
-    category: "places",
-    pack: "eats",
-    text: "Name a Berkeley study spot",
-    entities: [],
-  },
-  {
-    id: "places-berkeley-dorm",
-    category: "places",
-    pack: "eats",
-    text: "Name a Berkeley dorm",
-    entities: [],
-  },
-  {
-    id: "places-berkeley-landmark",
-    category: "places",
-    pack: "eats",
-    text: "Name a Berkeley landmark",
-    entities: [],
-  },
-];
+type AnswerFile = Record<string, unknown>;
+
+const ANSWER_FILES: Partial<Record<CategoryId, AnswerFile>> = {
+  academic,
+  bayarea,
+  clubs,
+  greek,
+  misc,
+  people,
+  places,
+};
+
+export function rarityToTier(rarity: number): Tier {
+  if (rarity <= 10) return 10;
+  if (rarity <= 25) return 15;
+  if (rarity <= 50) return 35;
+  if (rarity <= 75) return 65;
+  if (rarity <= 92) return 85;
+  return 100;
+}
+
+function isRawAnswer(a: unknown): a is RawAnswer {
+  if (!a || typeof a !== "object") return false;
+  const r = a as Record<string, unknown>;
+  return (
+    typeof r.name === "string" &&
+    r.name.trim() !== "" &&
+    typeof r.rarity === "number" &&
+    r.rarity >= 1 &&
+    r.rarity <= 100 &&
+    (r.note === undefined || typeof r.note === "string") &&
+    (r.aliases === undefined || (Array.isArray(r.aliases) && r.aliases.every((s) => typeof s === "string")))
+  );
+}
+
+/** Reads and validates the answers for one prompt; fails loudly on bad data so it's caught at build time. */
+function entitiesFor(category: CategoryId, id: string): Entity[] {
+  const file = ANSWER_FILES[category];
+  if (!file) throw new Error(`No answers file for category "${category}" (expected src/data/answers/${category}.json)`);
+  const raw = file[id] ?? [];
+  if (!Array.isArray(raw)) throw new Error(`answers/${category}.json → "${id}" must be an array`);
+  return raw.map((a, i) => {
+    if (!isRawAnswer(a)) {
+      throw new Error(`answers/${category}.json → "${id}"[${i}] is invalid: ${JSON.stringify(a)}`);
+    }
+    return { name: a.name, pts: rarityToTier(a.rarity), note: a.note ?? "", aliases: a.aliases ?? [] };
+  });
+}
+
+function checkForOrphanAnswers(): void {
+  const known = new Set(QUESTIONS.map((q) => q.id));
+  for (const [category, file] of Object.entries(ANSWER_FILES)) {
+    for (const id of Object.keys(file ?? {})) {
+      if (!known.has(id)) throw new Error(`answers/${category}.json has answers for unknown prompt id "${id}"`);
+    }
+  }
+}
+
+checkForOrphanAnswers();
+
+const ALL_PROMPTS: Prompt[] = QUESTIONS.map((q) => ({ ...q, entities: entitiesFor(q.category, q.id) }));
+
+export const BERKELEY_PROMPTS: Prompt[] = ALL_PROMPTS.filter((p) => p.entities.length > 0);
+
+export const UPCOMING_PROMPTS: Prompt[] = ALL_PROMPTS.filter((p) => p.entities.length === 0);
 
 export const TOTAL_ENTITIES: number = BERKELEY_PROMPTS.reduce((acc, p) => acc + p.entities.length, 0);
