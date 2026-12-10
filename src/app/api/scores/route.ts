@@ -4,6 +4,7 @@ import { BERKELEY_PROMPTS } from "@/data/berkeleyPrompts";
 import { addDays, pacificDateKey, promptsForDate, ROUNDS_PER_DAY } from "@/lib/dailySeed";
 import { feetFor, matchLocal } from "@/lib/resolver";
 import { supabaseServer } from "@/lib/supabaseServer";
+import { readSavedRuling } from "@/lib/aiJudge";
 
 /**
  * Daily leaderboard.
@@ -99,12 +100,19 @@ export async function POST(req: Request) {
 
   // Re-score every round against the real prompts for that date.
   const prompts = promptsForDate(date, BERKELEY_PROMPTS);
-  const answers = body.data.rounds.map((r, i) => {
-    const prompt = prompts[i];
-    const picked = r.entityName ? prompt.entities.find((e) => e.name === r.entityName) : undefined;
-    const entity = picked ?? (r.answer.trim() ? matchLocal(prompt, r.answer)?.entity : undefined);
-    return { promptId: prompt.id, typed: r.answer, matched: entity?.name ?? null, pts: entity?.pts ?? 0 };
-  });
+  const answers = await Promise.all(
+    body.data.rounds.map(async (r, i) => {
+      const prompt = prompts[i];
+      const picked = r.entityName ? prompt.entities.find((e) => e.name === r.entityName) : undefined;
+      const entity = picked ?? (r.answer.trim() ? matchLocal(prompt, r.answer)?.entity : undefined);
+      if (entity) return { promptId: prompt.id, typed: r.answer, matched: entity.name, pts: entity.pts, via: "bank" };
+      // Not in the bank: count it only if the AI judge already accepted it (saved ruling; no new AI calls here).
+      const ruling = r.answer.trim() ? await readSavedRuling(prompt.id, r.answer) : null;
+      return ruling?.valid
+        ? { promptId: prompt.id, typed: r.answer, matched: ruling.name, pts: ruling.pts, via: "ai" }
+        : { promptId: prompt.id, typed: r.answer, matched: null, pts: 0, via: "none" };
+    }),
+  );
   const score = answers.reduce((sum, a) => sum + a.pts, 0);
   const feet = feetFor(score);
 
