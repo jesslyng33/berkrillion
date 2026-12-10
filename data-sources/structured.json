@@ -1,0 +1,54 @@
+{
+  "_about": "Hand-curated list of the main lists, directories and APIs used to build each category's answer pools. Per-answer links are generated into <category>.json / <category>.md by scripts/build-sources.mjs.",
+  "shared": [
+    { "name": "Wikidata SPARQL", "url": "https://query.wikidata.org/sparql", "kind": "api", "used_for": "People educated at UC Berkeley (P69 = Q168756), companies, colleges, labs; sitelink counts as a popularity signal" },
+    { "name": "Wikipedia pageviews (Wikimedia REST)", "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/{Title}/monthly/{from}/{to}", "kind": "api", "used_for": "12-month pageviews as the tiering signal (most viewed = Plankton). Rate-limits (429) under heavy use." },
+    { "name": "OpenStreetMap Overpass", "url": "https://overpass-api.de/api/interpreter", "kind": "api", "used_for": "Places that exist now (restaurants, cafes, bars, shops, gyms, parks, beaches, malls) inside Berkeley or the 9 Bay Area counties" }
+  ],
+  "academic": [
+    { "name": "Berkeley Academic Guide: degree programs", "url": "https://guide.berkeley.edu/undergraduate/degree-programs/", "kind": "official list", "used_for": "Majors and minors" },
+    { "name": "Berkeley Guide archive (mirror)", "url": "https://berkeleyguidearchive.github.io/", "kind": "unofficial mirror", "used_for": "Most major/minor answer links point here; prefer guide.berkeley.edu when re-sourcing" },
+    { "name": "EECS CS faculty list", "url": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html", "kind": "official list", "used_for": "CS professors (incl. emeriti)" },
+    { "name": "Haas faculty directory", "url": "https://haas.berkeley.edu/faculty/", "kind": "official list", "used_for": "Haas professors" },
+    { "name": "Berkeley class schedule", "url": "https://classes.berkeley.edu/", "kind": "official list", "used_for": "Classes and CS classes" },
+    { "name": "DeCal approved courses API", "url": "https://berkeleydecal.com/api/approvedCourses?semester=", "kind": "api", "used_for": "Every current DeCal (decal.berkeley.edu redirects to berkeleydecal.com)" },
+    { "name": "Berkeley software catalog", "url": "https://software.berkeley.edu/", "kind": "official list", "used_for": "Free software students get" },
+    { "name": "Parking & Transportation: BayPass", "url": "https://pt.berkeley.edu/", "kind": "official page", "used_for": "BayPass (replaced Class Pass)" }
+  ],
+  "clubs": [
+    { "name": "Clubs' own websites and team pages", "url": null, "kind": "official (club-run)", "used_for": "Club existence, websites and rosters (name, club, role only). See the per-answer links in clubs.json." },
+    { "name": "EECS student organizations", "url": "https://eecs.berkeley.edu/", "kind": "official list", "used_for": "Tech clubs" },
+    { "name": "Berkeley Engineering: student teams and organizations", "url": "https://engineering.berkeley.edu/", "kind": "official list", "used_for": "Engineering clubs and design teams" },
+    { "name": "Recreation & Wellbeing: sport clubs", "url": "https://recwell.berkeley.edu/", "kind": "official list", "used_for": "Club sports" },
+    { "name": "CalLink", "url": "https://callink.berkeley.edu/", "kind": "official directory", "used_for": "Registered student orgs; requires a CalNet login, so agents could not read it" },
+    { "name": "Umbrex consulting club directory", "url": "https://umbrex.com/", "kind": "third-party directory", "used_for": "UC Berkeley consulting clubs" }
+  ],
+  "people": [
+    { "name": "Y Combinator company and founder pages", "url": "https://www.ycombinator.com/companies", "kind": "official list", "used_for": "YC founders with a UC Berkeley tie (batch confirmed)" },
+    { "name": "Cal Athletics rosters", "url": "https://calbears.com/", "kind": "official list", "used_for": "Current and past Cal athletes (rosters load via JavaScript)" },
+    { "name": "Wikipedia lists of UC Berkeley alumni and Cal athletes", "url": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni", "kind": "reference", "used_for": "Famous alumni, founders, Olympians" },
+    { "name": "Basketball-Reference", "url": "https://www.basketball-reference.com/", "kind": "reference", "used_for": "Cal basketball players' careers" }
+  ],
+  "greek": [
+    { "name": "CalGreeks: Find a Chapter", "url": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/", "kind": "official list", "used_for": "Every recognized and unrecognized chapter across IFC, Panhellenic, MGC and NPHC" },
+    { "name": "University Health Services: professional orgs", "url": "https://uhs.berkeley.edu/", "kind": "official page", "used_for": "Professional and business fraternities" }
+  ],
+  "food": [
+    { "name": "Berkeleyside", "url": "https://www.berkeleyside.org/", "kind": "local news", "used_for": "Openings and closures (2024–2026)" },
+    { "name": "The Daily Californian", "url": "https://www.dailycal.org/", "kind": "student news", "used_for": "Student favorites and closures" },
+    { "name": "Cal Dining", "url": "https://dining.berkeley.edu/", "kind": "official list", "used_for": "Dining halls" },
+    { "name": "Yelp / Tripadvisor listings", "url": null, "kind": "aggregator", "used_for": "Weak evidence that a place exists; replace with the business's own site when possible" }
+  ],
+  "location": [
+    { "name": "UC Berkeley Library: libraries", "url": "https://www.lib.berkeley.edu/", "kind": "official list", "used_for": "Libraries, including recent mergers and closures" },
+    { "name": "Berkeley Student Housing", "url": "https://housing.berkeley.edu/", "kind": "official list", "used_for": "Residence halls, units and university apartments" },
+    { "name": "Berkeley Student Cooperative", "url": "https://www.bsc.coop/", "kind": "official list", "used_for": "Co-op houses" },
+    { "name": "Visit Berkeley (campus)", "url": "https://visit.berkeley.edu/", "kind": "official page", "used_for": "Buildings and landmarks" }
+  ],
+  "bayarea": [
+    { "name": "BART stations", "url": "https://www.bart.gov/stations", "kind": "official list", "used_for": "All 50 BART stations" },
+    { "name": "BART API (routes)", "url": "https://api.bart.gov/", "kind": "api", "used_for": "BART lines, including the Beige (OAK airport) connector" },
+    { "name": "Wikipedia: neighborhoods and cities", "url": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco", "kind": "reference", "used_for": "SF neighborhoods; Bay Area cities" },
+    { "name": "Atlas Obscura", "url": "https://www.atlasobscura.com/", "kind": "reference", "used_for": "Deep-cut spots in SF and Oakland" }
+  ]
+}

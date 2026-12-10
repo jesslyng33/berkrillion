@@ -1,0 +1,1349 @@
+{
+  "category": "location",
+  "structured_sources": [
+    {
+      "name": "UC Berkeley Library: libraries",
+      "url": "https://www.lib.berkeley.edu/",
+      "kind": "official list",
+      "used_for": "Libraries, including recent mergers and closures"
+    },
+    {
+      "name": "Berkeley Student Housing",
+      "url": "https://housing.berkeley.edu/",
+      "kind": "official list",
+      "used_for": "Residence halls, units and university apartments"
+    },
+    {
+      "name": "Berkeley Student Cooperative",
+      "url": "https://www.bsc.coop/",
+      "kind": "official list",
+      "used_for": "Co-op houses"
+    },
+    {
+      "name": "Visit Berkeley (campus)",
+      "url": "https://visit.berkeley.edu/",
+      "kind": "official page",
+      "used_for": "Buildings and landmarks"
+    },
+    {
+      "name": "Wikidata SPARQL",
+      "url": "https://query.wikidata.org/sparql",
+      "kind": "api",
+      "used_for": "People educated at UC Berkeley (P69 = Q168756), companies, colleges, labs; sitelink counts as a popularity signal"
+    },
+    {
+      "name": "Wikipedia pageviews (Wikimedia REST)",
+      "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/{Title}/monthly/{from}/{to}",
+      "kind": "api",
+      "used_for": "12-month pageviews as the tiering signal (most viewed = Plankton). Rate-limits (429) under heavy use."
+    },
+    {
+      "name": "OpenStreetMap Overpass",
+      "url": "https://overpass-api.de/api/interpreter",
+      "kind": "api",
+      "used_for": "Places that exist now (restaurants, cafes, bars, shops, gyms, parks, beaches, malls) inside Berkeley or the 9 Bay Area counties"
+    }
+  ],
+  "answer_sources": [
+    {
+      "url": "https://www.apartmentlist.com/ca/berkeley/parker--2",
+      "site": "apartmentlist.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-apartment-building"
+      ],
+      "answers": [
+        "Parker Apartments"
+      ]
+    },
+    {
+      "url": "https://www.apartments.com/acton-courtyard-berkeley-ca/z88ywfx/",
+      "site": "apartments.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-apartment-building"
+      ],
+      "answers": [
+        "Acton Courtyard"
+      ]
+    },
+    {
+      "url": "https://www.apartments.com/telegraph-commons-berkeley-ca/5kqhz2q",
+      "site": "apartments.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-apartment-building"
+      ],
+      "answers": [
+        "Telegraph Commons"
+      ]
+    },
+    {
+      "url": "https://www.berkeleypubliclibrary.org/",
+      "site": "berkeleypubliclibrary.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-library",
+        "location-berkeley-study-spot"
+      ],
+      "answers": [
+        "Berkeley Public Library"
+      ]
+    },
+    {
+      "url": "https://bsc.coop/housing/our-houses-apartments",
+      "site": "bsc.coop",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-apartment-building",
+        "location-berkeley-co-op"
+      ],
+      "answers": [
+        "African American Theme House",
+        "Berkeley Student Cooperative",
+        "Casa Zimbabwe",
+        "Cloyne Court",
+        "Davis House",
+        "Euclid Hall",
+        "Fenwick Weavers' Village",
+        "Hillegass-Parker House",
+        "Hoyt Hall",
+        "Kidd Hall",
+        "Kingman Hall",
+        "Lothlorien",
+        "Northside Apartments",
+        "Oscar Wilde House",
+        "Person of Color Theme House",
+        "Ridge House",
+        "Rochdale Apartments",
+        "Sherman Hall",
+        "Stebbins Hall",
+        "The Convent",
+        "Wolf House"
+      ]
+    },
+    {
+      "url": "https://capitalstrategies.berkeley.edu/undergraduate-academic-building",
+      "site": "capitalstrategies.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-building"
+      ],
+      "answers": [
+        "Evans Hall"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Berkeley_Art_Museum_and_Pacific_Film_Archive",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "BAMPFA"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Berkeley_Bowl",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Berkeley Bowl"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Berkeley_Marina",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Adventure Playground",
+        "Berkeley Marina"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Berkeley_Pier",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Berkeley Pier"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Berkeley_Rose_Garden",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Berkeley Rose Garden"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Berkeley,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Fourth Street"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Big_C_(Berkeley)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "The Big C"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/C%C3%A9sar_Ch%C3%A1vez_Park",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Cesar Chavez Park"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/California_Memorial_Stadium",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-building",
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "California Memorial Stadium"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cheese_Board_Collective",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-co-op",
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Cheese Board Collective"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chez_Panisse",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Chez Panisse"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Claremont_Hotel",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Claremont Hotel"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Codornices_Park",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Codornices Park Slide"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Faculty_Club_(University_of_California,_Berkeley)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-building"
+      ],
+      "answers": [
+        "Faculty Club"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/First_Church_of_Christ,_Scientist_(Berkeley,_California)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "First Church of Christ, Scientist"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Founders%27_Rock",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Founders' Rock"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Gourmet_Ghetto",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Gourmet Ghetto"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Grizzly_Peak",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Grizzly Peak"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Haas_Pavilion",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-building"
+      ],
+      "answers": [
+        "Haas Pavilion"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hearst_Greek_Theatre",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-building",
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Hearst Greek Theatre"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hearst_Memorial_Gymnasium",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-building"
+      ],
+      "answers": [
+        "Hearst Memorial Gymnasium"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hearst_Memorial_Mining_Building",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-building",
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Hearst Memorial Mining Building"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Indian_Rock_Park",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Indian Rock"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Julia_Morgan",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Julia Morgan Theater"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lawrence_Berkeley_National_Laboratory",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Lawrence Berkeley National Laboratory"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lawrence_Hall_of_Science",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Lawrence Hall of Science"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_buildings",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-building",
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Anthony Hall",
+        "Barker Hall",
+        "Bechtel Engineering Center",
+        "Berkeley Way West",
+        "Birge Hall",
+        "California Hall",
+        "Campbell Hall",
+        "Chou Hall",
+        "Cory Hall",
+        "Davis Hall",
+        "Durant Hall",
+        "Dwinelle Hall",
+        "Eshleman Hall",
+        "Etcheverry Hall",
+        "Eucalyptus Grove",
+        "Faculty Glade",
+        "Giannini Hall",
+        "Gilman Hall",
+        "Haviland Hall",
+        "Hertz Hall",
+        "Hesse Hall",
+        "Hildebrand Hall",
+        "Hilgard Hall",
+        "Jacobs Hall",
+        "Koshland Hall",
+        "Latimer Hall",
+        "Lewis Hall",
+        "Li Ka Shing Center",
+        "MLK Jr. Student Union",
+        "McCone Hall",
+        "McLaughlin Hall",
+        "Memorial Glade",
+        "Minor Hall",
+        "Morrison Hall",
+        "Mulford Hall",
+        "North Gate Hall",
+        "O'Brien Hall",
+        "Old Art Gallery",
+        "Pelican statues on Anthony Hall",
+        "Pimentel Hall",
+        "Soda Hall",
+        "Stanley Hall",
+        "Stephens Hall",
+        "Sutardja Dai Hall",
+        "Tan Hall",
+        "Tang Center",
+        "Wellman Hall",
+        "Wheeler Hall"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Moe%27s_Books",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Moe's Books"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Peet%27s_Coffee",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Original Peet's (Vine & Walnut)"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/People%27s_Park_(Berkeley)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "People's Park"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sather_Gate",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Sather Gate"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sather_Tower",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-building",
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Fossils in the Campanile",
+        "Sather Tower"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Senior_Hall",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-building"
+      ],
+      "answers": [
+        "Senior Hall"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/South_Hall_(University_of_California,_Berkeley)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-building",
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "South Hall"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sproul_Hall",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-building",
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Mario Savio Steps",
+        "Sproul Hall"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sproul_Plaza",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Free Speech Monument",
+        "Sproul Plaza"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strawberry_Creek_(California)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Strawberry Creek"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Telegraph_Avenue",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Telegraph Avenue"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tilden_Regional_Park",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Tilden Regional Park"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/University_of_California_Botanical_Garden",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "UC Botanical Garden"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/University_of_California,_Berkeley_student_housing",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-apartment-building",
+        "location-berkeley-dorm"
+      ],
+      "answers": [
+        "Bowles Hall",
+        "Hillside (Foothill)",
+        "International House",
+        "La Loma (Foothill)",
+        "New Sequoia Apartments"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Valley_Life_Sciences_Building",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-building",
+        "location-berkeley-landmark"
+      ],
+      "answers": [
+        "Osborn the T. rex (VLSB)",
+        "Valley Life Sciences Building"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Wurster_Hall",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-building"
+      ],
+      "answers": [
+        "Wurster Hall"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Zellerbach_Hall",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-building"
+      ],
+      "answers": [
+        "Zellerbach Hall"
+      ]
+    },
+    {
+      "url": "https://gradfamilyliving.berkeley.edu/graduate-communities/ida-l-jackson-house/",
+      "site": "gradfamilyliving.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-apartment-building",
+        "location-berkeley-dorm"
+      ],
+      "answers": [
+        "Ida L. Jackson House"
+      ]
+    },
+    {
+      "url": "https://www.greystar.com/properties/berkeley-ca/the-dwight/floorplans",
+      "site": "greystar.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-apartment-building"
+      ],
+      "answers": [
+        "The Dwight"
+      ]
+    },
+    {
+      "url": "https://housing.berkeley.edu/apartments/",
+      "site": "housing.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-apartment-building",
+        "location-berkeley-dorm"
+      ],
+      "answers": [
+        "Clark Kerr Apartments",
+        "Enclave Apartments",
+        "Helen Diller Anchor House",
+        "Intersection Apartments",
+        "Manville Apartments",
+        "Martinez Commons Apartments",
+        "Panoramic Berkeley",
+        "Wada Apartments"
+      ]
+    },
+    {
+      "url": "https://housing.berkeley.edu/channing_bowditch",
+      "site": "housing.berkeley.edu",
+      "kind": "source",
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-apartment-building"
+      ],
+      "answers": [
+        "Channing-Bowditch Apartments"
+      ]
+    },
+    {
+      "url": "https://housing.berkeley.edu/explore-housing-options/apartments/xucyun-ruwway-apartments/",
+      "site": "housing.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-apartment-building",
+        "location-berkeley-dorm"
+      ],
+      "answers": [
+        "xučyun ruwway"
+      ]
+    },
+    {
+      "url": "https://housing.berkeley.edu/explore-housing-options/residence-halls/unit-1/",
+      "site": "housing.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-dorm"
+      ],
+      "answers": [
+        "Beverly Cleary Hall",
+        "Cheney Hall",
+        "Christian Hall",
+        "Cunningham Hall",
+        "Davidson Hall",
+        "Deutsch Hall",
+        "Ehrman Hall",
+        "Freeborn Hall",
+        "Griffiths Hall",
+        "Ida Sproul Hall",
+        "Norton Hall",
+        "Priestley Hall",
+        "Putnam Hall",
+        "Slottman Hall",
+        "Spens-Black Hall",
+        "Towle Hall",
+        "Unit 1",
+        "Unit 2",
+        "Unit 3",
+        "Wada Apartments"
+      ]
+    },
+    {
+      "url": "https://housing.berkeley.edu/resources/compare-housing-options/",
+      "site": "housing.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-apartment-building",
+        "location-berkeley-dorm"
+      ],
+      "answers": [
+        "Channing-Bowditch Apartments",
+        "Clark Kerr Campus",
+        "David Blackwell Hall",
+        "Foothill",
+        "Martinez Commons",
+        "Stern Hall",
+        "University Village"
+      ]
+    },
+    {
+      "url": "https://landmarkproperties.com/property/the-standard-at-berkeley",
+      "site": "landmarkproperties.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-apartment-building"
+      ],
+      "answers": [
+        "The Standard at Berkeley"
+      ]
+    },
+    {
+      "url": "https://www.lib.berkeley.edu/about/news/engineering-reopens",
+      "site": "lib.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-building",
+        "location-berkeley-library",
+        "location-berkeley-study-spot"
+      ],
+      "answers": [
+        "Grimes Engineering Center",
+        "Kresge Engineering & Mathematical Sciences Library"
+      ]
+    },
+    {
+      "url": "https://www.lib.berkeley.edu/about/news/fsm-cafe",
+      "site": "lib.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-study-spot"
+      ],
+      "answers": [
+        "Free Speech Movement Café"
+      ]
+    },
+    {
+      "url": "https://www.lib.berkeley.edu/about/news/moffitt-closure",
+      "site": "lib.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-study-spot"
+      ],
+      "answers": [
+        "Moffitt Library"
+      ]
+    },
+    {
+      "url": "https://www.lib.berkeley.edu/about/news/physics-astronomy-library-close-through-summer-semester",
+      "site": "lib.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-library"
+      ],
+      "answers": [
+        "Chemistry, Astronomy & Physics Library"
+      ]
+    },
+    {
+      "url": "https://www.lib.berkeley.edu/hours",
+      "site": "lib.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-building",
+        "location-berkeley-library",
+        "location-berkeley-study-spot"
+      ],
+      "answers": [
+        "Art History/Classics Library",
+        "BAMPFA Library & Film Study Center",
+        "Bancroft Library",
+        "Bancroft Library Reading Room",
+        "Berkeley Law Library",
+        "Business Library",
+        "C. V. Starr East Asian Library",
+        "Doe Library",
+        "Earth Sciences & Map Library",
+        "Environmental Design Archives",
+        "Environmental Design Library",
+        "Ethnic Studies Library",
+        "Graduate Theological Union Library",
+        "Institute of Governmental Studies Library",
+        "Institute of Transportation Studies Library",
+        "Jean Gray Hargrove Music Library",
+        "Lawrence Berkeley National Laboratory Library",
+        "Main (Gardner) Stacks",
+        "Moffitt Library",
+        "Morrison Library",
+        "Newspapers & Microforms Library",
+        "Northern Regional Library Facility",
+        "Social Research Library",
+        "South/Southeast Asia Library"
+      ]
+    },
+    {
+      "url": "https://www.lib.berkeley.edu/visit/bioscience",
+      "site": "lib.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-library",
+        "location-berkeley-study-spot"
+      ],
+      "answers": [
+        "Bioscience Library (VLSB)",
+        "Bioscience, Natural Resources & Public Health Library"
+      ]
+    },
+    {
+      "url": "https://life.berkeley.edu/cal-campus-cafe-list",
+      "site": "life.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-study-spot"
+      ],
+      "answers": [
+        "Golden Bear Café",
+        "Haas School of Business / Chou Hall",
+        "Sutardja Dai Hall",
+        "V & A Café",
+        "Yali's Café"
+      ]
+    },
+    {
+      "url": "https://life.berkeley.edu/hidden-study-spots",
+      "site": "life.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-study-spot"
+      ],
+      "answers": [
+        "Haas Courtyard",
+        "Ishi Court",
+        "Latimer Hall Courtyard",
+        "Women's Faculty Club Garden",
+        "Wurster Hall / Environmental Design Library"
+      ]
+    },
+    {
+      "url": "https://life.berkeley.edu/top-5-library-study-spots/",
+      "site": "life.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-study-spot"
+      ],
+      "answers": [
+        "C. V. Starr East Asian Library",
+        "Doe Library",
+        "Main (Gardner) Stacks"
+      ]
+    },
+    {
+      "url": "https://news.berkeley.edu/2020/11/18/uc-berkeleys-leconte-and-barrows-halls-lose-their-names/",
+      "site": "news.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-building"
+      ],
+      "answers": [
+        "Berkeley Law Building",
+        "Physics North / Physics South",
+        "Social Sciences Building"
+      ]
+    },
+    {
+      "url": "https://news.berkeley.edu/2021/01/26/kroeber-hall-unnamed",
+      "site": "news.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-building"
+      ],
+      "answers": [
+        "Anthropology and Art Practice Building"
+      ]
+    },
+    {
+      "url": "https://news.berkeley.edu/2023/02/07/uc-berkeleys-moses-hall-is-unnamed-its-namesake-held-racist-beliefs/",
+      "site": "news.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-building"
+      ],
+      "answers": [
+        "Philosophy Hall"
+      ]
+    },
+    {
+      "url": "https://news.berkeley.edu/2024/07/29/introducing-uc-berkeleys-anchor-house-a-remarkable-gift-built-especially-for-transfer-students/",
+      "site": "news.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-dorm"
+      ],
+      "answers": [
+        "Helen Diller Anchor House"
+      ]
+    },
+    {
+      "url": "https://och.berkeley.edu/housing/property/found-study-downtown-berkeley/6ll6y2t",
+      "site": "och.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-apartment-building"
+      ],
+      "answers": [
+        "Varsity Berkeley"
+      ]
+    },
+    {
+      "url": "https://och.berkeley.edu/housing/property/garden-village/h0tjf50",
+      "site": "och.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-apartment-building"
+      ],
+      "answers": [
+        "Garden Village"
+      ]
+    },
+    {
+      "url": "https://recsports.berkeley.edu/",
+      "site": "recsports.berkeley.edu",
+      "kind": "source",
+      "status": "dead",
+      "http": 0,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-building"
+      ],
+      "answers": [
+        "Recreational Sports Facility"
+      ]
+    },
+    {
+      "url": "https://www.redfin.com/rental-sitemap/1590/CA/Berkeley/apartment-buildings",
+      "site": "redfin.com",
+      "kind": "source",
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-apartment-building"
+      ],
+      "answers": [
+        "Berkeley Central",
+        "Fourth and U"
+      ]
+    },
+    {
+      "url": "https://spoonuniversity.com/school/uc-berkeley/9-berkeley-cafes-for-studying/",
+      "site": "spoonuniversity.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-study-spot"
+      ],
+      "answers": [
+        "Asha Tea House"
+      ]
+    },
+    {
+      "url": "https://visit.berkeley.edu/news/study-spot-suggestions-campus",
+      "site": "visit.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-study-spot"
+      ],
+      "answers": [
+        "Chemistry, Astronomy & Physics Library",
+        "Dwinelle Hall",
+        "Eshleman Hall",
+        "Institute of Transportation Studies Library",
+        "Jean Gray Hargrove Music Library",
+        "Kiklo Cafe",
+        "MLK Jr. Student Union",
+        "Memorial Glade",
+        "Stanley Hall"
+      ]
+    },
+    {
+      "url": "https://visit.berkeley.edu/node/603",
+      "site": "visit.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-study-spot"
+      ],
+      "answers": [
+        "Berkeley Espresso",
+        "Caffè Strada",
+        "Delah Coffee",
+        "HeyMa Coffee",
+        "Peet's Coffee",
+        "Victory Point Cafe"
+      ]
+    },
+    {
+      "url": "https://www.zillow.com/apartments/berkeley-ca/aquatic-@-u/9NVKhf/",
+      "site": "zillow.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-apartment-building"
+      ],
+      "answers": [
+        "Aquatic @ U"
+      ]
+    },
+    {
+      "url": "https://www.zillow.com/apartments/berkeley-ca/aquatic-fourth-street/CjhJDS",
+      "site": "zillow.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "location-berkeley-apartment-building"
+      ],
+      "answers": [
+        "Aquatic Fourth Street"
+      ]
+    }
+  ]
+}

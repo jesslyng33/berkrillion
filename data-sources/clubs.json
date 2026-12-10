@@ -1,0 +1,5536 @@
+{
+  "category": "clubs",
+  "structured_sources": [
+    {
+      "name": "Clubs' own websites and team pages",
+      "url": null,
+      "kind": "official (club-run)",
+      "used_for": "Club existence, websites and rosters (name, club, role only). See the per-answer links in clubs.json."
+    },
+    {
+      "name": "EECS student organizations",
+      "url": "https://eecs.berkeley.edu/",
+      "kind": "official list",
+      "used_for": "Tech clubs"
+    },
+    {
+      "name": "Berkeley Engineering: student teams and organizations",
+      "url": "https://engineering.berkeley.edu/",
+      "kind": "official list",
+      "used_for": "Engineering clubs and design teams"
+    },
+    {
+      "name": "Recreation & Wellbeing: sport clubs",
+      "url": "https://recwell.berkeley.edu/",
+      "kind": "official list",
+      "used_for": "Club sports"
+    },
+    {
+      "name": "CalLink",
+      "url": "https://callink.berkeley.edu/",
+      "kind": "official directory",
+      "used_for": "Registered student orgs; requires a CalNet login, so agents could not read it"
+    },
+    {
+      "name": "Umbrex consulting club directory",
+      "url": "https://umbrex.com/",
+      "kind": "third-party directory",
+      "used_for": "UC Berkeley consulting clubs"
+    },
+    {
+      "name": "Wikidata SPARQL",
+      "url": "https://query.wikidata.org/sparql",
+      "kind": "api",
+      "used_for": "People educated at UC Berkeley (P69 = Q168756), companies, colleges, labs; sitelink counts as a popularity signal"
+    },
+    {
+      "name": "Wikipedia pageviews (Wikimedia REST)",
+      "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/{Title}/monthly/{from}/{to}",
+      "kind": "api",
+      "used_for": "12-month pageviews as the tiering signal (most viewed = Plankton). Rate-limits (429) under heavy use."
+    },
+    {
+      "name": "OpenStreetMap Overpass",
+      "url": "https://overpass-api.de/api/interpreter",
+      "kind": "api",
+      "used_for": "Places that exist now (restaurants, cafes, bars, shops, gyms, parks, beaches, malls) inside Berkeley or the 9 Bay Area counties"
+    }
+  ],
+  "answer_sources": [
+    {
+      "url": "https://1337.berkeley.edu/",
+      "site": "1337.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "BERKE1337"
+      ]
+    },
+    {
+      "url": "https://www.180dcberkeley.com/",
+      "site": "180dcberkeley.com",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-club",
+        "clubs-berkeley-consulting-club"
+      ],
+      "answers": [
+        "180 Degrees Consulting"
+      ]
+    },
+    {
+      "url": "https://www.180dcberkeley.com/our-people",
+      "site": "180dcberkeley.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-person-in-a-berkeley-consulting-club",
+        "clubs-person-in-vcg-the-berkeley-group-or-180-degrees-consulting"
+      ],
+      "answers": [
+        "Aadith Kannan",
+        "Aanya Chakraborty",
+        "Abhinav Pengalapati",
+        "Adhya Kasamsetty",
+        "Anya Reddy",
+        "Ari Funk",
+        "Ashley Madera",
+        "Audrey Mei Qi Moo",
+        "Carol Xu",
+        "Catherine Phan",
+        "Daniel Harith",
+        "Disha ram",
+        "Dylan Westheimer",
+        "Emanuel Simic",
+        "Ethan Ridings",
+        "Eve Weekes",
+        "Gia-minh Vo",
+        "Isabella solorzano",
+        "Jake Thiry",
+        "Junobi Ree",
+        "Kharisa Tamphanuwat",
+        "Kshitij Teotia",
+        "Matthew McConnell",
+        "Mia farrar",
+        "Misael Villalta",
+        "Mitalee Pasricha",
+        "Nathan Leung",
+        "Pasha Amirahmadi",
+        "Preisha Agarwal",
+        "Ria Sudhir",
+        "Ridwan Saleh",
+        "Risha Suvarna",
+        "Rohan Tirumala",
+        "Sakina Ganijee",
+        "Samuel Rogers",
+        "Savannah Haile",
+        "Shaya Sharifi",
+        "Shinmu Jiang",
+        "Shreya Bhatia",
+        "Sophia Mistry",
+        "Sophie lu",
+        "Srijay Vejendla",
+        "Sriram Bhimaraju",
+        "Sriya Amati",
+        "Subham Mitra",
+        "Tanya Wei",
+        "Vir Shah",
+        "henry crabtree",
+        "mateu espinos",
+        "tara valeti"
+      ]
+    },
+    {
+      "url": "https://ach.studentorg.berkeley.edu",
+      "site": "ach.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "dead",
+      "http": 0,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Asian Community Health"
+      ]
+    },
+    {
+      "url": "https://ach.studentorg.berkeley.edu/",
+      "site": "ach.studentorg.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Asian Community Health"
+      ]
+    },
+    {
+      "url": "https://www.amwaberkeley.org",
+      "site": "amwaberkeley.org",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "American Medical Women's Association"
+      ]
+    },
+    {
+      "url": "https://ans.nuc.berkeley.edu",
+      "site": "ans.nuc.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "American Nuclear Society"
+      ]
+    },
+    {
+      "url": "https://asae.studentorg.berkeley.edu",
+      "site": "asae.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Aerospace SAE"
+      ]
+    },
+    {
+      "url": "https://www.asce.berkeley.edu",
+      "site": "asce.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "American Society of Civil Engineers"
+      ]
+    },
+    {
+      "url": "https://www.asce.berkeley.edu/environmental",
+      "site": "asce.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Cal Environmental Team"
+      ]
+    },
+    {
+      "url": "https://www.asce.berkeley.edu/timber-strong",
+      "site": "asce.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Timber Strong"
+      ]
+    },
+    {
+      "url": "https://asme.berkeley.edu",
+      "site": "asme.berkeley.edu",
+      "kind": "website",
+      "status": "blocked",
+      "http": 500,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "American Society of Mechanical Engineers"
+      ]
+    },
+    {
+      "url": "https://www.atlasstrategy.org/",
+      "site": "atlasstrategy.org",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-consulting-club"
+      ],
+      "answers": [
+        "Atlas Strategy Group"
+      ]
+    },
+    {
+      "url": "https://awe.berkeley.edu",
+      "site": "awe.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Association of Women in EE&CS"
+      ]
+    },
+    {
+      "url": "https://awe.studentorg.berkeley.edu",
+      "site": "awe.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "Association of Women in EE & CS"
+      ]
+    },
+    {
+      "url": "https://axs.studentorg.berkeley.edu/cocclasses/studentlife/chec.html",
+      "site": "axs.studentorg.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-consulting-club",
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "Chec Consulting"
+      ]
+    },
+    {
+      "url": "https://ballroom.studentorg.berkeley.edu",
+      "site": "ballroom.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport",
+        "clubs-berkeley-dance-team"
+      ],
+      "answers": [
+        "Ballroom Dancing",
+        "Cal Ballroom"
+      ]
+    },
+    {
+      "url": "https://bc.studentorg.berkeley.edu/",
+      "site": "bc.studentorg.berkeley.edu",
+      "kind": "source+website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-club",
+        "clubs-berkeley-consulting-club"
+      ],
+      "answers": [
+        "Berkeley Consulting"
+      ]
+    },
+    {
+      "url": "https://bea.berkeley.edu/about/",
+      "site": "bea.berkeley.edu",
+      "kind": "source",
+      "status": "dead",
+      "http": 0,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-startup-club"
+      ],
+      "answers": [
+        "Berkeley Entrepreneurs Association"
+      ]
+    },
+    {
+      "url": "https://www.beacn.org/",
+      "site": "beacn.org",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-consulting-club"
+      ],
+      "answers": [
+        "BEACN"
+      ]
+    },
+    {
+      "url": "https://www.beacn.org/member-experience",
+      "site": "beacn.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-person-in-a-berkeley-consulting-club"
+      ],
+      "answers": [
+        "Alison Brooks"
+      ]
+    },
+    {
+      "url": "https://beam.berkeley.edu",
+      "site": "beam.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Berkeley Engineers and Mentors"
+      ]
+    },
+    {
+      "url": "https://begin.berkeley.edu/resources/berkeley-venture-capital/",
+      "site": "begin.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-startup-club"
+      ],
+      "answers": [
+        "Berkeley Venture Capital"
+      ]
+    },
+    {
+      "url": "https://begin.berkeley.edu/resources/free-ventures",
+      "site": "begin.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-club",
+        "clubs-berkeley-startup-club"
+      ],
+      "answers": [
+        "Free Ventures"
+      ]
+    },
+    {
+      "url": "https://berc.berkeley.edu/programs/berc-innovative-solutions",
+      "site": "berc.berkeley.edu",
+      "kind": "source+website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-consulting-club"
+      ],
+      "answers": [
+        "BIS Consulting Group"
+      ]
+    },
+    {
+      "url": "https://www.berkeleyanova.org",
+      "site": "berkeleyanova.org",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "ANova"
+      ]
+    },
+    {
+      "url": "https://www.berkeleybusinesssociety.com",
+      "site": "berkeleybusinesssociety.com",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club"
+      ],
+      "answers": [
+        "Berkeley Business Society"
+      ]
+    },
+    {
+      "url": "https://berkeleydbf.wordpress.com",
+      "site": "berkeleydbf.wordpress.com",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "AIAA Design/Build/Fly"
+      ]
+    },
+    {
+      "url": "https://www.berkeleyforum.org/",
+      "site": "berkeleyforum.org",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-club"
+      ],
+      "answers": [
+        "The Berkeley Forum"
+      ]
+    },
+    {
+      "url": "https://www.berkeleyhbsa.org/",
+      "site": "berkeleyhbsa.org",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-club"
+      ],
+      "answers": [
+        "Haas Business School Association"
+      ]
+    },
+    {
+      "url": "https://www.berkeleyinnovation.org/",
+      "site": "berkeleyinnovation.org",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-consulting-club",
+        "clubs-berkeley-tech-club",
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "Berkeley Innovation"
+      ]
+    },
+    {
+      "url": "https://www.berkeleyinnovation.org/about",
+      "site": "berkeleyinnovation.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-person-in-a-berkeley-consulting-club"
+      ],
+      "answers": [
+        "Adriana Alcasabas",
+        "Andrew Vu",
+        "Angela Luo",
+        "Dylan Hoan",
+        "Hailie Atkinson",
+        "Joyce Kwon",
+        "Karen Pham",
+        "Kayla Espinosa",
+        "Landy Manzanero",
+        "Maggie Kwee",
+        "Maple Leung",
+        "Nicholas Kim",
+        "Nikki Krishnan",
+        "Runn Kiriruangchai",
+        "Sophia Clancy",
+        "Tyson Gan",
+        "Vicky Xue"
+      ]
+    },
+    {
+      "url": "http://berkeleypns.weebly.com",
+      "site": "berkeleypns.weebly.com",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Pre-Nursing Society at Cal"
+      ]
+    },
+    {
+      "url": "https://www.berkeleyse.org",
+      "site": "berkeleyse.org",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Space Enterprise at Berkeley"
+      ]
+    },
+    {
+      "url": "https://bikebuilders.studentorg.berkeley.edu",
+      "site": "bikebuilders.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Bike Builders of Berkeley"
+      ]
+    },
+    {
+      "url": "https://bioehs.studentorg.berkeley.edu",
+      "site": "bioehs.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Bioengineering Honor Society"
+      ]
+    },
+    {
+      "url": "https://bioprinting.berkeley.edu",
+      "site": "bioprinting.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Bioprinting@Berkeley"
+      ]
+    },
+    {
+      "url": "https://blockchain.berkeley.edu/",
+      "site": "blockchain.berkeley.edu",
+      "kind": "website",
+      "status": "dead",
+      "http": 0,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-startup-club",
+        "clubs-berkeley-tech-club",
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "Blockchain at Berkeley"
+      ]
+    },
+    {
+      "url": "https://blockchain.studentorg.berkeley.edu/",
+      "site": "blockchain.studentorg.berkeley.edu",
+      "kind": "source",
+      "status": "dead",
+      "http": 0,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-startup-club",
+        "clubs-berkeley-tech-club",
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "Blockchain at Berkeley"
+      ]
+    },
+    {
+      "url": "https://bmes.berkeley.edu",
+      "site": "bmes.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Biomedical Engineering Society"
+      ]
+    },
+    {
+      "url": "https://btc.berkeley.edu",
+      "site": "btc.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Biofuels Technology Club"
+      ]
+    },
+    {
+      "url": "https://www.calbcec.com/",
+      "site": "calbcec.com",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-club",
+        "clubs-berkeley-consulting-club"
+      ],
+      "answers": [
+        "Business Careers in Entertainment Club"
+      ]
+    },
+    {
+      "url": "https://calblueprint.org/",
+      "site": "calblueprint.org",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-tech-club",
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "Blueprint"
+      ]
+    },
+    {
+      "url": "https://calblueprint.org/about",
+      "site": "calblueprint.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-person-in-a-berkeley-tech-club",
+        "clubs-person-in-codebase-blueprint-or-launchpad"
+      ],
+      "answers": [
+        "Abhi Bellapu",
+        "Ace Chen",
+        "Adam Kamal",
+        "Aditya Pawar",
+        "Aida Abay",
+        "Aiden Mathew",
+        "Aivant Goyal",
+        "Akshay Thakur",
+        "Albert Liu",
+        "Aleks Kamko",
+        "Alex Wang",
+        "Alice Deng",
+        "Alice Oh",
+        "Alice Zhao",
+        "Alison Dowski",
+        "Allan Wu",
+        "Alli Leong",
+        "Allison Hong",
+        "Ally Novales",
+        "Alton Zheng",
+        "Alvaro Ortiz",
+        "Amy Shan",
+        "Andi Halim",
+        "Andrei Tan",
+        "Andrew Millman",
+        "Andrew Wang",
+        "Andy Qin",
+        "Angeline Tu",
+        "Anh Vo",
+        "Ann James",
+        "Annie Huo",
+        "Annie Ro",
+        "Annie Wang",
+        "Annie Zheng",
+        "Anthony Huang",
+        "Anthony Sutardja",
+        "Anu Thirunarayanan",
+        "Arfa Momin",
+        "Arpan Pal",
+        "Ashley Kim",
+        "Ashley Nguyen",
+        "Asli Akalin",
+        "Atsunori Kakitani",
+        "Audrey Ku",
+        "Austin Wu",
+        "Avani Kulshreshtha",
+        "Avery Yip",
+        "Barbara Yang",
+        "Bhavita Peddi",
+        "Brenda Vuong",
+        "Brian Liou",
+        "Brian Wen",
+        "Bryanna Gavino",
+        "Buyankhuu Tsolmonkhuu",
+        "Byron Zhang",
+        "Calvin Chen",
+        "Calvin Dong",
+        "Carolyn Zhuang",
+        "Carys Atmodjo",
+        "Casey Lei",
+        "Casey Takahashi",
+        "Cassandra Melax",
+        "Catherine Tan",
+        "Cathleen Jia",
+        "Cecilia Gao",
+        "Celine Choi",
+        "Charles Ming",
+        "Charles Xue",
+        "Charlotte Law",
+        "Chelsy Zhu",
+        "Chen-Chen Huo",
+        "Christopher Grey",
+        "Christopher Torres",
+        "Chuning Shang",
+        "Cindy Zhang",
+        "Claire Lin",
+        "Claire Wang",
+        "Cody Garcia",
+        "Creighton Tucker",
+        "Danashi Messele",
+        "Daniel Li",
+        "Danielle Wong",
+        "David Qing",
+        "Deena Sun",
+        "Deepak Warrier",
+        "Derrick Mar",
+        "Dhruva Bhat",
+        "Dion Chia",
+        "Divi Schmidt",
+        "Dylan Toh",
+        "Eileen Liu",
+        "Elizabeth Lin",
+        "Elizabeth Wu",
+        "Emily Markova",
+        "Emily Peng",
+        "Emily Sunaryo",
+        "Emily Zhong",
+        "Emma Stephan",
+        "Eric Chang",
+        "Eric Liang",
+        "Eric Shen",
+        "Erica Yin",
+        "Erin Song",
+        "Esha Bansiya",
+        "Esther Lee",
+        "Ethan Auyeung",
+        "Ethan Chiou",
+        "Ethan Gu",
+        "Ethan Lee",
+        "Ethan Tam",
+        "Evan Quan",
+        "Fang Shuo Deng",
+        "Florence Lau",
+        "Folasade Oloye",
+        "Franco Monterrosa",
+        "Frederick Kim",
+        "Gabe Tiu",
+        "Garrett Tan",
+        "Gibson Chu",
+        "Grace Ng",
+        "Grace Noh",
+        "Grant Kalasky",
+        "Gregoria Millensifer",
+        "Greta Huang",
+        "Haeum Lee",
+        "Harrison Tsai",
+        "Helen Che",
+        "Howard Chen",
+        "Inaya Yusuf",
+        "Iris Hou",
+        "Iris Myung",
+        "Isaiah Yoon",
+        "Ivee Zhou",
+        "Jacob Kim",
+        "Jae Ryoo",
+        "James Gersbach",
+        "Jared Keating",
+        "Jason Bao",
+        "Jason Wang",
+        "Jason Won",
+        "Jason Xie",
+        "Jay Kudva",
+        "Jeannine Ruiz",
+        "Jeff Gong",
+        "Jemma Kwak",
+        "Jen Hoang",
+        "Jenny Jiang",
+        "Jessica Lin",
+        "Jessica Shen",
+        "Jesslyn Ruswan",
+        "Jimmy Liu",
+        "Jinkang Fang",
+        "Jinsu Elhance",
+        "Joelene Latief",
+        "Joey Pereira",
+        "John Du",
+        "Johnathan Zhou",
+        "Jonathan Chu",
+        "Jordeen Chang",
+        "Joshua Chou",
+        "Joshua Huang",
+        "Joy Dong",
+        "Joyce Guo",
+        "Julian Kung",
+        "Justin Fu",
+        "Justin Keyo",
+        "Justin Lee",
+        "Justin Mi",
+        "Justin Xue",
+        "Kabir Goel",
+        "Kaleen Chen",
+        "Karina Nguyen",
+        "Katy Nguyen",
+        "Kelly Hu",
+        "Kelsey Lam",
+        "Ken Chen",
+        "Kenneth Lien",
+        "Kenneth Martinez",
+        "Kenneth Steele",
+        "Kenny Chi",
+        "Kevin Cai",
+        "Kevin Deguzman",
+        "Kevin Gong",
+        "Kevin Li",
+        "Kevin Shieh",
+        "Kevin Solorio",
+        "Kevin Wu",
+        "Kevin Yamashita",
+        "Kyle Hua",
+        "Kyle Ramachandran",
+        "Kyrene Tam",
+        "Liana Kong",
+        "Lois Chang",
+        "Lucas Han",
+        "Lucas Ng",
+        "Lucy Song",
+        "Madison Lee",
+        "Manaal Siddiqui",
+        "Manya Dhingra",
+        "Marcos Hernandez",
+        "Maria Terrenal",
+        "Mark Miyashita",
+        "Max Wolffe",
+        "Melissa Co",
+        "Melissa Huang",
+        "Melissa Liu",
+        "Melody Wei",
+        "Mia Chou",
+        "Micah Carroll",
+        "Micah Yong",
+        "Michael Do",
+        "Michelle Chow",
+        "Michelle Kwon",
+        "Miha Bhaskaran",
+        "Mike Morales",
+        "Monique Mabasa Cheng",
+        "Mukil Loganathan",
+        "Myles Domingo",
+        "Nataliia Kulieshova",
+        "Nathan Huynh",
+        "Nathan Tam",
+        "Neel Somani",
+        "Neha Hussain",
+        "Nerissa Hsieh",
+        "Nhi Quach",
+        "Nick Wong",
+        "Nikhil Narayen",
+        "Nikita Rau",
+        "Niranjana Sankar",
+        "Nishant Desai",
+        "Nishat Kazi",
+        "Nishka Jain",
+        "Noah Alcus",
+        "Noah Gilmore",
+        "Noah Hernandez",
+        "Noel Moldvai",
+        "Pamela Hu",
+        "Peter Veerman",
+        "Philip Park",
+        "Philip Ye",
+        "Phoebe Li",
+        "Piper Yu",
+        "Pooja Nagpal",
+        "Pragya Kallanagoudar",
+        "Pranav Sant",
+        "Quinn Romanek",
+        "Quinton Dang",
+        "Rachael Chen",
+        "Rachel He",
+        "Rahi Hazra",
+        "Rohin Juneja",
+        "Ronald Li",
+        "Ronnie Beggs",
+        "Saahil Sukhija",
+        "Sai Tunguturu",
+        "Sam Lau",
+        "Sameera Vemulapalli",
+        "Sami Oh",
+        "Samuel Hudson",
+        "Sandra Zavala",
+        "Sarah Mou",
+        "Sarah Peng",
+        "Sauhard Jain",
+        "Selene Huang",
+        "Shannon Bonet",
+        "Shannon Chu",
+        "Shannon Hong",
+        "Shreya Shanbhag",
+        "Sofia Howard-Jimenez",
+        "Sonia Yang",
+        "Sonja Johanson",
+        "Soo Song",
+        "Spring Ma",
+        "Stefania Gherca",
+        "Stephanie Wong",
+        "Stephen Hung",
+        "Steve Shi",
+        "Steven Huang",
+        "Steven Zheng",
+        "Suhas Rao",
+        "Suraj Rao",
+        "Susan Lin",
+        "Sydney Bui",
+        "Tanay Pant",
+        "Tanthai Pongstien",
+        "Tanya Krishan",
+        "Tao Ong",
+        "Thu Nguyen",
+        "Tiffany Wang",
+        "Tommy Poa",
+        "Tony Wu",
+        "Tony Yang",
+        "Torin Nayak",
+        "Tricia Fu",
+        "Unzi Park",
+        "Vanessa Ng",
+        "Varun Rau",
+        "Vivek Raghuram",
+        "Vivian Yao",
+        "Warren Shen",
+        "Wenhao Yu",
+        "Will Tang",
+        "William Huang",
+        "William Lin",
+        "Wilson Wang",
+        "Wonjun Jeong",
+        "Yash Saswade",
+        "Ying Luo",
+        "Yulin Li"
+      ]
+    },
+    {
+      "url": "http://www.calclubvball.com",
+      "site": "calclubvball.com",
+      "kind": "website",
+      "status": "blocked",
+      "http": 530,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Volleyball - Men's"
+      ]
+    },
+    {
+      "url": "https://www.calhacks.io/",
+      "site": "calhacks.io",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-startup-club",
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "Cal Hacks"
+      ]
+    },
+    {
+      "url": "https://www.callaunchpad.org/",
+      "site": "callaunchpad.org",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-startup-club",
+        "clubs-berkeley-tech-club",
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "Launchpad"
+      ]
+    },
+    {
+      "url": "https://www.callaunchpad.org/about",
+      "site": "callaunchpad.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-person-in-a-berkeley-tech-club",
+        "clubs-person-in-codebase-blueprint-or-launchpad"
+      ],
+      "answers": [
+        "Abhi Nambiar",
+        "Abhishek Dandekar",
+        "Aditya Anantaraman",
+        "Alena Subach",
+        "Anaisha Das",
+        "Andrea Dao",
+        "Andy Peng",
+        "Anika Bhandarkar",
+        "Aniket Mittal",
+        "Annie Zhang",
+        "Arz Bshara",
+        "Caden Li",
+        "Carter Capetz",
+        "Catherine Zhang",
+        "Charmi Buddaluru",
+        "David Kim",
+        "Devin Mills Fitzpatrick",
+        "Dhilen Mistry",
+        "Divit Rawal",
+        "Dominic Bankovitch",
+        "Emilio Rafael Calderón de la Torre",
+        "Erica Liu",
+        "Haasini Paparaju",
+        "Heng Yang",
+        "Indraja Babu",
+        "Ishir Garg",
+        "Jesslyn Gunadi",
+        "Jiawei Tang",
+        "Kathryn Sun",
+        "Manav Aggarwal",
+        "Marla Tumenjargal",
+        "Mischa Mikami",
+        "Mohul Shukla",
+        "Neel Kolhe",
+        "Neha Ravikumar",
+        "Neil Saji",
+        "Oliver Chen",
+        "Pranav Subbarayan",
+        "Preena Maruthavelu",
+        "Rohan Gopalam",
+        "Ronak Lal Sinha",
+        "Rushil Saraf",
+        "Saksham Jain",
+        "Sania Bidurukontam",
+        "Spencer Kim",
+        "Sunith Vallabhaneni",
+        "Vikram Bhamre",
+        "Xuan Zhang",
+        "Zoya Brahimzadeh"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/academyofgeotechnicalengineering",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Academy of Geotechnical Engineering at Berkeley"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/badmintonclubatberkeley",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Badminton"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/berkeleymedicaljournal",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Berkeley Medical Journal"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/berkeleytennisassociation",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Tennis"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/blackadvocatesforequityinhealth",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Black Advocates for Equity in Health"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/calboxing",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Boxing"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/calclubbaseball",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Baseball"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/calclubgolf",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Golf"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/calclubsoftball",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Softball"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/calfigureskating",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Figure Skating"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/californiaicehockey",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Ice Hockey"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/callightweightrowing",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Lightweight Rowing"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/calmensclublacrosse",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Lacrosse - Men's"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/calmensclubsoccer",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Soccer - Men's"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/calmensclubwaterpolo",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Water Polo - Men's"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/calmensultimate",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Ultimate - Men's"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/caltabletennis",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Table Tennis"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/caltriathlon",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Triathlon"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/calwomensclublacrosse",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Lacrosse - Women's"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/calwomensclubsoccer",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Soccer - Women's"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/calwomensclubwaterpolo",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Water Polo - Women's"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/calwomensrugby",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Rugby - Women's"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/codethechange",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "Code the Change"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/fencing",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Fencing"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/globalhealthbrigadesatberk",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Global Health Brigades",
+        "Global Public Health Brigades"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/globemed",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "GlobeMed"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/haasconsultingclub",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-consulting-club"
+      ],
+      "answers": [
+        "Haas Consulting Club"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/minoritiesinhealthconference",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Minorities in Health Conference"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/phalanxconsulting",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-consulting-club",
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Phalanx"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/pih-engage-berkeley",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Partners In Health Engage Berkeley"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/theperiodprojectatberkeley",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "The Period Project"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/unitedforhealthberkeley",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "United for Health"
+      ]
+    },
+    {
+      "url": "https://callink.berkeley.edu/organization/womensclubvolleyball",
+      "site": "callink.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Volleyball - Women's"
+      ]
+    },
+    {
+      "url": "https://calsol.berkeley.edu",
+      "site": "calsol.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "CalSol"
+      ]
+    },
+    {
+      "url": "https://chemecar.studentorg.berkeley.edu",
+      "site": "chemecar.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "ChemE Car"
+      ]
+    },
+    {
+      "url": "https://www.cmgstrategyconsulting.com/",
+      "site": "cmgstrategyconsulting.com",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-consulting-club"
+      ],
+      "answers": [
+        "CMG Strategy Consulting"
+      ]
+    },
+    {
+      "url": "https://codebase.studentorg.berkeley.edu",
+      "site": "codebase.studentorg.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-consulting-club",
+        "clubs-berkeley-startup-club",
+        "clubs-berkeley-tech-club",
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "Codebase"
+      ]
+    },
+    {
+      "url": "https://codebase.studentorg.berkeley.edu/",
+      "site": "codebase.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-consulting-club",
+        "clubs-berkeley-startup-club",
+        "clubs-berkeley-tech-club",
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "Codebase"
+      ]
+    },
+    {
+      "url": "https://codebase.studentorg.berkeley.edu/about/",
+      "site": "codebase.studentorg.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-person-in-a-berkeley-tech-club",
+        "clubs-person-in-codebase-blueprint-or-launchpad"
+      ],
+      "answers": [
+        "Abhishyant Khare",
+        "Adam Hacker",
+        "Adelina Chau",
+        "Albert Gonzales",
+        "Anamika Bawa",
+        "Angie Zhu",
+        "Ani Pai",
+        "Anika Sikka",
+        "Annabella Nguyen",
+        "Anthony Lu",
+        "Arianne de Guzman",
+        "Arjun Mathu",
+        "Ashwarye Yadav",
+        "Ben Pham",
+        "Brandon Wu",
+        "Brian Santoso",
+        "Christian Tomas Ocampo",
+        "Christy Huang",
+        "Connie Shi",
+        "Connor Lien",
+        "Deven Mittal",
+        "Dominic Charles",
+        "Dylan Nguyen",
+        "Eleyn Xiong",
+        "Emily Su",
+        "Ethelyn Huang",
+        "Eugene Cho",
+        "Eugene Han",
+        "Evelyn Salazar",
+        "Francesca Song",
+        "Frederic Wu",
+        "Frida Arriaga",
+        "Gargi Deshpande",
+        "Habeeb Tiamiyu",
+        "Irene Chung",
+        "Isael Larios",
+        "Jaansi Parsa",
+        "Jc Sun",
+        "Joel Cisneros",
+        "Jonny Luo",
+        "Justin Hong",
+        "Kalea Chu",
+        "Kate Yang",
+        "Kathleen Kong",
+        "Kathleen Zhu",
+        "Katia Jacoby",
+        "Kenneth Llontop",
+        "Kenny Chen",
+        "Kieron Ong",
+        "Kinton Duong",
+        "Kourosh Salahi",
+        "Lang Tran",
+        "Laryn Qi",
+        "Laura Guo",
+        "Lizbeth Torres Madrigal",
+        "Manya Sinvhal",
+        "María Fernanda Romano Silva",
+        "Michael Liu",
+        "Miguel Contreras",
+        "Nishant Malpani",
+        "Nitya Bhartiya",
+        "Parth Chhabra",
+        "Parth Shah",
+        "Patrick Mendoza",
+        "Rachel Hu",
+        "Renata Martinez Camargo",
+        "Ria Sethi",
+        "Rithu Paramesh",
+        "Ritik Sinha",
+        "Ruhi Batchu",
+        "Ryan Zhao",
+        "Sahil Thakur",
+        "Samion Suwito",
+        "SangJun Lee",
+        "Sashank Balusu",
+        "Shweta Surendar",
+        "Sophia Carazo-Ortiz",
+        "Sriya Sthanikam",
+        "Stephanie Xiao",
+        "Surbhi Jain",
+        "Taran Brown",
+        "Tayler Nguyen",
+        "Valerie Eng",
+        "Vedanth Aggarwal",
+        "William Zeng",
+        "William Zhou",
+        "Wynston Phan",
+        "Yash Thapliyal",
+        "Zaid Mamsa"
+      ]
+    },
+    {
+      "url": "https://codeology.studentorg.berkeley.edu/",
+      "site": "codeology.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "Codeology"
+      ]
+    },
+    {
+      "url": "https://concretecanoe.studentorg.berkeley.edu",
+      "site": "concretecanoe.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "dead",
+      "http": 0,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Concrete Canoe"
+      ]
+    },
+    {
+      "url": "https://coreconsulting.studentorg.berkeley.edu/",
+      "site": "coreconsulting.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-consulting-club"
+      ],
+      "answers": [
+        "Core Consulting Group"
+      ]
+    },
+    {
+      "url": "http://crberkeley.org",
+      "site": "crberkeley.org",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Combat Robotics at Berkeley"
+      ]
+    },
+    {
+      "url": "https://www.cskickstart.com",
+      "site": "cskickstart.com",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "Computer Science KickStart"
+      ]
+    },
+    {
+      "url": "https://csmentors.berkeley.edu",
+      "site": "csmentors.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "Computer Science Mentors"
+      ]
+    },
+    {
+      "url": "https://www.csua.berkeley.edu",
+      "site": "csua.berkeley.edu",
+      "kind": "source",
+      "status": "dead",
+      "http": 0,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "Computer Science Undergraduate Association"
+      ]
+    },
+    {
+      "url": "https://csua.org/",
+      "site": "csua.org",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "Computer Science Undergraduate Association"
+      ]
+    },
+    {
+      "url": "https://www.cycberkeley.org/",
+      "site": "cycberkeley.org",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-consulting-club"
+      ],
+      "answers": [
+        "Consult Your Community"
+      ]
+    },
+    {
+      "url": "https://www.cycberkeley.org/meet-us-1",
+      "site": "cycberkeley.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-person-in-a-berkeley-consulting-club"
+      ],
+      "answers": [
+        "Arin Kadakia",
+        "Naomi Chyu",
+        "Noam Tal",
+        "Sanjana Kolar",
+        "Svanik Garg",
+        "Tanya Anand",
+        "Vishwa Paruchuri"
+      ]
+    },
+    {
+      "url": "https://cycling.berkeley.edu",
+      "site": "cycling.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Cycling"
+      ]
+    },
+    {
+      "url": "https://dec.studentorg.berkeley.edu",
+      "site": "dec.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "Design Engineering Collaborative"
+      ]
+    },
+    {
+      "url": "https://dec.studentorg.berkeley.edu/about.html",
+      "site": "dec.studentorg.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "Design Engineering Collaborative"
+      ]
+    },
+    {
+      "url": "http://delta.studentorg.berkeley.edu/team/",
+      "site": "delta.studentorg.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-person-in-a-berkeley-consulting-club"
+      ],
+      "answers": [
+        "Adam Hacker",
+        "Alexa Jones",
+        "Alexa Zhang",
+        "Allison Hsu",
+        "Ambre Macaire",
+        "Angad Bhargav",
+        "Anika Giri",
+        "Anissa Yu",
+        "Ashwarye Yadav",
+        "Ava Shah",
+        "Christopher Park",
+        "Deeksha Vaidyanathan",
+        "Drew Shyffer",
+        "Estefanía Aphang",
+        "Ethan Varghese",
+        "Haasini Paparaju",
+        "Jaansi Parsa",
+        "Joyce Kei",
+        "Kelley Liang",
+        "Kinton Duong",
+        "Maahir Sachdev",
+        "Mahit Namburu",
+        "Mateo Rissman",
+        "Matthew Palmer",
+        "Mira Joshi",
+        "Mohammed Jasim",
+        "Neel Noronha",
+        "Nishanth Kairamkonda",
+        "Nithya Appannagaari",
+        "Pragya Thakur",
+        "Priya Patel",
+        "Radhika Goyal",
+        "Raghav Aggarwal",
+        "Raniya Khan",
+        "Ren Colley",
+        "Richa Wairagade",
+        "Sara Farnoush",
+        "Sarah Liang",
+        "Shreya Dinesh",
+        "Tanay Joshi",
+        "Tanvi Ravilla",
+        "Tejas Prakash",
+        "Yagya Dhingra",
+        "Yogini Vazirani",
+        "Zack Berger"
+      ]
+    },
+    {
+      "url": "https://delta.studentorg.berkeley.edu/",
+      "site": "delta.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-consulting-club",
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "Delta Consulting"
+      ]
+    },
+    {
+      "url": "https://delta.studentorg.berkeley.edu/about/",
+      "site": "delta.studentorg.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-consulting-club",
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "Delta Consulting"
+      ]
+    },
+    {
+      "url": "https://designatberkeley.substack.com/p/design-clubs-at-berkeley-5e5",
+      "site": "designatberkeley.substack.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-consulting-club",
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "Invention Corps of Berkeley"
+      ]
+    },
+    {
+      "url": "https://dfa.studentorg.berkeley.edu",
+      "site": "dfa.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "Design for America"
+      ]
+    },
+    {
+      "url": "https://dfa.studentorg.berkeley.edu/",
+      "site": "dfa.studentorg.berkeley.edu",
+      "kind": "source",
+      "status": "dead",
+      "http": 0,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "Design for America"
+      ]
+    },
+    {
+      "url": "https://www.diversatech.org/",
+      "site": "diversatech.org",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-consulting-club",
+        "clubs-berkeley-tech-club",
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "DiversaTech"
+      ]
+    },
+    {
+      "url": "https://dssberkeley.com/",
+      "site": "dssberkeley.com",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-tech-club",
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "Data Science Society"
+      ]
+    },
+    {
+      "url": "https://www.dssberkeley.org/about",
+      "site": "dssberkeley.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-person-in-a-berkeley-tech-club"
+      ],
+      "answers": [
+        "Aniruthan Ravisankar",
+        "Annabel Liu",
+        "Hitha Varganti",
+        "Lauren Henderson",
+        "Luis Flores",
+        "Manav Kumar",
+        "Nathan Tran",
+        "Rakshan Reddy",
+        "Sabrina Tang",
+        "Sameer Rahman",
+        "Sean Li",
+        "Shawn Rainer-Morton"
+      ]
+    },
+    {
+      "url": "https://dwx.studentorg.berkeley.edu",
+      "site": "dwx.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "blocked",
+      "http": 500,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-dance-team"
+      ],
+      "answers": [
+        "Danceworx"
+      ]
+    },
+    {
+      "url": "https://eecs.berkeley.edu/people/students-2/organizations/",
+      "site": "eecs.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-startup-club",
+        "clubs-berkeley-tech-club",
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "ANova",
+        "Association of Women in EE & CS",
+        "BERKE1337",
+        "Blueprint",
+        "Cal Hacks",
+        "Cloud at Cal",
+        "Code the Change",
+        "Codeology",
+        "Computer Science KickStart",
+        "Computer Science Mentors",
+        "Data Science Society",
+        "Eta Kappa Nu",
+        "FEMTech",
+        "Formula Electric at Berkeley",
+        "Game Design and Development Club",
+        "Generative AI at Berkeley",
+        "Hackers at Berkeley",
+        "Mobile Developers of Berkeley",
+        "Neurotech@Berkeley",
+        "Open Computing Facility",
+        "Philosophy of Computation at Berkeley",
+        "Pioneers in Engineering",
+        "Robotics@Berkeley",
+        "Space Enterprise at Berkeley",
+        "Space Technologies at Cal",
+        "UC Berkeley Undergraduate Graphics Group",
+        "Undergraduate Group for Theoretical Computer Science",
+        "Unmanned Aerial Vehicles at Berkeley",
+        "Upsilon Pi Epsilon",
+        "Women in Computer Science and Electrical Engineering"
+      ]
+    },
+    {
+      "url": "https://www.empowered.org/Public-Health-Brigades-at-UC-Berkeley",
+      "site": "empowered.org",
+      "kind": "source",
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Global Public Health Brigades"
+      ]
+    },
+    {
+      "url": "https://enabletech.studentorg.berkeley.edu",
+      "site": "enabletech.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "EnableTech"
+      ]
+    },
+    {
+      "url": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/",
+      "site": "engineering.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "AIAA Design/Build/Fly",
+        "AREMA at Berkeley",
+        "ASCE Sustainable Solutions",
+        "Academy of Geotechnical Engineering at Berkeley",
+        "Aerospace SAE",
+        "American Nuclear Society",
+        "American Society of Civil Engineers",
+        "Berkeley Engineers and Mentors",
+        "Berkeley M.E.T. Student Board",
+        "Bike Builders of Berkeley",
+        "Bioengineering Honor Society",
+        "Biomedical Engineering Society",
+        "Black Engineering and Science Student Association",
+        "Cal Environmental Team",
+        "Cal Seismic Design Team",
+        "CalSol",
+        "ChemE Car",
+        "Chi Epsilon",
+        "Combat Robotics at Berkeley",
+        "Concrete Canoe",
+        "Construction Competition Team",
+        "EnableTech",
+        "Engineering Student Council",
+        "Engineers Without Borders",
+        "Eta Kappa Nu",
+        "Extended Reality @ Berkeley",
+        "Formula Electric at Berkeley",
+        "GeoWall at Berkeley",
+        "Hispanic Engineers and Scientists",
+        "IEEE Student Branch",
+        "Institute of Industrial and Systems Engineers",
+        "Institute of Transportation Engineers at Berkeley",
+        "Muslim Tech Collaborative",
+        "NewSpace@Berkeley",
+        "Open Computing Facility",
+        "Out in STEM",
+        "Pilipinx Association of Scientists, Architects, and Engineers",
+        "Pioneers in Engineering",
+        "Society of Engineering Sciences",
+        "Society of Engineers, Scientists, and Entrepreneurs",
+        "Society of Women Engineers",
+        "Space Enterprise at Berkeley",
+        "Space Technologies and Rocketry",
+        "Space Technologies at Cal",
+        "Steel Bridge Competition Team",
+        "Tau Beta Pi",
+        "Timber Strong",
+        "Transportation Team at Berkeley",
+        "Underwater Robotics at Berkeley",
+        "Unmanned Aerial Vehicles at Berkeley",
+        "iGEM at Berkeley"
+      ]
+    },
+    {
+      "url": "https://www.entrepreneursatberkeley.com",
+      "site": "entrepreneursatberkeley.com",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-startup-club"
+      ],
+      "answers": [
+        "Entrepreneurs at Berkeley"
+      ]
+    },
+    {
+      "url": "https://equestrian.berkeley.edu",
+      "site": "equestrian.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Equestrian"
+      ]
+    },
+    {
+      "url": "https://esc.studentorg.berkeley.edu",
+      "site": "esc.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Engineering Student Council"
+      ]
+    },
+    {
+      "url": "https://esc.studentorg.berkeley.edu/clubs.html",
+      "site": "esc.studentorg.berkeley.edu",
+      "kind": "source",
+      "status": "dead",
+      "http": 0,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "American Society of Mechanical Engineers",
+        "Association of Women in EE&CS",
+        "Biofuels Technology Club",
+        "Bioprinting@Berkeley",
+        "Sustainable Housing at California"
+      ]
+    },
+    {
+      "url": "https://ev.studentorg.berkeley.edu",
+      "site": "ev.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club",
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "Formula Electric at Berkeley"
+      ]
+    },
+    {
+      "url": "https://ewb.studentorg.berkeley.edu",
+      "site": "ewb.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Engineers Without Borders"
+      ]
+    },
+    {
+      "url": "https://foresight.studentorg.berkeley.edu",
+      "site": "foresight.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Foresight Pre-Optometry Club"
+      ]
+    },
+    {
+      "url": "https://www.freeventures.org/",
+      "site": "freeventures.org",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-club",
+        "clubs-berkeley-startup-club"
+      ],
+      "answers": [
+        "Free Ventures"
+      ]
+    },
+    {
+      "url": "https://fsae.studentorg.berkeley.edu",
+      "site": "fsae.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Berkeley Formula Racing (Formula SAE)"
+      ]
+    },
+    {
+      "url": "https://fsae.studentorg.berkeley.edu/about",
+      "site": "fsae.studentorg.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Berkeley Formula Racing (Formula SAE)"
+      ]
+    },
+    {
+      "url": "https://gamedesign.studentorg.berkeley.edu",
+      "site": "gamedesign.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "Game Design and Development Club"
+      ]
+    },
+    {
+      "url": "https://geowall.studentorg.berkeley.edu",
+      "site": "geowall.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "GeoWall at Berkeley"
+      ]
+    },
+    {
+      "url": "https://gmb.studentorg.berkeley.edu",
+      "site": "gmb.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "blocked",
+      "http": 500,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Global Medical Brigades"
+      ]
+    },
+    {
+      "url": "https://gmb.studentorg.berkeley.edu/",
+      "site": "gmb.studentorg.berkeley.edu",
+      "kind": "source",
+      "status": "blocked",
+      "http": 500,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Global Medical Brigades"
+      ]
+    },
+    {
+      "url": "https://grc.studentorg.berkeley.edu/",
+      "site": "grc.studentorg.berkeley.edu",
+      "kind": "source+website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-consulting-club"
+      ],
+      "answers": [
+        "Global Research and Consulting"
+      ]
+    },
+    {
+      "url": "https://haas.berkeley.edu/undergrad/community/blog/posts/inclusivity-is-in-women-on-wall-street-at-berkeley-redefines-excellence/",
+      "site": "haas.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-club"
+      ],
+      "answers": [
+        "Women on Wall Street at Berkeley"
+      ]
+    },
+    {
+      "url": "https://haas.berkeley.edu/undergrad/community/blog/posts/nextgen-consulting-a-club-spotlight/",
+      "site": "haas.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-consulting-club"
+      ],
+      "answers": [
+        "NextGen Consulting"
+      ]
+    },
+    {
+      "url": "https://haas.berkeley.edu/undergrad/student-experience/student-government-organizations/",
+      "site": "haas.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-club",
+        "clubs-berkeley-consulting-club",
+        "clubs-berkeley-startup-club"
+      ],
+      "answers": [
+        "Berkeley Women in Business",
+        "Chris Kindness Club",
+        "Diversity and Inclusion in Real Estate",
+        "Entrepreneurs at Berkeley",
+        "Haas Business School Association",
+        "Haas Undergrad Black Business Association",
+        "ImagiCal",
+        "Latin Business Student Association",
+        "Middle Eastern Business Association",
+        "Muslims of Haas",
+        "Partnership for Pre-Professional Pilipinxs",
+        "Pride Business Association",
+        "Roots Consulting",
+        "The Berkeley Forum"
+      ]
+    },
+    {
+      "url": "https://hackberkeley.org/about",
+      "site": "hackberkeley.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-person-in-a-berkeley-tech-club"
+      ],
+      "answers": [
+        "Abby Li",
+        "Allen Hsieh",
+        "Allison Lin",
+        "Allison Wang",
+        "Angel Li",
+        "Angela Ye",
+        "Audrey Tai",
+        "Carl Djapardi",
+        "Charlie Huang",
+        "Collin Hargreaves",
+        "Edward Kim",
+        "Edward Lin",
+        "Eric Cao",
+        "Gary Sun",
+        "Ian Liu",
+        "Jane Dong",
+        "Jay Chong",
+        "Jeffrey Gong",
+        "Jessenia Chan",
+        "Jessica Chiu",
+        "Justin Zhang",
+        "Kaden Huang",
+        "Kelly Yang",
+        "Kiana Yassini",
+        "Kylie Marcisz",
+        "Lanna Xiao",
+        "Luke To",
+        "Mauricio Yeverino Penunuri",
+        "Nastasia Golembusch",
+        "Nathan Rhee",
+        "Neha Gopal",
+        "Nicole Lee",
+        "Ricardo Escalante",
+        "Rodin Luo",
+        "Rosy Sun",
+        "Saanvi Gunukula",
+        "Sasha Murakawa",
+        "Shahene Chaouachi",
+        "Sheina Pribadi",
+        "Sophia Choi",
+        "Stephanie Xia",
+        "Sumin Cho",
+        "Trinity Nguyen",
+        "Victor Hui",
+        "Victor Pham",
+        "Xiangting Ren",
+        "Yara Abu Saude",
+        "Yutong Cui"
+      ]
+    },
+    {
+      "url": "https://hackersatberkeley.com/",
+      "site": "hackersatberkeley.com",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "Hackers at Berkeley"
+      ]
+    },
+    {
+      "url": "https://hackersatberkeley.com/about.html",
+      "site": "hackersatberkeley.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-person-in-a-berkeley-tech-club"
+      ],
+      "answers": [
+        "Aakash Adesara",
+        "Amit Talreja",
+        "Archita Jain",
+        "Asena Yildiz",
+        "Ingrid Wu",
+        "Jackson Stogel",
+        "Jessie Yang",
+        "Kevin Tran",
+        "Legeng Liu",
+        "Luke Brody",
+        "Lulu Wang",
+        "Maitri Shah",
+        "Nate Young",
+        "Netra Sathe"
+      ]
+    },
+    {
+      "url": "https://www.hercampus.com/school/uc-berkeley/afx-showcase/",
+      "site": "hercampus.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-dance-team"
+      ],
+      "answers": [
+        "AFX"
+      ]
+    },
+    {
+      "url": "https://hes.studentorg.berkeley.edu",
+      "site": "hes.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Hispanic Engineers and Scientists"
+      ]
+    },
+    {
+      "url": "https://hkn.eecs.berkeley.edu",
+      "site": "hkn.eecs.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club",
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "Eta Kappa Nu"
+      ]
+    },
+    {
+      "url": "https://hkn.eecs.berkeley.edu/about/officers",
+      "site": "hkn.eecs.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-person-in-a-berkeley-tech-club"
+      ],
+      "answers": [
+        "Aarav Singh",
+        "Aditya Chandrasekhar",
+        "Alex Mehta",
+        "Alice Kuznetsov",
+        "Alok Thakrar",
+        "Andrew Seymour",
+        "Andrew Zhou",
+        "Ansh Shah",
+        "Brent Lee",
+        "Bryce Lim",
+        "Christopher Hoang",
+        "Courtney Langdon",
+        "Daniel Lief",
+        "Deepinder Mann",
+        "Divij Muthu",
+        "Doris Chiang",
+        "Ethan Harrison",
+        "Grant Liu",
+        "Harrison Katz",
+        "Kinjal Govil",
+        "Kourosh Salahi",
+        "Neel Gajare",
+        "Ramit Goyal",
+        "Rick Yang",
+        "Rohan Juneja",
+        "Ryan Lee",
+        "Ryan Trinh",
+        "Sahir Tandon",
+        "Shankar Subramaniam",
+        "Sherry Luo",
+        "Shrivalli Addepally",
+        "Siwoo Chung",
+        "Sriya Kalyan",
+        "Subhash Prasad",
+        "Tavisha Patel",
+        "Vijay Sharma",
+        "William Wu",
+        "Xiao Zhang",
+        "Yuxiang Tian",
+        "Zach Szeto"
+      ]
+    },
+    {
+      "url": "https://ieee.berkeley.edu",
+      "site": "ieee.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "IEEE Student Branch"
+      ]
+    },
+    {
+      "url": "https://igem.studentorg.berkeley.edu",
+      "site": "igem.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "iGEM at Berkeley"
+      ]
+    },
+    {
+      "url": "https://iise.berkeley.edu",
+      "site": "iise.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Institute of Industrial and Systems Engineers"
+      ]
+    },
+    {
+      "url": "https://innovativedesign.club",
+      "site": "innovativedesign.club",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-tech-club",
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "Innovative Design"
+      ]
+    },
+    {
+      "url": "https://innovativedesign.club/teams",
+      "site": "innovativedesign.club",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-person-in-a-berkeley-tech-club"
+      ],
+      "answers": [
+        "Alex Tangpan",
+        "Christiana Mendoza",
+        "Daniel Park",
+        "Elaine Zhang",
+        "Emma Nakaoka",
+        "Jae Kim",
+        "Khushi Goel",
+        "Lily Yan",
+        "Sarah Kim",
+        "Vitalii Pavlenko",
+        "Zizou Desai"
+      ]
+    },
+    {
+      "url": "https://inventioncorps.org",
+      "site": "inventioncorps.org",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-consulting-club",
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "Invention Corps of Berkeley"
+      ]
+    },
+    {
+      "url": "https://ite.studentorg.berkeley.edu",
+      "site": "ite.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "blocked",
+      "http": 503,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Institute of Transportation Engineers at Berkeley"
+      ]
+    },
+    {
+      "url": "https://jacobsinstitute.berkeley.edu/student_community/berkeley-innovation/",
+      "site": "jacobsinstitute.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-consulting-club",
+        "clubs-berkeley-tech-club",
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "Berkeley Innovation"
+      ]
+    },
+    {
+      "url": "https://jacobsinstitute.berkeley.edu/student_community/innovative-design/",
+      "site": "jacobsinstitute.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-tech-club",
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "Innovative Design"
+      ]
+    },
+    {
+      "url": "https://katava.squarespace.com/",
+      "site": "katava.squarespace.com",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-club"
+      ],
+      "answers": [
+        "Berkeley Women in Business"
+      ]
+    },
+    {
+      "url": "https://launchpad.studentorg.berkeley.edu",
+      "site": "launchpad.studentorg.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-startup-club",
+        "clubs-berkeley-tech-club",
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "Launchpad"
+      ]
+    },
+    {
+      "url": "https://life.berkeley.edu/consulting-clubs-101-find-your-fit/",
+      "site": "life.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-club",
+        "clubs-berkeley-consulting-club",
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "180 Degrees Consulting",
+        "Business Careers in Entertainment Club",
+        "Haas Consulting Club",
+        "Phalanx"
+      ]
+    },
+    {
+      "url": "https://life.berkeley.edu/pilipino-association-for-health-careers",
+      "site": "life.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Pilipino Association for Health Careers"
+      ]
+    },
+    {
+      "url": "https://linktr.ee/berkeleyamsa",
+      "site": "linktr.ee",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "American Medical Student Association"
+      ]
+    },
+    {
+      "url": "https://linktr.ee/berkeleygenai",
+      "site": "linktr.ee",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "Generative AI at Berkeley"
+      ]
+    },
+    {
+      "url": "https://linktr.ee/berkeleyvc",
+      "site": "linktr.ee",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-startup-club"
+      ],
+      "answers": [
+        "Berkeley Venture Capital"
+      ]
+    },
+    {
+      "url": "https://linktr.ee/caluphc",
+      "site": "linktr.ee",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Cal Undergraduate Public Health Coalition"
+      ]
+    },
+    {
+      "url": "https://linktr.ee/femtechberkeley",
+      "site": "linktr.ee",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "FEMTech"
+      ]
+    },
+    {
+      "url": "https://linktr.ee/ostem.ucb",
+      "site": "linktr.ee",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Out in STEM"
+      ]
+    },
+    {
+      "url": "https://linktr.ee/ucbhubba",
+      "site": "linktr.ee",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club"
+      ],
+      "answers": [
+        "Haas Undergrad Black Business Association"
+      ]
+    },
+    {
+      "url": "https://linktr.ee/ucblbsa",
+      "site": "linktr.ee",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club"
+      ],
+      "answers": [
+        "Latin Business Student Association"
+      ]
+    },
+    {
+      "url": "https://linktr.ee/ucbpahc",
+      "site": "linktr.ee",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Pilipino Association for Health Careers"
+      ]
+    },
+    {
+      "url": "https://linktr.ee/ucbpba",
+      "site": "linktr.ee",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club"
+      ],
+      "answers": [
+        "Pride Business Association"
+      ]
+    },
+    {
+      "url": "https://mcb.berkeley.edu/node/356",
+      "site": "mcb.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Cal Pre-Dental Society"
+      ]
+    },
+    {
+      "url": "https://www.mdb.dev/",
+      "site": "mdb.dev",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-tech-club",
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "Mobile Developers of Berkeley"
+      ]
+    },
+    {
+      "url": "https://www.mdb.dev/about",
+      "site": "mdb.dev",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-person-in-a-berkeley-tech-club"
+      ],
+      "answers": [
+        "Aarav Desai",
+        "Aiji Li",
+        "Alp Senay",
+        "Andrew Falcon",
+        "Angad Singh Josan",
+        "Angie Wibowo",
+        "Arnav Khinvasara",
+        "Ashley Huang",
+        "Brad Ma",
+        "Caden Kelly",
+        "Cathryn Chang",
+        "Christy Cheung",
+        "Chryssa Vamvaka",
+        "Daniel Gil",
+        "Dylan Dang",
+        "Edan Gortzak",
+        "Emma Feth",
+        "Evan Johnson",
+        "Henry Bonomolo",
+        "Iris Li",
+        "Jennifer Cheng",
+        "Jessie Wang",
+        "Jesslyn Ashley Ruswan",
+        "Joey Wong",
+        "Julia Duan",
+        "Kaavya Mahendran",
+        "Kathy Yun",
+        "Landy Manzanero",
+        "Lara Chieppe",
+        "Mandy Pham",
+        "Martin Park",
+        "Naila Talib",
+        "Nathan Ye",
+        "Nitya Kuppireddy",
+        "Nomin-Erdene Batchuluun",
+        "Oscar Zhang",
+        "Owen Hughes",
+        "Pavithra Arun Anand",
+        "Rafael Mojica",
+        "Rijul Garg",
+        "Ronit Mathur",
+        "Sanjay Sundaram",
+        "Sodbayar Ganbat",
+        "Sophia Clancy",
+        "Tina Ye",
+        "Winston Luo",
+        "Yale Tsai"
+      ]
+    },
+    {
+      "url": "https://medlife.studentorg.berkeley.edu/",
+      "site": "medlife.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "dead",
+      "http": 0,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "MEDLIFE"
+      ]
+    },
+    {
+      "url": "https://met.berkeley.edu/current-students/student-board/",
+      "site": "met.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Berkeley M.E.T. Student Board"
+      ]
+    },
+    {
+      "url": "https://www.middleeasternbusinessassociation.org",
+      "site": "middleeasternbusinessassociation.org",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club"
+      ],
+      "answers": [
+        "Middle Eastern Business Association"
+      ]
+    },
+    {
+      "url": "https://ml.berkeley.edu/",
+      "site": "ml.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-tech-club",
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "Machine Learning at Berkeley"
+      ]
+    },
+    {
+      "url": "https://ml.studentorg.berkeley.edu/",
+      "site": "ml.studentorg.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-tech-club",
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "Machine Learning at Berkeley"
+      ]
+    },
+    {
+      "url": "https://ml.studentorg.berkeley.edu/about",
+      "site": "ml.studentorg.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-person-in-a-berkeley-tech-club"
+      ],
+      "answers": [
+        "Aditya Ghai",
+        "Andrea Li",
+        "Annie Yun",
+        "Arshia Nayebnazar",
+        "Lucas Gu",
+        "Sarrah Rose"
+      ]
+    },
+    {
+      "url": "https://mtc.so",
+      "site": "mtc.so",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Muslim Tech Collaborative"
+      ]
+    },
+    {
+      "url": "https://muslimsofhaas.org",
+      "site": "muslimsofhaas.org",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club"
+      ],
+      "answers": [
+        "Muslims of Haas"
+      ]
+    },
+    {
+      "url": "https://nature.berkeley.edu/sites/default/files/Getting%20Involved%20at%20Cal.pdf",
+      "site": "nature.berkeley.edu",
+      "kind": "source",
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Cal Pre-Vet Club",
+        "Cal Undergraduate Public Health Coalition",
+        "Foresight Pre-Optometry Club",
+        "Pre-Nursing Society at Cal"
+      ]
+    },
+    {
+      "url": "https://neurotech.berkeley.edu/",
+      "site": "neurotech.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "Neurotech@Berkeley"
+      ]
+    },
+    {
+      "url": "https://news.berkeley.edu/2019/06/25/bearettes-sf-ethnic-dance-festival/",
+      "site": "news.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-dance-team"
+      ],
+      "answers": [
+        "Bearettes"
+      ]
+    },
+    {
+      "url": "https://www.newspaceatberkeley.org",
+      "site": "newspaceatberkeley.org",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "NewSpace@Berkeley"
+      ]
+    },
+    {
+      "url": "https://newsroom.haas.berkeley.edu/undergrads-start-consulting-group-help-startups/",
+      "site": "newsroom.haas.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-consulting-club",
+        "clubs-berkeley-startup-club"
+      ],
+      "answers": [
+        "Venture Strategy Solutions"
+      ]
+    },
+    {
+      "url": "https://www.nextgenconsulting.org/board",
+      "site": "nextgenconsulting.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-person-in-a-berkeley-consulting-club"
+      ],
+      "answers": [
+        "Anika Jajoo",
+        "Anushka Ghorapde",
+        "Cole Mallinger",
+        "Daniel Oroszlan",
+        "Devan Patel",
+        "Justin Wang",
+        "Lalith Sai Posam",
+        "Mathew Sani",
+        "Samuel Virsik",
+        "Thanvi Peddireddy"
+      ]
+    },
+    {
+      "url": "https://nib.studentorg.berkeley.edu/",
+      "site": "nib.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-consulting-club"
+      ],
+      "answers": [
+        "Net Impact Berkeley"
+      ]
+    },
+    {
+      "url": "https://nib.studentorg.berkeley.edu/members",
+      "site": "nib.studentorg.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-person-in-a-berkeley-consulting-club"
+      ],
+      "answers": [
+        "Aditya Dawar",
+        "Amy Tanaka",
+        "Anika Yu",
+        "Anthony Sapp Guadarrama",
+        "Aswin Surya",
+        "Ayla Margate",
+        "Brooklynn Collins",
+        "Dia Hemanth",
+        "Diane Shih",
+        "Dylan Gunadi",
+        "Elias Goss",
+        "Erica Chen",
+        "Eshaan Shaik",
+        "Frances Rich",
+        "Grayson Peters",
+        "Harper Young",
+        "Ice Kulruchakorn",
+        "Javier Gonzales",
+        "Jules De Boni",
+        "Kabir Dua",
+        "Lauren Lemire",
+        "Lilliana Calvert",
+        "Luis Suarez",
+        "Maddie Bhuvan",
+        "Maitree Meher",
+        "Mandy Pham",
+        "Melanie Davidson",
+        "Renaissance Zhang",
+        "Sid Avula",
+        "Tanya Chandok",
+        "Vedatman Duhoon",
+        "Vish Goel",
+        "Vit Do",
+        "Zoey Bahng"
+      ]
+    },
+    {
+      "url": "https://ocf.berkeley.edu/~salsa/come-dance/performance-teams",
+      "site": "ocf.berkeley.edu",
+      "kind": "source",
+      "status": "dead",
+      "http": 0,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-dance-team"
+      ],
+      "answers": [
+        "Cal Salsa"
+      ]
+    },
+    {
+      "url": "https://www.ocf.berkeley.edu",
+      "site": "ocf.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Open Computing Facility"
+      ]
+    },
+    {
+      "url": "https://www.ocf.berkeley.edu/",
+      "site": "ocf.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "Open Computing Facility"
+      ]
+    },
+    {
+      "url": "https://www.ocf.berkeley.edu/~archery/",
+      "site": "ocf.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Archery"
+      ]
+    },
+    {
+      "url": "https://www.ocf.berkeley.edu/~cdt/",
+      "site": "ocf.berkeley.edu",
+      "kind": "source+website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-dance-team"
+      ],
+      "answers": [
+        "Fei Tian Dancers"
+      ]
+    },
+    {
+      "url": "https://www.ocf.berkeley.edu/~construction/",
+      "site": "ocf.berkeley.edu",
+      "kind": "website",
+      "status": "blocked",
+      "http": 500,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Construction Competition Team"
+      ]
+    },
+    {
+      "url": "https://www.ocf.berkeley.edu/~coreconsulting/wordpress-2/",
+      "site": "ocf.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-consulting-club"
+      ],
+      "answers": [
+        "Core Consulting Group"
+      ]
+    },
+    {
+      "url": "https://www.ocf.berkeley.edu/~medlife/club",
+      "site": "ocf.berkeley.edu",
+      "kind": "source",
+      "status": "blocked",
+      "http": 500,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "MEDLIFE"
+      ]
+    },
+    {
+      "url": "https://www.ocf.berkeley.edu/~pills",
+      "site": "ocf.berkeley.edu",
+      "kind": "source+website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "PILLS"
+      ]
+    },
+    {
+      "url": "https://www.ocf.berkeley.edu/~salsa/",
+      "site": "ocf.berkeley.edu",
+      "kind": "website",
+      "status": "blocked",
+      "http": 500,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-dance-team"
+      ],
+      "answers": [
+        "Cal Salsa"
+      ]
+    },
+    {
+      "url": "https://www.ocf.berkeley.edu/about/officers",
+      "site": "ocf.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-person-in-a-berkeley-tech-club"
+      ],
+      "answers": [
+        "Carl Luo",
+        "Elena Haug",
+        "Eric Gu",
+        "Finna Wang",
+        "Jingwen Yang",
+        "Joie Wu",
+        "Luke Gonsalves",
+        "Mina Sonmez",
+        "Partha S. Banerjee",
+        "Rosarin Sanglimsuwan",
+        "Sophia Williams"
+      ]
+    },
+    {
+      "url": "https://oem.berkeley.edu/bmrc",
+      "site": "oem.berkeley.edu",
+      "kind": "source+website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Berkeley Medical Reserve Corps"
+      ]
+    },
+    {
+      "url": "https://pasae.berkeley.edu",
+      "site": "pasae.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Pilipinx Association of Scientists, Architects, and Engineers"
+      ]
+    },
+    {
+      "url": "https://pbl.studentorg.berkeley.edu",
+      "site": "pbl.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club"
+      ],
+      "answers": [
+        "Phi Beta Lambda"
+      ]
+    },
+    {
+      "url": "https://pbl.studentorg.berkeley.edu/committees",
+      "site": "pbl.studentorg.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club"
+      ],
+      "answers": [
+        "Phi Beta Lambda"
+      ]
+    },
+    {
+      "url": "https://peace.studentorg.berkeley.edu/?p=679",
+      "site": "peace.studentorg.berkeley.edu",
+      "kind": "source",
+      "status": "blocked",
+      "http": 500,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club"
+      ],
+      "answers": [
+        "Berkeley Business Society"
+      ]
+    },
+    {
+      "url": "https://peace.studentorg.berkeley.edu/2016/02/01/berkeley-investment-group/",
+      "site": "peace.studentorg.berkeley.edu",
+      "kind": "source",
+      "status": "dead",
+      "http": 0,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-club"
+      ],
+      "answers": [
+        "Berkeley Investment Group"
+      ]
+    },
+    {
+      "url": "https://peace.studentorg.berkeley.edu/2016/02/01/pre-medical-honor-society/",
+      "site": "peace.studentorg.berkeley.edu",
+      "kind": "source",
+      "status": "blocked",
+      "http": 500,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Pre-Medical Honor Society"
+      ]
+    },
+    {
+      "url": "https://phoenix.studentorg.berkeley.edu/",
+      "site": "phoenix.studentorg.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-consulting-club",
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Phoenix Consulting Group"
+      ]
+    },
+    {
+      "url": "https://www.phoenixconsultinggroup.org/",
+      "site": "phoenixconsultinggroup.org",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-consulting-club",
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Phoenix Consulting Group"
+      ]
+    },
+    {
+      "url": "http://www.piequeens.org",
+      "site": "piequeens.org",
+      "kind": "website",
+      "status": "dead",
+      "http": 0,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Ultimate - Women's (Pie Queens)"
+      ]
+    },
+    {
+      "url": "http://pioneers.berkeley.edu/about/our-team/",
+      "site": "pioneers.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-person-in-a-berkeley-tech-club"
+      ],
+      "answers": [
+        "Alex Liu",
+        "Aubrey Elpusan",
+        "Christopher Chang",
+        "Deion Chaudhary",
+        "Emily Mae Gepilano",
+        "Ethan Yares",
+        "Jason Wong",
+        "Julian Chapman",
+        "Luis Palacios",
+        "Mack Songco",
+        "Maeve Rust",
+        "Mia Iduarte",
+        "Michael Wong",
+        "Salvador Leon Gonzalez",
+        "Samuel Kim",
+        "Samuel Yonas",
+        "Skylar Robinson"
+      ]
+    },
+    {
+      "url": "https://pioneers.berkeley.edu",
+      "site": "pioneers.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Pioneers in Engineering"
+      ]
+    },
+    {
+      "url": "https://pioneers.berkeley.edu/",
+      "site": "pioneers.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "Pioneers in Engineering"
+      ]
+    },
+    {
+      "url": "https://pocab.github.io/",
+      "site": "pocab.github.io",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "Philosophy of Computation at Berkeley"
+      ]
+    },
+    {
+      "url": "https://poetsandquantsforundergrads.com/students/educational-professional-social-influences-of-a-business-frat/",
+      "site": "poetsandquantsforundergrads.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-club"
+      ],
+      "answers": [
+        "Alpha Kappa Psi"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/competitive-programs/sport-clubs/meet-the-teams/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-dance-team"
+      ],
+      "answers": [
+        "Cal Ballroom"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/archery-sport-club/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Archery"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/badminton/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Badminton"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/ballroom-dancing/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Ballroom Dancing"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/baseball/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Baseball"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/boxing/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Boxing"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/cycling/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Cycling"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/equestrian/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Equestrian"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/fencing/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Fencing"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/figure-skating/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Figure Skating"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/golf/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Golf"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/ice-hockey/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Ice Hockey"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/lacrosse-mens/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Lacrosse - Men's"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/lacrosse-womens/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Lacrosse - Women's"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/lightweight-rowing/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Lightweight Rowing"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/rugby-womens/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Rugby - Women's"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/sailing-sport-club/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Sailing"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/soccer-mens/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Soccer - Men's"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/soccer-womens/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Soccer - Women's"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/softball/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Softball"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/squash/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Squash"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/table-tennis/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Table Tennis"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/tennis/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Tennis"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/triathlon/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Triathlon"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/ultimate-mens/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Ultimate - Men's"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/ultimate-womens/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Ultimate - Women's (Pie Queens)"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/volleyball-mens/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Volleyball - Men's"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/volleyball-womens/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Volleyball - Women's"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/water-polo-mens/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Water Polo - Men's"
+      ]
+    },
+    {
+      "url": "https://recwell.berkeley.edu/essential_grid/water-polo-womens/",
+      "site": "recwell.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Water Polo - Women's"
+      ]
+    },
+    {
+      "url": "https://sailing.berkeley.edu",
+      "site": "sailing.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Sailing"
+      ]
+    },
+    {
+      "url": "https://www.sbcberkeley.org/",
+      "site": "sbcberkeley.org",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-consulting-club"
+      ],
+      "answers": [
+        "SBC Strategy Consulting"
+      ]
+    },
+    {
+      "url": "https://www.sbcberkeley.org/team",
+      "site": "sbcberkeley.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-person-in-a-berkeley-consulting-club"
+      ],
+      "answers": [
+        "Aaron Chang",
+        "Alissa Le",
+        "Anish Lolabattu",
+        "Emily Lunasin",
+        "Emily Tran",
+        "Gayathri Mungi",
+        "Joshua Kim",
+        "Keira Lam",
+        "Lawrence Wang",
+        "Manas Mapuskar",
+        "Matt Wong",
+        "Sava Kassev",
+        "Shaharil Zaman",
+        "Tanishq Shinde",
+        "Tiffany Chen",
+        "Tiffany Ling"
+      ]
+    },
+    {
+      "url": "https://seb.studentorg.berkeley.edu/",
+      "site": "seb.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "Space Enterprise at Berkeley"
+      ]
+    },
+    {
+      "url": "https://seismicatberkeley.com",
+      "site": "seismicatberkeley.com",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Cal Seismic Design Team"
+      ]
+    },
+    {
+      "url": "https://ses.studentorg.berkeley.edu",
+      "site": "ses.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Society of Engineering Sciences"
+      ]
+    },
+    {
+      "url": "https://www.sese-berkeley.org",
+      "site": "sese-berkeley.org",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Society of Engineers, Scientists, and Entrepreneurs"
+      ]
+    },
+    {
+      "url": "https://shac.berkeley.edu",
+      "site": "shac.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Sustainable Housing at California"
+      ]
+    },
+    {
+      "url": "https://sites.google.com/berkeley.edu/cal-sustainable-solutions/home",
+      "site": "sites.google.com",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "ASCE Sustainable Solutions"
+      ]
+    },
+    {
+      "url": "https://sites.google.com/berkeley.edu/cloudatcal",
+      "site": "sites.google.com",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "Cloud at Cal"
+      ]
+    },
+    {
+      "url": "https://sites.google.com/view/calpvc/home",
+      "site": "sites.google.com",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Cal Pre-Vet Club"
+      ]
+    },
+    {
+      "url": "https://skiteam.studentorg.berkeley.edu",
+      "site": "skiteam.studentorg.berkeley.edu",
+      "kind": "source+website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club-sport"
+      ],
+      "answers": [
+        "Ski & Snowboard Team"
+      ]
+    },
+    {
+      "url": "https://stac.berkeley.edu/",
+      "site": "stac.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "Space Technologies at Cal"
+      ]
+    },
+    {
+      "url": "https://stac.studentorg.berkeley.edu",
+      "site": "stac.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "dead",
+      "http": 0,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Space Technologies at Cal"
+      ]
+    },
+    {
+      "url": "https://stac.studentorg.berkeley.edu/team",
+      "site": "stac.studentorg.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-person-in-a-berkeley-tech-club"
+      ],
+      "answers": [
+        "Finn Rogers",
+        "Henry Marsom",
+        "Jayden Cox",
+        "Kaveen Goswami",
+        "Kelsey Finnigan",
+        "Lily Myers",
+        "Luis Fonseca"
+      ]
+    },
+    {
+      "url": "https://star.berkeley.edu/resources/suitcase-clinic",
+      "site": "star.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Suitcase Clinic"
+      ]
+    },
+    {
+      "url": "https://stars.berkeley.edu",
+      "site": "stars.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Space Technologies and Rocketry"
+      ]
+    },
+    {
+      "url": "https://startup.studentorg.berkeley.edu",
+      "site": "startup.studentorg.berkeley.edu",
+      "kind": "source+website",
+      "status": "dead",
+      "http": 0,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-startup-club"
+      ],
+      "answers": [
+        "Startup@Berkeley"
+      ]
+    },
+    {
+      "url": "http://steelbridge.berkeley.edu",
+      "site": "steelbridge.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Steel Bridge Competition Team"
+      ]
+    },
+    {
+      "url": "https://www.studentsvspandemics.com/berkeley-chapter",
+      "site": "studentsvspandemics.com",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Students vs Pandemics"
+      ]
+    },
+    {
+      "url": "https://studenttech.berkeley.edu/events-and-competitions",
+      "site": "studenttech.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-consulting-club",
+        "clubs-berkeley-tech-club",
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "DiversaTech"
+      ]
+    },
+    {
+      "url": "https://www.suitcaseclinic.org/",
+      "site": "suitcaseclinic.org",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Suitcase Clinic"
+      ]
+    },
+    {
+      "url": "https://swe.studentorg.berkeley.edu",
+      "site": "swe.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Society of Women Engineers"
+      ]
+    },
+    {
+      "url": "https://tbp.berkeley.edu",
+      "site": "tbp.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Tau Beta Pi"
+      ]
+    },
+    {
+      "url": "https://theberkeleygroup.org/",
+      "site": "theberkeleygroup.org",
+      "kind": "source+website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-club",
+        "clubs-berkeley-consulting-club"
+      ],
+      "answers": [
+        "The Berkeley Group"
+      ]
+    },
+    {
+      "url": "https://theberkeleygroup.org/about-us",
+      "site": "theberkeleygroup.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-person-in-a-berkeley-consulting-club",
+        "clubs-person-in-vcg-the-berkeley-group-or-180-degrees-consulting"
+      ],
+      "answers": [
+        "Alan Ross",
+        "Anita Qian",
+        "Dagan Wakil",
+        "Haritha Rajasekar",
+        "Kaho Furukawa",
+        "Kristen Fu",
+        "Nikhil Borschel",
+        "Shradha Desai"
+      ]
+    },
+    {
+      "url": "https://theberkeleygroup.org/meet-us",
+      "site": "theberkeleygroup.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-person-in-a-berkeley-consulting-club",
+        "clubs-person-in-vcg-the-berkeley-group-or-180-degrees-consulting"
+      ],
+      "answers": [
+        "Aditya Kirubakaran",
+        "Amelia Han",
+        "Arshad Shiju",
+        "Bhavika Bhojwani",
+        "Colin Wong",
+        "Cruz Chapa-Munoz",
+        "Devan Rajgopalan",
+        "Emma Wang",
+        "Jason Luo",
+        "John Bitner",
+        "Jonathan Shen",
+        "Katarine Fateev",
+        "Kerem Ozkan",
+        "Kyle Djibo",
+        "Phoebe Anthony",
+        "Rahnon Chowdhury",
+        "Shivani Kondubhatla",
+        "Sidharth Pradeep",
+        "Tommy Akashi"
+      ]
+    },
+    {
+      "url": "https://traders.studentorg.berkeley.edu/",
+      "site": "traders.studentorg.berkeley.edu",
+      "kind": "source+website",
+      "status": "dead",
+      "http": 0,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-club"
+      ],
+      "answers": [
+        "Traders at Berkeley"
+      ]
+    },
+    {
+      "url": "https://transpo.studentorg.berkeley.edu",
+      "site": "transpo.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "AREMA at Berkeley",
+        "Transportation Team at Berkeley"
+      ]
+    },
+    {
+      "url": "https://uav.studentorg.berkeley.edu",
+      "site": "uav.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club",
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "Unmanned Aerial Vehicles at Berkeley"
+      ]
+    },
+    {
+      "url": "http://ucberkeleybessa.com",
+      "site": "ucberkeleybessa.com",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Black Engineering and Science Student Association"
+      ]
+    },
+    {
+      "url": "https://ucbpmhs.org",
+      "site": "ucbpmhs.org",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Pre-Medical Honor Society"
+      ]
+    },
+    {
+      "url": "https://ucbprojectrishi.org",
+      "site": "ucbprojectrishi.org",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Project RISHI"
+      ]
+    },
+    {
+      "url": "https://www.ucbtamid.com/",
+      "site": "ucbtamid.com",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-consulting-club"
+      ],
+      "answers": [
+        "TAMID Group"
+      ]
+    },
+    {
+      "url": "https://www.ucbtamid.com/members",
+      "site": "ucbtamid.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-person-in-a-berkeley-consulting-club"
+      ],
+      "answers": [
+        "Adam Rapaport",
+        "Alex Landau",
+        "Ameen Berjis",
+        "Arian Naim",
+        "Ariella Saedi",
+        "Asher Colman",
+        "Brandon Darvish",
+        "Connor Youshaei",
+        "Eli Rubel",
+        "Ella Dotan",
+        "Esther Turquie",
+        "Gabe Schoor",
+        "Karni Piekarz",
+        "Lauryn Rahimi",
+        "Lia Sher",
+        "Lydia Mitz",
+        "Madison Brown",
+        "Marcos Duzman",
+        "Meshi Roth",
+        "Nate Teitelbaum",
+        "Nicole Gorbacheva",
+        "Romi Guttman",
+        "Romie Coffler",
+        "Ryan Flexer",
+        "Sienna Simantob",
+        "Skylar Grace",
+        "Yalli Koren"
+      ]
+    },
+    {
+      "url": "https://www.ucbugg.com/",
+      "site": "ucbugg.com",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "UC Berkeley Undergraduate Graphics Group"
+      ]
+    },
+    {
+      "url": "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf",
+      "site": "ucghi.universityofcalifornia.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "American Medical Student Association",
+        "American Medical Women's Association",
+        "Berkeley Medical Journal",
+        "Black Advocates for Equity in Health",
+        "Global Health Brigades",
+        "GlobeMed",
+        "Minorities in Health Conference",
+        "Partners In Health Engage Berkeley",
+        "Project RISHI",
+        "Student Health Advisory Committee",
+        "Students vs Pandemics",
+        "The Period Project",
+        "United for Health"
+      ]
+    },
+    {
+      "url": "https://ugtcs.github.io/",
+      "site": "ugtcs.github.io",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "Undergraduate Group for Theoretical Computer Science"
+      ]
+    },
+    {
+      "url": "https://uhs.berkeley.edu/shac",
+      "site": "uhs.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-health-club"
+      ],
+      "answers": [
+        "Student Health Advisory Committee"
+      ]
+    },
+    {
+      "url": "https://www.umaberkeley.com/",
+      "site": "umaberkeley.com",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-club",
+        "clubs-berkeley-consulting-club"
+      ],
+      "answers": [
+        "Undergraduate Marketing Association"
+      ]
+    },
+    {
+      "url": "https://umbrex.com/resources/directory-of-consulting-clubs/net-impact-berkeley/",
+      "site": "umbrex.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-consulting-club"
+      ],
+      "answers": [
+        "Net Impact Berkeley"
+      ]
+    },
+    {
+      "url": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-atlas-strategy-group/",
+      "site": "umbrex.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-consulting-club"
+      ],
+      "answers": [
+        "Atlas Strategy Group"
+      ]
+    },
+    {
+      "url": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-beacn/",
+      "site": "umbrex.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-consulting-club"
+      ],
+      "answers": [
+        "BEACN"
+      ]
+    },
+    {
+      "url": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-cmg-strategy-consulting/",
+      "site": "umbrex.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-consulting-club"
+      ],
+      "answers": [
+        "CMG Strategy Consulting"
+      ]
+    },
+    {
+      "url": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-consult-your-community/",
+      "site": "umbrex.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-consulting-club"
+      ],
+      "answers": [
+        "Consult Your Community"
+      ]
+    },
+    {
+      "url": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-sbc-strategy-consulting/",
+      "site": "umbrex.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-consulting-club"
+      ],
+      "answers": [
+        "SBC Strategy Consulting"
+      ]
+    },
+    {
+      "url": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-tamid-group/",
+      "site": "umbrex.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-consulting-club"
+      ],
+      "answers": [
+        "TAMID Group"
+      ]
+    },
+    {
+      "url": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-undergraduate-marketing-association/",
+      "site": "umbrex.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-club",
+        "clubs-berkeley-consulting-club"
+      ],
+      "answers": [
+        "Undergraduate Marketing Association"
+      ]
+    },
+    {
+      "url": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-upsync/",
+      "site": "umbrex.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-consulting-club",
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "UpSync"
+      ]
+    },
+    {
+      "url": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-voyager-consulting/",
+      "site": "umbrex.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-club",
+        "clubs-berkeley-consulting-club"
+      ],
+      "answers": [
+        "Voyager Consulting"
+      ]
+    },
+    {
+      "url": "http://upe.cs.berkeley.edu/officers/",
+      "site": "upe.cs.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-person-in-a-berkeley-tech-club"
+      ],
+      "answers": [
+        "Alina Sheng",
+        "Angie Qin",
+        "Chris Liu",
+        "Elizabeth Yeh",
+        "Gavin Yu",
+        "Huy Tran",
+        "Katherine Ma",
+        "Mark Deng",
+        "Nitya Sri Adapala",
+        "Saloni Agarwal",
+        "Zhihan Cheng"
+      ]
+    },
+    {
+      "url": "https://upe.cs.berkeley.edu",
+      "site": "upe.cs.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "Upsilon Pi Epsilon"
+      ]
+    },
+    {
+      "url": "https://www.upsyncberkeley.com/",
+      "site": "upsyncberkeley.com",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-consulting-club",
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "UpSync"
+      ]
+    },
+    {
+      "url": "https://www.upsyncberkeley.com/our-team-1",
+      "site": "upsyncberkeley.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-person-in-a-berkeley-consulting-club"
+      ],
+      "answers": [
+        "Aarushi Khurana",
+        "Alex Chang",
+        "Andrew Zhao",
+        "Angela Ye",
+        "Anshul Doshi",
+        "Arjun Narayanan",
+        "Ashley Huang",
+        "Ayan Patel",
+        "Damon Huynh",
+        "Delbert Tran",
+        "Divya Mathur",
+        "Donny Lau",
+        "Gillian Hu",
+        "Jahnvi Sehgal",
+        "Johnny Chen",
+        "Joshua Choi",
+        "Pravin Rajah",
+        "Saeesha Subhraveti",
+        "Saharsh Reddy",
+        "Sarveshan Saravanan",
+        "Sebastian Vargas",
+        "Shlok Dubey",
+        "Shreya Satheesh",
+        "Shweta Surendar",
+        "Sushrut Garikiparthi"
+      ]
+    },
+    {
+      "url": "https://urobotics.studentorg.berkeley.edu",
+      "site": "urobotics.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Underwater Robotics at Berkeley"
+      ]
+    },
+    {
+      "url": "https://vcg.studentorg.berkeley.edu/",
+      "site": "vcg.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-club",
+        "clubs-berkeley-consulting-club",
+        "clubs-berkeley-startup-club",
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "Valley Consulting Group"
+      ]
+    },
+    {
+      "url": "https://vcg.studentorg.berkeley.edu/careers",
+      "site": "vcg.studentorg.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-person-in-a-berkeley-consulting-club",
+        "clubs-person-in-vcg-the-berkeley-group-or-180-degrees-consulting"
+      ],
+      "answers": [
+        "Adi Bose",
+        "Alan Zhang",
+        "Alejandra Cervantes",
+        "Amit Narang",
+        "Amitai Smyla",
+        "Ani Zhang",
+        "Aniketh Tummala",
+        "Anjali Patel",
+        "Anmol Bal",
+        "Carolyn Shan",
+        "Christian Bernard",
+        "Cloe Maurer",
+        "Collin Evans",
+        "Devan Shanker",
+        "Edison Tang",
+        "Elden Yap",
+        "Emily Tan",
+        "Eric Lu",
+        "Esha Karlekar",
+        "Hanlin Sun",
+        "Jack Goodman",
+        "Jake Greenberg",
+        "Jeffrey Tadeo",
+        "Jenice Hartono",
+        "Kaiana Kotero",
+        "Katrina Blackman",
+        "Kotryna Vismante",
+        "Krish Gujral",
+        "Kristian Prevost",
+        "Lauren Lu",
+        "Manav Aggarwal",
+        "Marc Karimi",
+        "Marcel McCormack",
+        "Marilyn Yu",
+        "Marissa Lumpkin",
+        "Mason Espinoza",
+        "Melanie Hsiang",
+        "Michelle Nguyen",
+        "Mihir Weling",
+        "Nicolas DePalma",
+        "Osiris Lamon",
+        "Ozan Ozturk",
+        "Priya Agarwal",
+        "Raj Patel",
+        "Rebecca Hu",
+        "Richard Lin",
+        "Rina Joyce Sulit Velasquez",
+        "Rithvik Sunku",
+        "Sahil Morchi",
+        "Samantha Shenon",
+        "Sammy Boulazreg",
+        "Sukhman Sidhu",
+        "Tavis Chen",
+        "Vanitha Vemula",
+        "Zaina Siyed",
+        "Zayneb Bensalem"
+      ]
+    },
+    {
+      "url": "https://vcg.studentorg.berkeley.edu/contact",
+      "site": "vcg.studentorg.berkeley.edu",
+      "kind": "source",
+      "status": "dead",
+      "http": 0,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-person-in-a-berkeley-consulting-club",
+        "clubs-person-in-vcg-the-berkeley-group-or-180-degrees-consulting"
+      ],
+      "answers": [
+        "Anagha Badriprasad",
+        "Anjana Niranjanan",
+        "August Anderson",
+        "Ekagra Garg",
+        "Ethan Deng",
+        "Ethan Kung",
+        "Haylie Yee",
+        "Kazuma Hakushi",
+        "Kelly Hu",
+        "Michael Kyei",
+        "Owen Browne",
+        "Read Millar",
+        "Sanika Iyer",
+        "Viplove Rahate"
+      ]
+    },
+    {
+      "url": "https://vcg.studentorg.berkeley.edu/index.html",
+      "site": "vcg.studentorg.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-club",
+        "clubs-berkeley-consulting-club",
+        "clubs-berkeley-startup-club",
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "Valley Consulting Group"
+      ]
+    },
+    {
+      "url": "https://visit.berkeley.edu/news/dancing-my-blue-gold-heart-out",
+      "site": "visit.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-dance-team"
+      ],
+      "answers": [
+        "Ballet Folklórico",
+        "Berkeley Dance Project"
+      ]
+    },
+    {
+      "url": "https://visit.berkeley.edu/node/453",
+      "site": "visit.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-dance-team"
+      ],
+      "answers": [
+        "Danceworx"
+      ]
+    },
+    {
+      "url": "https://www.voyagerconsulting.org/",
+      "site": "voyagerconsulting.org",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-business-club",
+        "clubs-berkeley-club",
+        "clubs-berkeley-consulting-club"
+      ],
+      "answers": [
+        "Voyager Consulting"
+      ]
+    },
+    {
+      "url": "https://webatberkeley.org/",
+      "site": "webatberkeley.org",
+      "kind": "source+website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-club",
+        "clubs-berkeley-tech-club",
+        "clubs-berkeley-tech-consulting-club"
+      ],
+      "answers": [
+        "Web Development at Berkeley"
+      ]
+    },
+    {
+      "url": "https://wicse.eecs.berkeley.edu",
+      "site": "wicse.eecs.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-tech-club"
+      ],
+      "answers": [
+        "Women in Computer Science and Electrical Engineering"
+      ]
+    },
+    {
+      "url": "https://xe.studentorg.berkeley.edu",
+      "site": "xe.studentorg.berkeley.edu",
+      "kind": "website",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Chi Epsilon"
+      ]
+    },
+    {
+      "url": "http://xr.berkeley.edu",
+      "site": "xr.berkeley.edu",
+      "kind": "website",
+      "status": "dead",
+      "http": 0,
+      "checked": "2026-12-10",
+      "prompts": [
+        "clubs-berkeley-engineering-club"
+      ],
+      "answers": [
+        "Extended Reality @ Berkeley"
+      ]
+    }
+  ]
+}

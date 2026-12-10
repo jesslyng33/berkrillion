@@ -1,0 +1,3147 @@
+{
+  "category": "bayarea",
+  "structured_sources": [
+    {
+      "name": "BART stations",
+      "url": "https://www.bart.gov/stations",
+      "kind": "official list",
+      "used_for": "All 50 BART stations"
+    },
+    {
+      "name": "BART API (routes)",
+      "url": "https://api.bart.gov/",
+      "kind": "api",
+      "used_for": "BART lines, including the Beige (OAK airport) connector"
+    },
+    {
+      "name": "Wikipedia: neighborhoods and cities",
+      "url": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco",
+      "kind": "reference",
+      "used_for": "SF neighborhoods; Bay Area cities"
+    },
+    {
+      "name": "Atlas Obscura",
+      "url": "https://www.atlasobscura.com/",
+      "kind": "reference",
+      "used_for": "Deep-cut spots in SF and Oakland"
+    },
+    {
+      "name": "Wikidata SPARQL",
+      "url": "https://query.wikidata.org/sparql",
+      "kind": "api",
+      "used_for": "People educated at UC Berkeley (P69 = Q168756), companies, colleges, labs; sitelink counts as a popularity signal"
+    },
+    {
+      "name": "Wikipedia pageviews (Wikimedia REST)",
+      "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/{Title}/monthly/{from}/{to}",
+      "kind": "api",
+      "used_for": "12-month pageviews as the tiering signal (most viewed = Plankton). Rate-limits (429) under heavy use."
+    },
+    {
+      "name": "OpenStreetMap Overpass",
+      "url": "https://overpass-api.de/api/interpreter",
+      "kind": "api",
+      "used_for": "Places that exist now (restaurants, cafes, bars, shops, gyms, parks, beaches, malls) inside Berkeley or the 9 Bay Area counties"
+    }
+  ],
+  "answer_sources": [
+    {
+      "url": "https://api.bart.gov/docs/route/routes.aspx",
+      "site": "api.bart.gov",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bart-line"
+      ],
+      "answers": [
+        "Beige Line"
+      ]
+    },
+    {
+      "url": "https://www.atlasobscura.com/places/16th-avenue-tiled-steps",
+      "site": "atlasobscura.com",
+      "kind": "source",
+      "status": "blocked",
+      "http": 403,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "16th Avenue Tiled Steps"
+      ]
+    },
+    {
+      "url": "https://www.atlasobscura.com/places/balmy-alley-murals",
+      "site": "atlasobscura.com",
+      "kind": "source",
+      "status": "blocked",
+      "http": 403,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Balmy Alley"
+      ]
+    },
+    {
+      "url": "https://www.atlasobscura.com/places/clarion-alley",
+      "site": "atlasobscura.com",
+      "kind": "source",
+      "status": "blocked",
+      "http": 403,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Clarion Alley"
+      ]
+    },
+    {
+      "url": "https://www.atlasobscura.com/places/hidden-garden-steps",
+      "site": "atlasobscura.com",
+      "kind": "source",
+      "status": "blocked",
+      "http": 403,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Hidden Garden Steps"
+      ]
+    },
+    {
+      "url": "https://www.atlasobscura.com/places/lyon-street-steps",
+      "site": "atlasobscura.com",
+      "kind": "source",
+      "status": "blocked",
+      "http": 403,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Lyon Street Steps"
+      ]
+    },
+    {
+      "url": "https://www.atlasobscura.com/places/musee-mecanique-san-francisco",
+      "site": "atlasobscura.com",
+      "kind": "source",
+      "status": "blocked",
+      "http": 403,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Musée Mécanique"
+      ]
+    },
+    {
+      "url": "https://www.atlasobscura.com/places/seward-street-slides",
+      "site": "atlasobscura.com",
+      "kind": "source",
+      "status": "blocked",
+      "http": 403,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Seward Street Slides"
+      ]
+    },
+    {
+      "url": "https://www.atlasobscura.com/places/vulcan-street-steps",
+      "site": "atlasobscura.com",
+      "kind": "source",
+      "status": "blocked",
+      "http": 403,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Vulcan Street Steps"
+      ]
+    },
+    {
+      "url": "https://www.bart.gov/schedules/pdfs",
+      "site": "bart.gov",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bart-line"
+      ],
+      "answers": [
+        "Blue Line",
+        "Green Line",
+        "Orange Line",
+        "Red Line",
+        "Yellow Line"
+      ]
+    },
+    {
+      "url": "https://www.bart.gov/stations",
+      "site": "bart.gov",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bart-stop"
+      ],
+      "answers": [
+        "12th St./Oakland City Center",
+        "16th St./Mission",
+        "19th St./Oakland",
+        "24th St./Mission",
+        "Antioch",
+        "Ashby",
+        "Balboa Park",
+        "Bay Fair",
+        "Berryessa/North San José",
+        "Castro Valley",
+        "Civic Center/UN Plaza",
+        "Coliseum",
+        "Colma",
+        "Concord",
+        "Daly City",
+        "Downtown Berkeley",
+        "Dublin/Pleasanton",
+        "El Cerrito Plaza",
+        "El Cerrito del Norte",
+        "Embarcadero",
+        "Fremont",
+        "Fruitvale",
+        "Glen Park",
+        "Hayward",
+        "Lafayette",
+        "Lake Merritt",
+        "MacArthur",
+        "Millbrae",
+        "Milpitas",
+        "Montgomery St.",
+        "North Berkeley",
+        "North Concord/Martinez",
+        "Oakland International Airport (OAK)",
+        "Orinda",
+        "Pittsburg Center",
+        "Pittsburg/Bay Point",
+        "Pleasant Hill/Contra Costa Centre",
+        "Powell St.",
+        "Richmond",
+        "Rockridge",
+        "San Bruno",
+        "San Francisco International Airport (SFO)",
+        "San Leandro",
+        "South Hayward",
+        "South San Francisco",
+        "Union City",
+        "Walnut Creek",
+        "Warm Springs/South Fremont",
+        "West Dublin/Pleasanton",
+        "West Oakland"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Alameda,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city",
+        "bayarea-city-near-berkeley"
+      ],
+      "answers": [
+        "Alameda"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Albany,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city",
+        "bayarea-city-near-berkeley"
+      ],
+      "answers": [
+        "Albany"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/American_Canyon,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "American Canyon"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Antioch,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Antioch"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Asian_Art_Museum_(San_Francisco)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Asian Art Museum"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Atherton,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Atherton"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Baker_Beach",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Baker Beach"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Belmont,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Belmont"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Belvedere,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Belvedere"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Benicia,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Benicia"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Berkeley,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Berkeley"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Brentwood,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Brentwood"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Brisbane,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Brisbane"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Burlingame,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Burlingame"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/California_Academy_of_Sciences",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "California Academy of Sciences"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/California_Palace_of_the_Legion_of_Honor",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Legion of Honor"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Calistoga,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Calistoga"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Camera_Obscura_(San_Francisco)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Giant Camera"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Campbell,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Campbell"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Canyon,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-city-near-berkeley"
+      ],
+      "answers": [
+        "Canyon"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Castro_Theatre",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Castro Theatre"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Castro_Valley,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-city-near-berkeley"
+      ],
+      "answers": [
+        "Castro Valley"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Light",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Cathedral of Christ the Light"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chabot_Space_%26_Science_Center",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Chabot Space & Science Center"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chase_Center",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Chase Center"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Children%27s_Fairyland",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Children's Fairyland"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chinatown,_Oakland,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Oakland Chinatown"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Clayton,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Clayton"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cloverdale,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Cloverdale"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Coit_Tower",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Coit Tower"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Colma,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Colma"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Concord,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Concord"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conservatory_of_Flowers",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Conservatory of Flowers"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Corona_Heights,_San_Francisco",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Corona Heights Park"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Corte_Madera,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Corte Madera"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cotati,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Cotati"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Crissy_Field",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Crissy Field"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cupertino,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Cupertino"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Daly_City,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city",
+        "bayarea-city-near-berkeley"
+      ],
+      "answers": [
+        "Daly City"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Danville,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Danville"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/de_Young_Museum",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "de Young Museum"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dixon,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Dixon"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dublin,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Dublin"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/East_Palo_Alto,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "East Palo Alto"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/El_Cerrito,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city",
+        "bayarea-city-near-berkeley"
+      ],
+      "answers": [
+        "El Cerrito"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/El_Sobrante,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-city-near-berkeley"
+      ],
+      "answers": [
+        "El Sobrante"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Emeryville,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city",
+        "bayarea-city-near-berkeley"
+      ],
+      "answers": [
+        "Emeryville"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Exploratorium",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Exploratorium"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fairfax,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Fairfax"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fairfield,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Fairfield"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Filbert_Street",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Filbert Street Steps"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fisherman%27s_Wharf,_San_Francisco",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Fisherman's Wharf"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fort_Point,_San_Francisco",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Fort Point"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Foster_City,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Foster City"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fox_Oakland_Theatre",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Fox Theater"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Frank_H._Ogawa_Plaza",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Frank Ogawa Plaza"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fremont,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Fremont"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ghirardelli_Square",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Ghirardelli Square"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Gilroy,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Gilroy"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Glen_Canyon_Park",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Glen Canyon Park"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Golden Gate Bridge"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Golden_Gate_Park",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Golden Gate Park"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Grace_Cathedral,_San_Francisco",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Grace Cathedral"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Grand_Lake_Theatre",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Grand Lake Theatre"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Great_Highway",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Great Highway"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Haight-Ashbury",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Haight Street"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Half_Moon_Bay,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Half Moon Bay"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hayward,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city",
+        "bayarea-city-near-berkeley"
+      ],
+      "answers": [
+        "Hayward"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Healdsburg,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Healdsburg"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Heinold%27s_First_and_Last_Chance_Saloon",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Heinold's First and Last Chance Saloon"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hercules,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city",
+        "bayarea-city-near-berkeley"
+      ],
+      "answers": [
+        "Hercules"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Heron%27s_Head_Park",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Heron's Head Park"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hillsborough,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Hillsborough"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jack_London_Square",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Jack London Square"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Japan_Center_(San_Francisco)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Japan Center"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Japanese_Tea_Garden_(San_Francisco)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Japanese Tea Garden"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Joaquin_Miller_Park",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Joaquin Miller Park"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kensington,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-city-near-berkeley"
+      ],
+      "answers": [
+        "Kensington"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lafayette,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city",
+        "bayarea-city-near-berkeley"
+      ],
+      "answers": [
+        "Lafayette"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lake_Merritt",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Lake Merritt"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lake_Temescal",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Lake Temescal"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lakeside_Park_(Oakland,_California)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Lakeside Park"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lands_End_(San_Francisco)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Lands End"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Larkspur,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Larkspur"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-sf-neighborhood"
+      ],
+      "answers": [
+        "Alamo Square",
+        "Anza Vista",
+        "Bayview",
+        "Bernal Heights",
+        "Cathedral Hill",
+        "Chinatown",
+        "Civic Center",
+        "Clarendon Heights",
+        "Cole Valley",
+        "Corona Heights",
+        "Cow Hollow",
+        "Crocker-Amazon",
+        "Diamond Heights",
+        "Dogpatch",
+        "Dolores Heights",
+        "Duboce Triangle",
+        "Eureka Valley",
+        "Excelsior",
+        "Financial District",
+        "Fisherman's Wharf",
+        "Forest Hill",
+        "Glen Park",
+        "Golden Gate Heights",
+        "Haight-Ashbury",
+        "Hayes Valley",
+        "Hunters Point",
+        "India Basin",
+        "Ingleside",
+        "Jackson Square",
+        "Japantown",
+        "Laurel Heights",
+        "Little Hollywood",
+        "Lone Mountain",
+        "Lower Haight",
+        "Lower Pacific Heights",
+        "Mid-Market",
+        "Miraloma Park",
+        "Mission Bay",
+        "NoPa",
+        "Nob Hill",
+        "Noe Valley",
+        "North Beach",
+        "Oceanview",
+        "Pacific Heights",
+        "Parkmerced",
+        "Parkside",
+        "Polk Gulch",
+        "Portola",
+        "Potrero Hill",
+        "Presidio Heights",
+        "Rincon Hill",
+        "Russian Hill",
+        "Saint Francis Wood",
+        "Sea Cliff",
+        "Silver Terrace",
+        "South Beach",
+        "South of Market",
+        "Sunnyside",
+        "Telegraph Hill",
+        "The Castro",
+        "The Embarcadero",
+        "The Marina",
+        "The Mission",
+        "The Presidio",
+        "The Richmond",
+        "The Sunset",
+        "The Tenderloin",
+        "Treasure Island",
+        "Twin Peaks",
+        "Union Square",
+        "Visitacion Valley",
+        "West Portal",
+        "Western Addition"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Livermore,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Livermore"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lombard_Street",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Lombard Street"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Los_Altos_Hills,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Los Altos Hills"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Los_Gatos,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Los Gatos"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr._Regional_Shoreline",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Arrowhead Marsh"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Martinez,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Martinez"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/McLaren_Park",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "McLaren Park"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Menlo_Park,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Menlo Park"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mill_Valley,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Mill Valley"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Millbrae,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Millbrae"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Milpitas,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Milpitas"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mission_Dolores_Park",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Dolores Park"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mission_San_Francisco_de_As%C3%ADs",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Mission Dolores"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Monte_Sereno,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Monte Sereno"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Moraga,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city",
+        "bayarea-city-near-berkeley"
+      ],
+      "answers": [
+        "Moraga"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Morcom_Rose_Garden",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Oakland Rose Garden"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Morgan_Hill,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Morgan Hill"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mountain_View_Cemetery_(Oakland,_California)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Mountain View Cemetery"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mountain_View,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Mountain View"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Napa,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Napa"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Newark,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Newark"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Novato,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Novato"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Oakland_Arena",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Oakland Arena"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Oakland_Ballers",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Raimondi Park"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Oakland_California_Temple",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Oakland California Temple"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Oakland_Coliseum",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Oakland Coliseum"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Oakland_Museum_of_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Oakland Museum of California"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Oakland_Zoo",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Oakland Zoo"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Oakland,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city",
+        "bayarea-city-near-berkeley"
+      ],
+      "answers": [
+        "Oakland"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Oakley,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Oakley"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ocean_Beach,_San_Francisco",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Ocean Beach"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Oracle_Park",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Oracle Park"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Orinda,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city",
+        "bayarea-city-near-berkeley"
+      ],
+      "answers": [
+        "Orinda"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pacifica,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Pacifica"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Painted_ladies",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Painted Ladies"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Palace_of_Fine_Arts",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Palace of Fine Arts"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Palo_Alto,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Palo Alto"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Paramount_Theatre_(Oakland,_California)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Paramount Theatre"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Petaluma,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Petaluma"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Piedmont,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city",
+        "bayarea-city-near-berkeley"
+      ],
+      "answers": [
+        "Piedmont"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pier_39",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Pier 39"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pinole,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city",
+        "bayarea-city-near-berkeley"
+      ],
+      "answers": [
+        "Pinole"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pittsburg,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Pittsburg"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pleasant_Hill,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city",
+        "bayarea-city-near-berkeley"
+      ],
+      "answers": [
+        "Pleasant Hill"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pleasanton,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Pleasanton"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Port_of_Oakland",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Port of Oakland"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Portola_Valley,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Portola Valley"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Presidio_of_San_Francisco",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "The Presidio"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Redwood_City,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Redwood City"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Redwood_Regional_Park",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Redwood Regional Park"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Richmond,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city",
+        "bayarea-city-near-berkeley"
+      ],
+      "answers": [
+        "Richmond"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rio_Vista,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Rio Vista"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Robert_Sibley_Volcanic_Regional_Preserve",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Sibley Volcanic Regional Preserve"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rodeo,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-city-near-berkeley"
+      ],
+      "answers": [
+        "Rodeo"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ross,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Ross"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Salesforce_Park",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Salesforce Park"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Salesforce_Tower",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Salesforce Tower"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Anselmo,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "San Anselmo"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Carlos,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "San Carlos"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Francisco",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city",
+        "bayarea-city-near-berkeley"
+      ],
+      "answers": [
+        "San Francisco"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Francisco_City_Hall",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "City Hall"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Francisco_Ferry_Building",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Ferry Building"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Francisco_Museum_of_Modern_Art",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "SFMOMA"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Jose,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "San Jose"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Leandro,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city",
+        "bayarea-city-near-berkeley"
+      ],
+      "answers": [
+        "San Leandro"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Mateo,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "San Mateo"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Pablo,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city",
+        "bayarea-city-near-berkeley"
+      ],
+      "answers": [
+        "San Pablo"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Rafael,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "San Rafael"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/San_Ramon,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "San Ramon"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Santa_Clara,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Santa Clara"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Santa_Rosa,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Santa Rosa"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Saratoga,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Saratoga"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sausalito,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Sausalito"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sebastopol,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Sebastopol"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sonoma,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Sonoma"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/South_San_Francisco,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "South San Francisco"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/St._Helena,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "St. Helena"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Stow_Lake",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Stow Lake"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Suisun_City,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Suisun City"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sunnyvale,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Sunnyvale"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sutro_Baths",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Sutro Baths"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sutro_Heights_Park",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Sutro Heights Park"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sutro_Tower",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Sutro Tower"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Telegraph_Avenue",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Telegraph Avenue"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Fillmore",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "The Fillmore"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tiburon,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Tiburon"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transamerica_Pyramid",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Transamerica Pyramid"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tribune_Tower_(Oakland)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Tribune Tower"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Twin_Peaks_(San_Francisco)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Twin Peaks"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Union_City,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Union City"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Union_Square,_San_Francisco",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Union Square"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Vacaville,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Vacaville"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Vallejo,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Vallejo"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Walnut_Creek,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city",
+        "bayarea-city-near-berkeley"
+      ],
+      "answers": [
+        "Walnut Creek"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Wave_Organ",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Wave Organ"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Woodminster_Amphitheater",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Woodminster Amphitheater"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Woodside,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Woodside"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Yerba_Buena_Gardens",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Yerba Buena Gardens"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Yoshi%27s",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Yoshi's"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Yountville,_California",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-city"
+      ],
+      "answers": [
+        "Yountville"
+      ]
+    },
+    {
+      "url": "https://www.gardensatlakemerritt.org/",
+      "site": "gardensatlakemerritt.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Gardens at Lake Merritt"
+      ]
+    },
+    {
+      "url": "https://www.gsbg.org/",
+      "site": "gsbg.org",
+      "kind": "source",
+      "status": "dead",
+      "http": 0,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Bonsai Garden at Lake Merritt"
+      ]
+    },
+    {
+      "url": "https://localwiki.org/oakland/College_Avenue",
+      "site": "localwiki.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "College Avenue"
+      ]
+    },
+    {
+      "url": "https://localwiki.org/oakland/Dimond_Park",
+      "site": "localwiki.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Dimond Park"
+      ]
+    },
+    {
+      "url": "https://localwiki.org/oakland/Market_Hall",
+      "site": "localwiki.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Rockridge Market Hall"
+      ]
+    },
+    {
+      "url": "https://localwiki.org/oakland/Mosswood_Park",
+      "site": "localwiki.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Mosswood Park"
+      ]
+    },
+    {
+      "url": "https://localwiki.org/oakland/Piedmont_Avenue",
+      "site": "localwiki.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Piedmont Avenue"
+      ]
+    },
+    {
+      "url": "https://localwiki.org/oakland/Snow_Park",
+      "site": "localwiki.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Snow Park"
+      ]
+    },
+    {
+      "url": "https://localwiki.org/oakland/Swan%27s_Market",
+      "site": "localwiki.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Swan's Market"
+      ]
+    },
+    {
+      "url": "https://localwiki.org/oakland/Temescal_Alley",
+      "site": "localwiki.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Temescal Alleys"
+      ]
+    },
+    {
+      "url": "https://www.nps.gov/alca/",
+      "site": "nps.gov",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Alcatraz"
+      ]
+    },
+    {
+      "url": "https://www.portofoakland.com/community/parks-public-access/middle-harbor-shoreline-park/",
+      "site": "portofoakland.com",
+      "kind": "source",
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Middle Harbor Shoreline Park"
+      ]
+    },
+    {
+      "url": "https://sfrecpark.org/Facilities/Facility/Details/Bernal-Heights-Park-161",
+      "site": "sfrecpark.org",
+      "kind": "source",
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Bernal Heights Park"
+      ]
+    },
+    {
+      "url": "https://sfrecpark.org/Facilities/Facility/Details/Tank-Hill-171",
+      "site": "sfrecpark.org",
+      "kind": "source",
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-sf"
+      ],
+      "answers": [
+        "Tank Hill"
+      ]
+    },
+    {
+      "url": "https://www.tclf.org/landscapes/kaiser-center-roof-garden",
+      "site": "tclf.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-spot-in-oakland"
+      ],
+      "answers": [
+        "Kaiser Roof Garden"
+      ]
+    }
+  ]
+}

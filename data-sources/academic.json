@@ -1,0 +1,1246 @@
+{
+  "category": "academic",
+  "structured_sources": [
+    {
+      "name": "Berkeley Academic Guide: degree programs",
+      "url": "https://guide.berkeley.edu/undergraduate/degree-programs/",
+      "kind": "official list",
+      "used_for": "Majors and minors"
+    },
+    {
+      "name": "Berkeley Guide archive (mirror)",
+      "url": "https://berkeleyguidearchive.github.io/",
+      "kind": "unofficial mirror",
+      "used_for": "Most major/minor answer links point here; prefer guide.berkeley.edu when re-sourcing"
+    },
+    {
+      "name": "EECS CS faculty list",
+      "url": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html",
+      "kind": "official list",
+      "used_for": "CS professors (incl. emeriti)"
+    },
+    {
+      "name": "Haas faculty directory",
+      "url": "https://haas.berkeley.edu/faculty/",
+      "kind": "official list",
+      "used_for": "Haas professors"
+    },
+    {
+      "name": "Berkeley class schedule",
+      "url": "https://classes.berkeley.edu/",
+      "kind": "official list",
+      "used_for": "Classes and CS classes"
+    },
+    {
+      "name": "DeCal approved courses API",
+      "url": "https://berkeleydecal.com/api/approvedCourses?semester=",
+      "kind": "api",
+      "used_for": "Every current DeCal (decal.berkeley.edu redirects to berkeleydecal.com)"
+    },
+    {
+      "name": "Berkeley software catalog",
+      "url": "https://software.berkeley.edu/",
+      "kind": "official list",
+      "used_for": "Free software students get"
+    },
+    {
+      "name": "Parking & Transportation: BayPass",
+      "url": "https://pt.berkeley.edu/",
+      "kind": "official page",
+      "used_for": "BayPass (replaced Class Pass)"
+    },
+    {
+      "name": "Wikidata SPARQL",
+      "url": "https://query.wikidata.org/sparql",
+      "kind": "api",
+      "used_for": "People educated at UC Berkeley (P69 = Q168756), companies, colleges, labs; sitelink counts as a popularity signal"
+    },
+    {
+      "name": "Wikipedia pageviews (Wikimedia REST)",
+      "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/{Title}/monthly/{from}/{to}",
+      "kind": "api",
+      "used_for": "12-month pageviews as the tiering signal (most viewed = Plankton). Rate-limits (429) under heavy use."
+    },
+    {
+      "name": "OpenStreetMap Overpass",
+      "url": "https://overpass-api.de/api/interpreter",
+      "kind": "api",
+      "used_for": "Places that exist now (restaurants, cafes, bars, shops, gyms, parks, beaches, malls) inside Berkeley or the 9 Bay Area counties"
+    }
+  ],
+  "answer_sources": [
+    {
+      "url": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs",
+      "site": "berkeleyguidearchive.github.io",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-class",
+        "academic-berkeley-major",
+        "academic-berkeley-minor"
+      ],
+      "answers": [
+        "Aerospace Engineering",
+        "African American Studies",
+        "American Studies",
+        "Ancient Greek and Roman Studies",
+        "Anthro 3AC",
+        "Anthropology",
+        "Applied Language Studies",
+        "Applied Mathematics",
+        "Architecture",
+        "Armenian Studies",
+        "Art History",
+        "Art Practice",
+        "Asian American and Asian Diaspora Studies",
+        "Astrophysics",
+        "Atmospheric Science",
+        "Bio 1A",
+        "Bio 1B",
+        "Bioengineering",
+        "Buddhist Studies",
+        "Business Administration",
+        "Chem 120A",
+        "Chem 3A",
+        "Chemical Biology",
+        "Chemical Engineering",
+        "Chemistry",
+        "Chicanx Latinx Studies",
+        "Chinese Language",
+        "City Planning",
+        "Civil Engineering",
+        "Cognitive Science",
+        "College Writing R1A",
+        "Comparative Literature",
+        "Computer Science",
+        "Conservation and Resource Studies",
+        "Dance and Performance Studies",
+        "Data C104",
+        "Data Science",
+        "Demography",
+        "Digital Humanities",
+        "Dutch Studies",
+        "EECS 126",
+        "EECS 16A",
+        "Earth and Planetary Science",
+        "Econ 100B",
+        "Econ 136",
+        "Econ 2",
+        "Economics",
+        "Ecosystem Management and Forestry",
+        "Education",
+        "Electrical Engineering & Computer Sciences",
+        "Energy Engineering",
+        "Engineering Mathematics and Statistics",
+        "Engineering Physics",
+        "English",
+        "Environmental Design & Urbanism in Developing Countries",
+        "Environmental Economics and Policy",
+        "Environmental Engineering",
+        "Environmental Sciences",
+        "Ethnic Studies",
+        "Ethnic Studies 21AC",
+        "Film & Media",
+        "French",
+        "Gender and Women's Studies",
+        "Genetics and Plant Biology",
+        "Geophysics",
+        "Geospatial Information Science and Technology",
+        "German",
+        "Global Studies",
+        "History",
+        "History 7B",
+        "Human Rights Interdisciplinary",
+        "IB 35AC",
+        "Industrial Engineering & Operations Research",
+        "Integrative Biology",
+        "Interdisciplinary Studies",
+        "Israel Studies",
+        "Italian Studies",
+        "Japanese Language",
+        "Jewish Studies",
+        "Journalism",
+        "Landscape Architecture",
+        "Legal Studies",
+        "Lesbian, Gay, Bisexual, & Transgender Studies",
+        "Linguistics",
+        "Logic",
+        "MCB 102",
+        "MCB 32",
+        "Marine Science",
+        "Materials Science & Engineering",
+        "Math 104",
+        "Math 110",
+        "Math 113",
+        "Math 1B",
+        "Math 53",
+        "Math 54",
+        "Mathematics",
+        "Mechanical Engineering",
+        "Media Studies",
+        "Medieval Studies",
+        "Microbial Biology",
+        "Middle Eastern Languages & Cultures",
+        "Molecular Environmental Biology",
+        "Molecular and Cell Biology",
+        "Music",
+        "Native American Studies",
+        "New Media",
+        "Nuclear Engineering",
+        "Nutritional Science 10",
+        "Nutritional Sciences",
+        "Persian",
+        "Philosophy",
+        "Physics",
+        "Physics 7A",
+        "Physics 7C",
+        "Planetary Science",
+        "Political Economy",
+        "Political Science",
+        "Political Science 1",
+        "Psychology",
+        "Public Health",
+        "Public Policy",
+        "Race and the Law",
+        "Rhetoric",
+        "Rhetoric 10",
+        "Scandinavian",
+        "Science and Math Education",
+        "Slavic Languages and Literatures",
+        "Social Welfare",
+        "Society and Environment",
+        "Sociology",
+        "Sociology 1",
+        "South and Southeast Asian Studies",
+        "Spanish and Portuguese",
+        "Stat 133",
+        "Stat 134",
+        "Stat 20",
+        "Statistics",
+        "Sustainable Design",
+        "Sustainable Environmental Design",
+        "Teaching English to Multilingual Students",
+        "Theater and Performance Studies",
+        "Tibetan",
+        "Turkish",
+        "Urban Studies"
+      ]
+    },
+    {
+      "url": "https://cdss.berkeley.edu/academics/data-science-undergraduate-studies/data-science-minor",
+      "site": "cdss.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-minor"
+      ],
+      "answers": [
+        "Data Science"
+      ]
+    },
+    {
+      "url": "https://ced.berkeley.edu/academics/additional-programs/undergraduate-minor-in-history-of-the-built-environment",
+      "site": "ced.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-minor"
+      ],
+      "answers": [
+        "History of the Built Environment"
+      ]
+    },
+    {
+      "url": "https://chancellor.berkeley.edu/node/881",
+      "site": "chancellor.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "John Clarke"
+      ]
+    },
+    {
+      "url": "https://classes.berkeley.edu/",
+      "site": "classes.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-class"
+      ],
+      "answers": [
+        "Chem 1A",
+        "Econ 1"
+      ]
+    },
+    {
+      "url": "https://classes.berkeley.edu/content/2024-fall-astron-c10-001-lec-001",
+      "site": "classes.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-class",
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "Alex Filippenko",
+        "Astronomy C10"
+      ]
+    },
+    {
+      "url": "https://classes.berkeley.edu/node/242422",
+      "site": "classes.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-class"
+      ],
+      "answers": [
+        "EPS 82 (Oceans)"
+      ]
+    },
+    {
+      "url": "https://classes.berkeley.edu/node/446149",
+      "site": "classes.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-class"
+      ],
+      "answers": [
+        "ESPM 50AC"
+      ]
+    },
+    {
+      "url": "https://cstms.berkeley.edu/teaching/undergraduate-minor-sts",
+      "site": "cstms.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-minor"
+      ],
+      "answers": [
+        "Science, Technology, and Society"
+      ]
+    },
+    {
+      "url": "https://curricularconnections.berkeley.edu/ls-discovery-courses/physics-for-future-presidents/",
+      "site": "curricularconnections.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-class"
+      ],
+      "answers": [
+        "Physics for Future Presidents"
+      ]
+    },
+    {
+      "url": "https://data.dailycal.org/2025-06-18-campus-busyness",
+      "site": "data.dailycal.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-class"
+      ],
+      "answers": [
+        "Data 8"
+      ]
+    },
+    {
+      "url": "https://discovery.berkeley.edu/students/major-maps/celtic-studies",
+      "site": "discovery.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-major"
+      ],
+      "answers": [
+        "Celtic Studies"
+      ]
+    },
+    {
+      "url": "https://econ.berkeley.edu/",
+      "site": "econ.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "Brad DeLong"
+      ]
+    },
+    {
+      "url": "https://econ.berkeley.edu/profile/gabriel-zucman",
+      "site": "econ.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "Gabriel Zucman"
+      ]
+    },
+    {
+      "url": "https://eml.berkeley.edu/~saez/",
+      "site": "eml.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "Emmanuel Saez"
+      ]
+    },
+    {
+      "url": "https://engineering.berkeley.edu/",
+      "site": "engineering.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "Jay Keasling"
+      ]
+    },
+    {
+      "url": "https://engineering.berkeley.edu/academics/majors-and-minors/minors/",
+      "site": "engineering.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-minor"
+      ],
+      "answers": [
+        "Aerospace Engineering",
+        "Bioengineering",
+        "Computer Science",
+        "Electrical Engineering & Computer Sciences",
+        "Electronic Intelligent Systems",
+        "Geoengineering",
+        "Structural Engineering"
+      ]
+    },
+    {
+      "url": "https://eps.berkeley.edu/",
+      "site": "eps.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "Raymond Jeanloz"
+      ]
+    },
+    {
+      "url": "https://erg.berkeley.edu/physicist-and-climate-scientist-dan-kammen-retires",
+      "site": "erg.berkeley.edu",
+      "kind": "source",
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "Daniel Kammen"
+      ]
+    },
+    {
+      "url": "https://ethnicstudies.berkeley.edu/",
+      "site": "ethnicstudies.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "Michael Omi"
+      ]
+    },
+    {
+      "url": "https://executive.berkeley.edu/",
+      "site": "executive.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-haas-professor"
+      ],
+      "answers": [
+        "Henry Chesbrough",
+        "Homa Bahrami"
+      ]
+    },
+    {
+      "url": "https://executive.berkeley.edu/kurt-beyer",
+      "site": "executive.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-haas-professor"
+      ],
+      "answers": [
+        "Kurt Beyer"
+      ]
+    },
+    {
+      "url": "https://farid.berkeley.edu/",
+      "site": "farid.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "Hany Farid"
+      ]
+    },
+    {
+      "url": "https://gspp.berkeley.edu/directories/faculty/robert-reich",
+      "site": "gspp.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "Robert Reich"
+      ]
+    },
+    {
+      "url": "https://guide.berkeley.edu/courses/eecs",
+      "site": "guide.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-cs-class"
+      ],
+      "answers": [
+        "EECS 126",
+        "EECS 127",
+        "EECS 151",
+        "EECS 16A",
+        "EECS 16B"
+      ]
+    },
+    {
+      "url": "https://guide.berkeley.edu/undergraduate/degree-programs/climate-science",
+      "site": "guide.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-minor"
+      ],
+      "answers": [
+        "Climate Science"
+      ]
+    },
+    {
+      "url": "https://guide.berkeley.edu/undergraduate/degree-programs/disability-studies",
+      "site": "guide.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-minor"
+      ],
+      "answers": [
+        "Disability Studies"
+      ]
+    },
+    {
+      "url": "https://guide.berkeley.edu/undergraduate/degree-programs/food-systems",
+      "site": "guide.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-minor"
+      ],
+      "answers": [
+        "Food Systems"
+      ]
+    },
+    {
+      "url": "https://guide.berkeley.edu/undergraduate/degree-programs/global-poverty-practice",
+      "site": "guide.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-minor"
+      ],
+      "answers": [
+        "Global Poverty and Practice"
+      ]
+    },
+    {
+      "url": "https://guide.berkeley.edu/undergraduate/degree-programs/sustainable-business-policy",
+      "site": "guide.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-minor"
+      ],
+      "answers": [
+        "Sustainable Business and Policy"
+      ]
+    },
+    {
+      "url": "https://haas.berkeley.edu/faculty-type/associate-professor/",
+      "site": "haas.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-haas-professor"
+      ],
+      "answers": [
+        "Juliana Schroeder",
+        "Panos Patatoukas",
+        "Przemyslaw Jeziorski"
+      ]
+    },
+    {
+      "url": "https://haas.berkeley.edu/faculty-type/professor-emeritus/",
+      "site": "haas.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-haas-professor"
+      ],
+      "answers": [
+        "David Aaker"
+      ]
+    },
+    {
+      "url": "https://haas.berkeley.edu/faculty-type/professor-emeritus/page/2/",
+      "site": "haas.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-haas-professor"
+      ],
+      "answers": [
+        "Barry Staw",
+        "Carl Shapiro",
+        "David Teece"
+      ]
+    },
+    {
+      "url": "https://haas.berkeley.edu/faculty-type/professor-emeritus/page/3/",
+      "site": "haas.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-haas-professor",
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "Janet Yellen",
+        "Severin Borenstein"
+      ]
+    },
+    {
+      "url": "https://haas.berkeley.edu/faculty-type/professor/",
+      "site": "haas.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-haas-professor",
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "Ganesh Iyer",
+        "Lucas Davis",
+        "Nancy Wallace",
+        "Paul Gertler",
+        "Richard Stanton",
+        "Ryan Oprea",
+        "Terrance Odean",
+        "Ulrike Malmendier"
+      ]
+    },
+    {
+      "url": "https://haas.berkeley.edu/faculty-type/professor/?paged=2",
+      "site": "haas.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-haas-professor"
+      ],
+      "answers": [
+        "Ann Harrison",
+        "Christine Parlour",
+        "Dana Carney"
+      ]
+    },
+    {
+      "url": "https://haas.berkeley.edu/faculty-type/professor/?paged=3",
+      "site": "haas.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-haas-professor",
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "Enrico Moretti",
+        "John Morgan",
+        "Leif Nelson"
+      ]
+    },
+    {
+      "url": "https://haas.berkeley.edu/faculty-type/professor/?paged=4",
+      "site": "haas.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-haas-professor",
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "Benjamin Hermalin",
+        "Don Moore",
+        "Heather Haveman",
+        "Laura Kray",
+        "Rich Lyons",
+        "Sameer Srivastava"
+      ]
+    },
+    {
+      "url": "https://haas.berkeley.edu/faculty-type/professor/?paged=5",
+      "site": "haas.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-haas-professor"
+      ],
+      "answers": [
+        "Cameron Anderson",
+        "Clayton Critcher",
+        "J. Miguel Villas-Boas",
+        "Martin Lettau",
+        "Steve Tadelis",
+        "Zsolt Katona"
+      ]
+    },
+    {
+      "url": "https://haas.berkeley.edu/faculty-type/standing-faculty/",
+      "site": "haas.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-haas-professor"
+      ],
+      "answers": [
+        "Abhishek Nagaraj",
+        "Adair Morse",
+        "Gustavo Manso",
+        "Solène Delecourt",
+        "Toby Stuart"
+      ]
+    },
+    {
+      "url": "https://haas.berkeley.edu/faculty/chatman-jennifer",
+      "site": "haas.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-haas-professor",
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "Jennifer Chatman"
+      ]
+    },
+    {
+      "url": "https://haas.berkeley.edu/faculty/rittenberg-mark/",
+      "site": "haas.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-haas-professor"
+      ],
+      "answers": [
+        "Mark Rittenberg"
+      ]
+    },
+    {
+      "url": "https://haas.berkeley.edu/faculty/tyson-laura",
+      "site": "haas.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-haas-professor",
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "Laura Tyson"
+      ]
+    },
+    {
+      "url": "https://haas.berkeley.edu/undergrad/academics/courses/",
+      "site": "haas.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-class"
+      ],
+      "answers": [
+        "UGBA 10"
+      ]
+    },
+    {
+      "url": "https://ib.berkeley.edu/",
+      "site": "ib.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "Robert Full"
+      ]
+    },
+    {
+      "url": "https://inspire.berkeley.edu/get-inspired/nobels",
+      "site": "inspire.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "David Card",
+        "Jennifer Doudna",
+        "Randy Schekman",
+        "Reinhard Genzel",
+        "Saul Perlmutter"
+      ]
+    },
+    {
+      "url": "https://www.law.berkeley.edu/our-faculty/",
+      "site": "law.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "Erwin Chemerinsky",
+        "John Yoo"
+      ]
+    },
+    {
+      "url": "https://linguistics.berkeley.edu/",
+      "site": "linguistics.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "George Lakoff"
+      ]
+    },
+    {
+      "url": "https://lsadvising.berkeley.edu/majors-minors/minors",
+      "site": "lsadvising.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-minor"
+      ],
+      "answers": [
+        "Creative Writing",
+        "Russian Literature"
+      ]
+    },
+    {
+      "url": "https://mcb.berkeley.edu/",
+      "site": "mcb.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "Eva Nogales",
+        "Michael Eisen"
+      ]
+    },
+    {
+      "url": "https://muller.lbl.gov/teaching/Physics10/PffP_main.html",
+      "site": "muller.lbl.gov",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "Richard Muller"
+      ]
+    },
+    {
+      "url": "https://music.berkeley.edu/node/382",
+      "site": "music.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-class"
+      ],
+      "answers": [
+        "Music 27"
+      ]
+    },
+    {
+      "url": "https://myapp.berkeley.edu/freshman-transfer-edge/popular_courses.pdf",
+      "site": "myapp.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-class"
+      ],
+      "answers": [
+        "Math 1A",
+        "Psych 1"
+      ]
+    },
+    {
+      "url": "https://neuroscience.berkeley.edu/academics/undergraduate",
+      "site": "neuroscience.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-major"
+      ],
+      "answers": [
+        "Neuroscience"
+      ]
+    },
+    {
+      "url": "https://news.berkeley.edu/2025/10/08/uc-berkeleys-omar-yaghi-shares-2025-nobel-prize-in-chemistry/",
+      "site": "news.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "Omar Yaghi"
+      ]
+    },
+    {
+      "url": "https://psychology.berkeley.edu/",
+      "site": "psychology.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "Alison Gopnik"
+      ]
+    },
+    {
+      "url": "https://psychology.berkeley.edu/user/113",
+      "site": "psychology.berkeley.edu",
+      "kind": "source",
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "Matthew Walker"
+      ]
+    },
+    {
+      "url": "https://teaching.berkeley.edu/programs/distinguished-teaching-award/past-dta-recipients",
+      "site": "teaching.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "Dacher Keltner"
+      ]
+    },
+    {
+      "url": "https://vcresearch.berkeley.edu/faculty-expertise?kw=desire",
+      "site": "vcresearch.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "Michael Pollan"
+      ]
+    },
+    {
+      "url": "https://vcresearch.berkeley.edu/faculty/judith-butler",
+      "site": "vcresearch.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "Judith Butler"
+      ]
+    },
+    {
+      "url": "https://www2.eecs.berkeley.edu/Courses/CS",
+      "site": "www2.eecs.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-class",
+        "academic-berkeley-cs-class"
+      ],
+      "answers": [
+        "CS 10",
+        "CS 152",
+        "CS 160",
+        "CS 161",
+        "CS 162",
+        "CS 164",
+        "CS 168",
+        "CS 169A",
+        "CS 169L",
+        "CS 170",
+        "CS 171",
+        "CS 172",
+        "CS 174",
+        "CS 176",
+        "CS 180",
+        "CS 182",
+        "CS 184",
+        "CS 185",
+        "CS 186",
+        "CS 188",
+        "CS 189",
+        "CS 191 (C191)",
+        "CS 195",
+        "CS 198",
+        "CS 262A",
+        "CS 294",
+        "CS 36",
+        "CS 375",
+        "CS 47A",
+        "CS 61A",
+        "CS 61B",
+        "CS 61BL",
+        "CS 61C",
+        "CS 70",
+        "CS 88 (C88C)",
+        "CS C177",
+        "CS C187",
+        "Data 100",
+        "Data 100 (CS C100)",
+        "Data 8 (CS C8)"
+      ]
+    },
+    {
+      "url": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html",
+      "site": "www2.eecs.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "academic-berkeley-cs-professor",
+        "academic-berkeley-professor"
+      ],
+      "answers": [
+        "Alexei Efros",
+        "Alistair Sinclair",
+        "Alvin Cheung",
+        "Anant Sahai",
+        "Anca Dragan",
+        "Angjoo Kanazawa",
+        "Armando Fox",
+        "Avishay Tal",
+        "Babak Ayazifar",
+        "Bin Yu",
+        "Björn Hartmann",
+        "Brian Harvey",
+        "Christos Papadimitriou",
+        "Dan Garcia",
+        "Dan Klein",
+        "David Patterson",
+        "David Wagner",
+        "Dawn Song",
+        "Eric Brewer",
+        "Ion Stoica",
+        "James Demmel",
+        "Jelani Nelson",
+        "Jitendra Malik",
+        "John DeNero",
+        "John Kubiatowicz",
+        "Jonathan Shewchuk",
+        "Joseph Gonzalez",
+        "Joseph Hellerstein",
+        "Josh Hug",
+        "Kay Ousterhout",
+        "Ken Goldberg",
+        "Koushik Sen",
+        "Krste Asanović",
+        "Lisa Yan",
+        "Manuel Blum",
+        "Marti Hearst",
+        "Matei Zaharia",
+        "Michael Ball",
+        "Michael Jordan",
+        "Michael Stonebraker",
+        "Narges Norouzi",
+        "Natacha Crooks",
+        "Nika Haghtalab",
+        "Paul Hilfinger",
+        "Peyrin Kao",
+        "Pieter Abbeel",
+        "Prasad Raghavendra",
+        "Raluca Ada Popa",
+        "Randy Katz",
+        "Ren Ng",
+        "Richard Karp",
+        "Sanjit Seshia",
+        "Sarah Chasins",
+        "Satish Rao",
+        "Scott Shenker",
+        "Sergey Levine",
+        "Shafi Goldwasser",
+        "Stuart Russell",
+        "Sylvia Ratnasamy",
+        "Trevor Darrell",
+        "Umesh Vazirani",
+        "William Kahan"
+      ]
+    }
+  ]
+}

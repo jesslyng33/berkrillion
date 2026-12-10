@@ -1,0 +1,4447 @@
+{
+ "http://berkeleypns.weebly.com": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "http://crberkeley.org": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "http://delta.studentorg.berkeley.edu/team/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "http://pioneers.berkeley.edu/about/our-team/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "http://steelbridge.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "http://ucberkeleybessa.com": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "http://upe.cs.berkeley.edu/officers/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "http://www.calclubvball.com": {
+  "status": 530,
+  "checked": "2026-12-10"
+ },
+ "http://www.piequeens.org": {
+  "status": 0,
+  "error": "ENOTFOUND",
+  "checked": "2026-12-10"
+ },
+ "http://xr.berkeley.edu": {
+  "status": 0,
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "checked": "2026-12-10"
+ },
+ "https://1337.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://150w.berkeley.edu/delta-sigma-theta-celebrates-centennial": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://ach.studentorg.berkeley.edu": {
+  "status": 0,
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "checked": "2026-12-10"
+ },
+ "https://ach.studentorg.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://ans.nuc.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://api.bart.gov/docs/route/routes.aspx": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://asae.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://asme.berkeley.edu": {
+  "status": 500,
+  "checked": "2026-12-10"
+ },
+ "https://awe.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://awe.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://axs.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://axs.studentorg.berkeley.edu/cocclasses/studentlife/chec.html": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://ballroom.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://bartable.bart.gov/node/107906": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://bc.studentorg.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://bea.berkeley.edu/about/": {
+  "status": 0,
+  "error": "ENOTFOUND",
+  "checked": "2026-12-10"
+ },
+ "https://beam.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://begin.berkeley.edu/resources/berkeley-venture-capital/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://begin.berkeley.edu/resources/free-ventures": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://berc.berkeley.edu/programs/berc-innovative-solutions": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://berkeley.deltagamma.org": {
+  "status": 0,
+  "error": "ENOTFOUND",
+  "checked": "2026-12-10"
+ },
+ "https://berkeleydbf.wordpress.com": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://berkeleyforum.org/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://berkeleypoliticalreview.org/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://bikebuilders.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://bioehs.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://bioprinting.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://blockchain.berkeley.edu/": {
+  "status": 0,
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "checked": "2026-12-10"
+ },
+ "https://blockchain.studentorg.berkeley.edu/": {
+  "status": 0,
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "checked": "2026-12-10"
+ },
+ "https://blog.ycombinator.com/female-founder-stories-jessica-mah-founder-of-indinero-yc-s10": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://bmes.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://bsc.coop/housing/our-houses-apartments": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://btc.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://calbears.com/news/2024/7/24/olympics-record-setting-59-golden-bears-head-to-paris": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://calbears.com/news/2024/7/27/womens-swimming-diving-weitzeil-earns-fifth-career-olympic-medal": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://calbears.com/news/2025/2/4/womens-basketball-krimili-williams-named-to-womens-college-all-star-game-player-watch-list.aspx": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://calbears.com/roster.aspx?rp_id=8326": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://calbears.com/sports/2015/7/10/210201159.aspx": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://calblueprint.org/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://calblueprint.org/about": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://calcrew.com/olympians": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://calgammaphi.org": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/academyofgeotechnicalengineering": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/badmintonclubatberkeley": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/berkeleymedicaljournal": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/berkeleytennisassociation": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/blackadvocatesforequityinhealth": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/calboxing": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/calclubbaseball": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/calclubgolf": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/calclubsoftball": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/calfigureskating": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/californiaicehockey": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/callightweightrowing": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/calmensclublacrosse": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/calmensclubsoccer": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/calmensclubwaterpolo": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/calmensultimate": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/caltabletennis": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/caltriathlon": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/calwomensclublacrosse": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/calwomensclubsoccer": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/calwomensclubwaterpolo": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/calwomensrugby": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/codethechange": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/fencing": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/globalhealthbrigadesatberk": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/globemed": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/haasconsultingclub": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/minoritiesinhealthconference": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/phalanxconsulting": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/pih-engage-berkeley": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/theperiodprojectatberkeley": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/unitedforhealthberkeley": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://callink.berkeley.edu/organization/womensclubvolleyball": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://calsol.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://capitalstrategies.berkeley.edu/undergraduate-academic-building": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://cdss.berkeley.edu/academics/data-science-undergraduate-studies/data-science-minor": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://ced.berkeley.edu/academics/additional-programs/undergraduate-minor-in-history-of-the-built-environment": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://chancellor.berkeley.edu/node/881": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://cheeseboardcollective.coop/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://chemecar.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://classes.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://classes.berkeley.edu/content/2024-fall-astron-c10-001-lec-001": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://classes.berkeley.edu/node/242422": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://classes.berkeley.edu/node/446149": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://codebase.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://codebase.studentorg.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://codebase.studentorg.berkeley.edu/about/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://codeology.studentorg.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://computerhistory.org/profile/bob-epstein": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://concretecanoe.studentorg.berkeley.edu": {
+  "status": 0,
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "checked": "2026-12-10"
+ },
+ "https://coreconsulting.studentorg.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://csmentors.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://cstms.berkeley.edu/teaching/undergraduate-minor-sts": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://csua.org/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://curricularconnections.berkeley.edu/ls-discovery-courses/physics-for-future-presidents/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://cycling.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://data.dailycal.org/2025-06-18-campus-busyness": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://dec.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://dec.studentorg.berkeley.edu/about.html": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://delta.studentorg.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://delta.studentorg.berkeley.edu/about/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://designatberkeley.substack.com/p/design-clubs-at-berkeley-5e5": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://dfa.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://dfa.studentorg.berkeley.edu/": {
+  "status": 0,
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "checked": "2026-12-10"
+ },
+ "https://dining.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://discovery.berkeley.edu/students/major-maps/celtic-studies": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://dpe.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://dssberkeley.com/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://dwx.studentorg.berkeley.edu": {
+  "status": 500,
+  "checked": "2026-12-10"
+ },
+ "https://econ.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://econ.berkeley.edu/profile/gabriel-zucman": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://eecs.berkeley.edu/people/students-2/organizations/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://eml.berkeley.edu/~saez/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/2024_California_Golden_Bears_football_team": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/2025%E2%80%9326_California_Golden_Bears_men%27s_basketball_team": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/2025_California_Golden_Bears_football_team": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Aaron_Rodgers": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Adam_Duritz": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Aimee_La_Joie": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Alameda,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Alan_Miller_(game_designer)": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Albany,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Alex_Mack": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Alex_Morgan": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Alexis_Gray-Lawson": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Alice_Waters": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Allen_Crabbe": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Allen_Ginsberg": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Alysia_Montaño": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/American_Canyon,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Amy_Tan": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Andre_Carter_(defensive_end)": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Andrej_Stojakovi%C4%87": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Andrej_Stojakovic": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Andrew_Fire": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Andrew_Grove": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Andrew_Huberman": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Andrew_Ng": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Andrew_Vaughn": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Andy_Konwinski": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Anthony_Ervin": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Anthony_Levandowski": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Antioch,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Anyscale": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Aravind_Srinivas": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Archie_Williams_(athlete)": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Asha_Thomas": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Ashley_Judd": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Ashtyn_Davis": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Asian_Art_Museum_(San_Francisco)": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Associated_Students_of_the_University_of_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Atherton,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Baker_Beach": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Barbara_Lee": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Barbara_Liskov": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Belmont,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Belvedere,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Benicia,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Berkeley,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Berkeley_Art_Museum_and_Pacific_Film_Archive": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Berkeley_Bowl": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Berkeley_Marina": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Berkeley_Pier": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Berkeley_Rose_Garden": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Beverly_Cleary": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Big_C_(Berkeley)": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Bill_Joy": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Brandon_Mebane": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Brandon_Morrow": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Brenda_Song": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Brentwood,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Brian_Behlendorf": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Brian_Maxwell": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Brian_P._Dougherty": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Brianna_Keilar": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Brick_Muller": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Brisbane,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Brittany_Boyd": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Burlingame,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/C%C3%A9sar_Ch%C3%A1vez_Park": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/California_Academy_of_Sciences": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/California_Golden_Bears_men%27s_basketball": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/California_Golden_Bears_women%27s_basketball": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/California_Memorial_Stadium": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/California_Palace_of_the_Legion_of_Honor": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Calistoga,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Camera_Obscura_(San_Francisco)": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Cameron_Jordan": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Campbell,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Camryn_Bynum": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Canyon,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Carol_Greider": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Castro_Theatre": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Castro_Valley,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Light": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Chabot_Space_%26_Science_Center": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Charles_Martinet": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Charles_Simonyi": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Charlie_Moore_(basketball)": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Chase_Center": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Cheese_Board_Collective": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Chelsea_Finn": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Chez_Panisse": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Children%27s_Fairyland": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Chinatown,_Oakland,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Chris_Pine": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Chris_Wright": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Chuck_Muncie": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Claremont_Hotel": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Clayton,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Cloverdale,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Codornices_Park": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Coit_Tower": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Collin_Morikawa": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Colma,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Concord,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Conservatory_of_Flowers": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Corona_Heights,_San_Francisco": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Corte_Madera,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Cotati,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Craig_Morton": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Crissy_Field": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Cupertino,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Daly_City,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Dana_Vollmer": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Daniel_Kahneman": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Daniel_S._Loeb": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Danville,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Darrall_Imhoff": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Davey_Havok": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/David_Chaum": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Davis_Webb": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Dawn_Song": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/DeSean_Jackson": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/DeWitt_Wallace": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Dean_Rusk": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Deltha_O'Neal": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Desmond_Bishop": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Devanei_Hampton": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Diane_Greene": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Dixon,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Donald_Fisher": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/DougDoug": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Douglas_Engelbart": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Dublin,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Duje_Draganja": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Earl_Warren": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/East_Palo_Alto,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Ed_Lee": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Ed_Roberts_(activist)": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Edith_Head": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/El_Cerrito,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/El_Sobrante,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Emeryville,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Eric_Brewer": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Eric_Schmidt": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Errol_Morris": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Evan_Weaver": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Exploratorium": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Faculty_Club_(University_of_California,_Berkeley)": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Fairfax,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Fairfield,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Fardaws_Aimaq": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Fernando_Mendoza": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Filbert_Street": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/First_Church_of_Christ,_Scientist_(Berkeley,_California)": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Fisherman%27s_Wharf,_San_Francisco": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Fort_Point,_San_Francisco": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Foster_City,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Founders%27_Rock": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Fox_Oakland_Theatre": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Frances_Arnold": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Francisco_Elson": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Frank_H._Ogawa_Plaza": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Frank_Norris": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Fremont,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Gagan_Biyani": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Garrett_Gruener": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/George_Crow": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/George_Takei": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Ghirardelli_Square": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Gilroy,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Glen_Canyon_Park": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Glenn_Seaborg": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Golden_Gate_Bridge": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Golden_Gate_Park": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Gordon_Moore": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Gourmet_Ghetto": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Grace_Cathedral,_San_Francisco": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Grand_Lake_Theatre": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Grant_Anticevich": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Great_Highway": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Greg_Gutfeld": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Gregory_Peck": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Grizzly_Peak": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Haakon_VIII": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Haas_Pavilion": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Haight-Ashbury": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Haley_Cope": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Half_Moon_Bay,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Hannah_Hart": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Hardy_Nickerson": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Hayward,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Healdsburg,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Hearst_Greek_Theatre": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Hearst_Memorial_Gymnasium": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Hearst_Memorial_Mining_Building": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Heinold%27s_First_and_Last_Chance_Saloon": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Hercules,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Heron%27s_Head_Park": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Hillsborough,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Homemade_Cafe": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Howard_Lincoln": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/InDinero": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Indian_Rock_Park": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Irving_Stone": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Ivan_Rabb": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/J._Christopher_Stevens": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Jabari_Bird": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Jack_Alexy": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Jack_London": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Jack_London_Square": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Jackie_Jensen": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Jacob_Pebley": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Jade_Puget": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Jahvid_Best": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Jann_Wenner": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Japan_Center_(San_Francisco)": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Japanese_Tea_Garden_(San_Francisco)": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Jared_Goff": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Jason_Kidd": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Jaydn_Ott": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Jaylen_Brown": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Jaylon_Tyson": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Jeff_Kent": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Jennifer_Granholm": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Jerome_Randle": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Jerry_Brown": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Jerry_Mathers": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Jess_Mah": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Jessica_Hardy": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Jim_Gray_(computer_scientist)": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Jim_Simons": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Joan_Blades": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Joan_Didion": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Joaquin_Miller_Park": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Joe_Ayoob": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Joe_Kapp": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Joe_Roth_(American_football)": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/John_Battelle": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/John_Cho": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/John_Hanke": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/John_M._Martinis": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/John_Riccitiello": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/John_Schulman": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Jorge_Gutierrez": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Josh_Prenot": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Julia_Morgan": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Justin_Cobbs": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Justin_Forsett": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Justin_Pippen": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/KALX": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Kary_Mullis": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Keenan_Allen": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Ken_Thompson": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Kensington,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Kevin_Johnson_(basketball)": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Kevin_Moen": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Kim_Polese": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Kristine_Anigwe": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Kyle_Boller": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Lafayette,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Lake_Merritt": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Lake_Temescal": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Lakeside_Park_(Oakland,_California)": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Lamond_Murray": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Lands_End_(San_Francisco)": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Larkspur,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Larry_Hillblom": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Lars_Rasmussen_(software_developer)": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Lawrence_Berkeley_National_Laboratory": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Lawrence_Hall_of_Science": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Layshia_Clarendon": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Lee_Felsenstein": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Leon_Powe": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Leroy_Chiao": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Les_Richter": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Lily_Zhang": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/List_of_California_Golden_Bears_in_the_NFL_draft": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_arts_and_media": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_business": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_politics_and_government": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_alumni_in_science_and_technology": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_buildings": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Livermore,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Lombard_Street": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Lorenzo_Alexander": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Los_Altos_Hills,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Los_Gatos,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Louis_Sachar": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Lowell_North": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Marcus_Semien": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Mario_Savio": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Mark_McNamara": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Marshawn_Lynch": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr._Regional_Shoreline": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Martinez,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Marvin_Jones_Jr.": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Masayoshi_Son": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Matei_Zaharia": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Matt_Biondi": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Matt_Bradley_(basketball)": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Max_Homa": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Maxine_Hong_Kingston": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/McKenzie_Forbes": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/McLaren_Park": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Mendel_Rosenblum": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Menlo_Park,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Michael_Milken": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Michele_Tafoya": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Michio_Kaku": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Mill_Valley,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Millbrae,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Milorad_Čavić": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Milpitas,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Mission_Dolores_Park": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Mission_San_Francisco_de_As%C3%ADs": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Missy_Franklin": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Mitchell_Baker": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Mitchell_Schwartz": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Moe%27s_Books": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Monte_Sereno,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Moraga,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Morcom_Rose_Garden": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Morgan_Hill,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Mountain_View,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Mountain_View_Cemetery_(Oakland,_California)": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Mychal_Kendricks": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Napa,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Natalie_Coughlin": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Nate_Longshore": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Nathan_Adrian": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Newark,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Nick_McKeown": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Nicolle_Wallace": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Nnamdi_Asomugha": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Norman_Mineta": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Novato,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Oakland,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Oakland_Arena": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Oakland_Ballers": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Oakland_California_Temple": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Oakland_Coliseum": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Oakland_Museum_of_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Oakland_Zoo": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Oakley,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Ocean_Beach,_San_Francisco": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Oracle_Park": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Orinda,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Pacifica,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Painted_ladies": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Palace_of_Fine_Arts": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Palo_Alto,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Paramount_Theatre_(Oakland,_California)": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Pat_Barnes": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Patrick_Christopher": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Patrick_Laird": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Patty_Hearst": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Paul_Otellini": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Peet%27s_Coffee": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/People%27s_Park_(Berkeley)": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Petaluma,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Pete_Schabarum": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Pete_Wilson": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Peter_Chernin": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Peter_Mattis": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Phil_Chenier": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Phil_Lesh": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Piedmont,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Pier_39": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Pinole,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Pittsburg,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Pleasant_Hill,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Pleasanton,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Port_of_Oakland": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Portola_Valley,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Presidio_of_San_Francisco": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Ralph_Ungermann": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Rebecca_Solnit": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Redwood_City,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Redwood_Regional_Park": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Reshanda_Gray": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Reynold_Xin": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Richmond,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Rigel_Robinson": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Rio_Vista,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Rob_Fulop": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Robert_McNamara": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Robert_Penn_Warren": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Robert_Reich": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Robert_Sibley_Volcanic_Regional_Preserve": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Rodeo,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Roger_Sippl": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Ron_Rivera": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Ross,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Roy_Riegels": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Rube_Goldberg": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Russell_White_(American_football)": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Ryan_Anderson_(basketball)": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Ryan_Longwell": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Ryan_Murphy": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Ryan_Murphy_(swimmer)": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Ryan_Petersen_(businessman)": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Salesforce_Park": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Salesforce_Tower": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Sam_Chapman": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Samin_Nosrat": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/San_Anselmo,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/San_Carlos,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/San_Francisco": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/San_Francisco_City_Hall": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/San_Francisco_Ferry_Building": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/San_Francisco_Museum_of_Modern_Art": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/San_Jose,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/San_Leandro,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/San_Mateo,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/San_Pablo,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/San_Rafael,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/San_Ramon,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Sanaa_Lathan": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Sanjay_Mehrotra": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Santa_Clara,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Santa_Rosa,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Saratoga,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Sather_Gate": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Sather_Tower": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Saul_Perlmutter": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Sausalito,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Scott_Adams": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Sean_Lampley": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Sean_Marks": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Sebastopol,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Sehat_Sutardja": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Senior_Hall": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Shane_Vereen": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Shantanu_Narayen": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Shareef_Abdur-Rahim": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Solomon_Hughes_(actor)": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Sonoma,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/South_Hall_(University_of_California,_Berkeley)": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/South_San_Francisco,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Spencer_Kimball_(computer_programmer)": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Sproul_Hall": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Sproul_Plaza": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/St._Helena,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Stacy_Keach": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Stephan_Jenkins": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Steve_Bartkowski": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Steve_Wozniak": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Steven_Chu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Stewart_Copeland": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Stow_Lake": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Strawberry_Creek_(California)": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Suisun_City,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Sunnyvale,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Susanna_Hoffs": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Sutro_Baths": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Sutro_Heights_Park": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Sutro_Tower": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Syd'Quan_Thompson": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Talia_Caldwell": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Tarik_Glenn": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Telegraph_Avenue": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Terry_McMillan": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/The_Daily_Californian": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/The_Fillmore": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/The_Naked_Guy": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Thomas_J._Sargent": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Tiburon,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Tiffany_Shlain": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Tilden_Regional_Park": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Tom_Anderson": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Tom_Shields": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Tony_Gonzalez": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Tony_Xu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Transamerica_Pyramid": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Tribune_Tower_(Oakland)": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Twin_Peaks_(San_Francisco)": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Tyrone_Wallace": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Tyson_Alualu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Union_City,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Union_Square,_San_Francisco": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/University_of_California,_Berkeley_student_housing": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/University_of_California_Botanical_Garden": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Vacaville,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Vallejo,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Valley_Life_Sciences_Building": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Vic_Bottari": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Victor_Koo": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Viet_Thanh_Nguyen": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Walnut_Creek,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Wave_Organ": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Weili_Dai": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Wesley_Walker": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/William_Hung": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Woodminster_Amphitheater": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Woodside,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Wurster_Hall": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Yahya_Abdul-Mateen_II": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Yerba_Buena_Gardens": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Yoshi%27s": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Yountville,_California": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/ZDoggMD": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Zack_Follett": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Zellerbach_Hall": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/Zulfikar_Ali_Bhutto": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://en.wikipedia.org/wiki/de_Young_Museum": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://enabletech.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://engineering.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://engineering.berkeley.edu/academics/majors-and-minors/minors/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://eps.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://equestrian.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://erg.berkeley.edu/physicist-and-climate-scientist-dan-kammen-retires": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://esc.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://esc.studentorg.berkeley.edu/clubs.html": {
+  "status": 0,
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "checked": "2026-12-10"
+ },
+ "https://ethnicstudies.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://ev.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://ewb.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://executive.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://executive.berkeley.edu/kurt-beyer": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://farid.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://foresight.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://founderspledge.berkeley.edu/innovators/spotlights/co-founder-marc-tarpenning-85-shows-off-teslas-baby-pictures": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://fsae.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://fsae.studentorg.berkeley.edu/about": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://gamedesign.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://geowall.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://gmb.studentorg.berkeley.edu": {
+  "status": 500,
+  "checked": "2026-12-10"
+ },
+ "https://gmb.studentorg.berkeley.edu/": {
+  "status": 500,
+  "checked": "2026-12-10"
+ },
+ "https://gradfamilyliving.berkeley.edu/graduate-communities/ida-l-jackson-house/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://grc.studentorg.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://gspp.berkeley.edu/directories/faculty/robert-reich": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://guide.berkeley.edu/courses/eecs": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://guide.berkeley.edu/undergraduate/degree-programs/climate-science": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://guide.berkeley.edu/undergraduate/degree-programs/disability-studies": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://guide.berkeley.edu/undergraduate/degree-programs/food-systems": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://guide.berkeley.edu/undergraduate/degree-programs/global-poverty-practice": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://guide.berkeley.edu/undergraduate/degree-programs/sustainable-business-policy": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://haas.berkeley.edu/faculty-type/associate-professor/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://haas.berkeley.edu/faculty-type/professor-emeritus/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://haas.berkeley.edu/faculty-type/professor-emeritus/page/2/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://haas.berkeley.edu/faculty-type/professor-emeritus/page/3/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://haas.berkeley.edu/faculty-type/professor/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://haas.berkeley.edu/faculty-type/professor/?paged=2": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://haas.berkeley.edu/faculty-type/professor/?paged=3": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://haas.berkeley.edu/faculty-type/professor/?paged=4": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://haas.berkeley.edu/faculty-type/professor/?paged=5": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://haas.berkeley.edu/faculty-type/standing-faculty/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://haas.berkeley.edu/faculty/chatman-jennifer": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://haas.berkeley.edu/faculty/rittenberg-mark/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://haas.berkeley.edu/faculty/tyson-laura": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://haas.berkeley.edu/undergrad/academics/courses/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://haas.berkeley.edu/undergrad/community/blog/posts/inclusivity-is-in-women-on-wall-street-at-berkeley-redefines-excellence/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://haas.berkeley.edu/undergrad/community/blog/posts/nextgen-consulting-a-club-spotlight/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://haas.berkeley.edu/undergrad/student-experience/student-government-organizations/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://hackberkeley.org/about": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://hackersatberkeley.com/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://hackersatberkeley.com/about.html": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://hes.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://hkn.eecs.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://hkn.eecs.berkeley.edu/about/officers": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://housing.berkeley.edu/apartments/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://housing.berkeley.edu/channing_bowditch": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://housing.berkeley.edu/explore-housing-options/apartments/xucyun-ruwway-apartments/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://housing.berkeley.edu/explore-housing-options/residence-halls/unit-1/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://housing.berkeley.edu/resources/compare-housing-options/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://ib.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://ieee.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://igem.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://iise.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://innovativedesign.club": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://innovativedesign.club/teams": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://inspire.berkeley.edu/get-inspired/nobels": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://inventioncorps.org": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://ite.studentorg.berkeley.edu": {
+  "status": 503,
+  "checked": "2026-12-10"
+ },
+ "https://jacobsinstitute.berkeley.edu/student_community/berkeley-innovation/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://jacobsinstitute.berkeley.edu/student_community/innovative-design/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://joe.coffee/locations/ca/berkeley/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://joe.coffee/locations/ca/berkeley/philz-coffee-berkeley-1e2d338e-2319-4541-9246-cd08149adf7c/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://joinpearl.co/restaurants/berkeley/blondie-s-pizza": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://kapiucb.com/fall2025": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://katava.squarespace.com/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://landmarkproperties.com/property/the-standard-at-berkeley": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://launchpad.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://lead.berkeley.edu/cal-greeks/find-a-chapter/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://life.berkeley.edu/cal-campus-cafe-list": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://life.berkeley.edu/consulting-clubs-101-find-your-fit/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://life.berkeley.edu/hidden-study-spots": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://life.berkeley.edu/pilipino-association-for-health-careers": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://life.berkeley.edu/top-5-library-study-spots/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://linguistics.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://linktr.ee/berkeleyamsa": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://linktr.ee/berkeleygenai": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://linktr.ee/berkeleyvc": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://linktr.ee/caluphc": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://linktr.ee/femtechberkeley": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://linktr.ee/ostem.ucb": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://linktr.ee/ucbhubba": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://linktr.ee/ucblbsa": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://linktr.ee/ucbpahc": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://linktr.ee/ucbpba": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://localwiki.org/oakland/College_Avenue": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://localwiki.org/oakland/Dimond_Park": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://localwiki.org/oakland/Market_Hall": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://localwiki.org/oakland/Mosswood_Park": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://localwiki.org/oakland/Piedmont_Avenue": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://localwiki.org/oakland/Snow_Park": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://localwiki.org/oakland/Swan%27s_Market": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://localwiki.org/oakland/Temescal_Alley": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://lsadvising.berkeley.edu/majors-minors/minors": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://mcb.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://mcb.berkeley.edu/node/356": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://medlife.studentorg.berkeley.edu/": {
+  "status": 0,
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "checked": "2026-12-10"
+ },
+ "https://menupages.com/la-vals-pizza/1834-euclid-ave-berkeley": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://met.berkeley.edu/current-students/student-board/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://ml.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://ml.studentorg.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://ml.studentorg.berkeley.edu/about": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://mtc.so": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://muller.lbl.gov/teaching/Physics10/PffP_main.html": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://music.berkeley.edu/node/382": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://muslimsofhaas.org": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://myapp.berkeley.edu/freshman-transfer-edge/popular_courses.pdf": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://mycoffeeexplorer.com/guides/berkeley": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://nature.berkeley.edu/sites/default/files/Getting%20Involved%20at%20Cal.pdf": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://neuroscience.berkeley.edu/academics/undergraduate": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://neurotech.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://news.berkeley.edu/2019/06/25/bearettes-sf-ethnic-dance-festival/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://news.berkeley.edu/2020/11/18/uc-berkeleys-leconte-and-barrows-halls-lose-their-names/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://news.berkeley.edu/2021/01/26/kroeber-hall-unnamed": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://news.berkeley.edu/2023/02/07/uc-berkeleys-moses-hall-is-unnamed-its-namesake-held-racist-beliefs/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://news.berkeley.edu/2024/07/29/introducing-uc-berkeleys-anchor-house-a-remarkable-gift-built-especially-for-transfer-students/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://news.berkeley.edu/2025/10/08/uc-berkeleys-omar-yaghi-shares-2025-nobel-prize-in-chemistry/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://newsroom.haas.berkeley.edu/undergrads-start-consulting-group-help-startups/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://nib.studentorg.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://nib.studentorg.berkeley.edu/members": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://ocf.berkeley.edu/~salsa/come-dance/performance-teams": {
+  "status": 0,
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "checked": "2026-12-10"
+ },
+ "https://och.berkeley.edu/housing/property/found-study-downtown-berkeley/6ll6y2t": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://och.berkeley.edu/housing/property/garden-village/h0tjf50": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://oem.berkeley.edu/bmrc": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://order.online/store/-991957/": {
+  "status": 403,
+  "checked": "2026-12-10"
+ },
+ "https://pasae.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://pbl.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://pbl.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://pbl.studentorg.berkeley.edu/committees": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://peace.studentorg.berkeley.edu/2016/02/01/berkeley-investment-group/": {
+  "status": 0,
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "checked": "2026-12-10"
+ },
+ "https://peace.studentorg.berkeley.edu/2016/02/01/pre-medical-honor-society/": {
+  "status": 500,
+  "checked": "2026-12-10"
+ },
+ "https://peace.studentorg.berkeley.edu/?p=679": {
+  "status": 500,
+  "checked": "2026-12-10"
+ },
+ "https://phichi.studentorg.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://phoenix.studentorg.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://pioneers.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://pioneers.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://pocab.github.io/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://poetsandquantsforundergrads.com/students/educational-professional-social-influences-of-a-business-frat/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://psychology.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://psychology.berkeley.edu/user/113": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://recsports.berkeley.edu/": {
+  "status": 0,
+  "error": "ENOTFOUND",
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/competitive-programs/sport-clubs/meet-the-teams/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/archery-sport-club/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/badminton/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/ballroom-dancing/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/baseball/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/boxing/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/cycling/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/equestrian/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/fencing/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/figure-skating/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/golf/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/ice-hockey/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/lacrosse-mens/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/lacrosse-womens/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/lightweight-rowing/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/rugby-womens/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/sailing-sport-club/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/soccer-mens/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/soccer-womens/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/softball/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/squash/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/table-tennis/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/tennis/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/triathlon/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/ultimate-mens/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/ultimate-womens/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/volleyball-mens/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/volleyball-womens/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/water-polo-mens/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://recwell.berkeley.edu/essential_grid/water-polo-womens/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://restaurantsforkings.com/city/berkeley/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://reviews.birdeye.com/insomnia-cookies-173504820026095": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://richmondside.org/2026/10/13/top-dog-cere-buenos-aires-world-hoagies-delage-upstairs-open/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://sailing.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://scet.berkeley.edu/from-berkeley-to-y-combinator-lumeria-founders-build-the-oura-ring-for-skin/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://scet.berkeley.edu/kun-gao-founder-of-crunchyroll-addresses-newton-lecture-series": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://seb.studentorg.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://seismicatberkeley.com": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://serc.berkeley.edu/faq/general/epsilon-eta": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://ses.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://sfrecpark.org/Facilities/Facility/Details/Bernal-Heights-Park-161": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://sfrecpark.org/Facilities/Facility/Details/Tank-Hill-171": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://shac.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://sites.google.com/berkeley.edu/cal-sustainable-solutions/home": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://sites.google.com/berkeley.edu/cloudatcal": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://sites.google.com/view/calpvc/home": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://skiteam.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://smd.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://spoonuniversity.com/lifestyle/spoons-guide-northside": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://spoonuniversity.com/school/uc-berkeley/9-berkeley-cafes-for-studying/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://stac.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://stac.studentorg.berkeley.edu": {
+  "status": 0,
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "checked": "2026-12-10"
+ },
+ "https://stac.studentorg.berkeley.edu/team": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://star.berkeley.edu/resources/phi-sigma-rho-female-engineering-stem-sorority": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://star.berkeley.edu/resources/suitcase-clinic": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://stars.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://startup.studentorg.berkeley.edu": {
+  "status": 0,
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "checked": "2026-12-10"
+ },
+ "https://studenttech.berkeley.edu/events-and-competitions": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://swe.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://syz.studentorg.berkeley.edu/about.html": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://tbp.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://teaching.berkeley.edu/programs/distinguished-teaching-award/past-dta-recipients": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://theberkeleygroup.org/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://theberkeleygroup.org/about-us": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://theberkeleygroup.org/meet-us": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://thetatau.org/about/chapters/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://traders.studentorg.berkeley.edu/": {
+  "status": 0,
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "checked": "2026-12-10"
+ },
+ "https://transpo.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://uav.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://ucberkeley.kappaalphatheta.org/officers": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://ucberkeley.sigep.org": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://ucbpmhs.org": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://ucbprojectrishi.org": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://ugtcs.github.io/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://uhs.berkeley.edu/news/qa-socializing-berkeley": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://uhs.berkeley.edu/shac": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://umbrex.com/resources/directory-of-consulting-clubs/net-impact-berkeley/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-atlas-strategy-group/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-beacn/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-cmg-strategy-consulting/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-consult-your-community/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-sbc-strategy-consulting/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-tamid-group/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-undergraduate-marketing-association/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-upsync/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-voyager-consulting/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://upe.cs.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://urobotics.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://vcg.studentorg.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://vcg.studentorg.berkeley.edu/careers": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://vcg.studentorg.berkeley.edu/contact": {
+  "status": 0,
+  "error": "UND_ERR_CONNECT_TIMEOUT",
+  "checked": "2026-12-10"
+ },
+ "https://vcg.studentorg.berkeley.edu/index.html": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://vcresearch.berkeley.edu/faculty-expertise?kw=desire": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://vcresearch.berkeley.edu/faculty/judith-butler": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://visit.berkeley.edu/news/dancing-my-blue-gold-heart-out": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://visit.berkeley.edu/news/study-spot-suggestions-campus": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://visit.berkeley.edu/node/453": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://visit.berkeley.edu/node/603": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://visitberkeley.com/directory/bongo-burger": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://visitberkeley.com/directory/gypsys-trattoria-italiano": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://webatberkeley.org/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://wicse.eecs.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://wiki.iotaphi.org/wiki/Gamma_Gamma": {
+  "status": 0,
+  "error": "TimeoutError",
+  "checked": "2026-12-10"
+ },
+ "https://wiki.phisigmapi.org/pspwiki/index.php?title=Cal": {
+  "status": 401,
+  "checked": "2026-12-10"
+ },
+ "https://writeforcalifornia.com/p/cal-tokyo-olympic-calympians-full-list-2020-2021": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.180dcberkeley.com/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.180dcberkeley.com/our-people": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.Wikipedia.com/wiki/Pi_Alpha_Phi": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.aezberkeley.org": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.amwaberkeley.org": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.apartmentlist.com/ca/berkeley/parker--2": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.apartments.com/acton-courtyard-berkeley-ca/z88ywfx/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.apartments.com/telegraph-commons-berkeley-ca/5kqhz2q": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.asce.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.asce.berkeley.edu/environmental": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.asce.berkeley.edu/timber-strong": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.atlasobscura.com/places/16th-avenue-tiled-steps": {
+  "status": 403,
+  "checked": "2026-12-10"
+ },
+ "https://www.atlasobscura.com/places/balmy-alley-murals": {
+  "status": 403,
+  "checked": "2026-12-10"
+ },
+ "https://www.atlasobscura.com/places/clarion-alley": {
+  "status": 403,
+  "checked": "2026-12-10"
+ },
+ "https://www.atlasobscura.com/places/hidden-garden-steps": {
+  "status": 403,
+  "checked": "2026-12-10"
+ },
+ "https://www.atlasobscura.com/places/lyon-street-steps": {
+  "status": 403,
+  "checked": "2026-12-10"
+ },
+ "https://www.atlasobscura.com/places/musee-mecanique-san-francisco": {
+  "status": 403,
+  "checked": "2026-12-10"
+ },
+ "https://www.atlasobscura.com/places/seward-street-slides": {
+  "status": 403,
+  "checked": "2026-12-10"
+ },
+ "https://www.atlasobscura.com/places/vulcan-street-steps": {
+  "status": 403,
+  "checked": "2026-12-10"
+ },
+ "https://www.atlasstrategy.org/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.bart.gov/schedules/pdfs": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.bart.gov/stations": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.basketball-reference.com/friv/colleges.fcgi?college=california": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.beacn.org/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.beacn.org/member-experience": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.berkeleyanova.org": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.berkeleybap.org/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.berkeleybowl.com/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.berkeleybusinesssociety.com": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.berkeleyforum.org/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.berkeleyhbsa.org/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.berkeleyinnovation.org/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.berkeleyinnovation.org/about": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.berkeleypubliclibrary.org/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.berkeleyse.org": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.berkeleyside.org/2026/08/03/popbar-sanaa-palmetto-skula-enssaro-sweet-fingers-open": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.berkeleyside.org/2026/09/02/where-to-eat-if-you-are-new-to-berkeley": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.berkeleyside.org/2026/11/09/nabolom-sliver-elis-mile-high-oeste-oh-g-admiral-maltings-close": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.berkeleyside.org/2026/12/03/blue-bottle-downtown-berkeley-closing-union-dispute": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.berkeleyside.org/2026/12/04/nonos-doughnuts-eggys-burger-fix-chix-wagyu-open": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.calbcec.com/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.calhacks.io/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.callaunchpad.org/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.callaunchpad.org/about": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.chezpanisse.com/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.cmgstrategyconsulting.com/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.collegemagazine.com/?p=118649": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.cskickstart.com": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.csua.berkeley.edu": {
+  "status": 0,
+  "error": "ENOTFOUND",
+  "checked": "2026-12-10"
+ },
+ "https://www.cycberkeley.org/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.cycberkeley.org/meet-us-1": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.dailycal.org/lifestyle/local_guides/berkeley-s-best-boba-on-a-budget/article_28133e4e-dc2f-4f9e-9706-18a504e102e3.html": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.diversatech.org/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.downtownberkeley.com/bizdirectory/asha-tea-house/": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://www.dssberkeley.org/about": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.empowered.org/Public-Health-Brigades-at-UC-Berkeley": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://www.entrepreneursatberkeley.com": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.espn.com/college-football/team/stats/_/id/25": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.facebook.com/ucberkeleyakpsi/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.freeventures.org/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.gardensatlakemerritt.org/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.greystar.com/properties/berkeley-ca/the-dwight/floorplans": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.gsbg.org/": {
+  "status": 0,
+  "error": "CERT_HAS_EXPIRED",
+  "checked": "2026-12-10"
+ },
+ "https://www.hercampus.com/school/uc-berkeley/afx-showcase/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.kqed.org/arts/13985780/smokehouse-berkeley-late-night-burgers-hot-dogs-shakes": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.law.berkeley.edu/our-faculty/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.law.berkeley.edu/wp-content/uploads/archive/2023/08/places-to-eat-2023.pdf": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.lib.berkeley.edu/about/news/engineering-reopens": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.lib.berkeley.edu/about/news/fsm-cafe": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.lib.berkeley.edu/about/news/moffitt-closure": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.lib.berkeley.edu/about/news/physics-astronomy-library-close-through-summer-semester": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.lib.berkeley.edu/hours": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.lib.berkeley.edu/visit/bioscience": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.mapquest.com/us/california/yogurt-park-11931455": {
+  "status": 202,
+  "checked": "2026-12-10"
+ },
+ "https://www.mdb.dev/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.mdb.dev/about": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.middleeasternbusinessassociation.org": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.newspaceatberkeley.org": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.nextgenconsulting.org/board": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.nps.gov/alca/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ocf.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ocf.berkeley.edu/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ocf.berkeley.edu/about/officers": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ocf.berkeley.edu/~archery/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ocf.berkeley.edu/~cdt/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ocf.berkeley.edu/~construction/": {
+  "status": 500,
+  "checked": "2026-12-10"
+ },
+ "https://www.ocf.berkeley.edu/~coreconsulting/wordpress-2/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ocf.berkeley.edu/~medlife/club": {
+  "status": 500,
+  "checked": "2026-12-10"
+ },
+ "https://www.ocf.berkeley.edu/~pills": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ocf.berkeley.edu/~salsa/": {
+  "status": 500,
+  "checked": "2026-12-10"
+ },
+ "https://www.peets.com/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.phoenixconsultinggroup.org/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.portofoakland.com/community/parks-public-access/middle-harbor-shoreline-park/": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://www.rajproperties.com/blog/best-coffee-shops-near-uc-berkeley/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.redfin.com/rental-sitemap/1590/CA/Berkeley/apartment-buildings": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://www.restaurantji.com/ca/berkeley/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.sbcberkeley.org/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.sbcberkeley.org/team": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.sese-berkeley.org": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.si.com/college/cal/basketball/michelle-onyiah-stayed-and-now-she-s-reaping-the-rewards-01jpv3r7peeh": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.si.com/college/cal/football/ex-cal-qb-fernando-mendoza-set-to-join-steve-bartkowski-jared-goff-01kfnz5wfrn5": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.si.com/college/cal/football/fernando-mendoza-is-the-first-cal-graduate-to-win-heisman-trophy-01kccc5dfqt2": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.si.com/college/cal/other-sports/capsule-reports-on-all-57-cal-affiliated-athletes-at-2024-olympics-01j3dw7xewxj": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.sportbusy.com/teams/ncaab-men/california-golden-bears/roster": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.squelched.com/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.studentsvspandemics.com/berkeley-chapter": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.suitcaseclinic.org/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.tclf.org/landscapes/kaiser-center-roof-garden": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.tripadvisor.com/Restaurants-g32066-Berkeley_California.html": {
+  "status": 403,
+  "checked": "2026-12-10"
+ },
+ "https://www.tripadvisor.com/Restaurants-g32066-zfd9899-Berkeley_California-Ice_Cream.html": {
+  "status": 403,
+  "checked": "2026-12-10"
+ },
+ "https://www.ucbtamid.com/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ucbtamid.com/members": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ucbugg.com/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.umaberkeley.com/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.upsyncberkeley.com/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.upsyncberkeley.com/our-team-1": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.visitberkeley.com/directory/menchies-frozen-yogurt-berkeley": {
+  "status": 404,
+  "checked": "2026-12-10"
+ },
+ "https://www.visitberkeley.com/directory/zacharys-chicago-pizza": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.voyagerconsulting.org/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/aikido-technologies": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/aivideo-com": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/applied-electrodynamics-inc": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/apten": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/attain": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/audun": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/avent": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/blaze": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/bluecargo": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/bravi": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/cair-health": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/catena-biosciences": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/ciro": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/coperniq": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/dataherald": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/digi": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/doordash": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/dost-education": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/dots-2": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/drapr": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/driver": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/f4-industries": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/feldy": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/fieldguide": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/finku": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/fivestars": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/fleek": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/flexport": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/garten": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/human-archive": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/hyperbound": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/inspectmind-ai": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/joon-health": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/lance": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/luel": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/lygos": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/maintouch": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/materee": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/mixrank": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/mochi": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/multifactor": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/nextdrop": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/oki": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/onyx-private": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/overview": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/paasa": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/polymath": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/pulse-3": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/raindrop": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/rarebird": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/reacher": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/readily": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/replo": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/roe": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/rosebud-ai": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/rubbrband": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/salespatriot": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/scanbase": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/serve-ai": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/sieve": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/sim": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/simplify": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/slope": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/surface-labs": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/syntheticfi": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/tabula": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/taxgpt": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/tensr": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/the-forecasting-company": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/truva": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/uiflow": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/vena-vitals": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/wedge": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/companies/zeroentropy": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/founders/akkshay-khoslaa": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/founders/alex-forman": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/founders/alex-lee": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/founders/alexis-gauba": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/founders/christian-mathiesen": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/founders/daniel-ho": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/founders/igor-marinelli": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/founders/jarrett-streebin": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/founders/jason-zhou": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/founders/kevin-lacker": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/founders/richard-berwick": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.ycombinator.com/founders/skyler-chan": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.yelp.com/biz/boba-ninja-berkeley": {
+  "status": 403,
+  "checked": "2026-12-10"
+ },
+ "https://www.yelp.com/search?cflt=desserts&find_loc=Berkeley%2C+CA": {
+  "status": 403,
+  "checked": "2026-12-10"
+ },
+ "https://www.yelp.com/search?cflt=desserts&find_loc=Downtown+Berkeley%2C+Berkeley%2C+CA+94704": {
+  "status": 403,
+  "checked": "2026-12-10"
+ },
+ "https://www.yelp.com/search?find_desc=Boba&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704": {
+  "status": 403,
+  "checked": "2026-12-10"
+ },
+ "https://www.yelp.com/search?find_desc=Coffee+Houses&find_loc=Berkeley%2C+CA": {
+  "status": 403,
+  "checked": "2026-12-10"
+ },
+ "https://www.yelp.com/search?find_desc=Pizza&find_loc=Berkeley%2C+CA": {
+  "status": 403,
+  "checked": "2026-12-10"
+ },
+ "https://www.yelp.com/search?find_desc=Restaurants+Open+Late&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704": {
+  "status": 403,
+  "checked": "2026-12-10"
+ },
+ "https://www.zillow.com/apartments/berkeley-ca/aquatic-@-u/9NVKhf/": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www.zillow.com/apartments/berkeley-ca/aquatic-fourth-street/CjhJDS": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www2.eecs.berkeley.edu/Courses/CS": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html": {
+  "status": 200,
+  "checked": "2026-12-10"
+ },
+ "https://xe.studentorg.berkeley.edu": {
+  "status": 200,
+  "checked": "2026-12-10"
+ }
+}

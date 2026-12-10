@@ -1,0 +1,744 @@
+{
+  "category": "food",
+  "structured_sources": [
+    {
+      "name": "Berkeleyside",
+      "url": "https://www.berkeleyside.org/",
+      "kind": "local news",
+      "used_for": "Openings and closures (2024–2026)"
+    },
+    {
+      "name": "The Daily Californian",
+      "url": "https://www.dailycal.org/",
+      "kind": "student news",
+      "used_for": "Student favorites and closures"
+    },
+    {
+      "name": "Cal Dining",
+      "url": "https://dining.berkeley.edu/",
+      "kind": "official list",
+      "used_for": "Dining halls"
+    },
+    {
+      "name": "Yelp / Tripadvisor listings",
+      "url": null,
+      "kind": "aggregator",
+      "used_for": "Weak evidence that a place exists; replace with the business's own site when possible"
+    },
+    {
+      "name": "Wikidata SPARQL",
+      "url": "https://query.wikidata.org/sparql",
+      "kind": "api",
+      "used_for": "People educated at UC Berkeley (P69 = Q168756), companies, colleges, labs; sitelink counts as a popularity signal"
+    },
+    {
+      "name": "Wikipedia pageviews (Wikimedia REST)",
+      "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/{Title}/monthly/{from}/{to}",
+      "kind": "api",
+      "used_for": "12-month pageviews as the tiering signal (most viewed = Plankton). Rate-limits (429) under heavy use."
+    },
+    {
+      "name": "OpenStreetMap Overpass",
+      "url": "https://overpass-api.de/api/interpreter",
+      "kind": "api",
+      "used_for": "Places that exist now (restaurants, cafes, bars, shops, gyms, parks, beaches, malls) inside Berkeley or the 9 Bay Area counties"
+    }
+  ],
+  "answer_sources": [
+    {
+      "url": "https://bartable.bart.gov/node/107906",
+      "site": "bartable.bart.gov",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-dessert-spot",
+        "food-berkeley-food-spot",
+        "food-berkeley-late-night-food-spot"
+      ],
+      "answers": [
+        "King Pin Donuts"
+      ]
+    },
+    {
+      "url": "https://www.berkeleybowl.com/",
+      "site": "berkeleybowl.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-food-spot"
+      ],
+      "answers": [
+        "Berkeley Bowl"
+      ]
+    },
+    {
+      "url": "https://www.berkeleyside.org/2026/08/03/popbar-sanaa-palmetto-skula-enssaro-sweet-fingers-open",
+      "site": "berkeleyside.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-pizza-spot"
+      ],
+      "answers": [
+        "North Beach Pizza"
+      ]
+    },
+    {
+      "url": "https://www.berkeleyside.org/2026/09/02/where-to-eat-if-you-are-new-to-berkeley",
+      "site": "berkeleyside.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-food-spot",
+        "food-berkeley-late-night-food-spot",
+        "food-berkeley-restaurant"
+      ],
+      "answers": [
+        "Imm Thai Street Food",
+        "Impression of Lanzhou",
+        "Saul's Restaurant & Delicatessen",
+        "Tacos Sinaloa",
+        "Wat Mongkolratanaram Sunday Thai brunch"
+      ]
+    },
+    {
+      "url": "https://www.berkeleyside.org/2026/11/09/nabolom-sliver-elis-mile-high-oeste-oh-g-admiral-maltings-close",
+      "site": "berkeleyside.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-food-spot",
+        "food-berkeley-pizza-spot",
+        "food-berkeley-restaurant"
+      ],
+      "answers": [
+        "Sliver Pizzeria"
+      ]
+    },
+    {
+      "url": "https://www.berkeleyside.org/2026/12/03/blue-bottle-downtown-berkeley-closing-union-dispute",
+      "site": "berkeleyside.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-coffee-shop"
+      ],
+      "answers": [
+        "Blue Bottle Coffee"
+      ]
+    },
+    {
+      "url": "https://www.berkeleyside.org/2026/12/04/nonos-doughnuts-eggys-burger-fix-chix-wagyu-open",
+      "site": "berkeleyside.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-dessert-spot",
+        "food-berkeley-food-spot"
+      ],
+      "answers": [
+        "Nonos Doughnuts"
+      ]
+    },
+    {
+      "url": "https://cheeseboardcollective.coop/",
+      "site": "cheeseboardcollective.coop",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-dessert-spot",
+        "food-berkeley-food-spot",
+        "food-berkeley-pizza-spot",
+        "food-berkeley-restaurant"
+      ],
+      "answers": [
+        "Cheese Board Collective",
+        "Cheese Board Pizza"
+      ]
+    },
+    {
+      "url": "https://www.chezpanisse.com/",
+      "site": "chezpanisse.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-food-spot",
+        "food-berkeley-pizza-spot",
+        "food-berkeley-restaurant"
+      ],
+      "answers": [
+        "Chez Panisse"
+      ]
+    },
+    {
+      "url": "https://www.dailycal.org/lifestyle/local_guides/berkeley-s-best-boba-on-a-budget/article_28133e4e-dc2f-4f9e-9706-18a504e102e3.html",
+      "site": "dailycal.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-boba-spot",
+        "food-berkeley-coffee-shop",
+        "food-berkeley-food-spot"
+      ],
+      "answers": [
+        "Cafe Think (Ladle and Leaf)",
+        "Chicha San Chen",
+        "Heytea",
+        "Sharetea",
+        "Sheng Kee Bakery",
+        "TP Tea",
+        "Yifang Taiwan Fruit Tea"
+      ]
+    },
+    {
+      "url": "https://dining.berkeley.edu/",
+      "site": "dining.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-food-spot",
+        "food-berkeley-restaurant"
+      ],
+      "answers": [
+        "Cafe 3",
+        "Crossroads"
+      ]
+    },
+    {
+      "url": "https://www.downtownberkeley.com/bizdirectory/asha-tea-house/",
+      "site": "downtownberkeley.com",
+      "kind": "source",
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-boba-spot",
+        "food-berkeley-coffee-shop",
+        "food-berkeley-food-spot"
+      ],
+      "answers": [
+        "Asha Tea House"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Homemade_Cafe",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-food-spot",
+        "food-berkeley-restaurant"
+      ],
+      "answers": [
+        "Homemade Cafe"
+      ]
+    },
+    {
+      "url": "https://joe.coffee/locations/ca/berkeley/",
+      "site": "joe.coffee",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-coffee-shop",
+        "food-berkeley-food-spot"
+      ],
+      "answers": [
+        "Yali's Cafe"
+      ]
+    },
+    {
+      "url": "https://joe.coffee/locations/ca/berkeley/philz-coffee-berkeley-1e2d338e-2319-4541-9246-cd08149adf7c/",
+      "site": "joe.coffee",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-coffee-shop"
+      ],
+      "answers": [
+        "Philz Coffee"
+      ]
+    },
+    {
+      "url": "https://joinpearl.co/restaurants/berkeley/blondie-s-pizza",
+      "site": "joinpearl.co",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-food-spot",
+        "food-berkeley-late-night-food-spot",
+        "food-berkeley-pizza-spot",
+        "food-berkeley-restaurant"
+      ],
+      "answers": [
+        "Blondie's Pizza"
+      ]
+    },
+    {
+      "url": "https://www.kqed.org/arts/13985780/smokehouse-berkeley-late-night-burgers-hot-dogs-shakes",
+      "site": "kqed.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-food-spot",
+        "food-berkeley-late-night-food-spot",
+        "food-berkeley-restaurant"
+      ],
+      "answers": [
+        "Smokehouse"
+      ]
+    },
+    {
+      "url": "https://www.law.berkeley.edu/wp-content/uploads/archive/2023/08/places-to-eat-2023.pdf",
+      "site": "law.berkeley.edu",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-food-spot",
+        "food-berkeley-restaurant"
+      ],
+      "answers": [
+        "El Talpense"
+      ]
+    },
+    {
+      "url": "https://www.mapquest.com/us/california/yogurt-park-11931455",
+      "site": "mapquest.com",
+      "kind": "source",
+      "status": "live",
+      "http": 202,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-dessert-spot",
+        "food-berkeley-food-spot",
+        "food-berkeley-late-night-food-spot"
+      ],
+      "answers": [
+        "Yogurt Park"
+      ]
+    },
+    {
+      "url": "https://menupages.com/la-vals-pizza/1834-euclid-ave-berkeley",
+      "site": "menupages.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-food-spot",
+        "food-berkeley-pizza-spot",
+        "food-berkeley-restaurant"
+      ],
+      "answers": [
+        "La Val's Pizza"
+      ]
+    },
+    {
+      "url": "https://mycoffeeexplorer.com/guides/berkeley",
+      "site": "mycoffeeexplorer.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-coffee-shop",
+        "food-berkeley-food-spot"
+      ],
+      "answers": [
+        "Elaichi Co.",
+        "Mind Coffee"
+      ]
+    },
+    {
+      "url": "https://order.online/store/-991957/",
+      "site": "order.online",
+      "kind": "source",
+      "status": "blocked",
+      "http": 403,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-food-spot",
+        "food-berkeley-late-night-food-spot",
+        "food-berkeley-pizza-spot",
+        "food-berkeley-restaurant"
+      ],
+      "answers": [
+        "Artichoke Basille's Pizza"
+      ]
+    },
+    {
+      "url": "https://www.peets.com/",
+      "site": "peets.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-coffee-shop"
+      ],
+      "answers": [
+        "Peet's Coffee"
+      ]
+    },
+    {
+      "url": "https://www.rajproperties.com/blog/best-coffee-shops-near-uc-berkeley/",
+      "site": "rajproperties.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-coffee-shop",
+        "food-berkeley-food-spot"
+      ],
+      "answers": [
+        "Brewed Awakening",
+        "Caffe Strada"
+      ]
+    },
+    {
+      "url": "https://www.restaurantji.com/ca/berkeley/",
+      "site": "restaurantji.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-food-spot",
+        "food-berkeley-restaurant"
+      ],
+      "answers": [
+        "Ippuku"
+      ]
+    },
+    {
+      "url": "https://restaurantsforkings.com/city/berkeley/",
+      "site": "restaurantsforkings.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-food-spot",
+        "food-berkeley-restaurant"
+      ],
+      "answers": [
+        "Comal"
+      ]
+    },
+    {
+      "url": "https://reviews.birdeye.com/insomnia-cookies-173504820026095",
+      "site": "reviews.birdeye.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-dessert-spot",
+        "food-berkeley-food-spot",
+        "food-berkeley-late-night-food-spot"
+      ],
+      "answers": [
+        "Insomnia Cookies"
+      ]
+    },
+    {
+      "url": "https://richmondside.org/2026/10/13/top-dog-cere-buenos-aires-world-hoagies-delage-upstairs-open/",
+      "site": "richmondside.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-boba-spot",
+        "food-berkeley-coffee-shop",
+        "food-berkeley-food-spot",
+        "food-berkeley-late-night-food-spot",
+        "food-berkeley-restaurant"
+      ],
+      "answers": [
+        "Ceré Tea",
+        "Hoagie's World of Hoagies",
+        "Kash Cafe",
+        "Noodle Dynasty",
+        "Pin Rice",
+        "Top Dog"
+      ]
+    },
+    {
+      "url": "https://spoonuniversity.com/lifestyle/spoons-guide-northside",
+      "site": "spoonuniversity.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-coffee-shop",
+        "food-berkeley-food-spot",
+        "food-berkeley-restaurant"
+      ],
+      "answers": [
+        "Northside Cafe"
+      ]
+    },
+    {
+      "url": "https://www.tripadvisor.com/Restaurants-g32066-Berkeley_California.html",
+      "site": "tripadvisor.com",
+      "kind": "source",
+      "status": "blocked",
+      "http": 403,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-food-spot",
+        "food-berkeley-restaurant"
+      ],
+      "answers": [
+        "Great China",
+        "Iyasare"
+      ]
+    },
+    {
+      "url": "https://www.tripadvisor.com/Restaurants-g32066-zfd9899-Berkeley_California-Ice_Cream.html",
+      "site": "tripadvisor.com",
+      "kind": "source",
+      "status": "blocked",
+      "http": 403,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-dessert-spot",
+        "food-berkeley-food-spot",
+        "food-berkeley-late-night-food-spot"
+      ],
+      "answers": [
+        "CREAM",
+        "Humphry Slocombe",
+        "Little Gem Belgian Waffles",
+        "Scoop N Chill",
+        "Tara's Organic Ice Cream"
+      ]
+    },
+    {
+      "url": "https://visitberkeley.com/directory/bongo-burger",
+      "site": "visitberkeley.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-food-spot",
+        "food-berkeley-restaurant"
+      ],
+      "answers": [
+        "Bongo Burger"
+      ]
+    },
+    {
+      "url": "https://visitberkeley.com/directory/gypsys-trattoria-italiano",
+      "site": "visitberkeley.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-food-spot",
+        "food-berkeley-late-night-food-spot",
+        "food-berkeley-restaurant"
+      ],
+      "answers": [
+        "Gypsy's Trattoria Italiana"
+      ]
+    },
+    {
+      "url": "https://www.visitberkeley.com/directory/menchies-frozen-yogurt-berkeley",
+      "site": "visitberkeley.com",
+      "kind": "source",
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-dessert-spot"
+      ],
+      "answers": [
+        "Menchie's Frozen Yogurt"
+      ]
+    },
+    {
+      "url": "https://www.visitberkeley.com/directory/zacharys-chicago-pizza",
+      "site": "visitberkeley.com",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-food-spot",
+        "food-berkeley-pizza-spot",
+        "food-berkeley-restaurant"
+      ],
+      "answers": [
+        "Zachary's Chicago Pizza"
+      ]
+    },
+    {
+      "url": "https://www.yelp.com/biz/boba-ninja-berkeley",
+      "site": "yelp.com",
+      "kind": "source",
+      "status": "blocked",
+      "http": 403,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-boba-spot",
+        "food-berkeley-food-spot",
+        "food-berkeley-late-night-food-spot"
+      ],
+      "answers": [
+        "Boba Ninja"
+      ]
+    },
+    {
+      "url": "https://www.yelp.com/search?cflt=desserts&find_loc=Berkeley%2C+CA",
+      "site": "yelp.com",
+      "kind": "source",
+      "status": "blocked",
+      "http": 403,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-dessert-spot",
+        "food-berkeley-food-spot"
+      ],
+      "answers": [
+        "Endless Summer Sweets",
+        "Hui Lau Shan",
+        "Masse's Pastries",
+        "Melt Me Creamery",
+        "Third Culture Bakery"
+      ]
+    },
+    {
+      "url": "https://www.yelp.com/search?cflt=desserts&find_loc=Downtown+Berkeley%2C+Berkeley%2C+CA+94704",
+      "site": "yelp.com",
+      "kind": "source",
+      "status": "blocked",
+      "http": 403,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-dessert-spot",
+        "food-berkeley-food-spot",
+        "food-berkeley-late-night-food-spot"
+      ],
+      "answers": [
+        "Almare Gelato Italiano"
+      ]
+    },
+    {
+      "url": "https://www.yelp.com/search?find_desc=Boba&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704",
+      "site": "yelp.com",
+      "kind": "source",
+      "status": "blocked",
+      "http": 403,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-boba-spot"
+      ],
+      "answers": [
+        "Cha Thai Tea",
+        "Plentea",
+        "Purple Kow",
+        "Sweetheart Cafe",
+        "Tibear"
+      ]
+    },
+    {
+      "url": "https://www.yelp.com/search?find_desc=Coffee+Houses&find_loc=Berkeley%2C+CA",
+      "site": "yelp.com",
+      "kind": "source",
+      "status": "blocked",
+      "http": 403,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-coffee-shop"
+      ],
+      "answers": [
+        "1951 Coffee Company",
+        "Binge Coffee House",
+        "Jaffa Coffee Roasters",
+        "MY Coffee Roastery",
+        "Victory Point Cafe"
+      ]
+    },
+    {
+      "url": "https://www.yelp.com/search?find_desc=Pizza&find_loc=Berkeley%2C+CA",
+      "site": "yelp.com",
+      "kind": "source",
+      "status": "blocked",
+      "http": 403,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-food-spot",
+        "food-berkeley-pizza-spot",
+        "food-berkeley-restaurant"
+      ],
+      "answers": [
+        "Bigotes Pizza",
+        "Emilia's Pizzeria",
+        "Extreme Pizza",
+        "Gioia Pizzeria",
+        "Jupiter",
+        "Lucia's",
+        "Pizzeria da Laura",
+        "Rose Pizzeria",
+        "State Flour Pizza"
+      ]
+    },
+    {
+      "url": "https://www.yelp.com/search?find_desc=Restaurants+Open+Late&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704",
+      "site": "yelp.com",
+      "kind": "source",
+      "status": "blocked",
+      "http": 403,
+      "checked": "2026-12-10",
+      "prompts": [
+        "food-berkeley-food-spot",
+        "food-berkeley-late-night-food-spot",
+        "food-berkeley-restaurant"
+      ],
+      "answers": [
+        "Campus Burgers",
+        "IB's Hoagies",
+        "KoStop"
+      ]
+    }
+  ]
+}
