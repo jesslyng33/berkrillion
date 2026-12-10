@@ -1,12 +1,5 @@
 {
-  "places-berkeley-food-spot": [],
-  "places-berkeley-restaurant": [],
-  "places-berkeley-boba-spot": [],
-  "places-berkeley-coffee-shop": [],
-  "places-berkeley-late-night-food-spot": [],
-  "places-berkeley-dining-hall": [],
-  "places-berkeley-bar": [],
-  "places-berkeley-library": [
+  "location-berkeley-library": [
     {"name":"Doe Library","rarity":5,"aliases":["doe"]},
     {"name":"Moffitt Library","rarity":5,"aliases":["moffitt","moffit"]},
     {"name":"Main Stacks","rarity":20,"aliases":["gardner stacks","gardner main stacks"]},
@@ -27,9 +20,8 @@
     {"name":"Social Research Library","rarity":88},
     {"name":"Optometry and Health Sciences Library","rarity":90,"aliases":["optometry library"]}
   ],
-  "places-berkeley-study-spot": [],
-  "places-berkeley-dorm": [],
-  "places-berkeley-building": [
+  "location-berkeley-study-spot": [],
+  "location-berkeley-building": [
     {"name":"Sather Tower","rarity":5,"aliases":["the campanile","campanile"]},
     {"name":"Sather Gate","rarity":8},
     {"name":"Doe Library","rarity":10,"aliases":["doe"]},
@@ -76,5 +68,38 @@
     {"name":"Koshland Hall","rarity":80},
     {"name":"Anthony Hall","rarity":92,"aliases":["pelican building"]}
   ],
-  "places-berkeley-landmark": []
+  "location-berkeley-landmark": [],
+  "location-berkeley-dorm": [],
+  "location-berkeley-co-op": [],
+  "location-berkeley-apartment-building": [],
+  "location-place-to-live-in-berkeley": [],
+  "location-berkeley-street-to-live-on": [
+    {"name":"Telegraph Avenue","rarity":3,"aliases":["telegraph","tele"]},
+    {"name":"Bancroft Way","rarity":8,"aliases":["bancroft"]},
+    {"name":"Shattuck Avenue","rarity":10,"aliases":["shattuck"]},
+    {"name":"Durant Avenue","rarity":15,"aliases":["durant"]},
+    {"name":"Hearst Avenue","rarity":15,"aliases":["hearst"]},
+    {"name":"University Avenue","rarity":18,"aliases":["university"]},
+    {"name":"Channing Way","rarity":20,"aliases":["channing"]},
+    {"name":"Haste Street","rarity":22,"aliases":["haste"]},
+    {"name":"Dwight Way","rarity":22,"aliases":["dwight"]},
+    {"name":"College Avenue","rarity":25,"aliases":["college"]},
+    {"name":"Euclid Avenue","rarity":30,"aliases":["euclid"]},
+    {"name":"Oxford Street","rarity":30,"aliases":["oxford"]},
+    {"name":"Piedmont Avenue","rarity":30,"aliases":["piedmont"]},
+    {"name":"Center Street","rarity":35,"aliases":["center"]},
+    {"name":"Gayley Road","rarity":40,"aliases":["gayley"]},
+    {"name":"Bowditch Street","rarity":45,"aliases":["bowditch"]},
+    {"name":"Ellsworth Street","rarity":50,"aliases":["ellsworth"]},
+    {"name":"Dana Street","rarity":50,"aliases":["dana"]},
+    {"name":"Fulton Street","rarity":55,"aliases":["fulton"]},
+    {"name":"Le Roy Avenue","rarity":60,"aliases":["le roy","leroy","leroy avenue"]},
+    {"name":"Ridge Road","rarity":55,"aliases":["ridge"]},
+    {"name":"La Loma Avenue","rarity":75,"aliases":["la loma"]}
+  ],
+  "location-berkeley-neighborhood": [],
+  "location-berkeley-store": [],
+  "location-place-to-work-out-in-berkeley": [],
+  "location-way-to-get-around-berkeley": [],
+  "location-thing-to-do-in-berkeley-on-a-weekend": []
 }

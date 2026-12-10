@@ -31,9 +31,9 @@ export const CATEGORY_LABEL: Record<string, string> = {
   clubs: "Clubs",
   people: "People",
   greek: "Frats & Sororities",
-  places: "Food & Places",
+  food: "Food",
+  location: "Location",
   bayarea: "Bay Area",
-  misc: "Miscellaneous",
 };
 
 type Phase = "ready" | "read" | "active" | "checking" | "reveal";

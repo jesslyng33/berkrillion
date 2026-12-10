@@ -11,10 +11,10 @@ import { QUESTIONS } from "./questions";
 import academic from "./answers/academic.json";
 import bayarea from "./answers/bayarea.json";
 import clubs from "./answers/clubs.json";
+import food from "./answers/food.json";
 import greek from "./answers/greek.json";
-import misc from "./answers/misc.json";
+import location from "./answers/location.json";
 import people from "./answers/people.json";
-import places from "./answers/places.json";
 
 /** One answer as written in an answers/*.json file. */
 export interface RawAnswer {
@@ -30,10 +30,10 @@ const ANSWER_FILES: Partial<Record<CategoryId, AnswerFile>> = {
   academic,
   bayarea,
   clubs,
+  food,
   greek,
-  misc,
+  location,
   people,
-  places,
 };
 
 export function rarityToTier(rarity: number): Tier {
