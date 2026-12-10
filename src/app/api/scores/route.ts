@@ -1,9 +1,9 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
-import { BERKELEY_PROMPTS } from "@/data/berkeleyPrompts";
-import { addDays, pacificDateKey, promptsForDate, ROUNDS_PER_DAY } from "@/lib/dailySeed";
-import { feetFor, matchLocal } from "@/lib/resolver";
-import { supabaseServer } from "@/lib/supabaseServer";
+import { addDays, pacificDateKey, ROUNDS_PER_DAY } from "@/lib/daily/calendar";
+import { promptsForDate } from "@/lib/daily/schedule";
+import { feetFor, matchLocal } from "@/lib/game/resolver";
+import { supabaseServer } from "@/lib/leaderboard/server";
 
 /**
  * Daily leaderboard.
@@ -98,7 +98,7 @@ export async function POST(req: Request) {
   if (!date) return NextResponse.json({ error: "That day's leaderboard is closed." }, { status: 409 });
 
   // Re-score every round against the real prompts for that date.
-  const prompts = promptsForDate(date, BERKELEY_PROMPTS);
+  const prompts = promptsForDate(date);
   const answers = body.data.rounds.map((r, i) => {
     const prompt = prompts[i];
     const picked = r.entityName ? prompt.entities.find((e) => e.name === r.entityName) : undefined;

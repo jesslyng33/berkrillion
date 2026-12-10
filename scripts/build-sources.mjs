@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 /**
- * Builds data-sources/<category>.json and .md from the answer files:
- * the curated structured sources (data-sources/structured.json) plus every per-answer link,
- * grouped by site, with its last link-check status (data-sources/link-status.json).
+ * Builds research/sources/<category>.json and .md from the answer files (src/data/answers/{upcoming,used}/):
+ * the curated structured sources (research/sources/structured.json) plus every per-answer link,
+ * grouped by site, with its last link-check status (research/sources/link-status.json).
  *
  *   node scripts/build-sources.mjs           # rebuild from the saved link statuses
  *   node scripts/build-sources.mjs --check   # re-check every link first (≈1–2 min)
@@ -12,8 +12,8 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const ANSWERS = path.join(ROOT, "src/data/answers");
-const OUT = path.join(ROOT, "data-sources");
+const ANSWER_DIRS = ["upcoming", "used"].map((b) => path.join(ROOT, "src/data/answers", b));
+const OUT = path.join(ROOT, "research/sources");
 const STATUS_FILE = path.join(OUT, "link-status.json");
 const CONCURRENCY = 10;
 const TIMEOUT_MS = 12000;
@@ -22,10 +22,11 @@ const readJson = (f) => JSON.parse(fs.readFileSync(f, "utf8"));
 
 function collectLinks() {
   const byCategory = {};
-  for (const file of fs.readdirSync(ANSWERS).filter((f) => f.endsWith(".json"))) {
-    const category = file.replace(/\.json$/, "");
-    const links = new Map();
-    for (const [promptId, answers] of Object.entries(readJson(path.join(ANSWERS, file)))) {
+  const files = ANSWER_DIRS.flatMap((dir) => fs.readdirSync(dir).filter((f) => f.endsWith(".json")).map((f) => path.join(dir, f)));
+  for (const file of files) {
+    const category = path.basename(file, ".json");
+    const links = byCategory[category] ?? new Map();
+    for (const [promptId, answers] of Object.entries(readJson(file))) {
       for (const a of answers) {
         for (const field of ["source", "website"]) {
           const url = a[field];

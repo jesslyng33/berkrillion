@@ -2,20 +2,21 @@
 
 import { CalendarDays, Flame, Moon, Sun, Volume2, VolumeX } from "lucide-react";
 import { useCallback, useEffect, useState } from "react";
-import ArchiveModal from "@/components/ArchiveModal";
-import CampanileScene, { TOWER_FT, towerFeetFor } from "@/components/CampanileScene";
-import HomeScreen from "@/components/HomeScreen";
-import ClimbHud from "@/components/ClimbHud";
-import BearTrapMode from "@/components/BearTrapMode";
-import { ElevationBar, ElevationRail } from "@/components/ElevationRail";
-import GameArena from "@/components/GameArena";
-import ResultsReceipt from "@/components/ResultsReceipt";
-import { BERKELEY_PROMPTS } from "@/data/berkeleyPrompts";
+import ArchiveModal from "@/components/home/ArchiveModal";
+import CampanileScene, { TOWER_FT, towerFeetFor } from "@/components/scene/CampanileScene";
+import HomeScreen from "@/components/home/HomeScreen";
+import ClimbHud from "@/components/game/ClimbHud";
+import BearTrapMode from "@/components/modes/BearTrapMode";
+import { ElevationBar, ElevationRail } from "@/components/game/ElevationRail";
+import GameArena from "@/components/game/GameArena";
+import ResultsReceipt from "@/components/game/ResultsReceipt";
+import { BERKELEY_PROMPTS } from "@/data/bank";
 import type { Prompt } from "@/data/schema";
-import { dayNumber, pacificDateKey, prettyDate, promptsForDate } from "@/lib/dailySeed";
-import type { GhostMatch } from "@/lib/ranked";
-import { submitDailyScore } from "@/lib/leaderboard";
-import { feetFor, type RoundResult } from "@/lib/resolver";
+import { dayNumber, pacificDateKey, prettyDate } from "@/lib/daily/calendar";
+import { promptsForDate } from "@/lib/daily/schedule";
+import type { GhostMatch } from "@/lib/game/ranked";
+import { submitDailyScore } from "@/lib/leaderboard/client";
+import { feetFor, type RoundResult } from "@/lib/game/resolver";
 import { setMuted } from "@/lib/sound";
 import { liveStreak, useGameStore, type RunMode, type RunSummary } from "@/store/useGameStore";
 
@@ -84,7 +85,7 @@ export default function Page() {
         title: `${isToday ? "Daily Climb" : "Archive"} #${n}`,
         subtitle: `${prettyDate(dateKey)} · ${ranked ? "Ranked" : "Unranked replay"}`,
         shareTitle: `BERKRILLION #${n}`,
-        prompts: promptsForDate(dateKey, BERKELEY_PROMPTS),
+        prompts: promptsForDate(dateKey),
       });
     },
     [todayKey, history, launch],

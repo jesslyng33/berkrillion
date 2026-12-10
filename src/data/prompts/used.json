@@ -1,0 +1,9 @@
+[
+  {"id":"academic-berkeley-major","category":"academic","pack":"lore","text":"Name a Berkeley major","usedOn":"2026-12-10"},
+  {"id":"academic-berkeley-minor","category":"academic","pack":"lore","text":"Name a Berkeley minor","usedOn":"2026-12-10"},
+  {"id":"academic-berkeley-professor","category":"academic","pack":"lore","text":"Name a Berkeley professor","usedOn":"2026-12-10"},
+  {"id":"academic-berkeley-cs-professor","category":"academic","pack":"lore","text":"Name a Berkeley CS professor","usedOn":"2026-12-10"},
+  {"id":"academic-berkeley-haas-professor","category":"academic","pack":"lore","text":"Name a Berkeley Haas professor","usedOn":"2026-12-10"},
+  {"id":"academic-berkeley-class","category":"academic","pack":"lore","text":"Name a Berkeley class","usedOn":"2026-12-10"},
+  {"id":"academic-berkeley-cs-class","category":"academic","pack":"lore","text":"Name a Berkeley CS class","usedOn":"2026-12-10"}
+]

@@ -3,8 +3,8 @@
 import { AnimatePresence, motion } from "framer-motion";
 import { X } from "lucide-react";
 import { useEffect, type ReactNode } from "react";
-import { DIVISIONS } from "@/lib/ranked";
-import { tierInfo } from "@/lib/resolver";
+import { DIVISIONS } from "@/lib/game/ranked";
+import { tierInfo } from "@/lib/game/resolver";
 
 export const fmt = (n: number): string => n.toLocaleString("en-US");
 

@@ -1,0 +1,590 @@
+"use client";
+
+import { AnimatePresence, motion } from "framer-motion";
+import { CornerDownLeft, Lock, X } from "lucide-react";
+import { useCallback, useEffect, useRef, useState } from "react";
+import type { Entity, Prompt } from "@/data/schema";
+import { ghostTurn, type GhostMatch } from "@/lib/game/ranked";
+import { judgeGuess } from "@/lib/game/judge";
+import { feetFor, READ_LOCK_SECONDS, ROUND_SECONDS, tierInfo, type RoundResult } from "@/lib/game/resolver";
+import { towerFeetFor } from "@/components/scene/CampanileScene";
+import { heartbeat, keyClick, tick, tierChime } from "@/lib/sound";
+import RevealOverlay from "./RevealOverlay";
+import { fmt } from "@/components/ui";
+
+export const CATEGORY_LABEL: Record<string, string> = {
+  eats: "Eats",
+  coffee: "Coffee & Bakeries",
+  campus: "Campus",
+  lore: "Cal Lore",
+  outdoors: "Parks & Hills",
+  culture: "Culture",
+  life: "Berkeley Life",
+  academic: "Academic",
+  clubs: "Clubs",
+  people: "People",
+  greek: "Frats & Sororities",
+  food: "Food",
+  location: "Location",
+  bayarea: "Bay Area",
+};
+
+type Phase = "ready" | "read" | "active" | "reveal";
+
+/** The last wrong guess this round, and the answer it was probably aiming at. */
+interface Miss {
+  typed: string;
+  suggestion: Entity | null;
+}
+const REVEAL_MS = 2200;
+
+interface Props {
+  title: string;
+  subtitle: string;
+  prompts: Prompt[];
+  ghost?: GhostMatch;
+  onScore: (score: number) => void;
+  onFinish: (results: RoundResult[]) => void;
+  onQuit: () => void;
+  /** "dock": compact single-card layout for the bottom of the Campanile climb screen. */
+  variant?: "full" | "dock";
+  /** Called whenever the round or results change: current prompt index and each finished round's tier. */
+  onProgress?: (p: { round: number; tiers: number[] }) => void;
+}
+
+export default function GameArena({ title, subtitle, prompts, ghost, onScore, onFinish, onQuit, variant = "full", onProgress }: Props) {
+  const [idx, setIdx] = useState(0);
+  const [phase, setPhase] = useState<Phase>("ready");
+  const [value, setValue] = useState("");
+  const [remaining, setRemaining] = useState(ROUND_SECONDS);
+  const [readLeft, setReadLeft] = useState(READ_LOCK_SECONDS);
+  const [results, setResults] = useState<RoundResult[]>([]);
+  const [paused, setPaused] = useState(false);
+  const [miss, setMiss] = useState<Miss | null>(null);
+  const [shakeKey, setShakeKey] = useState(0);
+
+  const inputRef = useRef<HTMLInputElement>(null);
+  const startRef = useRef(0);
+  const revealAtRef = useRef(0);
+  const mountedAtRef = useRef(0);
+  const resultsRef = useRef<RoundResult[]>([]);
+  const lastBeatRef = useRef(99);
+  const phaseRef = useRef<Phase>("ready");
+  phaseRef.current = phase;
+
+  const prompt = prompts[idx];
+  const score = results.reduce((acc, r) => acc + r.total, 0);
+  const ghostScore = results.reduce((acc, r) => acc + (r.ghost?.total ?? 0), 0);
+  const current = results[idx];
+
+  useEffect(() => {
+    onProgress?.({ round: idx, tiers: results.map((r) => r.tier) });
+  }, [idx, results, onProgress]);
+
+  const beginRound = useCallback(() => {
+    setValue("");
+    setMiss(null);
+    setRemaining(ROUND_SECONDS);
+    setReadLeft(READ_LOCK_SECONDS);
+    setPaused(false);
+    lastBeatRef.current = 99;
+    startRef.current = performance.now();
+    setPhase("read");
+    inputRef.current?.focus({ preventScroll: true });
+  }, []);
+
+  /** Ends the round: with the matched answer, or with nothing when the clock ran out. */
+  const finishRound = useCallback(
+    (answer: string, entity: Entity | null, timedOut: boolean) => {
+      if (phaseRef.current !== "active") return;
+      const elapsed = Math.min(ROUND_SECONDS, (performance.now() - startRef.current) / 1000);
+      const tier = entity?.pts ?? 0;
+      const result: RoundResult = {
+        promptId: prompt.id,
+        answer,
+        entityName: entity?.name ?? null,
+        note: entity?.note ?? null,
+        tier,
+        total: tier,
+        elapsed: Math.round(elapsed * 10) / 10,
+        timedOut,
+        viaArbiter: false,
+        ghost: ghost ? ghostTurn(ghost, prompt) : undefined,
+      };
+      tierChime(tier);
+      revealAtRef.current = performance.now();
+      const next = [...resultsRef.current, result];
+      resultsRef.current = next;
+      setResults(next);
+      onScore(next.reduce((acc, r) => acc + r.total, 0));
+      phaseRef.current = "reveal";
+      setPhase("reveal");
+    },
+    [prompt, ghost, onScore],
+  );
+
+  /**
+   * Exact answers send instantly. A near-miss never sends on its own: it asks "Did you mean X?" and
+   * keeps the guess in the box. A plain miss clears the box so the player can try again.
+   */
+  const guess = useCallback(
+    (raw: string) => {
+      if (phaseRef.current !== "active") return;
+      const typed = raw.trim();
+      if (!typed) return;
+      const verdict = judgeGuess(prompt, typed);
+      if (verdict.kind === "match") {
+        finishRound(typed, verdict.entity, false);
+        return;
+      }
+      setMiss({ typed, suggestion: verdict.kind === "suggest" ? verdict.entity : null });
+      if (verdict.kind === "miss") setValue("");
+      setShakeKey((k) => k + 1);
+      inputRef.current?.focus({ preventScroll: true });
+    },
+    [prompt, finishRound],
+  );
+
+  /** Tab (or tapping the chip) puts the suggested answer in the box; Enter then sends it. */
+  const fillSuggestion = useCallback(() => {
+    if (!miss?.suggestion) return;
+    setValue(miss.suggestion.name);
+    setMiss(null);
+    inputRef.current?.focus({ preventScroll: true });
+  }, [miss]);
+
+  const advance = useCallback(() => {
+    if (phaseRef.current !== "reveal") return;
+    // Ignore the same Enter press that locked the answer.
+    if (performance.now() - revealAtRef.current < 280) return;
+    if (idx + 1 >= prompts.length) {
+      phaseRef.current = "ready";
+      onFinish(results);
+      return;
+    }
+    setIdx(idx + 1);
+    beginRound();
+  }, [idx, prompts.length, results, onFinish, beginRound]);
+
+  /* 2.5s read lock, then the 25.0s clock. Timestamps, not tick counts, so it never drifts. */
+  useEffect(() => {
+    if (phase !== "read" && phase !== "active") return;
+    const id = window.setInterval(() => {
+      const el = (performance.now() - startRef.current) / 1000;
+      if (phaseRef.current === "read") {
+        const left = READ_LOCK_SECONDS - el;
+        if (left <= 0) {
+          startRef.current = performance.now();
+          phaseRef.current = "active";
+          setPhase("active");
+          tick();
+          inputRef.current?.focus({ preventScroll: true });
+        } else setReadLeft(left);
+        return;
+      }
+      const left = Math.max(0, ROUND_SECONDS - el);
+      setRemaining(left);
+      if (left <= 5 && Math.ceil(left) < lastBeatRef.current && left > 0) {
+        lastBeatRef.current = Math.ceil(left);
+        heartbeat();
+      }
+      if (left <= 0) finishRound(miss?.typed ?? "", null, true);
+    }, 50);
+    return () => window.clearInterval(id);
+  }, [phase, finishRound, miss]);
+
+  /* Reveal auto-advance. */
+  useEffect(() => {
+    if (phase !== "reveal" || paused || variant === "dock") return;
+    const id = window.setTimeout(advance, REVEAL_MS);
+    return () => window.clearTimeout(id);
+  }, [phase, paused, advance, variant]);
+
+  useEffect(() => {
+    mountedAtRef.current = performance.now();
+  }, []);
+
+  /* The docked climb has no Start card: the first prompt begins as soon as the run opens. */
+  useEffect(() => {
+    if (variant === "dock" && phaseRef.current === "ready") beginRound();
+  }, [variant, beginRound]);
+
+  /* Enter works even when focus has wandered off the input. */
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Enter" || e.repeat || e.target === inputRef.current) return;
+      if (e.target instanceof HTMLButtonElement) return;
+      // Skip the keypress that launched this run from the home screen.
+      if (phaseRef.current === "ready") {
+        if (performance.now() - mountedAtRef.current > 280) beginRound();
+      } else if (phaseRef.current === "reveal") advance();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [beginRound, advance]);
+
+  const onInputKey = (e: React.KeyboardEvent<HTMLInputElement>) => {
+    if (e.key === "Tab" && phase === "active" && miss?.suggestion) {
+      e.preventDefault();
+      fillSuggestion();
+      return;
+    }
+    if (e.key !== "Enter" || e.repeat) return;
+    e.preventDefault();
+    if (phase === "active" && value.trim()) guess(value);
+    else if (phase === "reveal") advance();
+  };
+
+  const urgent = phase === "active" && remaining <= 5;
+  const showInput = phase === "read" || phase === "active";
+
+  if (variant === "dock") {
+    const t = current ? tierInfo(current.tier) : null;
+    const pct = phase === "read" ? 100 : (remaining / ROUND_SECONDS) * 100;
+    const isLast = idx + 1 >= prompts.length;
+    const secs = phase === "read" ? ROUND_SECONDS : Math.ceil(remaining);
+    const revealing = phase === "reveal" && current && t;
+    // Feet this answer climbed on the real 307 ft tower (what the top bar shows).
+    const climbedThisRound = current ? towerFeetFor(feetFor(score)) - towerFeetFor(feetFor(score - current.total)) : 0;
+    return (
+      <section className="flex flex-col gap-2" aria-label={title}>
+        {/* Prompt card: floats in the upper middle of the screen, over the scene */}
+        {phase !== "ready" && (
+          <div className="fixed inset-x-0 top-[25vh] z-20 flex justify-center px-3">
+            <div
+              className={`relative w-full rounded-md border-2 border-ink px-5 py-4 transition-colors duration-300 sm:px-7 sm:py-5 ${revealing ? "max-w-md bg-surface/45 backdrop-blur-[2px]" : "max-w-xl bg-surface"}`}
+              style={{ boxShadow: "3px 3px 0 var(--shadow)" }}
+            >
+              <div className="flex items-center justify-between gap-3">
+                <span className="font-mono text-[11px] font-bold uppercase tracking-widest text-muted">
+                  Prompt {idx + 1} of {prompts.length}
+                  {ghost ? ` · vs ${fmt(ghostScore)}` : ""}
+                </span>
+                <button className="focusable -mr-2 rounded p-0.5 text-muted hover:text-ink" onClick={onQuit} aria-label="Quit run">
+                  <X size={18} />
+                </button>
+              </div>
+              <AnimatePresence mode="wait">
+                {revealing ? (
+                  <motion.div
+                    key={`result-${idx}`}
+                    className="flex flex-col items-center text-center"
+                    initial={{ opacity: 0, scale: 0.96 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    exit={{ opacity: 0 }}
+                    transition={{ type: "spring", stiffness: 300, damping: 24 }}
+                  >
+                    <p className="font-mono text-2xl font-extrabold uppercase tracking-[0.25em] sm:text-3xl">{t.label}</p>
+                    <p className="mt-2 font-mono text-base font-bold sm:text-lg">
+                      {current.timedOut && !current.answer ? "Time's up" : `“${current.entityName ?? current.answer}”`}
+                    </p>
+                    <p className="mt-3 font-mono text-sm font-extrabold uppercase tracking-widest sm:text-base">
+                      +{current.total} pts · climb {climbedThisRound} ft
+                    </p>
+                    {current.timedOut && (
+                      <p className="mt-2 max-w-md font-mono text-xs font-medium tracking-wide text-muted">Nothing locked in before the clock ran out.</p>
+                    )}
+                    {current.ghost && ghost && (
+                      <p className="mt-2 font-mono text-[11px] font-bold uppercase tracking-widest text-muted">
+                        {ghost.persona.handle}: {current.ghost.entityName ?? "whiffed"} (+{current.ghost.total})
+                      </p>
+                    )}
+                  </motion.div>
+                ) : (
+                  <motion.div key={prompt.id} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.2 }}>
+                    <h2 className="mt-2 font-mono text-xl font-extrabold leading-snug tracking-wide sm:text-3xl">{prompt.text}</h2>
+                    <p className="mt-2 font-mono text-[11px] font-bold uppercase tracking-widest text-muted">▲ rarer answers climb higher ▲</p>
+                  </motion.div>
+                )}
+              </AnimatePresence>
+            </div>
+          </div>
+        )}
+
+        {phase === "ready" ? (
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <p className="font-display text-lg font-black leading-tight sm:text-xl">
+                {prompts.length} prompts · {ROUND_SECONDS} seconds each
+              </p>
+              <p className="text-xs font-medium text-muted">Rarer answers climb higher.</p>
+            </div>
+            <button className="btn btn-gold px-6" onClick={beginRound} autoFocus>
+              Start <span className="kbd">Enter</span>
+            </button>
+          </div>
+        ) : (
+          <>
+
+            {revealing && (
+              <motion.div className="flex justify-center" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.25 }}>
+                <button className="btn btn-gold px-10 py-4 font-mono text-lg tracking-[0.25em]" onClick={advance}>
+                  {isLast ? "See results" : "Climb ▲"} <span className="kbd">Enter</span>
+                </button>
+              </motion.div>
+            )}
+
+            {/* The input stays mounted (and focused) through the reveal so mobile keyboards stay up. */}
+            <div className={showInput ? "flex items-center gap-2 sm:gap-3" : "h-0 overflow-hidden opacity-0"}>
+              <ClockDial secs={secs} pct={pct} urgent={urgent} />
+              <label className="sr-only" htmlFor="answer">
+                Your answer
+              </label>
+              <input
+                id="answer"
+                ref={inputRef}
+                className="min-w-0 flex-1 rounded-md border-2 border-ink bg-surface px-3 py-3 font-mono text-base font-bold outline-none placeholder:font-mono placeholder:text-sm placeholder:font-bold placeholder:uppercase placeholder:tracking-widest placeholder:text-muted focus:border-gold"
+                value={value}
+                onChange={(e) => {
+                  if (phase !== "active") return;
+                  setValue(e.target.value);
+                  keyClick();
+                }}
+                onKeyDown={onInputKey}
+                readOnly={phase !== "active"}
+                placeholder={phase === "read" ? `Read carefully… ${readLeft.toFixed(1)}` : miss ? "Try again…" : "Type an answer…"}
+                autoComplete="off"
+                autoCorrect="off"
+                autoCapitalize="off"
+                spellCheck={false}
+                enterKeyHint="send"
+                inputMode="text"
+                name="berkrillion-answer"
+                data-1p-ignore
+                data-lpignore="true"
+                aria-disabled={phase !== "active"}
+              />
+              <button className="btn btn-gold px-6 py-3 font-mono tracking-widest" disabled={phase !== "active" || !value.trim()} onClick={() => guess(value)} aria-label="Lock in answer">
+                GO
+              </button>
+            </div>
+            {showInput && (
+              <div className="h-2 overflow-hidden rounded-md border-2 border-ink bg-canvas" role="timer" aria-label={`${secs} seconds left`}>
+                <div className="h-full" style={{ width: `${pct}%`, background: urgent ? "var(--crimson)" : "var(--gold)" }} />
+              </div>
+            )}
+            {/* fixed-height slot under the input, so the message appears without pushing the input up */}
+            {showInput && (
+              <div className="-mt-1 flex h-8 items-center overflow-hidden">
+                {phase === "active" && miss && <MissFeedback key={shakeKey} miss={miss} onFill={fillSuggestion} compact />}
+              </div>
+            )}
+          </>
+        )}
+      </section>
+    );
+  }
+
+  return (
+    <section className="flex flex-col gap-2 sm:gap-3" aria-label={title}>
+      <div className="flex items-center justify-between gap-2">
+        <div className="min-w-0">
+          <p className="truncate font-display text-base font-black leading-tight sm:text-lg">{title}</p>
+          <p className="hidden truncate text-xs font-semibold text-muted sm:block">{subtitle}</p>
+        </div>
+        <div className="flex shrink-0 items-center gap-2">
+          <div className="text-right">
+            <p className="font-mono text-xl font-extrabold leading-none">{fmt(score)}</p>
+            <p className="text-[10px] font-bold uppercase tracking-wider text-muted">
+              {ghost ? `vs ${fmt(ghostScore)}` : "points"}
+            </p>
+          </div>
+          <button className="btn btn-icon" onClick={onQuit} aria-label="Quit run">
+            <X size={18} />
+          </button>
+        </div>
+      </div>
+
+      {/* round pips */}
+      <ol className="flex gap-1.5" aria-label={`Prompt ${idx + 1} of ${prompts.length}`}>
+        {prompts.map((p, i) => {
+          const r = results[i];
+          return (
+            <li
+              key={p.id}
+              className={`flex h-5 flex-1 items-center text-xs sm:h-7 sm:text-sm justify-center rounded-md border-2 border-ink ${i === idx ? "bg-gold" : "bg-surface"}`}
+            >
+              {r ? (
+                <span aria-label={`${r.total} points`}>{r.tier === 0 ? "❌" : tierInfo(r.tier).emoji}</span>
+              ) : (
+                <span className="font-mono text-[11px] font-bold text-muted">{i + 1}</span>
+              )}
+            </li>
+          );
+        })}
+      </ol>
+
+      {phase === "ready" ? (
+        <div className="card p-5 text-center sm:p-8">
+          <p className="font-display text-2xl font-black sm:text-3xl">{prompts.length} prompts. 25 seconds each.</p>
+          <p className="mx-auto mt-2 max-w-md text-sm font-medium text-muted">
+            You get 2.5 seconds to read, then the clock starts. Name the most obscure answer that still counts.
+          </p>
+          {ghost && (
+            <p className="mx-auto mt-3 max-w-md rounded-lg border-2 border-ink bg-canvas p-2 text-sm font-semibold">
+              Rival: <span className="font-mono">{ghost.persona.handle}</span> ({fmt(ghost.mmr)} MMR)
+              <span className="block text-xs font-medium text-muted">{ghost.persona.blurb}</span>
+            </p>
+          )}
+          <button className="btn btn-gold mt-5 px-8 text-base" onClick={beginRound} autoFocus>
+            Start <span className="kbd">Enter</span>
+          </button>
+        </div>
+      ) : (
+        <>
+          {/* clock */}
+          <div className="card px-3 py-2 sm:p-3">
+            <div className="flex items-center justify-between gap-3">
+              <span className={`font-mono text-2xl font-extrabold leading-none sm:text-4xl ${urgent ? "urgent" : ""}`} aria-live="off">
+                {phase === "read" ? ROUND_SECONDS.toFixed(1) : remaining.toFixed(1)}
+                <span className="text-base">s</span>
+              </span>
+              {phase === "read" ? (
+                <span className="pill bg-ink text-surface">
+                  <Lock size={11} /> Read carefully… {readLeft.toFixed(1)}
+                </span>
+              ) : phase === "active" ? null : (
+                <span className="pill bg-surface">Locked</span>
+              )}
+            </div>
+            <div className="mt-1.5 h-3 overflow-hidden rounded-full border-2 border-ink bg-canvas sm:mt-2" role="timer" aria-label={`${Math.ceil(remaining)} seconds left`}>
+              <div
+                className="h-full"
+                style={{
+                  width: `${phase === "read" ? 100 : (remaining / ROUND_SECONDS) * 100}%`,
+                  background: urgent ? "var(--crimson)" : remaining > 13 ? "var(--moss)" : "var(--gold)",
+                }}
+              />
+            </div>
+          </div>
+
+          {/* prompt */}
+          <AnimatePresence mode="wait">
+            <motion.div
+              key={prompt.id}
+              className="card p-3 sm:p-5"
+              initial={{ rotateX: -70, opacity: 0 }}
+              animate={{ rotateX: 0, opacity: 1 }}
+              exit={{ opacity: 0 }}
+              transition={{ type: "spring", stiffness: 260, damping: 24 }}
+              style={{ transformPerspective: 900 }}
+            >
+              <span className="pill bg-blue text-white">{CATEGORY_LABEL[prompt.category] ?? prompt.category}</span>
+              <h2 className="mt-1.5 font-display text-[1.2rem] font-black leading-[1.15] sm:mt-2 sm:text-3xl">{prompt.text}</h2>
+            </motion.div>
+          </AnimatePresence>
+
+          {/* The input stays mounted (and focused) through the reveal so mobile keyboards stay up. */}
+          <div className={showInput ? "" : "h-0 overflow-hidden opacity-0"}>
+            <label className="sr-only" htmlFor="answer">
+              Your answer
+            </label>
+            <div className="flex gap-2">
+              <input
+                id="answer"
+                ref={inputRef}
+                className="focusable min-w-0 flex-1 rounded-lg border-2 border-ink bg-surface px-3 py-2.5 font-display text-lg font-bold sm:py-3 sm:text-xl placeholder:font-sans placeholder:text-base placeholder:font-semibold placeholder:text-muted"
+                style={{ boxShadow: "4px 4px 0 var(--shadow)" }}
+                value={value}
+                onChange={(e) => {
+                  if (phase !== "active") return;
+                  setValue(e.target.value);
+                  keyClick();
+                }}
+                onKeyDown={onInputKey}
+                readOnly={phase !== "active"}
+                placeholder={phase === "read" ? "READ CAREFULLY..." : miss ? "Try again" : "Type your deepest cut"}
+                autoComplete="off"
+                autoCorrect="off"
+                autoCapitalize="off"
+                spellCheck={false}
+                enterKeyHint="send"
+                inputMode="text"
+                name="berkrillion-answer"
+                data-1p-ignore
+                data-lpignore="true"
+                aria-disabled={phase !== "active"}
+              />
+              <button
+                className="btn btn-gold"
+                disabled={phase !== "active" || !value.trim()}
+                onClick={() => guess(value)}
+                aria-label="Lock in answer"
+              >
+                <CornerDownLeft size={18} />
+                <span className="hidden sm:inline">Lock in</span>
+              </button>
+            </div>
+          </div>
+
+          {phase === "active" && miss && <MissFeedback key={shakeKey} miss={miss} onFill={fillSuggestion} />}
+
+          {phase === "reveal" && current && (
+            <RevealOverlay
+              prompt={prompt}
+              result={current}
+              ghostHandle={ghost?.persona.handle}
+              isLast={idx + 1 >= prompts.length}
+              autoMs={REVEAL_MS}
+              paused={paused}
+              onPause={setPaused}
+              onNext={advance}
+            />
+          )}
+        </>
+      )}
+    </section>
+  );
+}
+
+/** Feedback under the input after a guess that didn't send. */
+function MissFeedback({ miss, onFill, compact = false }: { miss: Miss; onFill: () => void; compact?: boolean }) {
+  const text = compact ? "text-xs" : "text-sm";
+  return (
+    <div className={`miss-shake flex flex-wrap items-center gap-2 ${compact ? "-mt-1" : ""}`} role="status" aria-live="polite">
+      {miss.suggestion ? (
+        <>
+          <p className={`${text} font-semibold`}>Not quite an exact answer.</p>
+          <button type="button" className={`btn ${compact ? "btn-sm" : ""} ${text}`} onClick={onFill}>
+            <span>
+              Did you mean <span className="font-black">{miss.suggestion.name}</span>?
+            </span>
+            <span className="kbd hidden sm:inline">Tab to fill</span>
+          </button>
+        </>
+      ) : (
+        <p className={`${text} font-semibold text-crimson`}>“{miss.typed}” isn’t on the list. Keep trying!</p>
+      )}
+    </div>
+  );
+}
+
+/** Round countdown dial for the climb screen: a gold ring that empties as time runs out. */
+function ClockDial({ secs, pct, urgent }: { secs: number; pct: number; urgent: boolean }) {
+  const R = 22;
+  const C = 2 * Math.PI * R;
+  return (
+    <div
+      className="relative h-14 w-14 shrink-0 rounded-full border-2 border-ink bg-surface"
+      style={{ boxShadow: "3px 3px 0 var(--shadow)" }}
+      role="timer"
+      aria-label={`${secs} seconds left`}
+    >
+      <svg viewBox="0 0 52 52" className="absolute inset-0 h-full w-full -rotate-90">
+        <circle cx="26" cy="26" r={R} fill="none" stroke="var(--line)" strokeWidth="4" />
+        <circle
+          cx="26"
+          cy="26"
+          r={R}
+          fill="none"
+          stroke={urgent ? "var(--crimson)" : "var(--gold)"}
+          strokeWidth="4"
+          strokeDasharray={C}
+          strokeDashoffset={C * (1 - pct / 100)}
+          strokeLinecap="round"
+        />
+      </svg>
+      <span className={`absolute inset-0 grid place-items-center font-mono text-lg font-extrabold ${urgent ? "urgent text-crimson" : ""}`}>{secs}</span>
+    </div>
+  );
+}

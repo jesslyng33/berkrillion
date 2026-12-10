@@ -1,0 +1,56 @@
+/** Pacific-time calendar helpers for the daily puzzle. Dates are "YYYY-MM-DD" keys. */
+
+/** Day #1 of BERKRILLION, as a Pacific-time calendar date. */
+export const LAUNCH_DATE = "2026-12-10";
+export const ROUNDS_PER_DAY = 7;
+
+/** YYYY-MM-DD for "now" in America/Los_Angeles, so the day flips at Pacific midnight. */
+export function pacificDateKey(d: Date = new Date()): string {
+  const parts = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "America/Los_Angeles",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).formatToParts(d);
+  const get = (t: string) => parts.find((p) => p.type === t)?.value ?? "00";
+  return `${get("year")}-${get("month")}-${get("day")}`;
+}
+
+const utcDays = (key: string): number => {
+  const [y, m, d] = key.split("-").map(Number);
+  return Math.floor(Date.UTC(y, m - 1, d) / 86400000);
+};
+
+/** Whole days from `from` to `to` (negative when `to` is earlier). */
+export function daysBetween(from: string, to: string): number {
+  return utcDays(to) - utcDays(from);
+}
+
+/** 1-based puzzle number for a date key. */
+export function dayNumber(key: string): number {
+  return daysBetween(LAUNCH_DATE, key) + 1;
+}
+
+export function addDays(key: string, delta: number): string {
+  const d = new Date((utcDays(key) + delta) * 86400000);
+  return d.toISOString().slice(0, 10);
+}
+
+export function isYesterday(prev: string, today: string): boolean {
+  return daysBetween(prev, today) === 1;
+}
+
+export function weekdayOf(key: string): number {
+  const [y, m, d] = key.split("-").map(Number);
+  return new Date(Date.UTC(y, m - 1, d)).getUTCDay();
+}
+
+export function prettyDate(key: string): string {
+  const [y, m, d] = key.split("-").map(Number);
+  return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString("en-US", {
+    timeZone: "UTC",
+    weekday: "short",
+    month: "short",
+    day: "numeric",
+  });
+}

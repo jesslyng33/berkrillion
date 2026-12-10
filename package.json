@@ -3,13 +3,16 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
+    "predev": "npm run prompts:archive",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "sources": "node scripts/build-sources.mjs",
-    "sources:check": "node scripts/build-sources.mjs --check"
+    "sources:check": "node scripts/build-sources.mjs --check",
+    "prompts:status": "tsx scripts/prompts.ts status",
+    "prompts:archive": "tsx scripts/prompts.ts archive"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.19.0",
@@ -32,6 +35,7 @@
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
     "typescript": "^5.9.3",
     "vitest": "^3.2.7"
   }

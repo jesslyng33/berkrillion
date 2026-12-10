@@ -1,0 +1,65 @@
+"use client";
+
+import { fmt } from "@/components/ui";
+
+interface Props {
+  /** Feet climbed up the real 307 ft tower. */
+  climbedFt: number;
+  towerFt: number;
+  score: number;
+  /** Index of the prompt being played (0-based). */
+  round: number;
+  rounds: number;
+  /** Tier of each finished prompt, in order. */
+  tiers: number[];
+}
+
+const BOX = "rounded-lg border-2 border-ink bg-surface px-3 py-1.5 sm:px-4 sm:py-2";
+const SHADOW = { boxShadow: "3px 3px 0 var(--shadow)" };
+
+/** Top bar of the climb screen: feet climbed on the left, prompt progress in the middle, score on the right. */
+export default function ClimbHud({ climbedFt, towerFt, score, round, rounds, tiers }: Props) {
+  const shown = Math.min(round + 1, rounds);
+  return (
+    <div className="pointer-events-none fixed inset-x-0 top-0 z-20 px-3 pt-3 sm:px-5 sm:pt-4">
+      <div className="mx-auto flex max-w-3xl items-start justify-between gap-3">
+        <div className={`${BOX} min-w-[104px] sm:min-w-[130px]`} style={SHADOW}>
+          <p className="font-mono text-[10px] font-bold uppercase tracking-widest text-muted">Climbed</p>
+          <p className="font-mono text-2xl font-extrabold leading-none sm:text-3xl">
+            {climbedFt}
+            <span className="ml-1 text-sm text-muted">ft</span>
+          </p>
+          <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-line">
+            <div className="h-full bg-gold transition-[width] duration-700" style={{ width: `${(climbedFt / towerFt) * 100}%` }} />
+          </div>
+        </div>
+
+        <div className="flex flex-col items-center pt-1">
+          <ol className="flex gap-1.5" aria-label={`Prompt ${shown} of ${rounds}`}>
+            {Array.from({ length: rounds }, (_, i) => {
+              // The prompt you're on stays pulsing red through its result screen too, until you press Climb.
+              const isCurrent = i === round;
+              const done = i < tiers.length && !isCurrent;
+              // finished = gold, current = pulsing red, upcoming = empty
+              return (
+                <li
+                  key={i}
+                  className={`h-4 w-4 rounded-[3px] border-2 border-ink sm:h-5 sm:w-5 ${done ? "bg-gold" : isCurrent ? "animate-[pulse_1s_cubic-bezier(0.4,0,0.6,1)_infinite] bg-crimson" : "bg-surface"}`}
+                  style={{ boxShadow: isCurrent ? "2px 2px 0 var(--shadow)" : undefined }}
+                />
+              );
+            })}
+          </ol>
+          <p className="mt-1.5 rounded-md border-2 border-ink bg-surface px-2 py-0.5 font-mono text-[10px] font-bold uppercase tracking-widest" style={SHADOW}>
+            Prompt {shown} of {rounds}
+          </p>
+        </div>
+
+        <div className={`${BOX} min-w-[104px] text-right sm:min-w-[130px]`} style={SHADOW}>
+          <p className="font-mono text-[10px] font-bold uppercase tracking-widest text-muted">Score</p>
+          <p className="font-mono text-2xl font-extrabold leading-none text-crimson sm:text-3xl">{fmt(score)}</p>
+        </div>
+      </div>
+    </div>
+  );
+}

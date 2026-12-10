@@ -2,9 +2,9 @@
 
 import { create } from "zustand";
 import { createJSONStorage, persist } from "zustand/middleware";
-import { isYesterday } from "@/lib/dailySeed";
-import { dailyDelta, divisionFor, gauntletDelta, STARTING_MMR, type Faction } from "@/lib/ranked";
-import { feetFor, TOWER_FT, type RoundResult } from "@/lib/resolver";
+import { isYesterday } from "@/lib/daily/calendar";
+import { dailyDelta, divisionFor, gauntletDelta, STARTING_MMR, type Faction } from "@/lib/game/ranked";
+import { feetFor, TOWER_FT, type RoundResult } from "@/lib/game/resolver";
 
 export type RunMode = "daily" | "archive" | "pack" | "gauntlet";
 
