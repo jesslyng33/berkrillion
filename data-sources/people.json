@@ -352,6 +352,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Abbie_Hoffman",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-famous-berkeley-alum"
+      ],
+      "answers": [
+        "Abbie Hoffman"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Adam_Duritz",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -391,6 +405,34 @@
       ],
       "answers": [
         "Alan Miller"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Alejandro_Mayorkas",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-famous-berkeley-alum"
+      ],
+      "answers": [
+        "Alejandro Mayorkas"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Alex_Honnold",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-famous-berkeley-alum"
+      ],
+      "answers": [
+        "Alex Honnold"
       ]
     },
     {
@@ -464,6 +506,20 @@
       ],
       "answers": [
         "Allen Crabbe"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Allen_Craig",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-berkeley-cal-athlete"
+      ],
+      "answers": [
+        "Allen Craig"
       ]
     },
     {
@@ -609,6 +665,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Andy_Hertzfeld",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-famous-berkeley-alum"
+      ],
+      "answers": [
+        "Andy Hertzfeld"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Andy_Konwinski",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -742,6 +812,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Betty_Friedan",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-famous-berkeley-alum"
+      ],
+      "answers": [
+        "Betty Friedan"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Beverly_Cleary",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -753,6 +837,20 @@
       ],
       "answers": [
         "Beverly Cleary"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bill_Bixby",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-famous-berkeley-alum"
+      ],
+      "answers": [
+        "Bill Bixby"
       ]
     },
     {
@@ -768,6 +866,20 @@
       ],
       "answers": [
         "Bill Joy"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bob_Melvin",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-berkeley-cal-athlete"
+      ],
+      "answers": [
+        "Bob Melvin"
       ]
     },
     {
@@ -810,6 +922,20 @@
       ],
       "answers": [
         "Brenda Song"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Brett_Jackson",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-berkeley-cal-athlete"
+      ],
+      "answers": [
+        "Brett Jackson"
       ]
     },
     {
@@ -1034,6 +1160,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-famous-berkeley-alum"
+      ],
+      "answers": [
+        "Chien-Shiung Wu"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Chris_Pine",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1090,6 +1230,34 @@
       ],
       "answers": [
         "Collin Morikawa"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conor_Jackson",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-berkeley-cal-athlete"
+      ],
+      "answers": [
+        "Conor Jackson"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Craig_Federighi",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-famous-berkeley-alum"
+      ],
+      "answers": [
+        "Craig Federighi"
       ]
     },
     {
@@ -1150,6 +1318,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Dante_Hughes",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-cal-football-player"
+      ],
+      "answers": [
+        "Daymeion Hughes"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Darrall_Imhoff",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1191,6 +1373,34 @@
       ],
       "answers": [
         "David Chaum"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/David_Kravish",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-cal-basketball-player"
+      ],
+      "answers": [
+        "David Kravish"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/David_X._Cohen",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-famous-berkeley-alum"
+      ],
+      "answers": [
+        "David X. Cohen"
       ]
     },
     {
@@ -1250,6 +1460,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/DeNesha_Stallworth",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-cal-basketball-player"
+      ],
+      "answers": [
+        "DeNesha Stallworth"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/DeSean_Jackson",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1276,6 +1500,20 @@
       ],
       "answers": [
         "Desmond Bishop"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/DeVon_Hardin",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-cal-basketball-player"
+      ],
+      "answers": [
+        "DeVon Hardin"
       ]
     },
     {
@@ -1574,6 +1812,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Geoff_Blum",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-berkeley-cal-athlete"
+      ],
+      "answers": [
+        "Geoff Blum"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/George_Crow",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1613,6 +1865,20 @@
       ],
       "answers": [
         "Glenn Seaborg"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Gloria_Stuart",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-famous-berkeley-alum"
+      ],
+      "answers": [
+        "Gloria Stuart"
       ]
     },
     {
@@ -1727,6 +1993,34 @@
       ],
       "answers": [
         "Hardy Nickerson"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Harold_Camping",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-berkeley-founder"
+      ],
+      "answers": [
+        "Harold Camping"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Herm_Edwards",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-cal-football-player"
+      ],
+      "answers": [
+        "Herman Edwards"
       ]
     },
     {
@@ -1947,6 +2241,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Jay_Miner",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-berkeley-founder"
+      ],
+      "answers": [
+        "Jay Miner"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Jaydn_Ott",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1994,6 +2302,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Jeff_Hawkins",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-berkeley-founder"
+      ],
+      "answers": [
+        "Jeff Hawkins"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Jeff_Kent",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2008,6 +2330,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Jené_Morris",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-cal-basketball-player"
+      ],
+      "answers": [
+        "Jené Morris"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Jennifer_Granholm",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2019,6 +2355,20 @@
       ],
       "answers": [
         "Jennifer Granholm"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jernej_Godec",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-cal-olympian"
+      ],
+      "answers": [
+        "Jernej Godec"
       ]
     },
     {
@@ -2118,6 +2468,20 @@
       ],
       "answers": [
         "Jim Simons"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jimmy_Doolittle",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-famous-berkeley-alum"
+      ],
+      "answers": [
+        "Jimmy Doolittle"
       ]
     },
     {
@@ -2221,6 +2585,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/John_Garamendi",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-cal-football-player"
+      ],
+      "answers": [
+        "John Garamendi"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/John_Hanke",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2232,6 +2610,20 @@
       ],
       "answers": [
         "John Hanke"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/John_Kenneth_Galbraith",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-famous-berkeley-alum"
+      ],
+      "answers": [
+        "John Kenneth Galbraith"
       ]
     },
     {
@@ -2274,6 +2666,34 @@
       ],
       "answers": [
         "John Schulman"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jordan_Kunaszyk",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-cal-football-player"
+      ],
+      "answers": [
+        "Jordan Kunaszyk"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jordan_Mathews",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-cal-basketball-player"
+      ],
+      "answers": [
+        "Jordan Mathews"
       ]
     },
     {
@@ -2375,6 +2795,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Karen_Grassle",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-famous-berkeley-alum"
+      ],
+      "answers": [
+        "Karen Grassle"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Kary_Mullis",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2386,6 +2820,20 @@
       ],
       "answers": [
         "Kary Mullis"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kathy_Baker",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-famous-berkeley-alum"
+      ],
+      "answers": [
+        "Kathy Baker"
       ]
     },
     {
@@ -2433,6 +2881,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Kevin_Langford",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-cal-basketball-player"
+      ],
+      "answers": [
+        "Kevin Langford"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Kevin_Moen",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2445,6 +2907,20 @@
       ],
       "answers": [
         "Kevin Moen"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ki_Hong_Lee",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-famous-berkeley-alum"
+      ],
+      "answers": [
+        "Ki-hong Lee"
       ]
     },
     {
@@ -2830,6 +3306,34 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Lynn_Margulis",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-famous-berkeley-alum"
+      ],
+      "answers": [
+        "Lynn Margulis"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marcus_Lee",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-cal-basketball-player"
+      ],
+      "answers": [
+        "Marcus Lee"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Marcus_Semien",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2841,6 +3345,20 @@
       ],
       "answers": [
         "Marcus Semien"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mario_Molina",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-famous-berkeley-alum"
+      ],
+      "answers": [
+        "Mario Molina"
       ]
     },
     {
@@ -2856,6 +3374,20 @@
       ],
       "answers": [
         "Mario Savio"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mark_Canha",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-berkeley-cal-athlete"
+      ],
+      "answers": [
+        "Mark Canha"
       ]
     },
     {
@@ -2962,6 +3494,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Matt_Giordano",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-cal-football-player"
+      ],
+      "answers": [
+        "Matt Giordano"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Max_Homa",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -3001,6 +3547,20 @@
       ],
       "answers": [
         "McKenzie Forbes"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Melissa_Mathison",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-famous-berkeley-alum"
+      ],
+      "answers": [
+        "Melissa Mathison"
       ]
     },
     {
@@ -3285,7 +3845,8 @@
       "http": 200,
       "checked": "2026-12-10",
       "prompts": [
-        "people-berkeley-student-everyone-knows"
+        "people-berkeley-student-everyone-knows",
+        "people-famous-berkeley-alum"
       ],
       "answers": [
         "Patty Hearst"
@@ -3303,6 +3864,20 @@
       ],
       "answers": [
         "Paul Otellini"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pauline_Kael",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-famous-berkeley-alum"
+      ],
+      "answers": [
+        "Pauline Kael"
       ]
     },
     {
@@ -3361,6 +3936,34 @@
       ],
       "answers": [
         "Peter Mattis"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Peter_Norvig",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-famous-berkeley-alum"
+      ],
+      "answers": [
+        "Peter Norvig"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Peter_Schiff",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-berkeley-founder"
+      ],
+      "answers": [
+        "Peter Schiff"
       ]
     },
     {
@@ -3448,6 +4051,34 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Richard_Moll",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-famous-berkeley-alum"
+      ],
+      "answers": [
+        "Richard Moll"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Richard_Solomon_(basketball)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-cal-basketball-player"
+      ],
+      "answers": [
+        "Richard Solomon"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Rigel_Robinson",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -3473,6 +4104,34 @@
       ],
       "answers": [
         "Rob Fulop"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Robbie_Jones_(actor)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-cal-basketball-player"
+      ],
+      "answers": [
+        "Robbie Jones"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Robert_Greene_(American_author)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-famous-berkeley-alum"
+      ],
+      "answers": [
+        "Robert Greene"
       ]
     },
     {
@@ -3515,6 +4174,20 @@
       ],
       "answers": [
         "Robert Reich"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rod_Benson",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-cal-basketball-player"
+      ],
+      "answers": [
+        "Rod Benson"
       ]
     },
     {
@@ -3816,6 +4489,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Sheryl_Johnson",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-cal-basketball-player"
+      ],
+      "answers": [
+        "Sheryl Johnson"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Solomon_Hughes_(actor)",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -3827,6 +4514,20 @@
       ],
       "answers": [
         "Solomon Hughes"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sophie_von_Saldern",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-cal-basketball-player"
+      ],
+      "answers": [
+        "Sophie von Saldern"
       ]
     },
     {
@@ -3929,6 +4630,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Susan_Sontag",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-famous-berkeley-alum"
+      ],
+      "answers": [
+        "Susan Sontag"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Susanna_Hoffs",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -3968,6 +4683,20 @@
       ],
       "answers": [
         "Tarik Glenn"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Terence_McKenna",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-famous-berkeley-alum"
+      ],
+      "answers": [
+        "Terence McKenna"
       ]
     },
     {
@@ -4039,6 +4768,48 @@
       ],
       "answers": [
         "Tiffany Shlain"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tim_Kang",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-famous-berkeley-alum"
+      ],
+      "answers": [
+        "Tim Kang"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tim_Schafer",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-famous-berkeley-alum"
+      ],
+      "answers": [
+        "Tim Schafer"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Timothy_Leary",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-famous-berkeley-alum"
+      ],
+      "answers": [
+        "Timothy Leary"
       ]
     },
     {
@@ -4131,6 +4902,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Tyson_Ross",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-berkeley-cal-athlete"
+      ],
+      "answers": [
+        "Tyson Ross"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Vic_Bottari",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -4215,6 +5000,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Xavier_Nady",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-berkeley-cal-athlete"
+      ],
+      "answers": [
+        "Xavier Nady"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Yahya_Abdul-Mateen_II",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -4227,6 +5026,20 @@
       ],
       "answers": [
         "Yahya Abdul-Mateen II"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Zach_Maynard",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-cal-football-player"
+      ],
+      "answers": [
+        "Zach Maynard"
       ]
     },
     {
@@ -4255,6 +5068,20 @@
       ],
       "answers": [
         "ZDoggMD"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Zelda_Rubinstein",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "people-famous-berkeley-alum"
+      ],
+      "answers": [
+        "Zelda Rubinstein"
       ]
     },
     {

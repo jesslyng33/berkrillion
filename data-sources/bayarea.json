@@ -404,6 +404,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Aaron_Gordon",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Aaron Gordon"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Academy_of_Art_University",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -443,6 +457,20 @@
       ],
       "answers": [
         "Airbnb"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Al_Attles",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Al Attles"
       ]
     },
     {
@@ -501,6 +529,62 @@
       ],
       "answers": [
         "American Canyon"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Andre_Iguodala",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Andre Iguodala"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Andre_Nickatina",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Andre Nickatina"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Andrew_Wiggins",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Andrew Wiggins"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ansel_Adams",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Ansel Adams"
       ]
     },
     {
@@ -672,6 +756,62 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Baron_Davis",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Baron Davis"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Barry_Bonds",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Barry Bonds"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Barry_McGee",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Barry McGee"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Barry_Zito",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Barry Zito"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Bay_Area_Derby",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -798,6 +938,34 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Bill_Russell",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Bill Russell"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Billie Joe Armstrong"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Block,_Inc.",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -868,6 +1036,62 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Brandi_Chastain",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Brandi Chastain"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Brandon_Aiyuk",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Brandon Aiyuk"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Brandon_Crawford",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Brandon Crawford"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Brent_Burns",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Brent Burns"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Brentwood,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -879,6 +1103,20 @@
       ],
       "answers": [
         "Brentwood"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Brian_Boitano",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Brian Boitano"
       ]
     },
     {
@@ -910,6 +1148,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Brock_Purdy",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Brock Purdy"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Burlingame,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -921,6 +1173,20 @@
       ],
       "answers": [
         "Burlingame"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Buster_Posey",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Buster Posey"
       ]
     },
     {
@@ -1134,6 +1400,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Carlos_Santana",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Santana"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Castro_Theatre",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1159,6 +1439,20 @@
       ],
       "answers": [
         "Castro Valley"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Catfish_Hunter",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Catfish Hunter"
       ]
     },
     {
@@ -1232,6 +1526,34 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Charles_Haley",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Charles Haley"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Charles_M._Schulz",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Charles M. Schulz"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Chase_Center",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1285,6 +1607,62 @@
       ],
       "answers": [
         "Oakland Chinatown"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chiura_Obata",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Chiura Obata"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chris_Mullin",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Chris Mullin"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chris_Wondolowski",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Chris Wondolowski"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Christian_McCaffrey",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Christian McCaffrey"
       ]
     },
     {
@@ -1397,6 +1775,20 @@
       ],
       "answers": [
         "Coit Tower"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Colin_Kaepernick",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Colin Kaepernick"
       ]
     },
     {
@@ -1540,6 +1932,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Counting_Crows",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Counting Crows"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Coursera",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1579,6 +1985,20 @@
       ],
       "answers": [
         "Credit Karma"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Creedence_Clearwater_Revival",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Creedence Clearwater Revival"
       ]
     },
     {
@@ -1639,6 +2059,34 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Damian_Lillard",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Damian Lillard"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dan_Fouts",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Dan Fouts"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Danville,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1664,6 +2112,48 @@
       ],
       "answers": [
         "Databricks"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dave_Brubeck",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Dave Brubeck"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dave_Stewart_(baseball)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Dave Stewart"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/David_Park_(painter)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "David Park"
       ]
     },
     {
@@ -1695,6 +2185,62 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Dead_Kennedys",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Dead Kennedys"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Deebo_Samuel",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Deebo Samuel"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Del_the_Funky_Homosapien",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Del the Funky Homosapien"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dennis_Eckersley",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Dennis Eckersley"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Diablo_Valley_College",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1706,6 +2252,34 @@
       ],
       "answers": [
         "Diablo Valley College"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Diego_Rivera",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Diego Rivera"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Digital_Underground",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Digital Underground"
       ]
     },
     {
@@ -1793,6 +2367,34 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Dorothea_Lange",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Dorothea Lange"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Draymond_Green",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Draymond Green"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Dropbox",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1818,6 +2420,34 @@
       ],
       "answers": [
         "Dublin"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dwight_Clark",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Dwight Clark"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/E-40",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "E-40"
       ]
     },
     {
@@ -1892,6 +2522,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Elmer_Bischoff",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Elmer Bischoff"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Emeryville,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1907,6 +2551,34 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/En_Vogue",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "En Vogue"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Erik_Karlsson",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Erik Karlsson"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Evergreen_Valley_College",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -1918,6 +2590,20 @@
       ],
       "answers": [
         "Evergreen Valley College"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Evgeni_Nabokov",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Evgeni Nabokov"
       ]
     },
     {
@@ -1988,6 +2674,20 @@
       ],
       "answers": [
         "Fairfield"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Faith_No_More",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Faith No More"
       ]
     },
     {
@@ -2145,6 +2845,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Frank_Gore",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Frank Gore"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Frank_H._Ogawa_Plaza",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2156,6 +2870,34 @@
       ],
       "answers": [
         "Frank Ogawa Plaza"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Frank_Robinson",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Frank Robinson"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fred_Warner_(American_football)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Fred Warner"
       ]
     },
     {
@@ -2173,6 +2915,34 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/G-Eazy",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "G-Eazy"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Gary_Payton",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Gary Payton"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Gavilan_College",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2187,6 +2957,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Gaylord_Perry",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Gaylord Perry"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Genentech",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2198,6 +2982,20 @@
       ],
       "answers": [
         "Genentech"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/George_Kittle",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "George Kittle"
       ]
     },
     {
@@ -2439,6 +3237,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Grateful_Dead",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Grateful Dead"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Great_Highway",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2450,6 +3262,20 @@
       ],
       "answers": [
         "Great Highway"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Green_Day",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Green Day"
       ]
     },
     {
@@ -2624,6 +3450,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Huey_Lewis",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Huey Lewis"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Hult_International_Business_School",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2635,6 +3475,34 @@
       ],
       "answers": [
         "Hult International Business School"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hung_Liu",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Hung Liu"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hunter_Pence",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Hunter Pence"
       ]
     },
     {
@@ -2654,6 +3522,34 @@
         "stunna shades",
         "the Yay",
         "thizz"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Iamsu!",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "IamSu!"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Imogen_Cunningham",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Imogen Cunningham"
       ]
     },
     {
@@ -2769,6 +3665,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Janis_Joplin",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Janis Joplin"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Japan_Center_(San_Francisco)",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2797,6 +3707,146 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Jason_Giambi",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Jason Giambi"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jason_Kidd",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Jason Kidd"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jay_DeFeo",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Jay DeFeo"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jeff_Kent",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Jeff Kent"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jefferson_Airplane",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Jefferson Airplane"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jeremy_Lin",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Jeremy Lin"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jerry_Garcia",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Jerry Garcia"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jerry_Rice",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Jerry Rice"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jimmy_Butler",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Jimmy Butler"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Joan_Brown",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Joan Brown"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Joaquin_Miller_Park",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2808,6 +3858,160 @@
       ],
       "answers": [
         "Joaquin Miller Park"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Joe_DiMaggio",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Joe DiMaggio"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Joe_Montana",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Joe Montana"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Joe_Morgan",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Joe Morgan"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Joe_Satriani",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Joe Satriani"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Joe_Thornton",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Joe Thornton"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/John_Fogerty",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "John Fogerty"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jonathan_Kuminga",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Jonathan Kuminga"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jose_Canseco",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Jose Canseco"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Journey_(band)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Journey"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Juan_Marichal",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Juan Marichal"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Juan_Toscano-Anderson",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Juan Toscano-Anderson"
       ]
     },
     {
@@ -2825,6 +4029,90 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Kamaiyah",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Kamaiyah"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kate_Martin",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Kate Martin"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kayla_Thornton",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Kayla Thornton"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Keak_da_Sneak",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Keak da Sneak"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kehlani",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Kehlani"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ken_Stabler",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Ken Stabler"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Kensington,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2836,6 +4124,48 @@
       ],
       "answers": [
         "Kensington"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kerri_Walsh_Jennings",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Kerri Walsh Jennings"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kevin_Durant",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Kevin Durant"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kirk_Hammett",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Kirk Hammett"
       ]
     },
     {
@@ -2853,6 +4183,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Klay_Thompson",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Klay Thompson"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Kraken_(cryptocurrency_exchange)",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2864,6 +4208,34 @@
       ],
       "answers": [
         "Kraken"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kreayshawn",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Kreayshawn"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kristi_Yamaguchi",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Kristi Yamaguchi"
       ]
     },
     {
@@ -2924,6 +4296,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Landon_Donovan",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Landon Donovan"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Lands_End_(San_Francisco)",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -2966,6 +4352,34 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Larry_June",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Larry June"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/LaRussell",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "LaRussell"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Las_Positas_College",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -3005,6 +4419,20 @@
       ],
       "answers": [
         "Lee's Sandwiches"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lil_B",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Lil B"
       ]
     },
     {
@@ -3136,6 +4564,34 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Logan_Couture",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Logan Couture"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Logan_Webb",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Logan Webb"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Lombard_Street",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -3220,6 +4676,104 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Mac_Dre",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Mac Dre"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Macklin_Celebrini",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Macklin Celebrini"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Madison_Bumgarner",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Madison Bumgarner"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marcus_Allen",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Marcus Allen"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Margaret_Kilgallen",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Margaret Kilgallen"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mark_McGwire",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Mark McGwire"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marshawn_Lynch",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Marshawn Lynch"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Martinez,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -3245,6 +4799,48 @@
       ],
       "answers": [
         "Marvell Technology"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Matt_Cain",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Matt Cain"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Matt_Chapman",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Matt Chapman"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/MC_Hammer",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "MC Hammer"
       ]
     },
     {
@@ -3343,6 +4939,48 @@
       ],
       "answers": [
         "Meta"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Metallica",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Metallica"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Miguel_Tejada",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Miguel Tejada"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mildred_Howard",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Mildred Howard"
       ]
     },
     {
@@ -3455,6 +5093,48 @@
       ],
       "answers": [
         "Mission Dolores"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mistah_F.A.B.",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Mistah F.A.B."
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mitch_Richmond",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Mitch Richmond"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Monta_Ellis",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Monta Ellis"
       ]
     },
     {
@@ -3613,6 +5293,34 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Natalie_Coughlin",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Natalie Coughlin"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nate_Thurmond",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Nate Thurmond"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Nation's_Giant_Hamburgers",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -3694,6 +5402,20 @@
       ],
       "answers": [
         "Niantic"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nick_Bosa",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Nick Bosa"
       ]
     },
     {
@@ -4079,6 +5801,76 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Orlando_Cepeda",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Orlando Cepeda"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Osees",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Thee Oh Sees"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Owen_Nolan",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Owen Nolan"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/P-Lo",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "P-Lo"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pablo_Sandoval",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Pablo Sandoval"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Pacific_School_of_Religion",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -4233,6 +6025,48 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Patrick_Marleau",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Patrick Marleau"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Patrick_Willis",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Patrick Willis"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Paul_Pierce",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Paul Pierce"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/PayPal",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -4258,6 +6092,20 @@
       ],
       "answers": [
         "Peet's Coffee"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Peggy_Fleming",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Peggy Fleming"
       ]
     },
     {
@@ -4474,6 +6322,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Primus_(band)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Primus"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Quora",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -4485,6 +6347,34 @@
       ],
       "answers": [
         "Quora"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rancid_(band)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Rancid"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Raphael_Saadiq",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Raphael Saadiq"
       ]
     },
     {
@@ -4530,6 +6420,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Reggie_Jackson",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Reggie Jackson"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Replit",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -4541,6 +6445,48 @@
       ],
       "answers": [
         "Replit"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rexx_Life_Raj",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Rexx Life Raj"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Richard_Diebenkorn",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Richard Diebenkorn"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Richard_Serra",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Richard Serra"
       ]
     },
     {
@@ -4556,6 +6502,34 @@
       ],
       "answers": [
         "Richmond"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rick_Barry",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Rick Barry"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rickey_Henderson",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Rickey Henderson"
       ]
     },
     {
@@ -4584,6 +6558,34 @@
       ],
       "answers": [
         "Ritual Coffee Roasters"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Robert_Arneson",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Robert Arneson"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Robert_Crumb",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Robert Crumb"
       ]
     },
     {
@@ -4643,6 +6645,34 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Roger_Craig_(American_football)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Roger Craig"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ronnie_Lott",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Ronnie Lott"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Ross,_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -4668,6 +6698,20 @@
       ],
       "answers": [
         "Round Table Pizza"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ruth_Asawa",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Ruth Asawa"
       ]
     },
     {
@@ -5304,6 +7348,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Saweetie",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Saweetie"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Scale_AI",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -5374,6 +7432,34 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Sheila_E.",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Sheila E."
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Shock_G",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Shock G"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Sideshow_(automotive)",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -5413,6 +7499,34 @@
       ],
       "answers": [
         "Slack"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sly_and_the_Family_Stone",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Sly and the Family Stone"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sly_Stone",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Sly Stone"
       ]
     },
     {
@@ -5581,6 +7695,34 @@
       ],
       "answers": [
         "Starr King School for the Ministry"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Stephen_Curry",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Stephen Curry"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Steve_Young",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Steve Young"
       ]
     },
     {
@@ -5808,6 +7950,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Terrell_Owens",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Terrell Owens"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Tesla,_Inc.",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -5850,6 +8006,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Third_Eye_Blind",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Third Eye Blind"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/ThredUp",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -5878,6 +8048,90 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Tiffany_Hayes",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Tiffany Hayes"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tim_Brown_(American_football)",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Tim Brown"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tim_Hardaway",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Tim Hardaway"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tim_Lincecum",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Tim Lincecum"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tom_Brady",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Tom Brady"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Too_Short",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Too Short"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Touro_University_California",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -5889,6 +8143,20 @@
       ],
       "answers": [
         "Touro University California"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tower_of_Power",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Tower of Power"
       ]
     },
     {
@@ -5906,6 +8174,20 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Trent_Williams",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Trent Williams"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Tribune_Tower_(Oakland)",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -5917,6 +8199,20 @@
       ],
       "answers": [
         "Tribune Tower"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tupac_Shakur",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Tupac Shakur"
       ]
     },
     {
@@ -6144,6 +8440,48 @@
       ]
     },
     {
+      "url": "https://en.wikipedia.org/wiki/Veronica_Burton",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Veronica Burton"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Vida_Blue",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Vida Blue"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Vince_Guaraldi",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Vince Guaraldi"
+      ]
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Visa_Inc.",
       "site": "en.wikipedia.org",
       "kind": "source",
@@ -6240,6 +8578,62 @@
       ],
       "answers": [
         "Western Digital"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Will_Clark",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Will Clark"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Willie_Mays",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Willie Mays"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Willie_McCovey",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Willie McCovey"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Wilt_Chamberlain",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-athlete"
+      ],
+      "answers": [
+        "Wilt Chamberlain"
       ]
     },
     {
@@ -6366,6 +8760,20 @@
       ],
       "answers": [
         "YouTube"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Zendaya",
+      "site": "en.wikipedia.org",
+      "kind": "source",
+      "status": "unchecked",
+      "http": null,
+      "checked": null,
+      "prompts": [
+        "bayarea-bay-area-artist"
+      ],
+      "answers": [
+        "Zendaya"
       ]
     },
     {

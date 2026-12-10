@@ -1,0 +1,4054 @@
+{
+ "category": "people",
+ "strategy": {
+  "general": "Round 3: measured re-tier. Signal = English Wikipedia pageviews over the last 60 days (MediaWiki prop=pageviews), annualized x365/60, ranked within each prompt and cut to the owner distribution (Plankton ~22%, Schooler ~36%, Rare ~27%, Deep Cut ~15% of the non-curated pool). Answers without an article keep their tier and occupy their slots first. Too Clever / One in a Krillion stay curated."
+ },
+ "prompts": {
+  "people-famous-berkeley-alum": {
+   "text": "Name a famous Berkeley alum",
+   "strategy": "Tiered by Wikipedia pageviews (60-day MediaWiki prop=pageviews, annualized) ranked within the prompt and cut to the target distribution; Too Clever / One in a Krillion hand-picked.",
+   "answers": [
+    {
+     "name": "Susan Sontag",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "sontag"
+     ],
+     "note": "Essayist (On Photography); attended Berkeley 1948-49 before Chicago (Wikidata P69); pv 383.2k/yr",
+     "source": "https://en.wikipedia.org/wiki/Susan_Sontag"
+    },
+    {
+     "name": "Betty Friedan",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "friedan"
+     ],
+     "note": "The Feminine Mystique author; psychology grad fellowship at Berkeley 1942-43 (Wikidata P69); pv 131.4k/yr",
+     "source": "https://en.wikipedia.org/wiki/Betty_Friedan"
+    },
+    {
+     "name": "Timothy Leary",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "leary"
+     ],
+     "note": "Psychedelic-era psychologist; Ph.D. psychology Berkeley 1950 (Wikidata P69); pv 462.5k/yr",
+     "source": "https://en.wikipedia.org/wiki/Timothy_Leary"
+    },
+    {
+     "name": "Gloria Stuart",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "stuart",
+      "old rose"
+     ],
+     "note": "Actress (old Rose in Titanic); attended Berkeley (Wikidata P69); pv 251.2k/yr",
+     "source": "https://en.wikipedia.org/wiki/Gloria_Stuart"
+    },
+    {
+     "name": "Patty Hearst",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "hearst",
+      "patricia hearst"
+     ],
+     "note": "Heiress kidnapped by the SLA from her Berkeley apartment in 1974; Berkeley student (Wikidata P69); pv 888.1k/yr",
+     "source": "https://en.wikipedia.org/wiki/Patty_Hearst"
+    },
+    {
+     "name": "Alex Honnold",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "honnold"
+     ],
+     "note": "Free Solo climber; attended Berkeley for a year (2003-04) (Wikidata P69); pv 691.8k/yr",
+     "source": "https://en.wikipedia.org/wiki/Alex_Honnold"
+    },
+    {
+     "name": "Mario Molina",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "molina"
+     ],
+     "note": "Nobel chemist (ozone layer); Ph.D. Berkeley 1972 (Wikidata P69); pv 36.6k/yr",
+     "source": "https://en.wikipedia.org/wiki/Mario_Molina"
+    },
+    {
+     "name": "Kathy Baker",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "baker"
+     ],
+     "note": "Emmy-winning actress (Picket Fences); B.A. Berkeley (Wikidata P69); pv 479.7k/yr",
+     "source": "https://en.wikipedia.org/wiki/Kathy_Baker"
+    },
+    {
+     "name": "Bill Bixby",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "bixby"
+     ],
+     "note": "The Incredible Hulk TV star; attended Berkeley (Wikidata P69); pv 408.5k/yr",
+     "source": "https://en.wikipedia.org/wiki/Bill_Bixby"
+    },
+    {
+     "name": "Zelda Rubinstein",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "rubinstein"
+     ],
+     "note": "Poltergeist medium Tangina; studied bacteriology at Berkeley (Wikidata P69); pv 265.6k/yr",
+     "source": "https://en.wikipedia.org/wiki/Zelda_Rubinstein"
+    },
+    {
+     "name": "Tim Kang",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "kang"
+     ],
+     "note": "The Mentalist actor; B.A. Berkeley (Wikidata P69); pv 485.7k/yr",
+     "source": "https://en.wikipedia.org/wiki/Tim_Kang"
+    },
+    {
+     "name": "Abbie Hoffman",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "hoffman"
+     ],
+     "note": "Yippie activist; grad study in psychology at Berkeley (Wikidata P69); pv 378.1k/yr",
+     "source": "https://en.wikipedia.org/wiki/Abbie_Hoffman"
+    },
+    {
+     "name": "Craig Federighi",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "federighi",
+      "hair force one"
+     ],
+     "note": "Apple SVP of Software; B.S. EECS + M.S. Berkeley (Wikidata P69); pv 46.3k/yr",
+     "source": "https://en.wikipedia.org/wiki/Craig_Federighi"
+    },
+    {
+     "name": "Andy Hertzfeld",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "hertzfeld"
+     ],
+     "note": "Original Macintosh team; M.S. CS Berkeley (Wikidata P69); pv 34.7k/yr",
+     "source": "https://en.wikipedia.org/wiki/Andy_Hertzfeld"
+    },
+    {
+     "name": "Tim Schafer",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "schafer"
+     ],
+     "note": "Game designer (Psychonauts, Grim Fandango); B.S. CS Berkeley 1989 (Wikidata P69); pv 76.3k/yr",
+     "source": "https://en.wikipedia.org/wiki/Tim_Schafer"
+    },
+    {
+     "name": "Melissa Mathison",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "mathison"
+     ],
+     "note": "Screenwriter of E.T.; attended Berkeley (Wikidata P69); pv 416.3k/yr",
+     "source": "https://en.wikipedia.org/wiki/Melissa_Mathison"
+    },
+    {
+     "name": "David X. Cohen",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "david cohen",
+      "dxc"
+     ],
+     "note": "Futurama co-creator; M.S. CS Berkeley 1992 (Wikidata P69); pv 63.0k/yr",
+     "source": "https://en.wikipedia.org/wiki/David_X._Cohen"
+    },
+    {
+     "name": "Peter Norvig",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "norvig"
+     ],
+     "note": "Google research director, AI textbook co-author; Ph.D. CS Berkeley 1986 (Wikidata P69); pv 23.8k/yr",
+     "source": "https://en.wikipedia.org/wiki/Peter_Norvig"
+    },
+    {
+     "name": "John Kenneth Galbraith",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "galbraith"
+     ],
+     "note": "Economist (The Affluent Society); Ph.D. Berkeley 1934 (Wikidata P69); pv 108.2k/yr",
+     "source": "https://en.wikipedia.org/wiki/John_Kenneth_Galbraith"
+    },
+    {
+     "name": "Chien-Shiung Wu",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "madame wu",
+      "c.s. wu"
+     ],
+     "note": "Physicist (Wu experiment); Ph.D. Berkeley 1940 (Wikidata P69); pv 74.0k/yr",
+     "source": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu"
+    },
+    {
+     "name": "Terence McKenna",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "mckenna"
+     ],
+     "note": "Ethnobotanist and psychedelics author; B.S. Berkeley 1975 (Wikidata P69); pv 269.2k/yr",
+     "source": "https://en.wikipedia.org/wiki/Terence_McKenna"
+    },
+    {
+     "name": "Pauline Kael",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "kael"
+     ],
+     "note": "New Yorker film critic; attended Berkeley 1936-40 (Wikidata P69); pv 118.1k/yr",
+     "source": "https://en.wikipedia.org/wiki/Pauline_Kael"
+    },
+    {
+     "name": "Alejandro Mayorkas",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "mayorkas"
+     ],
+     "note": "U.S. Secretary of Homeland Security 2021-25; B.A. Berkeley 1981 (Wikidata P69); pv 191.1k/yr",
+     "source": "https://en.wikipedia.org/wiki/Alejandro_Mayorkas"
+    },
+    {
+     "name": "Jimmy Doolittle",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "doolittle",
+      "doolittle raid"
+     ],
+     "note": "Led the 1942 Doolittle Raid; attended Berkeley School of Mines (Wikidata P69); pv 378.4k/yr",
+     "source": "https://en.wikipedia.org/wiki/Jimmy_Doolittle"
+    },
+    {
+     "name": "Robert Greene",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "the 48 laws of power"
+     ],
+     "note": "The 48 Laws of Power author; attended Berkeley (Wikidata P69); pv 562.0k/yr",
+     "source": "https://en.wikipedia.org/wiki/Robert_Greene_(American_author)"
+    },
+    {
+     "name": "Karen Grassle",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "grassle"
+     ],
+     "note": "Ma Ingalls in Little House on the Prairie; B.A. Berkeley (Wikidata P69); pv 233.7k/yr",
+     "source": "https://en.wikipedia.org/wiki/Karen_Grassle"
+    },
+    {
+     "name": "Richard Moll",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "moll",
+      "bull"
+     ],
+     "note": "Bull on Night Court; B.A. Berkeley (Wikidata P69); pv 260.0k/yr",
+     "source": "https://en.wikipedia.org/wiki/Richard_Moll"
+    },
+    {
+     "name": "Ki-hong Lee",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "ki hong lee"
+     ],
+     "note": "The Maze Runner actor; B.S. Berkeley (Wikidata P69); pv 137.0k/yr",
+     "source": "https://en.wikipedia.org/wiki/Ki_Hong_Lee"
+    },
+    {
+     "name": "Lynn Margulis",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "margulis"
+     ],
+     "note": "Endosymbiosis biologist; Ph.D. Berkeley 1965 (Wikidata P69); pv 117.0k/yr",
+     "source": "https://en.wikipedia.org/wiki/Lynn_Margulis"
+    }
+   ],
+   "rejected": []
+  },
+  "people-berkeley-founder": {
+   "text": "Name a Berkeley founder",
+   "strategy": "Tiered by Wikipedia pageviews (60-day MediaWiki prop=pageviews, annualized) ranked within the prompt and cut to the target distribution; Too Clever / One in a Krillion hand-picked.",
+   "answers": [
+    {
+     "name": "Jeff Hawkins",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "hawkins",
+      "palm pilot"
+     ],
+     "note": "Founded Palm Computing, Handspring and Numenta; Berkeley biophysics grad program (Wikidata P69); pv 19.9k/yr",
+     "source": "https://en.wikipedia.org/wiki/Jeff_Hawkins"
+    },
+    {
+     "name": "Peter Schiff",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "schiff"
+     ],
+     "note": "Founded Euro Pacific Capital; B.A. Berkeley 1987 (Wikidata P69); pv 90.6k/yr",
+     "source": "https://en.wikipedia.org/wiki/Peter_Schiff"
+    },
+    {
+     "name": "Jay Miner",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "miner",
+      "amiga"
+     ],
+     "note": "Co-founded Amiga Corporation (Hi-Toro); B.S. EECS Berkeley 1958 (Wikidata P69); pv 7.0k/yr",
+     "source": "https://en.wikipedia.org/wiki/Jay_Miner"
+    },
+    {
+     "name": "Harold Camping",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "camping"
+     ],
+     "note": "Co-founded Family Radio (2011 rapture prediction); B.S. civil engineering Berkeley 1942 (Wikidata P69); pv 39.6k/yr",
+     "source": "https://en.wikipedia.org/wiki/Harold_Camping"
+    }
+   ],
+   "rejected": []
+  },
+  "people-berkeley-cal-athlete": {
+   "text": "Name a Berkeley/Cal athlete",
+   "strategy": "Tiered by Wikipedia pageviews (60-day MediaWiki prop=pageviews, annualized) ranked within the prompt and cut to the target distribution; Too Clever / One in a Krillion hand-picked.",
+   "answers": [
+    {
+     "name": "Xavier Nady",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "nady"
+     ],
+     "note": "Cal baseball 1998-2000; MLB OF, 2009 Yankees (Wikidata P54 Cal team); pv 10.1k/yr",
+     "source": "https://en.wikipedia.org/wiki/Xavier_Nady"
+    },
+    {
+     "name": "Conor Jackson",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "conor jackson"
+     ],
+     "note": "Cal baseball; MLB 1B/OF (Diamondbacks) (Wikidata P54 Cal team); pv 9.8k/yr",
+     "source": "https://en.wikipedia.org/wiki/Conor_Jackson"
+    },
+    {
+     "name": "Bob Melvin",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "melvin"
+     ],
+     "note": "Cal baseball; MLB catcher, A's/Giants manager, 3x Manager of the Year (Wikidata P54 Cal team); pv 28.6k/yr",
+     "source": "https://en.wikipedia.org/wiki/Bob_Melvin"
+    },
+    {
+     "name": "Tyson Ross",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "tyson ross"
+     ],
+     "note": "Cal baseball; MLB pitcher, 2014 All-Star (Wikidata P54 Cal team); pv 3.7k/yr",
+     "source": "https://en.wikipedia.org/wiki/Tyson_Ross"
+    },
+    {
+     "name": "Mark Canha",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "canha"
+     ],
+     "note": "Cal baseball; MLB OF (A's, Mets) (Wikidata P54 Cal team); pv 10.1k/yr",
+     "source": "https://en.wikipedia.org/wiki/Mark_Canha"
+    },
+    {
+     "name": "Allen Craig",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "allen craig"
+     ],
+     "note": "Cal baseball; 2011 World Series champion with the Cardinals (Wikidata P54 Cal team); pv 10.0k/yr",
+     "source": "https://en.wikipedia.org/wiki/Allen_Craig"
+    },
+    {
+     "name": "Geoff Blum",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "blum"
+     ],
+     "note": "Cal baseball; hit the 14th-inning HR in 2005 World Series Game 3 (Wikidata P54 Cal team); pv 12.8k/yr",
+     "source": "https://en.wikipedia.org/wiki/Geoff_Blum"
+    },
+    {
+     "name": "Brett Jackson",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "brett jackson"
+     ],
+     "note": "Cal baseball; Cubs 2009 first-round pick (Wikidata P54 Cal team); pv 1.7k/yr",
+     "source": "https://en.wikipedia.org/wiki/Brett_Jackson"
+    }
+   ],
+   "rejected": []
+  },
+  "people-cal-football-player": {
+   "text": "Name a Cal football player",
+   "strategy": "Tiered by Wikipedia pageviews (60-day MediaWiki prop=pageviews, annualized) ranked within the prompt and cut to the target distribution; Too Clever / One in a Krillion hand-picked.",
+   "answers": [
+    {
+     "name": "Herman Edwards",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "herm edwards",
+      "herm"
+     ],
+     "note": "Cal DB 1972 before transferring to San Diego State; NFL player, Jets/Chiefs head coach, ESPN analyst (Wikidata P54 Cal team); pv 145.2k/yr",
+     "source": "https://en.wikipedia.org/wiki/Herm_Edwards"
+    },
+    {
+     "name": "Matt Giordano",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "giordano"
+     ],
+     "note": "Cal safety (via Fresno City College); NFL DB, Super Bowl XLI champion with the Colts (Wikidata P54 Cal team); pv 8.6k/yr",
+     "source": "https://en.wikipedia.org/wiki/Matt_Giordano"
+    },
+    {
+     "name": "John Garamendi",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "garamendi"
+     ],
+     "note": "U.S. Congressman and ex-Lt. Governor; played Cal football in the 1960s (Wikidata P54 Cal team); pv 84.6k/yr",
+     "source": "https://en.wikipedia.org/wiki/John_Garamendi"
+    },
+    {
+     "name": "Daymeion Hughes",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "daymeion",
+      "dante hughes"
+     ],
+     "note": "Cal CB, consensus All-American 2006; pv 1.8k/yr",
+     "source": "https://en.wikipedia.org/wiki/Dante_Hughes"
+    },
+    {
+     "name": "Zach Maynard",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "maynard"
+     ],
+     "note": "Cal QB 2011-12 (transfer from Buffalo); Keenan Allen's half-brother; pv 42.4k/yr",
+     "source": "https://en.wikipedia.org/wiki/Zach_Maynard"
+    },
+    {
+     "name": "Jordan Kunaszyk",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "kunaszyk"
+     ],
+     "note": "Cal LB 2017-18; NFL (Panthers, Washington); pv 2.9k/yr",
+     "source": "https://en.wikipedia.org/wiki/Jordan_Kunaszyk"
+    }
+   ],
+   "rejected": []
+  },
+  "people-cal-basketball-player": {
+   "text": "Name a Cal basketball player",
+   "strategy": "Tiered by Wikipedia pageviews (60-day MediaWiki prop=pageviews, annualized) ranked within the prompt and cut to the target distribution; Too Clever / One in a Krillion hand-picked.",
+   "answers": [
+    {
+     "name": "Richard Solomon",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "solomon"
+     ],
+     "note": "Cal F/C 2010-14 (Wikidata P54 Cal team); pv 2.3k/yr",
+     "source": "https://en.wikipedia.org/wiki/Richard_Solomon_(basketball)"
+    },
+    {
+     "name": "David Kravish",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "kravish"
+     ],
+     "note": "Cal F/C 2011-15, school blocks leader (Wikidata P54 Cal team); pv 2.9k/yr",
+     "source": "https://en.wikipedia.org/wiki/David_Kravish"
+    },
+    {
+     "name": "Rod Benson",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "benson"
+     ],
+     "note": "Cal F 2003-07; NBA D-League/overseas pro (Wikidata P54 Cal team); pv 1.6k/yr",
+     "source": "https://en.wikipedia.org/wiki/Rod_Benson"
+    },
+    {
+     "name": "DeVon Hardin",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "hardin",
+      "devon hardin"
+     ],
+     "note": "Cal C 2004-08; NBA (Seattle/OKC) (Wikidata P54 Cal team); pv 1.2k/yr",
+     "source": "https://en.wikipedia.org/wiki/DeVon_Hardin"
+    },
+    {
+     "name": "Marcus Lee",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "marcus lee"
+     ],
+     "note": "Cal F/C 2016-18 after Kentucky (Wikidata P54 Cal team); pv 7.4k/yr",
+     "source": "https://en.wikipedia.org/wiki/Marcus_Lee"
+    },
+    {
+     "name": "Jordan Mathews",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "mathews"
+     ],
+     "note": "Cal G 2013-16 before Gonzaga (Wikidata P54 Cal team); pv 2.1k/yr",
+     "source": "https://en.wikipedia.org/wiki/Jordan_Mathews"
+    },
+    {
+     "name": "Robbie Jones",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "robbie jones"
+     ],
+     "note": "Cal basketball 1996-2000; later actor (Hellcats) (Wikidata P54 Cal team); pv 67.8k/yr",
+     "source": "https://en.wikipedia.org/wiki/Robbie_Jones_(actor)"
+    },
+    {
+     "name": "Kevin Langford",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "langford"
+     ],
+     "note": "Cal F 1993-97 (Wikidata P54 Cal team); pv 882/yr",
+     "source": "https://en.wikipedia.org/wiki/Kevin_Langford"
+    },
+    {
+     "name": "Sophie von Saldern",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "von saldern"
+     ],
+     "note": "Cal women's basketball; German national team (Wikidata P54 Cal team); pv 207/yr",
+     "source": "https://en.wikipedia.org/wiki/Sophie_von_Saldern"
+    },
+    {
+     "name": "DeNesha Stallworth",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "stallworth"
+     ],
+     "note": "Cal women's basketball forward; WNBA draftee (Wikidata P54 Cal team); pv 426/yr",
+     "source": "https://en.wikipedia.org/wiki/DeNesha_Stallworth"
+    },
+    {
+     "name": "Jené Morris",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "jene morris"
+     ],
+     "note": "Cal women's basketball; WNBA (Wikidata P54 Cal team); pv 596/yr",
+     "source": "https://en.wikipedia.org/wiki/Jené_Morris"
+    },
+    {
+     "name": "Sheryl Johnson",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "sheryl johnson"
+     ],
+     "note": "Cal three-sport athlete (basketball, field hockey, softball); 1984 Olympic field hockey bronze (Wikidata P54 Cal team); pv 517/yr",
+     "source": "https://en.wikipedia.org/wiki/Sheryl_Johnson"
+    }
+   ],
+   "rejected": []
+  },
+  "people-cal-olympian": {
+   "text": "Name a Cal Olympian",
+   "strategy": "Tiered by Wikipedia pageviews (60-day MediaWiki prop=pageviews, annualized) ranked within the prompt and cut to the target distribution; Too Clever / One in a Krillion hand-picked.",
+   "answers": [
+    {
+     "name": "Jernej Godec",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "godec"
+     ],
+     "note": "Cal swimmer; Slovenia at 2004 and 2008 Olympics; pv 359/yr",
+     "source": "https://en.wikipedia.org/wiki/Jernej_Godec"
+    }
+   ],
+   "rejected": []
+  },
+  "bayarea-bay-area-athlete": {
+   "text": "Name a Bay Area athlete",
+   "strategy": "Tiered by Wikipedia pageviews (60-day MediaWiki prop=pageviews, annualized) ranked within the prompt and cut to the target distribution; Too Clever / One in a Krillion hand-picked.",
+   "answers": [
+    {
+     "name": "Stephen Curry",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "steph curry",
+      "steph",
+      "curry",
+      "chef curry"
+     ],
+     "note": "Warriors PG, 4x champion; pv 2.8M/yr",
+     "source": "https://en.wikipedia.org/wiki/Stephen_Curry"
+    },
+    {
+     "name": "Klay Thompson",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "klay"
+     ],
+     "note": "Warriors SG 2011-24, Splash Brother; pv 1.1M/yr",
+     "source": "https://en.wikipedia.org/wiki/Klay_Thompson"
+    },
+    {
+     "name": "Draymond Green",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "draymond",
+      "dray"
+     ],
+     "note": "Warriors forward since 2012; pv 601.0k/yr",
+     "source": "https://en.wikipedia.org/wiki/Draymond_Green"
+    },
+    {
+     "name": "Kevin Durant",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "kd",
+      "durant"
+     ],
+     "note": "Warriors 2016-19, 2x Finals MVP; pv 1.6M/yr",
+     "source": "https://en.wikipedia.org/wiki/Kevin_Durant"
+    },
+    {
+     "name": "Andre Iguodala",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "iggy",
+      "iguodala"
+     ],
+     "note": "Warriors, 2015 Finals MVP; pv 272.4k/yr",
+     "source": "https://en.wikipedia.org/wiki/Andre_Iguodala"
+    },
+    {
+     "name": "Jimmy Butler",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "jimmy buckets",
+      "butler"
+     ],
+     "note": "Warriors since Feb 2025; pv 593.4k/yr",
+     "source": "https://en.wikipedia.org/wiki/Jimmy_Butler"
+    },
+    {
+     "name": "Jonathan Kuminga",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "kuminga",
+      "jk"
+     ],
+     "note": "Warriors forward; pv 352.1k/yr",
+     "source": "https://en.wikipedia.org/wiki/Jonathan_Kuminga"
+    },
+    {
+     "name": "Andrew Wiggins",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "wiggins"
+     ],
+     "note": "Warriors 2020-25; pv 354.5k/yr",
+     "source": "https://en.wikipedia.org/wiki/Andrew_Wiggins"
+    },
+    {
+     "name": "Wilt Chamberlain",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "wilt",
+      "chamberlain"
+     ],
+     "note": "San Francisco Warriors 1962-65; pv 1.3M/yr",
+     "source": "https://en.wikipedia.org/wiki/Wilt_Chamberlain"
+    },
+    {
+     "name": "Rick Barry",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "barry"
+     ],
+     "note": "Warriors, 1975 Finals MVP; pv 169.9k/yr",
+     "source": "https://en.wikipedia.org/wiki/Rick_Barry"
+    },
+    {
+     "name": "Chris Mullin",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "mully",
+      "mullin"
+     ],
+     "note": "Warriors, Run TMC; pv 145.1k/yr",
+     "source": "https://en.wikipedia.org/wiki/Chris_Mullin"
+    },
+    {
+     "name": "Tim Hardaway",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "hardaway"
+     ],
+     "note": "Warriors, Run TMC; pv 161.7k/yr",
+     "source": "https://en.wikipedia.org/wiki/Tim_Hardaway"
+    },
+    {
+     "name": "Mitch Richmond",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "richmond"
+     ],
+     "note": "Warriors, Run TMC; pv 80.7k/yr",
+     "source": "https://en.wikipedia.org/wiki/Mitch_Richmond"
+    },
+    {
+     "name": "Nate Thurmond",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "thurmond"
+     ],
+     "note": "Warriors center 1963-74; pv 72.3k/yr",
+     "source": "https://en.wikipedia.org/wiki/Nate_Thurmond"
+    },
+    {
+     "name": "Al Attles",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "attles"
+     ],
+     "note": "Warriors player and coach; pv 21.0k/yr",
+     "source": "https://en.wikipedia.org/wiki/Al_Attles"
+    },
+    {
+     "name": "Baron Davis",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "baron",
+      "b-diddy"
+     ],
+     "note": "Warriors, 2007 We Believe; pv 197.1k/yr",
+     "source": "https://en.wikipedia.org/wiki/Baron_Davis"
+    },
+    {
+     "name": "Monta Ellis",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "monta"
+     ],
+     "note": "Warriors 2005-12; pv 97.4k/yr",
+     "source": "https://en.wikipedia.org/wiki/Monta_Ellis"
+    },
+    {
+     "name": "Jerry Rice",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "rice"
+     ],
+     "note": "49ers WR, GOAT; pv 905.2k/yr",
+     "source": "https://en.wikipedia.org/wiki/Jerry_Rice"
+    },
+    {
+     "name": "Joe Montana",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "montana",
+      "joe cool"
+     ],
+     "note": "49ers QB, 4 Super Bowls; pv 1.3M/yr",
+     "source": "https://en.wikipedia.org/wiki/Joe_Montana"
+    },
+    {
+     "name": "Steve Young",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "young"
+     ],
+     "note": "49ers QB, Super Bowl XXIX MVP; pv 1.1M/yr",
+     "source": "https://en.wikipedia.org/wiki/Steve_Young"
+    },
+    {
+     "name": "Brock Purdy",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "purdy",
+      "mr irrelevant"
+     ],
+     "note": "49ers QB; pv 3.7M/yr",
+     "source": "https://en.wikipedia.org/wiki/Brock_Purdy"
+    },
+    {
+     "name": "Christian McCaffrey",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "cmc",
+      "mccaffrey"
+     ],
+     "note": "49ers RB; pv 2.7M/yr",
+     "source": "https://en.wikipedia.org/wiki/Christian_McCaffrey"
+    },
+    {
+     "name": "George Kittle",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "kittle"
+     ],
+     "note": "49ers TE; pv 1.6M/yr",
+     "source": "https://en.wikipedia.org/wiki/George_Kittle"
+    },
+    {
+     "name": "Nick Bosa",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "bosa"
+     ],
+     "note": "49ers DE; pv 684.8k/yr",
+     "source": "https://en.wikipedia.org/wiki/Nick_Bosa"
+    },
+    {
+     "name": "Deebo Samuel",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "deebo"
+     ],
+     "note": "49ers WR 2019-24; pv 730.0k/yr",
+     "source": "https://en.wikipedia.org/wiki/Deebo_Samuel"
+    },
+    {
+     "name": "Fred Warner",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "warner"
+     ],
+     "note": "49ers LB; pv 1.4M/yr",
+     "source": "https://en.wikipedia.org/wiki/Fred_Warner_(American_football)"
+    },
+    {
+     "name": "Trent Williams",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "trent"
+     ],
+     "note": "49ers LT; pv 714.3k/yr",
+     "source": "https://en.wikipedia.org/wiki/Trent_Williams"
+    },
+    {
+     "name": "Ronnie Lott",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "lott"
+     ],
+     "note": "49ers DB; pv 231.3k/yr",
+     "source": "https://en.wikipedia.org/wiki/Ronnie_Lott"
+    },
+    {
+     "name": "Patrick Willis",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "willis"
+     ],
+     "note": "49ers LB; pv 118.5k/yr",
+     "source": "https://en.wikipedia.org/wiki/Patrick_Willis"
+    },
+    {
+     "name": "Frank Gore",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "gore"
+     ],
+     "note": "49ers RB; pv 239.8k/yr",
+     "source": "https://en.wikipedia.org/wiki/Frank_Gore"
+    },
+    {
+     "name": "Colin Kaepernick",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "kaepernick",
+      "kap"
+     ],
+     "note": "49ers QB 2011-16; pv 963.9k/yr",
+     "source": "https://en.wikipedia.org/wiki/Colin_Kaepernick"
+    },
+    {
+     "name": "Terrell Owens",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "t.o.",
+      "to",
+      "owens"
+     ],
+     "note": "49ers WR; pv 760.3k/yr",
+     "source": "https://en.wikipedia.org/wiki/Terrell_Owens"
+    },
+    {
+     "name": "Dwight Clark",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "the catch"
+     ],
+     "note": "49ers WR, The Catch; pv 108.0k/yr",
+     "source": "https://en.wikipedia.org/wiki/Dwight_Clark"
+    },
+    {
+     "name": "Roger Craig",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "craig"
+     ],
+     "note": "49ers RB; pv 126.3k/yr",
+     "source": "https://en.wikipedia.org/wiki/Roger_Craig_(American_football)"
+    },
+    {
+     "name": "Charles Haley",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "haley"
+     ],
+     "note": "49ers DE; pv 149.0k/yr",
+     "source": "https://en.wikipedia.org/wiki/Charles_Haley"
+    },
+    {
+     "name": "Brandon Aiyuk",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "aiyuk"
+     ],
+     "note": "49ers WR; pv 1.3M/yr",
+     "source": "https://en.wikipedia.org/wiki/Brandon_Aiyuk"
+    },
+    {
+     "name": "Willie Mays",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "say hey kid",
+      "mays"
+     ],
+     "note": "Giants CF; pv 262.8k/yr",
+     "source": "https://en.wikipedia.org/wiki/Willie_Mays"
+    },
+    {
+     "name": "Barry Bonds",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "bonds"
+     ],
+     "note": "Giants LF, HR king; pv 424.6k/yr",
+     "source": "https://en.wikipedia.org/wiki/Barry_Bonds"
+    },
+    {
+     "name": "Buster Posey",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "posey"
+     ],
+     "note": "Giants C, 3 titles; pv 124.2k/yr",
+     "source": "https://en.wikipedia.org/wiki/Buster_Posey"
+    },
+    {
+     "name": "Tim Lincecum",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "the freak",
+      "lincecum"
+     ],
+     "note": "Giants SP; pv 167.6k/yr",
+     "source": "https://en.wikipedia.org/wiki/Tim_Lincecum"
+    },
+    {
+     "name": "Madison Bumgarner",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "madbum",
+      "bumgarner"
+     ],
+     "note": "Giants SP, 2014 WS MVP; pv 103.3k/yr",
+     "source": "https://en.wikipedia.org/wiki/Madison_Bumgarner"
+    },
+    {
+     "name": "Willie McCovey",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "mccovey",
+      "stretch"
+     ],
+     "note": "Giants 1B; pv 48.0k/yr",
+     "source": "https://en.wikipedia.org/wiki/Willie_McCovey"
+    },
+    {
+     "name": "Juan Marichal",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "marichal"
+     ],
+     "note": "Giants SP; pv 42.6k/yr",
+     "source": "https://en.wikipedia.org/wiki/Juan_Marichal"
+    },
+    {
+     "name": "Will Clark",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "will the thrill"
+     ],
+     "note": "Giants 1B; pv 58.1k/yr",
+     "source": "https://en.wikipedia.org/wiki/Will_Clark"
+    },
+    {
+     "name": "Matt Cain",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "cain"
+     ],
+     "note": "Giants SP, perfect game; pv 24.5k/yr",
+     "source": "https://en.wikipedia.org/wiki/Matt_Cain"
+    },
+    {
+     "name": "Pablo Sandoval",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "kung fu panda",
+      "panda"
+     ],
+     "note": "Giants 3B; pv 123.8k/yr",
+     "source": "https://en.wikipedia.org/wiki/Pablo_Sandoval"
+    },
+    {
+     "name": "Hunter Pence",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "pence"
+     ],
+     "note": "Giants RF; pv 46.3k/yr",
+     "source": "https://en.wikipedia.org/wiki/Hunter_Pence"
+    },
+    {
+     "name": "Brandon Crawford",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "crawford",
+      "b-craw"
+     ],
+     "note": "Giants SS; pv 25.7k/yr",
+     "source": "https://en.wikipedia.org/wiki/Brandon_Crawford"
+    },
+    {
+     "name": "Logan Webb",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "webb"
+     ],
+     "note": "Giants SP; pv 29.2k/yr",
+     "source": "https://en.wikipedia.org/wiki/Logan_Webb"
+    },
+    {
+     "name": "Jeff Kent",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "kent"
+     ],
+     "note": "Giants 2B, 2000 MVP; pv 65.9k/yr",
+     "source": "https://en.wikipedia.org/wiki/Jeff_Kent"
+    },
+    {
+     "name": "Orlando Cepeda",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "cepeda"
+     ],
+     "note": "Giants 1B; pv 33.6k/yr",
+     "source": "https://en.wikipedia.org/wiki/Orlando_Cepeda"
+    },
+    {
+     "name": "Gaylord Perry",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "perry"
+     ],
+     "note": "Giants SP; pv 76.0k/yr",
+     "source": "https://en.wikipedia.org/wiki/Gaylord_Perry"
+    },
+    {
+     "name": "Rickey Henderson",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "rickey"
+     ],
+     "note": "A's LF, raised in Oakland; pv 514.1k/yr",
+     "source": "https://en.wikipedia.org/wiki/Rickey_Henderson"
+    },
+    {
+     "name": "Mark McGwire",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "big mac",
+      "mcgwire"
+     ],
+     "note": "A's 1B, Bash Brothers; pv 195.9k/yr",
+     "source": "https://en.wikipedia.org/wiki/Mark_McGwire"
+    },
+    {
+     "name": "Jose Canseco",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "canseco"
+     ],
+     "note": "A's OF, Bash Brothers; pv 213.5k/yr",
+     "source": "https://en.wikipedia.org/wiki/Jose_Canseco"
+    },
+    {
+     "name": "Reggie Jackson",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "mr october",
+      "reggie"
+     ],
+     "note": "A's RF; pv 325.0k/yr",
+     "source": "https://en.wikipedia.org/wiki/Reggie_Jackson"
+    },
+    {
+     "name": "Dennis Eckersley",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "eck",
+      "eckersley"
+     ],
+     "note": "A's closer; pv 76.3k/yr",
+     "source": "https://en.wikipedia.org/wiki/Dennis_Eckersley"
+    },
+    {
+     "name": "Catfish Hunter",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "catfish"
+     ],
+     "note": "A's SP; pv 80.9k/yr",
+     "source": "https://en.wikipedia.org/wiki/Catfish_Hunter"
+    },
+    {
+     "name": "Barry Zito",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "zito"
+     ],
+     "note": "A's/Giants SP; pv 102.1k/yr",
+     "source": "https://en.wikipedia.org/wiki/Barry_Zito"
+    },
+    {
+     "name": "Jason Giambi",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "giambi"
+     ],
+     "note": "A's 1B, 2000 MVP; pv 110.0k/yr",
+     "source": "https://en.wikipedia.org/wiki/Jason_Giambi"
+    },
+    {
+     "name": "Miguel Tejada",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "tejada"
+     ],
+     "note": "A's SS, 2002 MVP; pv 48.6k/yr",
+     "source": "https://en.wikipedia.org/wiki/Miguel_Tejada"
+    },
+    {
+     "name": "Dave Stewart",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "smoke"
+     ],
+     "note": "A's SP, Oakland native; pv 55.5k/yr",
+     "source": "https://en.wikipedia.org/wiki/Dave_Stewart_(baseball)"
+    },
+    {
+     "name": "Matt Chapman",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "chapman"
+     ],
+     "note": "A's 3B, now Giants; pv 24.3k/yr",
+     "source": "https://en.wikipedia.org/wiki/Matt_Chapman"
+    },
+    {
+     "name": "Vida Blue",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "vida"
+     ],
+     "note": "A's/Giants SP; pv 50.3k/yr",
+     "source": "https://en.wikipedia.org/wiki/Vida_Blue"
+    },
+    {
+     "name": "Patrick Marleau",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "marleau"
+     ],
+     "note": "Sharks forward; pv 74.2k/yr",
+     "source": "https://en.wikipedia.org/wiki/Patrick_Marleau"
+    },
+    {
+     "name": "Joe Thornton",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "jumbo joe",
+      "jumbo"
+     ],
+     "note": "Sharks center; pv 138.2k/yr",
+     "source": "https://en.wikipedia.org/wiki/Joe_Thornton"
+    },
+    {
+     "name": "Logan Couture",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "couture"
+     ],
+     "note": "Sharks center; pv 48.4k/yr",
+     "source": "https://en.wikipedia.org/wiki/Logan_Couture"
+    },
+    {
+     "name": "Brent Burns",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "burnsy"
+     ],
+     "note": "Sharks defenseman; pv 143.6k/yr",
+     "source": "https://en.wikipedia.org/wiki/Brent_Burns"
+    },
+    {
+     "name": "Evgeni Nabokov",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "nabokov"
+     ],
+     "note": "Sharks goalie; pv 48.9k/yr",
+     "source": "https://en.wikipedia.org/wiki/Evgeni_Nabokov"
+    },
+    {
+     "name": "Macklin Celebrini",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "celebrini"
+     ],
+     "note": "Sharks center, 2024 #1 pick; pv 606.2k/yr",
+     "source": "https://en.wikipedia.org/wiki/Macklin_Celebrini"
+    },
+    {
+     "name": "Erik Karlsson",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "karlsson"
+     ],
+     "note": "Sharks D, 2023 Norris; pv 119.6k/yr",
+     "source": "https://en.wikipedia.org/wiki/Erik_Karlsson"
+    },
+    {
+     "name": "Owen Nolan",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "nolan"
+     ],
+     "note": "Sharks captain; pv 39.8k/yr",
+     "source": "https://en.wikipedia.org/wiki/Owen_Nolan"
+    },
+    {
+     "name": "Landon Donovan",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "landon"
+     ],
+     "note": "San Jose Earthquakes; pv 288.0k/yr",
+     "source": "https://en.wikipedia.org/wiki/Landon_Donovan"
+    },
+    {
+     "name": "Chris Wondolowski",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "wondo"
+     ],
+     "note": "Earthquakes all-time scorer; pv 55.8k/yr",
+     "source": "https://en.wikipedia.org/wiki/Chris_Wondolowski"
+    },
+    {
+     "name": "Kayla Thornton",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "thornton"
+     ],
+     "note": "Valkyries 2025 All-Star; pv 129.1k/yr",
+     "source": "https://en.wikipedia.org/wiki/Kayla_Thornton"
+    },
+    {
+     "name": "Tiffany Hayes",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "hayes"
+     ],
+     "note": "Valkyries guard; pv 428.3k/yr",
+     "source": "https://en.wikipedia.org/wiki/Tiffany_Hayes"
+    },
+    {
+     "name": "Veronica Burton",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "burton"
+     ],
+     "note": "Valkyries guard, 2025 MIP; pv 598.7k/yr",
+     "source": "https://en.wikipedia.org/wiki/Veronica_Burton"
+    },
+    {
+     "name": "Kate Martin",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Valkyries guard; pv 146.1k/yr",
+     "source": "https://en.wikipedia.org/wiki/Kate_Martin"
+    },
+    {
+     "name": "Tom Brady",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "brady",
+      "tb12"
+     ],
+     "note": "born San Mateo, Serra HS; pv 3.8M/yr",
+     "source": "https://en.wikipedia.org/wiki/Tom_Brady"
+    },
+    {
+     "name": "Bill Russell",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "russell"
+     ],
+     "note": "raised in Oakland, McClymonds HS / USF; pv 583.8k/yr",
+     "source": "https://en.wikipedia.org/wiki/Bill_Russell"
+    },
+    {
+     "name": "Joe DiMaggio",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "dimaggio",
+      "joltin joe"
+     ],
+     "note": "SF native, SF Seals; pv 795.6k/yr",
+     "source": "https://en.wikipedia.org/wiki/Joe_DiMaggio"
+    },
+    {
+     "name": "Jason Kidd",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "kidd"
+     ],
+     "note": "born SF, raised Oakland, Cal; pv 614.1k/yr",
+     "source": "https://en.wikipedia.org/wiki/Jason_Kidd"
+    },
+    {
+     "name": "Gary Payton",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "the glove",
+      "payton"
+     ],
+     "note": "Oakland native; pv 312.5k/yr",
+     "source": "https://en.wikipedia.org/wiki/Gary_Payton"
+    },
+    {
+     "name": "Damian Lillard",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "dame",
+      "lillard"
+     ],
+     "note": "Oakland native; pv 1.0M/yr",
+     "source": "https://en.wikipedia.org/wiki/Damian_Lillard"
+    },
+    {
+     "name": "Marshawn Lynch",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "beast mode"
+     ],
+     "note": "Oakland native, Cal, Raiders; pv 1.0M/yr",
+     "source": "https://en.wikipedia.org/wiki/Marshawn_Lynch"
+    },
+    {
+     "name": "Kristi Yamaguchi",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "yamaguchi"
+     ],
+     "note": "Hayward/Fremont figure skater; pv 188.8k/yr",
+     "source": "https://en.wikipedia.org/wiki/Kristi_Yamaguchi"
+    },
+    {
+     "name": "Brandi Chastain",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "chastain"
+     ],
+     "note": "San Jose-born soccer; pv 65.2k/yr",
+     "source": "https://en.wikipedia.org/wiki/Brandi_Chastain"
+    },
+    {
+     "name": "Peggy Fleming",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "fleming"
+     ],
+     "note": "San Jose-born figure skater; pv 77.0k/yr",
+     "source": "https://en.wikipedia.org/wiki/Peggy_Fleming"
+    },
+    {
+     "name": "Brian Boitano",
+     "tier": "One in a Krillion",
+     "points": 100,
+     "aliases": [
+      "boitano"
+     ],
+     "note": "Sunnyvale figure skater, South Park song; pv 121.1k/yr",
+     "source": "https://en.wikipedia.org/wiki/Brian_Boitano"
+    },
+    {
+     "name": "Frank Robinson",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "raised Oakland, McClymonds HS; pv 93.3k/yr",
+     "source": "https://en.wikipedia.org/wiki/Frank_Robinson"
+    },
+    {
+     "name": "Joe Morgan",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "morgan"
+     ],
+     "note": "raised Oakland, Castlemont HS; pv 104.8k/yr",
+     "source": "https://en.wikipedia.org/wiki/Joe_Morgan"
+    },
+    {
+     "name": "Paul Pierce",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "the truth"
+     ],
+     "note": "born in Oakland; pv 350.8k/yr",
+     "source": "https://en.wikipedia.org/wiki/Paul_Pierce"
+    },
+    {
+     "name": "Aaron Gordon",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "ag"
+     ],
+     "note": "San Jose native, Archbishop Mitty; pv 283.0k/yr",
+     "source": "https://en.wikipedia.org/wiki/Aaron_Gordon"
+    },
+    {
+     "name": "Kerri Walsh Jennings",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "kerri walsh"
+     ],
+     "note": "Santa Clara-born volleyball; pv 42.4k/yr",
+     "source": "https://en.wikipedia.org/wiki/Kerri_Walsh_Jennings"
+    },
+    {
+     "name": "Natalie Coughlin",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "coughlin"
+     ],
+     "note": "Vallejo-born swimmer; pv 26.9k/yr",
+     "source": "https://en.wikipedia.org/wiki/Natalie_Coughlin"
+    },
+    {
+     "name": "Jeremy Lin",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "linsanity",
+      "lin"
+     ],
+     "note": "raised in Palo Alto (Palo Alto HS), Warriors 2010-11; pv 607.5k/yr",
+     "source": "https://en.wikipedia.org/wiki/Jeremy_Lin"
+    },
+    {
+     "name": "Juan Toscano-Anderson",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "jta"
+     ],
+     "note": "Oakland native, Warriors; pv 69.3k/yr",
+     "source": "https://en.wikipedia.org/wiki/Juan_Toscano-Anderson"
+    },
+    {
+     "name": "Dan Fouts",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "fouts"
+     ],
+     "note": "SF native, St. Ignatius; pv 145.5k/yr",
+     "source": "https://en.wikipedia.org/wiki/Dan_Fouts"
+    },
+    {
+     "name": "Marcus Allen",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "allen"
+     ],
+     "note": "Raiders RB (Oakland/LA); pv 252.7k/yr",
+     "source": "https://en.wikipedia.org/wiki/Marcus_Allen"
+    },
+    {
+     "name": "Tim Brown",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "timmy brown"
+     ],
+     "note": "Oakland Raiders WR; pv 182.9k/yr",
+     "source": "https://en.wikipedia.org/wiki/Tim_Brown_(American_football)"
+    },
+    {
+     "name": "Ken Stabler",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "the snake"
+     ],
+     "note": "Oakland Raiders QB; pv 273.7k/yr",
+     "source": "https://en.wikipedia.org/wiki/Ken_Stabler"
+    }
+   ],
+   "rejected": []
+  },
+  "bayarea-bay-area-artist": {
+   "text": "Name a Bay Area artist",
+   "strategy": "Tiered by Wikipedia pageviews (60-day MediaWiki prop=pageviews, annualized) ranked within the prompt and cut to the target distribution; Too Clever / One in a Krillion hand-picked.",
+   "answers": [
+    {
+     "name": "Tupac Shakur",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "tupac",
+      "2pac",
+      "pac"
+     ],
+     "note": "rapper; lived in Marin City and Oakland (born NYC); pv 3.9M/yr",
+     "source": "https://en.wikipedia.org/wiki/Tupac_Shakur"
+    },
+    {
+     "name": "MC Hammer",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "hammer"
+     ],
+     "note": "Oakland rapper; pv 420.6k/yr",
+     "source": "https://en.wikipedia.org/wiki/MC_Hammer"
+    },
+    {
+     "name": "Too Short",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "too $hort",
+      "short dog"
+     ],
+     "note": "Oakland rapper; pv 216.3k/yr",
+     "source": "https://en.wikipedia.org/wiki/Too_Short"
+    },
+    {
+     "name": "E-40",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "forty water"
+     ],
+     "note": "Vallejo rapper; pv 230.5k/yr",
+     "source": "https://en.wikipedia.org/wiki/E-40"
+    },
+    {
+     "name": "Mac Dre",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "thizz"
+     ],
+     "note": "Vallejo/Oakland rapper, hyphy; pv 113.5k/yr",
+     "source": "https://en.wikipedia.org/wiki/Mac_Dre"
+    },
+    {
+     "name": "Kehlani",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "note": "Oakland R&B singer; pv 571.4k/yr",
+     "source": "https://en.wikipedia.org/wiki/Kehlani"
+    },
+    {
+     "name": "G-Eazy",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Oakland rapper; pv 363.1k/yr",
+     "source": "https://en.wikipedia.org/wiki/G-Eazy"
+    },
+    {
+     "name": "Saweetie",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "rapper from Hayward/Sacramento; pv 343.3k/yr",
+     "source": "https://en.wikipedia.org/wiki/Saweetie"
+    },
+    {
+     "name": "Kamaiyah",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "Oakland rapper; pv 10.9k/yr",
+     "source": "https://en.wikipedia.org/wiki/Kamaiyah"
+    },
+    {
+     "name": "Sheila E.",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "sheila escovedo"
+     ],
+     "note": "Oakland percussionist; pv 281.2k/yr",
+     "source": "https://en.wikipedia.org/wiki/Sheila_E."
+    },
+    {
+     "name": "Zendaya",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [],
+     "note": "Oakland-born actress and singer; pv 6.9M/yr",
+     "source": "https://en.wikipedia.org/wiki/Zendaya"
+    },
+    {
+     "name": "Kreayshawn",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "Oakland rapper, Gucci Gucci; pv 86.8k/yr",
+     "source": "https://en.wikipedia.org/wiki/Kreayshawn"
+    },
+    {
+     "name": "Lil B",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "based god"
+     ],
+     "note": "Berkeley rapper; pv 166.5k/yr",
+     "source": "https://en.wikipedia.org/wiki/Lil_B"
+    },
+    {
+     "name": "LaRussell",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "Vallejo rapper; pv 30.4k/yr",
+     "source": "https://en.wikipedia.org/wiki/LaRussell"
+    },
+    {
+     "name": "Larry June",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "SF rapper; pv 122.5k/yr",
+     "source": "https://en.wikipedia.org/wiki/Larry_June"
+    },
+    {
+     "name": "Mistah F.A.B.",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "fab"
+     ],
+     "note": "Oakland rapper, hyphy; pv 17.4k/yr",
+     "source": "https://en.wikipedia.org/wiki/Mistah_F.A.B."
+    },
+    {
+     "name": "Keak da Sneak",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "keak"
+     ],
+     "note": "Oakland rapper, coined hyphy; pv 27.3k/yr",
+     "source": "https://en.wikipedia.org/wiki/Keak_da_Sneak"
+    },
+    {
+     "name": "IamSu!",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "su"
+     ],
+     "note": "Richmond rapper, HBK Gang; pv 14.0k/yr",
+     "source": "https://en.wikipedia.org/wiki/Iamsu!"
+    },
+    {
+     "name": "P-Lo",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "Pinole producer/rapper; pv 20.0k/yr",
+     "source": "https://en.wikipedia.org/wiki/P-Lo"
+    },
+    {
+     "name": "Rexx Life Raj",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "Berkeley rapper; pv 3.4k/yr",
+     "source": "https://en.wikipedia.org/wiki/Rexx_Life_Raj"
+    },
+    {
+     "name": "Del the Funky Homosapien",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "del",
+      "hieroglyphics"
+     ],
+     "note": "Oakland rapper, Hieroglyphics; pv 199.3k/yr",
+     "source": "https://en.wikipedia.org/wiki/Del_the_Funky_Homosapien"
+    },
+    {
+     "name": "Digital Underground",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Oakland hip-hop group; pv 186.9k/yr",
+     "source": "https://en.wikipedia.org/wiki/Digital_Underground"
+    },
+    {
+     "name": "Raphael Saadiq",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "tony toni tone",
+      "tony! toni! tone!"
+     ],
+     "note": "Oakland singer, Tony! Toni! Tone!; pv 127.9k/yr",
+     "source": "https://en.wikipedia.org/wiki/Raphael_Saadiq"
+    },
+    {
+     "name": "En Vogue",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Oakland R&B group; pv 261.0k/yr",
+     "source": "https://en.wikipedia.org/wiki/En_Vogue"
+    },
+    {
+     "name": "Tower of Power",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "Oakland funk band; pv 114.1k/yr",
+     "source": "https://en.wikipedia.org/wiki/Tower_of_Power"
+    },
+    {
+     "name": "Sly and the Family Stone",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "SF/Vallejo funk band; pv 181.1k/yr",
+     "source": "https://en.wikipedia.org/wiki/Sly_and_the_Family_Stone"
+    },
+    {
+     "name": "Santana",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "carlos santana"
+     ],
+     "note": "SF guitarist, Santana band; pv 781.8k/yr",
+     "source": "https://en.wikipedia.org/wiki/Carlos_Santana"
+    },
+    {
+     "name": "Grateful Dead",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "the dead",
+      "dead"
+     ],
+     "note": "SF (Haight) band; pv 712.5k/yr",
+     "source": "https://en.wikipedia.org/wiki/Grateful_Dead"
+    },
+    {
+     "name": "Jefferson Airplane",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "grace slick",
+      "airplane"
+     ],
+     "note": "SF psychedelic band; pv 549.7k/yr",
+     "source": "https://en.wikipedia.org/wiki/Jefferson_Airplane"
+    },
+    {
+     "name": "Janis Joplin",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "janis"
+     ],
+     "note": "SF psychedelic singer (born Texas); pv 1.1M/yr",
+     "source": "https://en.wikipedia.org/wiki/Janis_Joplin"
+    },
+    {
+     "name": "Creedence Clearwater Revival",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "ccr",
+      "creedence"
+     ],
+     "note": "El Cerrito band; pv 975.4k/yr",
+     "source": "https://en.wikipedia.org/wiki/Creedence_Clearwater_Revival"
+    },
+    {
+     "name": "Journey",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "steve perry"
+     ],
+     "note": "SF rock band; pv 1.2M/yr",
+     "source": "https://en.wikipedia.org/wiki/Journey_(band)"
+    },
+    {
+     "name": "Huey Lewis",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "huey lewis and the news"
+     ],
+     "note": "SF/Marin singer; pv 461.8k/yr",
+     "source": "https://en.wikipedia.org/wiki/Huey_Lewis"
+    },
+    {
+     "name": "Metallica",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "james hetfield"
+     ],
+     "note": "thrash band based in SF/El Cerrito since 1983; pv 1.8M/yr",
+     "source": "https://en.wikipedia.org/wiki/Metallica"
+    },
+    {
+     "name": "Green Day",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "note": "East Bay punk band (Berkeley/Rodeo); pv 974.1k/yr",
+     "source": "https://en.wikipedia.org/wiki/Green_Day"
+    },
+    {
+     "name": "Counting Crows",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "adam duritz"
+     ],
+     "note": "Berkeley band; pv 295.7k/yr",
+     "source": "https://en.wikipedia.org/wiki/Counting_Crows"
+    },
+    {
+     "name": "Third Eye Blind",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "3eb",
+      "stephan jenkins"
+     ],
+     "note": "SF band; pv 324.7k/yr",
+     "source": "https://en.wikipedia.org/wiki/Third_Eye_Blind"
+    },
+    {
+     "name": "Primus",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "les claypool"
+     ],
+     "note": "El Sobrante band; pv 560.0k/yr",
+     "source": "https://en.wikipedia.org/wiki/Primus_(band)"
+    },
+    {
+     "name": "Dead Kennedys",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "jello biafra"
+     ],
+     "note": "SF punk band; pv 315.5k/yr",
+     "source": "https://en.wikipedia.org/wiki/Dead_Kennedys"
+    },
+    {
+     "name": "Rancid",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "tim armstrong"
+     ],
+     "note": "Albany/Berkeley punk band; pv 190.7k/yr",
+     "source": "https://en.wikipedia.org/wiki/Rancid_(band)"
+    },
+    {
+     "name": "Faith No More",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "fnm",
+      "mike patton"
+     ],
+     "note": "SF band; pv 665.1k/yr",
+     "source": "https://en.wikipedia.org/wiki/Faith_No_More"
+    },
+    {
+     "name": "Joe Satriani",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "satriani",
+      "satch"
+     ],
+     "note": "Berkeley guitarist/teacher; pv 254.1k/yr",
+     "source": "https://en.wikipedia.org/wiki/Joe_Satriani"
+    },
+    {
+     "name": "Vince Guaraldi",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "guaraldi"
+     ],
+     "note": "SF jazz pianist, Peanuts music; pv 455.4k/yr",
+     "source": "https://en.wikipedia.org/wiki/Vince_Guaraldi"
+    },
+    {
+     "name": "Dave Brubeck",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "brubeck"
+     ],
+     "note": "Concord-born jazz pianist; pv 253.7k/yr",
+     "source": "https://en.wikipedia.org/wiki/Dave_Brubeck"
+    },
+    {
+     "name": "Ansel Adams",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "ansel"
+     ],
+     "note": "SF-born photographer; pv 31.2M/yr",
+     "source": "https://en.wikipedia.org/wiki/Ansel_Adams"
+    },
+    {
+     "name": "Dorothea Lange",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "lange"
+     ],
+     "note": "Berkeley photographer; pv 137.5k/yr",
+     "source": "https://en.wikipedia.org/wiki/Dorothea_Lange"
+    },
+    {
+     "name": "Imogen Cunningham",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "imogen"
+     ],
+     "note": "Oakland/SF photographer; pv 23.3k/yr",
+     "source": "https://en.wikipedia.org/wiki/Imogen_Cunningham"
+    },
+    {
+     "name": "Richard Diebenkorn",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "diebenkorn"
+     ],
+     "note": "Bay Area Figurative painter; pv 24.8k/yr",
+     "source": "https://en.wikipedia.org/wiki/Richard_Diebenkorn"
+    },
+    {
+     "name": "Ruth Asawa",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "asawa"
+     ],
+     "note": "SF sculptor; pv 51.1k/yr",
+     "source": "https://en.wikipedia.org/wiki/Ruth_Asawa"
+    },
+    {
+     "name": "Richard Serra",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "serra"
+     ],
+     "note": "SF-born sculptor; pv 48.6k/yr",
+     "source": "https://en.wikipedia.org/wiki/Richard_Serra"
+    },
+    {
+     "name": "Robert Arneson",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "arneson"
+     ],
+     "note": "Benicia-born ceramic sculptor; pv 6.6k/yr",
+     "source": "https://en.wikipedia.org/wiki/Robert_Arneson"
+    },
+    {
+     "name": "Barry McGee",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "twist",
+      "mcgee"
+     ],
+     "note": "SF street artist; pv 18.1k/yr",
+     "source": "https://en.wikipedia.org/wiki/Barry_McGee"
+    },
+    {
+     "name": "Margaret Kilgallen",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "kilgallen"
+     ],
+     "note": "SF Mission School artist; pv 13.1k/yr",
+     "source": "https://en.wikipedia.org/wiki/Margaret_Kilgallen"
+    },
+    {
+     "name": "Robert Crumb",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "r. crumb",
+      "crumb"
+     ],
+     "note": "underground cartoonist, SF 1960s; pv 236.1k/yr",
+     "source": "https://en.wikipedia.org/wiki/Robert_Crumb"
+    },
+    {
+     "name": "Charles M. Schulz",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "charles schulz",
+      "schulz",
+      "peanuts"
+     ],
+     "note": "Santa Rosa cartoonist; pv 835.6k/yr",
+     "source": "https://en.wikipedia.org/wiki/Charles_M._Schulz"
+    },
+    {
+     "name": "Hung Liu",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "Oakland painter; pv 7.5k/yr",
+     "source": "https://en.wikipedia.org/wiki/Hung_Liu"
+    },
+    {
+     "name": "Jay DeFeo",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "defeo",
+      "the rose"
+     ],
+     "note": "Bay Area painter, The Rose; pv 11.7k/yr",
+     "source": "https://en.wikipedia.org/wiki/Jay_DeFeo"
+    },
+    {
+     "name": "Joan Brown",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "SF painter; pv 5.6k/yr",
+     "source": "https://en.wikipedia.org/wiki/Joan_Brown"
+    },
+    {
+     "name": "David Park",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "Bay Area Figurative painter; pv 3.8k/yr",
+     "source": "https://en.wikipedia.org/wiki/David_Park_(painter)"
+    },
+    {
+     "name": "Elmer Bischoff",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "bischoff"
+     ],
+     "note": "Bay Area Figurative painter; pv 2.9k/yr",
+     "source": "https://en.wikipedia.org/wiki/Elmer_Bischoff"
+    },
+    {
+     "name": "Chiura Obata",
+     "tier": "One in a Krillion",
+     "points": 100,
+     "aliases": [
+      "obata"
+     ],
+     "note": "Berkeley painter, UC Berkeley art prof; pv 7.0k/yr",
+     "source": "https://en.wikipedia.org/wiki/Chiura_Obata"
+    },
+    {
+     "name": "Mildred Howard",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "Berkeley artist; pv 3.2k/yr",
+     "source": "https://en.wikipedia.org/wiki/Mildred_Howard"
+    },
+    {
+     "name": "Diego Rivera",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "rivera"
+     ],
+     "note": "Mexican muralist with SF murals (not Bay Area-based); pv 436.2k/yr",
+     "source": "https://en.wikipedia.org/wiki/Diego_Rivera"
+    },
+    {
+     "name": "Jerry Garcia",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "garcia",
+      "jerry"
+     ],
+     "note": "SF-born Grateful Dead guitarist; pv 527.8k/yr",
+     "source": "https://en.wikipedia.org/wiki/Jerry_Garcia"
+    },
+    {
+     "name": "Sly Stone",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "sly"
+     ],
+     "note": "Vallejo-raised funk musician; pv 216.7k/yr",
+     "source": "https://en.wikipedia.org/wiki/Sly_Stone"
+    },
+    {
+     "name": "Billie Joe Armstrong",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "billie joe",
+      "bja"
+     ],
+     "note": "Oakland-born Green Day singer; pv 783.8k/yr",
+     "source": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong"
+    },
+    {
+     "name": "John Fogerty",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "fogerty"
+     ],
+     "note": "Berkeley-born CCR frontman; pv 859.8k/yr",
+     "source": "https://en.wikipedia.org/wiki/John_Fogerty"
+    },
+    {
+     "name": "Kirk Hammett",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "hammett"
+     ],
+     "note": "SF-born Metallica guitarist; pv 581.7k/yr",
+     "source": "https://en.wikipedia.org/wiki/Kirk_Hammett"
+    },
+    {
+     "name": "Shock G",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "humpty hump"
+     ],
+     "note": "Oakland, Digital Underground; pv 271.2k/yr",
+     "source": "https://en.wikipedia.org/wiki/Shock_G"
+    },
+    {
+     "name": "Andre Nickatina",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "nickatina",
+      "dre dog"
+     ],
+     "note": "SF rapper; pv 33.9k/yr",
+     "source": "https://en.wikipedia.org/wiki/Andre_Nickatina"
+    },
+    {
+     "name": "Thee Oh Sees",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "oh sees",
+      "osees"
+     ],
+     "note": "SF garage rock; pv 140.4k/yr",
+     "source": "https://en.wikipedia.org/wiki/Osees"
+    }
+   ],
+   "rejected": []
+  }
+ },
+ "retier": [
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Jerry Brown",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 815.8k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Joan Didion",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 542.6k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Natalie Coughlin",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 26.9k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Missy Franklin",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 37.5k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Eric Schmidt",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 719.1k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Robert McNamara",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 484.6k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Jared Goff",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 1.0M/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Collin Morikawa",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 61.7k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Daniel Kahneman",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 226.1k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "John Cho",
+   "from": "Rare",
+   "to": "Plankton",
+   "signal": "pv 560.6k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Jim Simons",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 278.5k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Ken Thompson",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 167.0k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Fernando Mendoza",
+   "from": "Rare",
+   "to": "Plankton",
+   "signal": "pv 3.2M/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Irving Stone",
+   "from": "Rare",
+   "to": "Deep Cut",
+   "signal": "pv 21.6k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Julia Morgan",
+   "from": "Deep Cut",
+   "to": "Rare",
+   "signal": "pv 49.6k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Kary Mullis",
+   "from": "Deep Cut",
+   "to": "Rare",
+   "signal": "pv 86.6k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Barbara Lee",
+   "from": "Deep Cut",
+   "to": "Schooler",
+   "signal": "pv 155.0k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Andrew Ng",
+   "from": "Plankton",
+   "to": "Schooler",
+   "signal": "pv 218.2k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Andy Grove",
+   "from": "Plankton",
+   "to": "Rare",
+   "signal": "pv 68.8k/yr (Andrew Grove)"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Louis Sachar",
+   "from": "Plankton",
+   "to": "Rare",
+   "signal": "pv 98.0k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Jann Wenner",
+   "from": "Plankton",
+   "to": "Schooler",
+   "signal": "pv 257.2k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Michael Milken",
+   "from": "Plankton",
+   "to": "Schooler",
+   "signal": "pv 210.6k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Sanjay Mehrotra",
+   "from": "Plankton",
+   "to": "Schooler",
+   "signal": "pv 178.1k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Mitchell Baker",
+   "from": "Plankton",
+   "to": "Deep Cut",
+   "signal": "pv 9.5k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Shantanu Narayen",
+   "from": "Plankton",
+   "to": "Rare",
+   "signal": "pv 81.8k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Paul Otellini",
+   "from": "Plankton",
+   "to": "Deep Cut",
+   "signal": "pv 19.3k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Sanaa Lathan",
+   "from": "Plankton",
+   "to": "Schooler",
+   "signal": "pv 452.1k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Terry McMillan",
+   "from": "Plankton",
+   "to": "Rare",
+   "signal": "pv 59.9k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Allen Ginsberg",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 508.7k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Amy Tan",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 99.4k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Susanna Hoffs",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 671.8k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Stewart Copeland",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 525.3k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Nicolle Wallace",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 536.0k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Norman Mineta",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 49.7k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Matt Biondi",
+   "from": "Schooler",
+   "to": "Deep Cut",
+   "signal": "pv 18.6k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Haakon VIII",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 561.5k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "DeWitt Wallace",
+   "from": "Schooler",
+   "to": "Deep Cut",
+   "signal": "pv 8.1k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "John Riccitiello",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 27.8k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Howard Lincoln",
+   "from": "Schooler",
+   "to": "Deep Cut",
+   "signal": "pv 20.8k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Viet Thanh Nguyen",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 75.7k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Rebecca Solnit",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 89.2k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Robert Penn Warren",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 54.8k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Errol Morris",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 200.5k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Stacy Keach",
+   "from": "Rare",
+   "to": "Plankton",
+   "signal": "pv 5.9M/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Jerry Mathers",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 395.7k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Davey Havok",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 229.0k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Michele Tafoya",
+   "from": "Rare",
+   "to": "Plankton",
+   "signal": "pv 2.3M/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "J. Christopher Stevens",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 162.8k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Leroy Chiao",
+   "from": "Rare",
+   "to": "Deep Cut",
+   "signal": "pv 8.8k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Saul Perlmutter",
+   "from": "Rare",
+   "to": "Deep Cut",
+   "signal": "pv 18.4k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Andrew Fire",
+   "from": "Rare",
+   "to": "Deep Cut",
+   "signal": "pv 8.5k/yr"
+  },
+  {
+   "prompt": "people-famous-berkeley-alum",
+   "name": "Thomas Sargent",
+   "from": "Deep Cut",
+   "to": "Rare",
+   "signal": "pv 25.8k/yr (Thomas J. Sargent)"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "Masayoshi Son",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 315.3k/yr"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "Alice Waters",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 77.8k/yr"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "Marc Tarpenning",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 120.9k/yr"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "Bill Joy",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 56.6k/yr"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "Aravind Srinivas",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 722.0k/yr (Perplexity AI)"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "John Schulman",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 76.9k/yr"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "Jim Simons",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 278.5k/yr"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "John Hanke",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 19.0k/yr"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "Alan Miller",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 9.4k/yr (Alan Miller (game designer))"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "Weili Dai",
+   "from": "Rare",
+   "to": "Plankton",
+   "signal": "pv 44.1k/yr"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "Sehat Sutardja",
+   "from": "Rare",
+   "to": "Plankton",
+   "signal": "pv 64.5k/yr"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "Reynold Xin",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 13.4k/yr"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "Andy Konwinski",
+   "from": "Rare",
+   "to": "Plankton",
+   "signal": "pv 54.0k/yr"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "Charles Simonyi",
+   "from": "Deep Cut",
+   "to": "Plankton",
+   "signal": "pv 76.7k/yr"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "Garrett Gruener",
+   "from": "Deep Cut",
+   "to": "Rare",
+   "signal": "pv 4.3k/yr"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "Rob Fulop",
+   "from": "Deep Cut",
+   "to": "Rare",
+   "signal": "pv 3.4k/yr"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "Mitchell Baker",
+   "from": "Plankton",
+   "to": "Schooler",
+   "signal": "pv 9.5k/yr"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "Mendel Rosenblum",
+   "from": "Plankton",
+   "to": "Schooler",
+   "signal": "pv 8.8k/yr"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "Spencer Kimball",
+   "from": "Plankton",
+   "to": "Rare",
+   "signal": "pv 6.9k/yr (Spencer Kimball (computer programmer))"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "Peter Mattis",
+   "from": "Plankton",
+   "to": "Rare",
+   "signal": "pv 7.1k/yr"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "Chelsea Finn",
+   "from": "Plankton",
+   "to": "Schooler",
+   "signal": "pv 15.1k/yr"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "Brian Behlendorf",
+   "from": "Plankton",
+   "to": "Schooler",
+   "signal": "pv 8.7k/yr"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "John Battelle",
+   "from": "Plankton",
+   "to": "Rare",
+   "signal": "pv 2.9k/yr"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "DeWitt Wallace",
+   "from": "Plankton",
+   "to": "Rare",
+   "signal": "pv 8.1k/yr"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "David Chaum",
+   "from": "Plankton",
+   "to": "Schooler",
+   "signal": "pv 23.8k/yr"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "Tiffany Shlain",
+   "from": "Plankton",
+   "to": "Rare",
+   "signal": "pv 6.0k/yr"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "George Crow",
+   "from": "Plankton",
+   "to": "Deep Cut",
+   "signal": "pv 1.5k/yr"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "Ralph Ungermann",
+   "from": "Plankton",
+   "to": "Rare",
+   "signal": "pv 2.9k/yr"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "Roger Sippl",
+   "from": "Plankton",
+   "to": "Schooler",
+   "signal": "pv 25.1k/yr"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "Brian Dougherty",
+   "from": "Schooler",
+   "to": "Deep Cut",
+   "signal": "pv 2.3k/yr (Brian P. Dougherty)"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "Chris Wright",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 141.2k/yr"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "Peter Chernin",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 115.3k/yr"
+  },
+  {
+   "prompt": "people-berkeley-founder",
+   "name": "Victor Koo",
+   "from": "Rare",
+   "to": "Deep Cut",
+   "signal": "pv 2.0k/yr"
+  },
+  {
+   "prompt": "people-yc-berkeley-founder",
+   "name": "Ryan Petersen",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 24.2k/yr (company Flexport)"
+  },
+  {
+   "prompt": "people-yc-berkeley-founder",
+   "name": "Kevin Lacker",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 1.5k/yr (company Parse, Inc.)"
+  },
+  {
+   "prompt": "people-yc-berkeley-founder",
+   "name": "Andy Su",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 1.1k/yr (company InDinero)"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Natalie Coughlin",
+   "from": "Plankton",
+   "to": "Schooler",
+   "signal": "pv 26.9k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Collin Morikawa",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 61.7k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "DeSean Jackson",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 486.8k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Keenan Allen",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 1.1M/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Tony Gonzalez",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 601.4k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Fernando Mendoza",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 3.2M/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Dana Vollmer",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 7.1k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Cameron Jordan",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 201.9k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Abbey Weitzeil",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 5.4k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Jahvid Best",
+   "from": "Rare",
+   "to": "Plankton",
+   "signal": "pv 49.5k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Jeff Kent",
+   "from": "Rare",
+   "to": "Plankton",
+   "signal": "pv 65.9k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Andrew Vaughn",
+   "from": "Rare",
+   "to": "Plankton",
+   "signal": "pv 132.9k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Anthony Ervin",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 14.1k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Mykolas Alekna",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 12.6k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Jack Alexy",
+   "from": "Rare",
+   "to": "Plankton",
+   "signal": "pv 46.7k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Lily Zhang",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 20.9k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Layshia Clarendon",
+   "from": "Rare",
+   "to": "Plankton",
+   "signal": "pv 77.1k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Valerie Arioto",
+   "from": "Rare",
+   "to": "Deep Cut",
+   "signal": "pv 566/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Archie Williams",
+   "from": "Deep Cut",
+   "to": "Rare",
+   "signal": "pv 7.0k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Milorad Čavić",
+   "from": "Deep Cut",
+   "to": "Schooler",
+   "signal": "pv 11.1k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Darrall Imhoff",
+   "from": "Deep Cut",
+   "to": "Rare",
+   "signal": "pv 9.6k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Byeong Hun An",
+   "from": "Deep Cut",
+   "to": "Schooler",
+   "signal": "pv 15.1k/yr (An Byeong-hun)"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Ashtyn Davis",
+   "from": "Deep Cut",
+   "to": "Plankton",
+   "signal": "pv 63.5k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Joe Roth",
+   "from": "Plankton",
+   "to": "Schooler",
+   "signal": "pv 11.6k/yr (Joe Roth (American football))"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Joy Fawcett",
+   "from": "Plankton",
+   "to": "Schooler",
+   "signal": "pv 9.9k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Mary T. Meagher",
+   "from": "Plankton",
+   "to": "Rare",
+   "signal": "pv 7.4k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Kathleen Baker",
+   "from": "Plankton",
+   "to": "Rare",
+   "signal": "pv 3.6k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Helen Wills",
+   "from": "Plankton",
+   "to": "Schooler",
+   "signal": "pv 17.1k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Jonny Moseley",
+   "from": "Plankton",
+   "to": "Schooler",
+   "signal": "pv 30.7k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Sean Marks",
+   "from": "Plankton",
+   "to": "Schooler",
+   "signal": "pv 31.1k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Sam Chapman",
+   "from": "Plankton",
+   "to": "Rare",
+   "signal": "pv 3.2k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Pete Schabarum",
+   "from": "Plankton",
+   "to": "Rare",
+   "signal": "pv 1.8k/yr (Peter F. Schabarum)"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Mary Harvey",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 2.1k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Hazel Hotchkiss Wightman",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 3.0k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Connie Carpenter-Phinney",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 4.0k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Heather Petri",
+   "from": "Schooler",
+   "to": "Deep Cut",
+   "signal": "pv 1.2k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Elsie Windes",
+   "from": "Schooler",
+   "to": "Deep Cut",
+   "signal": "pv 511/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Chris Huffins",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 1.3k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Leamon King",
+   "from": "Rare",
+   "to": "Deep Cut",
+   "signal": "pv 1.2k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Don Bowden",
+   "from": "Rare",
+   "to": "Deep Cut",
+   "signal": "pv 809/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Caitlin Leverenz",
+   "from": "Rare",
+   "to": "Deep Cut",
+   "signal": "pv 1.0k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Pär Arvidsson",
+   "from": "Rare",
+   "to": "Deep Cut",
+   "signal": "pv 815/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Toni-Ann Williams",
+   "from": "Rare",
+   "to": "Deep Cut",
+   "signal": "pv 797/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Vicky Galindo",
+   "from": "Deep Cut",
+   "to": "Rare",
+   "signal": "pv 1.3k/yr"
+  },
+  {
+   "prompt": "people-berkeley-cal-athlete",
+   "name": "Erin Cafaro",
+   "from": "Deep Cut",
+   "to": "Rare",
+   "signal": "pv 1.4k/yr"
+  },
+  {
+   "prompt": "people-cal-football-player",
+   "name": "Jahvid Best",
+   "from": "Plankton",
+   "to": "Schooler",
+   "signal": "pv 49.5k/yr"
+  },
+  {
+   "prompt": "people-cal-football-player",
+   "name": "Tony Gonzalez",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 601.4k/yr"
+  },
+  {
+   "prompt": "people-cal-football-player",
+   "name": "Cameron Jordan",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 201.9k/yr"
+  },
+  {
+   "prompt": "people-cal-football-player",
+   "name": "Nnamdi Asomugha",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 1.6M/yr"
+  },
+  {
+   "prompt": "people-cal-football-player",
+   "name": "Ron Rivera",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 479.3k/yr"
+  },
+  {
+   "prompt": "people-cal-football-player",
+   "name": "Evan Weaver",
+   "from": "Rare",
+   "to": "Deep Cut",
+   "signal": "pv 3.2k/yr"
+  },
+  {
+   "prompt": "people-cal-football-player",
+   "name": "Davis Webb",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 112.9k/yr"
+  },
+  {
+   "prompt": "people-cal-football-player",
+   "name": "Pat Barnes",
+   "from": "Rare",
+   "to": "Deep Cut",
+   "signal": "pv 3.9k/yr"
+  },
+  {
+   "prompt": "people-cal-football-player",
+   "name": "Les Richter",
+   "from": "Deep Cut",
+   "to": "Rare",
+   "signal": "pv 6.0k/yr"
+  },
+  {
+   "prompt": "people-cal-football-player",
+   "name": "Jackie Jensen",
+   "from": "Deep Cut",
+   "to": "Rare",
+   "signal": "pv 11.0k/yr"
+  },
+  {
+   "prompt": "people-cal-football-player",
+   "name": "Nate Longshore",
+   "from": "Deep Cut",
+   "to": "Rare",
+   "signal": "pv 6.1k/yr"
+  },
+  {
+   "prompt": "people-cal-football-player",
+   "name": "Jaron-Keawe Sagapolutele",
+   "from": "Deep Cut",
+   "to": "Schooler",
+   "signal": "pv 67.9k/yr"
+  },
+  {
+   "prompt": "people-cal-football-player",
+   "name": "Joe Roth",
+   "from": "Plankton",
+   "to": "Rare",
+   "signal": "pv 11.6k/yr (Joe Roth (American football))"
+  },
+  {
+   "prompt": "people-cal-football-player",
+   "name": "Pete Schabarum",
+   "from": "Plankton",
+   "to": "Deep Cut",
+   "signal": "pv 1.8k/yr (Peter F. Schabarum)"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Shareef Abdur-Rahim",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 110.2k/yr"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Leon Powe",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 18.2k/yr"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Jerome Randle",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 17.8k/yr"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Phil Chenier",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 16.8k/yr"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Layshia Clarendon",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 77.1k/yr"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Jaylon Tyson",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 74.3k/yr"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Justin Cobbs",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 3.9k/yr"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Mark McNamara",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 4.7k/yr"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Jabari Bird",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 8.2k/yr"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Matt Bradley",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 3.6k/yr (Matt Bradley (basketball))"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Brittany Boyd",
+   "from": "Rare",
+   "to": "Plankton",
+   "signal": "pv 13.8k/yr"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Fardaws Aimaq",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 5.9k/yr"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Andrej Stojakovic",
+   "from": "Rare",
+   "to": "Plankton",
+   "signal": "pv 895.3k/yr (Andrej Stojaković)"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Dai Dai Ames",
+   "from": "Rare",
+   "to": "Plankton",
+   "signal": "pv 19.2k/yr"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Darrall Imhoff",
+   "from": "Deep Cut",
+   "to": "Schooler",
+   "signal": "pv 9.6k/yr"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Reshanda Gray",
+   "from": "Deep Cut",
+   "to": "Rare",
+   "signal": "pv 2.0k/yr"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Michelle Onyiah",
+   "from": "Deep Cut",
+   "to": "Schooler",
+   "signal": "pv 7.0k/yr (Ugonne Onyiah)"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Grant Anticevich",
+   "from": "Deep Cut",
+   "to": "Rare",
+   "signal": "pv 1.0k/yr"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Francisco Elson",
+   "from": "Plankton",
+   "to": "Schooler",
+   "signal": "pv 6.8k/yr"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Charlie Moore",
+   "from": "Plankton",
+   "to": "Schooler",
+   "signal": "pv 3.8k/yr (Charlie Moore (basketball))"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Geno Carlisle",
+   "from": "Plankton",
+   "to": "Rare",
+   "signal": "pv 1.1k/yr"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Tremaine Fowlkes",
+   "from": "Plankton",
+   "to": "Schooler",
+   "signal": "pv 3.8k/yr"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Dominic McGuire",
+   "from": "Plankton",
+   "to": "Schooler",
+   "signal": "pv 2.8k/yr"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Jamal Sampson",
+   "from": "Plankton",
+   "to": "Schooler",
+   "signal": "pv 6.3k/yr"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Gennifer Brandon",
+   "from": "Plankton",
+   "to": "Rare",
+   "signal": "pv 815/yr"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Jaelyn Brown",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 2.6k/yr"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Kianna Smith",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 2.8k/yr"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "McKenzie Forbes",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 1.9k/yr"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Larry Friend",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 1.3k/yr"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Jackie Ridgle",
+   "from": "Rare",
+   "to": "Deep Cut",
+   "signal": "pv 328/yr"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Russ Critchfield",
+   "from": "Rare",
+   "to": "Deep Cut",
+   "signal": "pv 724/yr"
+  },
+  {
+   "prompt": "people-cal-basketball-player",
+   "name": "Trisha Stafford-Odom",
+   "from": "Deep Cut",
+   "to": "Rare",
+   "signal": "pv 2.2k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Matt Biondi",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 18.6k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Nathan Adrian",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 22.0k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Anthony Ervin",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 14.1k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Collin Morikawa",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 61.7k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Jack Alexy",
+   "from": "Schooler",
+   "to": "Plankton",
+   "signal": "pv 46.7k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Josh Prenot",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 1.5k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Andrew Seliskar",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 1.6k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Jessica Hardy",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 3.7k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Haley Cope",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 5.3k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Katie McLaughlin",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 1.6k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Camryn Rogers",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 6.8k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Mykolas Alekna",
+   "from": "Rare",
+   "to": "Plankton",
+   "signal": "pv 12.6k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Lily Zhang",
+   "from": "Rare",
+   "to": "Plankton",
+   "signal": "pv 20.9k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Alysia Montaño",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 4.7k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Valerie Arioto",
+   "from": "Rare",
+   "to": "Deep Cut",
+   "signal": "pv 566/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Archie Williams",
+   "from": "Deep Cut",
+   "to": "Schooler",
+   "signal": "pv 7.0k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Darrall Imhoff",
+   "from": "Deep Cut",
+   "to": "Plankton",
+   "signal": "pv 9.6k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Duje Draganja",
+   "from": "Deep Cut",
+   "to": "Schooler",
+   "signal": "pv 3.1k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Luca Cupido",
+   "from": "Deep Cut",
+   "to": "Rare",
+   "signal": "pv 1.3k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Kara Kohler",
+   "from": "Deep Cut",
+   "to": "Rare",
+   "signal": "pv 937/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Byeong Hun An",
+   "from": "Deep Cut",
+   "to": "Plankton",
+   "signal": "pv 15.1k/yr (An Byeong-hun)"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Farida Osman",
+   "from": "Deep Cut",
+   "to": "Schooler",
+   "signal": "pv 4.0k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Adrian Weinberg",
+   "from": "Deep Cut",
+   "to": "Schooler",
+   "signal": "pv 1.7k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Kathleen Baker",
+   "from": "Plankton",
+   "to": "Schooler",
+   "signal": "pv 3.6k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Mary Harvey",
+   "from": "Plankton",
+   "to": "Schooler",
+   "signal": "pv 2.1k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Hazel Hotchkiss Wightman",
+   "from": "Plankton",
+   "to": "Schooler",
+   "signal": "pv 3.0k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Connie Carpenter-Phinney",
+   "from": "Plankton",
+   "to": "Schooler",
+   "signal": "pv 4.0k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Heather Petri",
+   "from": "Plankton",
+   "to": "Rare",
+   "signal": "pv 1.2k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Elsie Windes",
+   "from": "Plankton",
+   "to": "Deep Cut",
+   "signal": "pv 511/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Chris Huffins",
+   "from": "Plankton",
+   "to": "Rare",
+   "signal": "pv 1.3k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Leamon King",
+   "from": "Plankton",
+   "to": "Rare",
+   "signal": "pv 1.2k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Don Bowden",
+   "from": "Plankton",
+   "to": "Rare",
+   "signal": "pv 809/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Caitlin Leverenz",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 1.0k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Emily Silver",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 1.4k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Pär Arvidsson",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 815/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Lauren Boyle",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 1.3k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Toni-Ann Williams",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 797/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Vicky Galindo",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 1.3k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Erin Cafaro",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 1.4k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Jake Wetzel",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 992/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Christian Tabash",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 773/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Caileigh Filmer",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 919/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Peter Rocca",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 760/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Sue Gossick",
+   "from": "Schooler",
+   "to": "Deep Cut",
+   "signal": "pv 310/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Gillian Boxx",
+   "from": "Schooler",
+   "to": "Deep Cut",
+   "signal": "pv 529/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Kevin Robertson",
+   "from": "Schooler",
+   "to": "Deep Cut",
+   "signal": "pv 596/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Atlee Mahorn",
+   "from": "Schooler",
+   "to": "Rare",
+   "signal": "pv 779/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Olav Molenaar",
+   "from": "Rare",
+   "to": "Deep Cut",
+   "signal": "pv 182/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Ollie Maclean",
+   "from": "Rare",
+   "to": "Deep Cut",
+   "signal": "pv 383/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Kerry Xu",
+   "from": "Rare",
+   "to": "Deep Cut",
+   "signal": "pv 718/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Vincent Chiu",
+   "from": "Rare",
+   "to": "Plankton",
+   "signal": "pv 38.8k/yr (Vincent Zhao)"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Stephanie Au",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 2.5k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Keaton Jones",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 1.9k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Lucas Henveaux",
+   "from": "Rare",
+   "to": "Schooler",
+   "signal": "pv 2.6k/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Kindred Paul",
+   "from": "Rare",
+   "to": "Deep Cut",
+   "signal": "pv 310/yr"
+  },
+  {
+   "prompt": "people-cal-olympian",
+   "name": "Betsy Hassett",
+   "from": "Deep Cut",
+   "to": "Schooler",
+   "signal": "pv 1.4k/yr"
+  }
+ ],
+ "flag": []
+}
