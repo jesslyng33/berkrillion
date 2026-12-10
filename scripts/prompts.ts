@@ -9,8 +9,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { LAUNCH_DATE, ROUNDS_PER_DAY, addDays, dayNumber, pacificDateKey } from "../src/lib/daily/calendar";
-import { planDay, type ScheduleInput } from "../src/lib/daily/schedule";
+import { LAUNCH_DATE, addDays, dayNumber, pacificDateKey } from "../src/lib/daily/calendar";
+import { planDay, scheduleInputFrom, type ScheduleInput } from "../src/lib/daily/schedule";
 import type { PlayedDay, Question, UsedQuestion } from "../src/data/schema";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -69,9 +69,9 @@ function save(bank: BankFiles): void {
 const answerCount = (bank: BankFiles, bucket: Bucket, q: Question): number => bank.answers[bucket][q.category]?.[q.id]?.length ?? 0;
 
 function scheduleInput(bank: BankFiles): ScheduleInput {
-  const usedPlayable = bank.used.filter((q) => answerCount(bank, "used", q) > 0).map((q) => q.id);
-  const queue = bank.upcoming.filter((q) => answerCount(bank, "upcoming", q) > 0).map((q) => q.id);
-  return { played: bank.days, queue, replay: [...usedPlayable, ...queue] };
+  const usedPlayable = bank.used.filter((q) => answerCount(bank, "used", q) > 0);
+  const queue = bank.upcoming.filter((q) => answerCount(bank, "upcoming", q) > 0);
+  return scheduleInputFrom(bank.days, usedPlayable, queue);
 }
 
 const planAhead = (input: ScheduleInput, until: string): string[] => {
@@ -127,14 +127,16 @@ function status(today: string): void {
   const bank = load();
   const input = scheduleInput(bank);
   const text = new Map([...bank.used, ...bank.upcoming].map((q) => [q.id, q.text]));
-  const freshDays = Math.ceil(input.queue.length / ROUNDS_PER_DAY);
-  console.log(`Used: ${bank.used.length} prompts over ${bank.days.length} day(s). Upcoming: ${bank.upcoming.length} (${input.queue.length} with answers).`);
-  console.log(`Fresh prompts last ~${freshDays} more day(s) after the last archived day; then the daily replays the bank in order.\n`);
+  const queued = new Set(Object.values(input.queues).flat());
+  const lengths = Object.entries(input.queues).map(([c, q]) => `${c} ${q?.length ?? 0}`);
+  const freshDays = Math.max(0, ...Object.values(input.queues).map((q) => q?.length ?? 0));
+  console.log(`Used: ${bank.used.length} prompts over ${bank.days.length} day(s). Upcoming: ${bank.upcoming.length} (${queued.size} with answers).`);
+  console.log(`Fresh prompts left per category: ${lengths.join(", ")}. A category that runs out starts over (↻).\n`);
   const start = bank.days.length ? addDays(bank.days.at(-1)!.date, 1) : LAUNCH_DATE;
   for (let i = 0, d = start; i < Math.max(freshDays, 1); i++, d = addDays(d, 1)) {
     const tag = d < today ? "past, not archived" : d === today ? "today" : "";
     console.log(`#${dayNumber(d)} ${d}${tag ? ` (${tag})` : ""}`);
-    for (const id of planDay(d, input)) console.log(`   ${input.queue.includes(id) ? " " : "↻"} ${text.get(id)}`);
+    for (const id of planDay(d, input)) console.log(`   ${queued.has(id) ? " " : "↻"} ${text.get(id)}`);
   }
   const waiting = bank.upcoming.filter((q) => answerCount(bank, "upcoming", q) === 0);
   if (waiting.length) console.log(`\nSkipped until they get answers:\n${waiting.map((q) => `   - ${q.text}`).join("\n")}`);

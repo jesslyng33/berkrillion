@@ -1,1 +1,31 @@
-{}
+{
+  "location-berkeley-library": [
+    {"name":"Doe Library","tier":"Plankton","source":"https://www.lib.berkeley.edu/hours","aliases":["doe","doe memorial library","north reading room","heyns reading room"]},
+    {"name":"Moffitt Library","tier":"Plankton","note":"reopened fall 2026 after renovation (closed Dec 2024)","source":"https://www.lib.berkeley.edu/hours","aliases":["moffitt","moffit","moff"]},
+    {"name":"Main (Gardner) Stacks","tier":"Plankton","source":"https://www.lib.berkeley.edu/hours","aliases":["main stacks","gardner stacks","gardner main stacks","the stacks"]},
+    {"name":"Berkeley Public Library","tier":"Too Clever","note":"city library, not UC; the 'technically a Berkeley library' loophole","source":"https://www.berkeleypubliclibrary.org/","aliases":["berkeley public library central","bpl","central library","public library"]},
+    {"name":"Bancroft Library","tier":"Plankton","source":"https://www.lib.berkeley.edu/hours","note":"pv 5.2k/yr (enwiki median month x12, Nov25-Oct26)","aliases":["bancroft","the bancroft"]},
+    {"name":"C. V. Starr East Asian Library","tier":"Schooler","source":"https://www.lib.berkeley.edu/hours","aliases":["east asian library","starr library","eal","starr east asian library"]},
+    {"name":"Kresge Engineering & Mathematical Sciences Library","tier":"Schooler","note":"reopened June 2025 in Grimes Engineering Center; absorbed the Mathematics Statistics Library (old names accepted as aliases)","source":"https://www.lib.berkeley.edu/about/news/engineering-reopens","aliases":["kresge","engineering library","kresge engineering library","engineering and mathematical sciences library","math library","mathematics statistics library","math stats library","statistics library"]},
+    {"name":"Berkeley Law Library","tier":"Schooler","source":"https://www.lib.berkeley.edu/hours","aliases":["law library","boalt library"]},
+    {"name":"Business Library","tier":"Schooler","source":"https://www.lib.berkeley.edu/hours","aliases":["haas library","long business library"]},
+    {"name":"Jean Gray Hargrove Music Library","tier":"Schooler","source":"https://www.lib.berkeley.edu/hours","aliases":["music library","hargrove","hargrove music library"]},
+    {"name":"Bioscience, Natural Resources & Public Health Library","tier":"Schooler","note":"absorbed Public Health (2018) and Optometry (2022) libraries; old names accepted","source":"https://www.lib.berkeley.edu/visit/bioscience","aliases":["bioscience library","biosci library","bios library","marian koshland bioscience library","vlsb library","public health library","optometry library","optometry and health sciences library"]},
+    {"name":"Environmental Design Library","tier":"Schooler","source":"https://www.lib.berkeley.edu/hours","aliases":["ced library","envi design library","wurster library","env design library"]},
+    {"name":"Chemistry, Astronomy & Physics Library","tier":"Rare","note":"Physics-Astronomy Library merged into the Chemistry library (Hildebrand) at end of 2024; renamed","source":"https://www.lib.berkeley.edu/about/news/physics-astronomy-library-close-through-summer-semester","aliases":["cap library","chemistry library","chem library","chemistry and chemical engineering library","physics library","physics-astronomy library","physics astronomy library","astronomy library"]},
+    {"name":"Ethnic Studies Library","tier":"Rare","source":"https://www.lib.berkeley.edu/hours","aliases":["esl"]},
+    {"name":"Earth Sciences & Map Library","tier":"Rare","source":"https://www.lib.berkeley.edu/hours","aliases":["map library","earth sciences library"]},
+    {"name":"Morrison Library","tier":"Rare","note":"leisure-reading room inside Doe","source":"https://www.lib.berkeley.edu/hours","aliases":["morrison","morrison reading room"]},
+    {"name":"Art History/Classics Library","tier":"Rare","source":"https://www.lib.berkeley.edu/hours","aliases":["art history library","classics library"]},
+    {"name":"Social Research Library","tier":"Rare","source":"https://www.lib.berkeley.edu/hours","aliases":["srl"]},
+    {"name":"Newspapers & Microforms Library","tier":"Deep Cut","source":"https://www.lib.berkeley.edu/hours","aliases":["microforms library","newspaper library"]},
+    {"name":"Institute of Governmental Studies Library","tier":"Deep Cut","source":"https://www.lib.berkeley.edu/hours","aliases":["igs library"]},
+    {"name":"Institute of Transportation Studies Library","tier":"Deep Cut","source":"https://www.lib.berkeley.edu/hours","aliases":["its library","transportation library"]},
+    {"name":"South/Southeast Asia Library","tier":"Deep Cut","source":"https://www.lib.berkeley.edu/hours","aliases":["south asia library","southeast asia library","ssea library"]},
+    {"name":"Environmental Design Archives","tier":"Deep Cut","source":"https://www.lib.berkeley.edu/hours","aliases":["ced archives"]},
+    {"name":"BAMPFA Library & Film Study Center","tier":"Deep Cut","source":"https://www.lib.berkeley.edu/hours","aliases":["bampfa library","pacific film archive library","berkeley art museum library","film study center"]},
+    {"name":"Graduate Theological Union Library","tier":"Deep Cut","note":"GTU on Holy Hill; listed in UC Library hours","source":"https://www.lib.berkeley.edu/hours","aliases":["gtu library","flora lamson hewlett library"]},
+    {"name":"Lawrence Berkeley National Laboratory Library","tier":"Deep Cut","source":"https://www.lib.berkeley.edu/hours","aliases":["lbnl library","berkeley lab library","lawrence berkeley lab library"]},
+    {"name":"Northern Regional Library Facility","tier":"One in a Krillion","note":"the Richmond warehouse where low-use Berkeley books go","source":"https://www.lib.berkeley.edu/hours","aliases":["nrlf","systemwide library facility north","the richmond book warehouse"]}
+  ]
+}

@@ -12,7 +12,7 @@ Open http://localhost:3000. No API keys are needed.
 
 ## Modes
 
-- **Daily Climb**: the same 7 prompts for everyone, taken in fixed order from the prompt queue; flips at midnight Pacific. Your first run is ranked.
+- **Daily Climb**: the same 7 prompts for everyone, one from each category in fixed order; flips at midnight Pacific. Your first run is ranked.
 - **Archive**: replay any past date (unranked).
 - **Bear Trap**: 2–8 players on one keyboard, a shrinking fuse, three lives each.
 
@@ -30,8 +30,11 @@ answers that are not in it yet, copy `.env.example` to `.env.local` and set `ANT
 
 ## Daily prompts
 
-The daily asks prompts in the exact order of `src/data/prompts/upcoming.json`, 7 a day, with no shuffling.
-Prompts with no answers yet are skipped until they get some.
+Every daily asks one prompt from each category, always in this order: academic, club, person,
+frat/sorority, food, location, Bay Area. Day 1 asks the first prompt of each category, day 2 the second,
+and so on, following the order in `src/data/prompts/upcoming.json`. No shuffling. A category that runs
+out starts over from its own first prompt. Prompts with no answers yet are skipped until they get some.
+The category order is `DAILY_CATEGORY_ORDER` in `src/lib/daily/schedule.ts`.
 
 | Path | What it holds |
 |---|---|
