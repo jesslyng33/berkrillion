@@ -1,0 +1,2207 @@
+{
+ "category": "clubs",
+ "strategy": {
+  "general": "Only registered UC Berkeley student orgs, verified via studentorg.berkeley.edu sites, EECS/Haas/Jacobs official lists, life.berkeley.edu, umbrex consulting-club directory, UCGHI list of Berkeley health orgs. Tier by how often the club appears in Berkeley 'which club should I join' content and r/berkeley chatter, club size/prestige, and how likely a typical undergrad is to name it in 25 seconds.",
+  "One in a Krillion": "Real, active, tiny or quirky club almost nobody would type but is fun to reveal (UCBUGG, Chec Consulting, ImagiCal, The Period Project).",
+  "Deep Cut": "Grad-level, department-specific, or very small clubs only found on official lists (UGTCS, BEACN, BIS, Muslims of Haas).",
+  "Rare": "Active clubs with their own site but low general name recognition; affinity orgs, newer consulting groups, niche tech.",
+  "Schooler": "Established clubs a regular student in that track knows (Voyager, MDB, WDB, BIG, Pre-Med Honor Society).",
+  "Too Clever": "'Sneaky' crossover or loophole picks lots of people reach for: OCF, HBSA, The Berkeley Forum, Blueprint as 'tech consulting', Cal Hacks as 'startup club', Phalanx as 'health club'.",
+  "Plankton": "The top-of-mind names for that prompt (BC, TBG, 180DC, VCG, Blueprint, Codebase, Free Ventures, AMSA)."
+ },
+ "prompts": {
+  "clubs-berkeley-club": {
+   "text": "Name a Berkeley club",
+   "strategy": "Universe = every registered student org (1,000+). Plankton = the clubs every undergrad hears about in week one (big consulting clubs, Blueprint, Codebase, Cal Hacks). Schooler = well-known professional/tech/service clubs. Rare = niche but active clubs. Deep Cut = tiny academic/hobby clubs. Too Clever = the 'sneaky' picks that are really common (OCF, the Haas student government, The Berkeley Forum). Non-student 'clubs' (Faculty Club, City Club) rejected per category rule.",
+   "answers": [
+    {
+     "name": "Berkeley Consulting",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "bc",
+      "berkeley consulting group"
+     ],
+     "source": "https://bc.studentorg.berkeley.edu/",
+     "note": "oldest consulting club on campus, est. 1996"
+    },
+    {
+     "name": "The Berkeley Group",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "tbg",
+      "berkeley group"
+     ],
+     "source": "https://theberkeleygroup.org/",
+     "note": "nonprofit-focused, founded 2003"
+    },
+    {
+     "name": "Blueprint",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "cal blueprint",
+      "bp",
+      "blueprint technology for nonprofits"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/",
+     "note": "pro-bono apps for nonprofits"
+    },
+    {
+     "name": "Codebase",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "code base",
+      "codebase berkeley"
+     ],
+     "source": "https://codebase.studentorg.berkeley.edu",
+     "note": "builds software for high-growth startups each semester"
+    },
+    {
+     "name": "Cal Hacks",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "calhacks",
+      "hack the bay"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/",
+     "note": "registered as Hack the Bay; runs the Cal Hacks hackathon"
+    },
+    {
+     "name": "Machine Learning at Berkeley",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "ml@b",
+      "mlab",
+      "ml at berkeley",
+      "mlb"
+     ],
+     "source": "https://ml.studentorg.berkeley.edu/",
+     "note": "also does ML consulting for companies"
+    },
+    {
+     "name": "Open Computing Facility",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "ocf"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/",
+     "note": "student-run computing lab/web hosting"
+    },
+    {
+     "name": "Haas Business School Association",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "hbsa"
+     ],
+     "source": "https://haas.berkeley.edu/undergrad/student-experience/student-government-organizations/",
+     "note": "Haas undergrad student government"
+    },
+    {
+     "name": "The Berkeley Forum",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "berkeley forum"
+     ],
+     "source": "https://haas.berkeley.edu/undergrad/student-experience/student-government-organizations/",
+     "note": "speaker/debate org, Haas-sponsored"
+    },
+    {
+     "name": "Valley Consulting Group",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "vcg",
+      "valley consulting"
+     ],
+     "source": "https://vcg.studentorg.berkeley.edu/index.html",
+     "note": "first Berkeley consultancy specialized in tech"
+    },
+    {
+     "name": "180 Degrees Consulting",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "180dc",
+      "180 degrees",
+      "180 degrees consulting berkeley"
+     ],
+     "source": "https://life.berkeley.edu/consulting-clubs-101-find-your-fit/",
+     "note": "Berkeley branch of global social-impact consultancy"
+    },
+    {
+     "name": "Launchpad",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "launchpad berkeley",
+      "launch pad"
+     ],
+     "source": "https://launchpad.studentorg.berkeley.edu",
+     "note": "ML/AI project club"
+    },
+    {
+     "name": "DiversaTech",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "diversatech",
+      "dt",
+      "diversa tech"
+     ],
+     "source": "https://studenttech.berkeley.edu/events-and-competitions",
+     "note": "student-run tech consultancy"
+    },
+    {
+     "name": "Traders at Berkeley",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "tab",
+      "traders"
+     ],
+     "source": "https://traders.studentorg.berkeley.edu/",
+     "note": "quant finance club; runs Berkeley Trading Competition"
+    },
+    {
+     "name": "Alpha Kappa Psi",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "akpsi",
+      "akp",
+      "alpha kappa psi berkeley"
+     ],
+     "source": "https://poetsandquantsforundergrads.com/students/educational-professional-social-influences-of-a-business-frat/",
+     "note": "Alpha Beta chapter, professional business frat"
+    },
+    {
+     "name": "Blockchain at Berkeley",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "b@b",
+      "blockchain@berkeley",
+      "bab"
+     ],
+     "source": "https://blockchain.studentorg.berkeley.edu/",
+     "note": "started 2014; consulting, education, research"
+    },
+    {
+     "name": "Suitcase Clinic",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "suitcase",
+      "berkeley suitcase clinic"
+     ],
+     "source": "https://star.berkeley.edu/resources/suitcase-clinic",
+     "note": "student-run free clinic"
+    },
+    {
+     "name": "Web Development at Berkeley",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "wdb",
+      "web dev at berkeley",
+      "webdev"
+     ],
+     "source": "https://webatberkeley.org/",
+     "note": "runs the Full Stack DeCal"
+    },
+    {
+     "name": "Mobile Developers of Berkeley",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "mdb",
+      "mobile developers"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "Computer Science Undergraduate Association",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "csua"
+     ],
+     "source": "https://www.csua.berkeley.edu"
+    },
+    {
+     "name": "Berkeley Women in Business",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "bwib",
+      "women in business"
+     ],
+     "source": "https://haas.berkeley.edu/undergrad/student-experience/student-government-organizations/"
+    },
+    {
+     "name": "Free Ventures",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "fv",
+      "free ventures accelerator"
+     ],
+     "source": "https://begin.berkeley.edu/resources/free-ventures",
+     "note": "student-run pre-seed accelerator, founded 2013"
+    },
+    {
+     "name": "Hackers at Berkeley",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "h@b",
+      "hackers@berkeley",
+      "hack"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "Voyager Consulting",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "voyager"
+     ],
+     "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-voyager-consulting/",
+     "note": "strategy consulting for growth-stage and F500"
+    },
+    {
+     "name": "Berkeley Investment Group",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "big"
+     ],
+     "source": "https://peace.studentorg.berkeley.edu/2016/02/01/berkeley-investment-group/",
+     "note": "first/largest undergrad investment club"
+    },
+    {
+     "name": "Data Science Society",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "dss",
+      "data science society at berkeley"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "Codeology",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "codeology berkeley"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "Berkeley Innovation",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "bi"
+     ],
+     "source": "https://jacobsinstitute.berkeley.edu/student_community/berkeley-innovation/",
+     "note": "human-centered design consultancy since 2003"
+    },
+    {
+     "name": "Space Technologies at Cal",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "stac"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "Neurotech@Berkeley",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "neurotech",
+      "ntab",
+      "neurotech at berkeley"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "Berkeley Medical Reserve Corps",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "bmrc",
+      "medical reserve corps"
+     ],
+     "source": "https://oem.berkeley.edu/bmrc",
+     "note": "student EMT volunteers, founded 2014"
+    },
+    {
+     "name": "MEDLIFE",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "medlife berkeley",
+      "ucb medlife"
+     ],
+     "source": "https://www.ocf.berkeley.edu/~medlife/club"
+    },
+    {
+     "name": "Pioneers in Engineering",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "pie"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/",
+     "note": "runs robotics competition for local high schools"
+    },
+    {
+     "name": "Business Careers in Entertainment Club",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "bcec",
+      "berkeley careers in entertainment club"
+     ],
+     "source": "https://life.berkeley.edu/consulting-clubs-101-find-your-fit/",
+     "note": "media/entertainment consulting, 150+ members"
+    },
+    {
+     "name": "Undergraduate Marketing Association",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "uma",
+      "undergrad marketing association"
+     ],
+     "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-undergraduate-marketing-association/"
+    },
+    {
+     "name": "Women on Wall Street at Berkeley",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "wow",
+      "women on wall street"
+     ],
+     "source": "https://haas.berkeley.edu/undergrad/community/blog/posts/inclusivity-is-in-women-on-wall-street-at-berkeley-redefines-excellence/"
+    },
+    {
+     "name": "Delta Consulting",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "delta",
+      "delta consulting group"
+     ],
+     "source": "https://delta.studentorg.berkeley.edu/about/",
+     "note": "education + technology consulting"
+    },
+    {
+     "name": "BERKE1337",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "berkeleet",
+      "berke1337",
+      "berkeley leet"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/",
+     "note": "cybersecurity / CTF team"
+    },
+    {
+     "name": "Philosophy of Computation at Berkeley",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "pocab"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "Undergraduate Group for Theoretical Computer Science",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "ugtcs"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "Chris Kindness Club",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "source": "https://haas.berkeley.edu/undergrad/student-experience/student-government-organizations/",
+     "note": "Haas-sponsored student org"
+    },
+    {
+     "name": "Space Enterprise at Berkeley",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "seb"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "UC Berkeley Undergraduate Graphics Group",
+     "tier": "One in a Krillion",
+     "points": 100,
+     "aliases": [
+      "ucbugg",
+      "undergraduate graphics group"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/",
+     "note": "3D animation group, makes short films"
+    }
+   ],
+   "rejected": [
+    {
+     "name": "The Faculty Club",
+     "reason": "real Berkeley club but not a student org (owner could add as Too Clever)"
+    },
+    {
+     "name": "Berkeley City Club",
+     "reason": "private Julia Morgan social club, not a student org (owner could add as Too Clever)"
+    },
+    {
+     "name": "RSF",
+     "reason": "gym/facility, not a club"
+    }
+   ]
+  },
+  "clubs-berkeley-consulting-club": {
+   "text": "Name a Berkeley consulting club",
+   "strategy": "Plankton = the 'big' recruiting-season consulting clubs (BC, TBG, 180DC, VCG). Schooler = established clubs mentioned in r/berkeley consulting-club threads. Rare = newer/smaller strategy groups. Deep Cut = grad or department-specific consultancies. Too Clever = tech/design clubs with client work that people pick to be sneaky (Codebase, Blueprint) plus the MBA Haas Consulting Club.",
+   "answers": [
+    {
+     "name": "Berkeley Consulting",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "bc",
+      "berkeley consulting group"
+     ],
+     "source": "https://bc.studentorg.berkeley.edu/",
+     "note": "oldest consulting club on campus, est. 1996"
+    },
+    {
+     "name": "The Berkeley Group",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "tbg",
+      "berkeley group"
+     ],
+     "source": "https://theberkeleygroup.org/",
+     "note": "nonprofit-focused, founded 2003"
+    },
+    {
+     "name": "180 Degrees Consulting",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "180dc",
+      "180 degrees",
+      "180 degrees consulting berkeley"
+     ],
+     "source": "https://life.berkeley.edu/consulting-clubs-101-find-your-fit/",
+     "note": "Berkeley branch of global social-impact consultancy"
+    },
+    {
+     "name": "Valley Consulting Group",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "vcg",
+      "valley consulting"
+     ],
+     "source": "https://vcg.studentorg.berkeley.edu/index.html",
+     "note": "first Berkeley consultancy specialized in tech"
+    },
+    {
+     "name": "Haas Consulting Club",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "hcc"
+     ],
+     "source": "https://life.berkeley.edu/consulting-clubs-101-find-your-fit/",
+     "note": "MBA-level club"
+    },
+    {
+     "name": "Codebase",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "code base",
+      "codebase berkeley"
+     ],
+     "source": "https://codebase.studentorg.berkeley.edu",
+     "note": "builds software for high-growth startups each semester"
+    },
+    {
+     "name": "Voyager Consulting",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "voyager"
+     ],
+     "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-voyager-consulting/",
+     "note": "strategy consulting for growth-stage and F500"
+    },
+    {
+     "name": "DiversaTech",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "diversatech",
+      "dt",
+      "diversa tech"
+     ],
+     "source": "https://studenttech.berkeley.edu/events-and-competitions",
+     "note": "student-run tech consultancy"
+    },
+    {
+     "name": "Net Impact Berkeley",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "nib",
+      "net impact",
+      "net impact undergraduate"
+     ],
+     "source": "https://umbrex.com/resources/directory-of-consulting-clubs/net-impact-berkeley/"
+    },
+    {
+     "name": "Consult Your Community",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "cyc",
+      "consult your community berkeley"
+     ],
+     "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-consult-your-community/",
+     "note": "pro-bono for local small businesses"
+    },
+    {
+     "name": "Delta Consulting",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "delta",
+      "delta consulting group"
+     ],
+     "source": "https://delta.studentorg.berkeley.edu/about/",
+     "note": "education + technology consulting"
+    },
+    {
+     "name": "Venture Strategy Solutions",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "vss"
+     ],
+     "source": "https://newsroom.haas.berkeley.edu/undergrads-start-consulting-group-help-startups/",
+     "note": "consults only for startups; founded 2012, current activity not confirmed"
+    },
+    {
+     "name": "Core Consulting Group",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "ccg",
+      "core consulting"
+     ],
+     "source": "https://www.ocf.berkeley.edu/~coreconsulting/wordpress-2/",
+     "note": "founded fall 2022; open-membership (Blue Heart)"
+    },
+    {
+     "name": "Business Careers in Entertainment Club",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "bcec",
+      "berkeley careers in entertainment club"
+     ],
+     "source": "https://life.berkeley.edu/consulting-clubs-101-find-your-fit/",
+     "note": "media/entertainment consulting, 150+ members"
+    },
+    {
+     "name": "Global Research and Consulting",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "grc",
+      "global research & consulting"
+     ],
+     "source": "https://grc.studentorg.berkeley.edu/"
+    },
+    {
+     "name": "NextGen Consulting",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "next generation consulting",
+      "ngc",
+      "nextgen"
+     ],
+     "source": "https://haas.berkeley.edu/undergrad/community/blog/posts/nextgen-consulting-a-club-spotlight/"
+    },
+    {
+     "name": "Atlas Strategy Group",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "asg",
+      "atlas",
+      "atlas strategy"
+     ],
+     "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-atlas-strategy-group/",
+     "note": "founded 2020; biotech/healthcare/finance projects"
+    },
+    {
+     "name": "CMG Strategy Consulting",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "cmg",
+      "cmg strategy"
+     ],
+     "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-cmg-strategy-consulting/"
+    },
+    {
+     "name": "SBC Strategy Consulting",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "sbc",
+      "sbc strategy"
+     ],
+     "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-sbc-strategy-consulting/"
+    },
+    {
+     "name": "TAMID Group",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "tamid",
+      "tamid at berkeley"
+     ],
+     "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-tamid-group/",
+     "note": "Israel-focused consulting/investing"
+    },
+    {
+     "name": "Phalanx",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "phalanx consulting",
+      "phalanx pre-medical consulting"
+     ],
+     "source": "https://life.berkeley.edu/consulting-clubs-101-find-your-fit/",
+     "note": "pre-medical consulting club, open membership"
+    },
+    {
+     "name": "Berkeley Innovation",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "bi"
+     ],
+     "source": "https://jacobsinstitute.berkeley.edu/student_community/berkeley-innovation/",
+     "note": "human-centered design consultancy since 2003"
+    },
+    {
+     "name": "Undergraduate Marketing Association",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "uma",
+      "undergrad marketing association"
+     ],
+     "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-undergraduate-marketing-association/"
+    },
+    {
+     "name": "UpSync",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "upsync consulting",
+      "upsync berkeley"
+     ],
+     "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-upsync/",
+     "note": "founded 2015; strategy + software dev/data services"
+    },
+    {
+     "name": "Roots Consulting",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "roots"
+     ],
+     "source": "https://haas.berkeley.edu/undergrad/student-experience/student-government-organizations/",
+     "note": "Haas-sponsored student org"
+    },
+    {
+     "name": "Phoenix Consulting Group",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "phoenix",
+      "phoenix consulting"
+     ],
+     "source": "https://phoenix.studentorg.berkeley.edu/",
+     "note": "health-sector consulting"
+    },
+    {
+     "name": "BEACN",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "bay area environmentally aware consulting network",
+      "beacn consulting"
+     ],
+     "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-beacn/",
+     "note": "sustainability consulting"
+    },
+    {
+     "name": "BIS Consulting Group",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "berc innovative solutions",
+      "bis",
+      "berkeley innovative solutions"
+     ],
+     "source": "https://berc.berkeley.edu/programs/berc-innovative-solutions",
+     "note": "grad-student energy/sustainability consulting under BERC"
+    },
+    {
+     "name": "Invention Corps of Berkeley",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "icb",
+      "invention corps"
+     ],
+     "source": "https://designatberkeley.substack.com/p/design-clubs-at-berkeley-5e5",
+     "note": "pro-bono social-impact design"
+    },
+    {
+     "name": "Chec Consulting",
+     "tier": "One in a Krillion",
+     "points": 100,
+     "aliases": [
+      "chec"
+     ],
+     "source": "https://axs.studentorg.berkeley.edu/cocclasses/studentlife/chec.html",
+     "note": "College of Chemistry pro-bono technical consulting"
+    }
+   ],
+   "rejected": [
+    {
+     "name": "Berkeley Consulting Club (BCC)",
+     "reason": "appears only on SEO/aggregator blogs; no club site found"
+    },
+    {
+     "name": "Consulting Association at Berkeley",
+     "reason": "unverified, aggregator-only"
+    }
+   ]
+  },
+  "clubs-berkeley-tech-consulting-club": {
+   "text": "Name a Berkeley tech consulting club",
+   "strategy": "Small universe. Plankton = DiversaTech, VCG, Codebase (what everyone names). Schooler = dev/ML clubs that take client projects. Rare = design/data clubs with client work. Deep Cut = obscure client-work groups. Too Clever = Blueprint (pro-bono dev, 'technically consulting') and Blockchain at Berkeley's consulting arm.",
+   "answers": [
+    {
+     "name": "DiversaTech",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "diversatech",
+      "dt",
+      "diversa tech"
+     ],
+     "source": "https://studenttech.berkeley.edu/events-and-competitions",
+     "note": "student-run tech consultancy"
+    },
+    {
+     "name": "Valley Consulting Group",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "vcg",
+      "valley consulting"
+     ],
+     "source": "https://vcg.studentorg.berkeley.edu/index.html",
+     "note": "first Berkeley consultancy specialized in tech"
+    },
+    {
+     "name": "Codebase",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "code base",
+      "codebase berkeley"
+     ],
+     "source": "https://codebase.studentorg.berkeley.edu",
+     "note": "builds software for high-growth startups each semester"
+    },
+    {
+     "name": "Blueprint",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "cal blueprint",
+      "bp",
+      "blueprint technology for nonprofits"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/",
+     "note": "pro-bono apps for nonprofits"
+    },
+    {
+     "name": "Blockchain at Berkeley",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "b@b",
+      "blockchain@berkeley",
+      "bab"
+     ],
+     "source": "https://blockchain.studentorg.berkeley.edu/",
+     "note": "started 2014; consulting, education, research"
+    },
+    {
+     "name": "Launchpad",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "launchpad berkeley",
+      "launch pad"
+     ],
+     "source": "https://launchpad.studentorg.berkeley.edu",
+     "note": "ML/AI project club"
+    },
+    {
+     "name": "Machine Learning at Berkeley",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "ml@b",
+      "mlab",
+      "ml at berkeley",
+      "mlb"
+     ],
+     "source": "https://ml.studentorg.berkeley.edu/",
+     "note": "also does ML consulting for companies"
+    },
+    {
+     "name": "Web Development at Berkeley",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "wdb",
+      "web dev at berkeley",
+      "webdev"
+     ],
+     "source": "https://webatberkeley.org/",
+     "note": "runs the Full Stack DeCal"
+    },
+    {
+     "name": "Delta Consulting",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "delta",
+      "delta consulting group"
+     ],
+     "source": "https://delta.studentorg.berkeley.edu/about/",
+     "note": "education + technology consulting"
+    },
+    {
+     "name": "Berkeley Innovation",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "bi"
+     ],
+     "source": "https://jacobsinstitute.berkeley.edu/student_community/berkeley-innovation/",
+     "note": "human-centered design consultancy since 2003"
+    },
+    {
+     "name": "Data Science Society",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "dss",
+      "data science society at berkeley"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "Mobile Developers of Berkeley",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "mdb",
+      "mobile developers"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "UpSync",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "upsync consulting",
+      "upsync berkeley"
+     ],
+     "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-upsync/",
+     "note": "founded 2015; strategy + software dev/data services"
+    },
+    {
+     "name": "Innovative Design",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "innod",
+      "innovative design berkeley"
+     ],
+     "source": "https://jacobsinstitute.berkeley.edu/student_community/innovative-design/"
+    },
+    {
+     "name": "Invention Corps of Berkeley",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "icb",
+      "invention corps"
+     ],
+     "source": "https://designatberkeley.substack.com/p/design-clubs-at-berkeley-5e5",
+     "note": "pro-bono social-impact design"
+    },
+    {
+     "name": "Design for America",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "dfa",
+      "design for america berkeley"
+     ],
+     "source": "https://dfa.studentorg.berkeley.edu/"
+    },
+    {
+     "name": "Chec Consulting",
+     "tier": "One in a Krillion",
+     "points": 100,
+     "aliases": [
+      "chec"
+     ],
+     "source": "https://axs.studentorg.berkeley.edu/cocclasses/studentlife/chec.html",
+     "note": "College of Chemistry pro-bono technical consulting"
+    }
+   ],
+   "rejected": []
+  },
+  "clubs-berkeley-tech-club": {
+   "text": "Name a Berkeley tech club",
+   "strategy": "Plankton = Blueprint, Codebase, Cal Hacks, ML@B, CSUA. Schooler = other well-known CS/dev clubs and honor societies. Rare = hardware, niche-topic and outreach clubs. Deep Cut = tiny academic or hobby groups. Too Clever = OCF (a student org that hosts other clubs' sites) and Hackers at Berkeley.",
+   "answers": [
+    {
+     "name": "Blueprint",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "cal blueprint",
+      "bp",
+      "blueprint technology for nonprofits"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/",
+     "note": "pro-bono apps for nonprofits"
+    },
+    {
+     "name": "Codebase",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "code base",
+      "codebase berkeley"
+     ],
+     "source": "https://codebase.studentorg.berkeley.edu",
+     "note": "builds software for high-growth startups each semester"
+    },
+    {
+     "name": "Cal Hacks",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "calhacks",
+      "hack the bay"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/",
+     "note": "registered as Hack the Bay; runs the Cal Hacks hackathon"
+    },
+    {
+     "name": "Machine Learning at Berkeley",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "ml@b",
+      "mlab",
+      "ml at berkeley",
+      "mlb"
+     ],
+     "source": "https://ml.studentorg.berkeley.edu/",
+     "note": "also does ML consulting for companies"
+    },
+    {
+     "name": "Computer Science Undergraduate Association",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "csua"
+     ],
+     "source": "https://www.csua.berkeley.edu"
+    },
+    {
+     "name": "Open Computing Facility",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "ocf"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/",
+     "note": "student-run computing lab/web hosting"
+    },
+    {
+     "name": "Hackers at Berkeley",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "h@b",
+      "hackers@berkeley",
+      "hack"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "Launchpad",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "launchpad berkeley",
+      "launch pad"
+     ],
+     "source": "https://launchpad.studentorg.berkeley.edu",
+     "note": "ML/AI project club"
+    },
+    {
+     "name": "DiversaTech",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "diversatech",
+      "dt",
+      "diversa tech"
+     ],
+     "source": "https://studenttech.berkeley.edu/events-and-competitions",
+     "note": "student-run tech consultancy"
+    },
+    {
+     "name": "Web Development at Berkeley",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "wdb",
+      "web dev at berkeley",
+      "webdev"
+     ],
+     "source": "https://webatberkeley.org/",
+     "note": "runs the Full Stack DeCal"
+    },
+    {
+     "name": "Mobile Developers of Berkeley",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "mdb",
+      "mobile developers"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "Blockchain at Berkeley",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "b@b",
+      "blockchain@berkeley",
+      "bab"
+     ],
+     "source": "https://blockchain.studentorg.berkeley.edu/",
+     "note": "started 2014; consulting, education, research"
+    },
+    {
+     "name": "Codeology",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "codeology berkeley"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "Data Science Society",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "dss",
+      "data science society at berkeley"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "Upsilon Pi Epsilon",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "upe"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/",
+     "note": "CS honor society"
+    },
+    {
+     "name": "Eta Kappa Nu",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "hkn"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/",
+     "note": "EECS honor society"
+    },
+    {
+     "name": "Computer Science Mentors",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "csm",
+      "cs mentors"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "Women in Computer Science and Electrical Engineering",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "wicse"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "ANova",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "anova"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/",
+     "note": "CS outreach to local schools"
+    },
+    {
+     "name": "Computer Science KickStart",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "csk",
+      "cs kickstart"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "Neurotech@Berkeley",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "neurotech",
+      "ntab",
+      "neurotech at berkeley"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "Space Technologies at Cal",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "stac"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "Robotics@Berkeley",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "r@b",
+      "robotics at berkeley"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "BERKE1337",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "berkeleet",
+      "berke1337",
+      "berkeley leet"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/",
+     "note": "cybersecurity / CTF team"
+    },
+    {
+     "name": "Innovative Design",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "innod",
+      "innovative design berkeley"
+     ],
+     "source": "https://jacobsinstitute.berkeley.edu/student_community/innovative-design/"
+    },
+    {
+     "name": "Berkeley Innovation",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "bi"
+     ],
+     "source": "https://jacobsinstitute.berkeley.edu/student_community/berkeley-innovation/",
+     "note": "human-centered design consultancy since 2003"
+    },
+    {
+     "name": "FEMTech",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "fem tech"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "Cloud at Cal",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "Generative AI at Berkeley",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "genai at berkeley",
+      "gen ai at berkeley"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "Pioneers in Engineering",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "pie"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/",
+     "note": "runs robotics competition for local high schools"
+    },
+    {
+     "name": "Association of Women in EE & CS",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "awe"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "Code the Change",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/",
+     "note": "Berkeley chapter"
+    },
+    {
+     "name": "Game Design and Development Club",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "gdd",
+      "game design and development"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "Undergraduate Group for Theoretical Computer Science",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "ugtcs"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "Philosophy of Computation at Berkeley",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "pocab"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "Space Enterprise at Berkeley",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "seb"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "Unmanned Aerial Vehicles at Berkeley",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "uavs at berkeley",
+      "uav at berkeley"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "Formula Electric at Berkeley",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "fe@b",
+      "formula electric"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+    },
+    {
+     "name": "Design Engineering Collaborative",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "dec"
+     ],
+     "source": "https://dec.studentorg.berkeley.edu/about.html"
+    },
+    {
+     "name": "UC Berkeley Undergraduate Graphics Group",
+     "tier": "One in a Krillion",
+     "points": 100,
+     "aliases": [
+      "ucbugg",
+      "undergraduate graphics group"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/",
+     "note": "3D animation group, makes short films"
+    }
+   ],
+   "rejected": []
+  },
+  "clubs-berkeley-business-club": {
+   "text": "Name a Berkeley business club",
+   "strategy": "Plankton = BC, TBG, AKPsi, Traders (top-of-mind Haas-track clubs). Schooler = established finance/marketing/consulting/business-frat orgs. Rare = Haas-sponsored affinity orgs and niche clubs. Deep Cut = tiny HSOs. Too Clever = HBSA (student government) and The Berkeley Forum (Haas-sponsored but a speaker org).",
+   "answers": [
+    {
+     "name": "Berkeley Consulting",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "bc",
+      "berkeley consulting group"
+     ],
+     "source": "https://bc.studentorg.berkeley.edu/",
+     "note": "oldest consulting club on campus, est. 1996"
+    },
+    {
+     "name": "The Berkeley Group",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "tbg",
+      "berkeley group"
+     ],
+     "source": "https://theberkeleygroup.org/",
+     "note": "nonprofit-focused, founded 2003"
+    },
+    {
+     "name": "Alpha Kappa Psi",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "akpsi",
+      "akp",
+      "alpha kappa psi berkeley"
+     ],
+     "source": "https://poetsandquantsforundergrads.com/students/educational-professional-social-influences-of-a-business-frat/",
+     "note": "Alpha Beta chapter, professional business frat"
+    },
+    {
+     "name": "Traders at Berkeley",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "tab",
+      "traders"
+     ],
+     "source": "https://traders.studentorg.berkeley.edu/",
+     "note": "quant finance club; runs Berkeley Trading Competition"
+    },
+    {
+     "name": "Haas Business School Association",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "hbsa"
+     ],
+     "source": "https://haas.berkeley.edu/undergrad/student-experience/student-government-organizations/",
+     "note": "Haas undergrad student government"
+    },
+    {
+     "name": "The Berkeley Forum",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "berkeley forum"
+     ],
+     "source": "https://haas.berkeley.edu/undergrad/student-experience/student-government-organizations/",
+     "note": "speaker/debate org, Haas-sponsored"
+    },
+    {
+     "name": "Valley Consulting Group",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "vcg",
+      "valley consulting"
+     ],
+     "source": "https://vcg.studentorg.berkeley.edu/index.html",
+     "note": "first Berkeley consultancy specialized in tech"
+    },
+    {
+     "name": "180 Degrees Consulting",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "180dc",
+      "180 degrees",
+      "180 degrees consulting berkeley"
+     ],
+     "source": "https://life.berkeley.edu/consulting-clubs-101-find-your-fit/",
+     "note": "Berkeley branch of global social-impact consultancy"
+    },
+    {
+     "name": "Berkeley Investment Group",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "big"
+     ],
+     "source": "https://peace.studentorg.berkeley.edu/2016/02/01/berkeley-investment-group/",
+     "note": "first/largest undergrad investment club"
+    },
+    {
+     "name": "Berkeley Women in Business",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "bwib",
+      "women in business"
+     ],
+     "source": "https://haas.berkeley.edu/undergrad/student-experience/student-government-organizations/"
+    },
+    {
+     "name": "Undergraduate Marketing Association",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "uma",
+      "undergrad marketing association"
+     ],
+     "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-undergraduate-marketing-association/"
+    },
+    {
+     "name": "Berkeley Business Society",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "bbs"
+     ],
+     "source": "https://peace.studentorg.berkeley.edu/?p=679",
+     "note": "Haas-sponsored professional org"
+    },
+    {
+     "name": "Phi Beta Lambda",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "pbl"
+     ],
+     "source": "https://pbl.studentorg.berkeley.edu/committees"
+    },
+    {
+     "name": "Business Careers in Entertainment Club",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "bcec",
+      "berkeley careers in entertainment club"
+     ],
+     "source": "https://life.berkeley.edu/consulting-clubs-101-find-your-fit/",
+     "note": "media/entertainment consulting, 150+ members"
+    },
+    {
+     "name": "Women on Wall Street at Berkeley",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "wow",
+      "women on wall street"
+     ],
+     "source": "https://haas.berkeley.edu/undergrad/community/blog/posts/inclusivity-is-in-women-on-wall-street-at-berkeley-redefines-excellence/"
+    },
+    {
+     "name": "Net Impact Berkeley",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "nib",
+      "net impact",
+      "net impact undergraduate"
+     ],
+     "source": "https://umbrex.com/resources/directory-of-consulting-clubs/net-impact-berkeley/"
+    },
+    {
+     "name": "Voyager Consulting",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "voyager"
+     ],
+     "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-voyager-consulting/",
+     "note": "strategy consulting for growth-stage and F500"
+    },
+    {
+     "name": "Entrepreneurs at Berkeley",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "eab",
+      "entrepreneurs at berkeley club"
+     ],
+     "source": "https://haas.berkeley.edu/undergrad/student-experience/student-government-organizations/",
+     "note": "Haas-sponsored student org"
+    },
+    {
+     "name": "Latin Business Student Association",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "lbsa"
+     ],
+     "source": "https://haas.berkeley.edu/undergrad/student-experience/student-government-organizations/"
+    },
+    {
+     "name": "Middle Eastern Business Association",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "meba"
+     ],
+     "source": "https://haas.berkeley.edu/undergrad/student-experience/student-government-organizations/"
+    },
+    {
+     "name": "Haas Undergrad Black Business Association",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "hubba"
+     ],
+     "source": "https://haas.berkeley.edu/undergrad/student-experience/student-government-organizations/"
+    },
+    {
+     "name": "Pride Business Association",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "pba"
+     ],
+     "source": "https://haas.berkeley.edu/undergrad/student-experience/student-government-organizations/"
+    },
+    {
+     "name": "TAMID Group",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "tamid",
+      "tamid at berkeley"
+     ],
+     "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-tamid-group/",
+     "note": "Israel-focused consulting/investing"
+    },
+    {
+     "name": "Core Consulting Group",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "ccg",
+      "core consulting"
+     ],
+     "source": "https://www.ocf.berkeley.edu/~coreconsulting/wordpress-2/",
+     "note": "founded fall 2022; open-membership (Blue Heart)"
+    },
+    {
+     "name": "Free Ventures",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "fv",
+      "free ventures accelerator"
+     ],
+     "source": "https://begin.berkeley.edu/resources/free-ventures",
+     "note": "student-run pre-seed accelerator, founded 2013"
+    },
+    {
+     "name": "Berkeley Entrepreneurs Association",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "bea"
+     ],
+     "source": "https://bea.berkeley.edu/about/",
+     "note": "mainly MBA, cross-campus"
+    },
+    {
+     "name": "Diversity and Inclusion in Real Estate",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "dire"
+     ],
+     "source": "https://haas.berkeley.edu/undergrad/student-experience/student-government-organizations/"
+    },
+    {
+     "name": "Muslims of Haas",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "source": "https://haas.berkeley.edu/undergrad/student-experience/student-government-organizations/"
+    },
+    {
+     "name": "Partnership for Pre-Professional Pilipinxs",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "p3"
+     ],
+     "source": "https://haas.berkeley.edu/undergrad/student-experience/student-government-organizations/"
+    },
+    {
+     "name": "Roots Consulting",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "roots"
+     ],
+     "source": "https://haas.berkeley.edu/undergrad/student-experience/student-government-organizations/",
+     "note": "Haas-sponsored student org"
+    },
+    {
+     "name": "ImagiCal",
+     "tier": "One in a Krillion",
+     "points": 100,
+     "aliases": [
+      "imagical"
+     ],
+     "source": "https://haas.berkeley.edu/undergrad/student-experience/student-government-organizations/",
+     "note": "Haas-sponsored student org"
+    }
+   ],
+   "rejected": [
+    {
+     "name": "Asian Business Association",
+     "reason": "no undergrad Berkeley club found (Asia Business Club is MBA)"
+    },
+    {
+     "name": "Delta Sigma Pi",
+     "reason": "no Berkeley chapter confirmed"
+    }
+   ]
+  },
+  "clubs-berkeley-startup-club": {
+   "text": "Name a Berkeley startup club",
+   "strategy": "Small universe. Plankton = Free Ventures (the student accelerator). Schooler = Entrepreneurs at Berkeley, BEA, VSS, Sigma Eta Pi. Rare = VC/fund-oriented groups and Codebase (builds for startups). Too Clever = Cal Hacks (a hackathon, the sneaky pick) and Launchpad. Deep Cut = Startup@Berkeley hub.",
+   "answers": [
+    {
+     "name": "Free Ventures",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "fv",
+      "free ventures accelerator"
+     ],
+     "source": "https://begin.berkeley.edu/resources/free-ventures",
+     "note": "student-run pre-seed accelerator, founded 2013"
+    },
+    {
+     "name": "Entrepreneurs at Berkeley",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "eab",
+      "entrepreneurs at berkeley club"
+     ],
+     "source": "https://haas.berkeley.edu/undergrad/student-experience/student-government-organizations/",
+     "note": "Haas-sponsored student org"
+    },
+    {
+     "name": "Cal Hacks",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "calhacks",
+      "hack the bay"
+     ],
+     "source": "https://eecs.berkeley.edu/people/students-2/organizations/",
+     "note": "registered as Hack the Bay; runs the Cal Hacks hackathon"
+    },
+    {
+     "name": "Launchpad",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "launchpad berkeley",
+      "launch pad"
+     ],
+     "source": "https://launchpad.studentorg.berkeley.edu",
+     "note": "ML/AI project club"
+    },
+    {
+     "name": "Berkeley Entrepreneurs Association",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "bea"
+     ],
+     "source": "https://bea.berkeley.edu/about/",
+     "note": "mainly MBA, cross-campus"
+    },
+    {
+     "name": "Venture Strategy Solutions",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "vss"
+     ],
+     "source": "https://newsroom.haas.berkeley.edu/undergrads-start-consulting-group-help-startups/",
+     "note": "consults only for startups; founded 2012, current activity not confirmed"
+    },
+    {
+     "name": "Sigma Eta Pi",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "sep",
+      "sigma eta pi berkeley"
+     ],
+     "source": "https://sepwebsite.vercel.app/blog/what-is-sigma-eta-pi",
+     "note": "entrepreneurship frat; Berkeley chapter confirmed only via national chapter list"
+    },
+    {
+     "name": "Codebase",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "code base",
+      "codebase berkeley"
+     ],
+     "source": "https://codebase.studentorg.berkeley.edu",
+     "note": "builds software for high-growth startups each semester"
+    },
+    {
+     "name": "Berkeley Venture Capital",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "bvc"
+     ],
+     "source": "https://begin.berkeley.edu/resources/berkeley-venture-capital/",
+     "note": "MBA-run student fund"
+    },
+    {
+     "name": "Valley Consulting Group",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "vcg",
+      "valley consulting"
+     ],
+     "source": "https://vcg.studentorg.berkeley.edu/index.html",
+     "note": "first Berkeley consultancy specialized in tech"
+    },
+    {
+     "name": "Blockchain at Berkeley",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "b@b",
+      "blockchain@berkeley",
+      "bab"
+     ],
+     "source": "https://blockchain.studentorg.berkeley.edu/",
+     "note": "started 2014; consulting, education, research"
+    },
+    {
+     "name": "Startup@Berkeley",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "st@b",
+      "startup at berkeley"
+     ],
+     "source": "https://startup.studentorg.berkeley.edu",
+     "note": "resource hub site may be dated"
+    }
+   ],
+   "rejected": [
+    {
+     "name": "SkyDeck",
+     "reason": "university accelerator, not a student club"
+    },
+    {
+     "name": "The House",
+     "reason": "student startup community/incubator space, not confirmed as registered student org"
+    },
+    {
+     "name": "Dorm Room Fund",
+     "reason": "VC firm program, not a Berkeley club"
+    }
+   ]
+  },
+  "clubs-berkeley-health-club": {
+   "text": "Name a Berkeley health club",
+   "strategy": "Interpreted as health/pre-health student orgs. Plankton = AMSA, Suitcase Clinic, MEDLIFE (what pre-meds blurt first). Schooler = big service/brigade/pre-professional clubs. Rare = specialty pre-professional and global-health clubs. Deep Cut = small advocacy/journal groups. Too Clever = Phalanx and Phoenix (consulting clubs that are 'technically' health clubs). Gyms (RSF) rejected — not clubs.",
+   "answers": [
+    {
+     "name": "American Medical Student Association",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "amsa"
+     ],
+     "source": "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf",
+     "note": "Berkeley premed chapter"
+    },
+    {
+     "name": "Suitcase Clinic",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "suitcase",
+      "berkeley suitcase clinic"
+     ],
+     "source": "https://star.berkeley.edu/resources/suitcase-clinic",
+     "note": "student-run free clinic"
+    },
+    {
+     "name": "MEDLIFE",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "medlife berkeley",
+      "ucb medlife"
+     ],
+     "source": "https://www.ocf.berkeley.edu/~medlife/club"
+    },
+    {
+     "name": "Phalanx",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "phalanx consulting",
+      "phalanx pre-medical consulting"
+     ],
+     "source": "https://life.berkeley.edu/consulting-clubs-101-find-your-fit/",
+     "note": "pre-medical consulting club, open membership"
+    },
+    {
+     "name": "Phoenix Consulting Group",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "phoenix",
+      "phoenix consulting"
+     ],
+     "source": "https://phoenix.studentorg.berkeley.edu/",
+     "note": "health-sector consulting"
+    },
+    {
+     "name": "Global Medical Brigades",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "gmb",
+      "medical brigades"
+     ],
+     "source": "https://gmb.studentorg.berkeley.edu/"
+    },
+    {
+     "name": "Pre-Medical Honor Society",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "pmhs",
+      "premed honor society",
+      "pre-med honors society"
+     ],
+     "source": "https://peace.studentorg.berkeley.edu/2016/02/01/pre-medical-honor-society/"
+    },
+    {
+     "name": "Berkeley Medical Reserve Corps",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "bmrc",
+      "medical reserve corps"
+     ],
+     "source": "https://oem.berkeley.edu/bmrc",
+     "note": "student EMT volunteers, founded 2014"
+    },
+    {
+     "name": "Cal Pre-Dental Society",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "pre-dental society",
+      "cpds"
+     ],
+     "source": "https://mcb.berkeley.edu/node/356"
+    },
+    {
+     "name": "PILLS",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "pre-pharmacy informational learning and leadership society"
+     ],
+     "source": "https://www.ocf.berkeley.edu/~pills",
+     "note": "pre-pharmacy"
+    },
+    {
+     "name": "American Medical Women's Association",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "amwa"
+     ],
+     "source": "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf",
+     "note": "Berkeley chapter"
+    },
+    {
+     "name": "Pilipino Association for Health Careers",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "pahc"
+     ],
+     "source": "https://life.berkeley.edu/pilipino-association-for-health-careers"
+    },
+    {
+     "name": "Cal Undergraduate Public Health Coalition",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "cuphc",
+      "public health coalition"
+     ],
+     "source": "https://nature.berkeley.edu/sites/default/files/Getting%20Involved%20at%20Cal.pdf"
+    },
+    {
+     "name": "Global Public Health Brigades",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "public health brigades",
+      "gphb"
+     ],
+     "source": "https://www.empowered.org/Public-Health-Brigades-at-UC-Berkeley"
+    },
+    {
+     "name": "Project RISHI",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "rishi",
+      "project rishi berkeley"
+     ],
+     "source": "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf",
+     "note": "rural India health; ucbprojectrishi.org"
+    },
+    {
+     "name": "GlobeMed",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "globemed berkeley"
+     ],
+     "source": "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf"
+    },
+    {
+     "name": "Pre-Nursing Society at Cal",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "pre-nursing society"
+     ],
+     "source": "https://nature.berkeley.edu/sites/default/files/Getting%20Involved%20at%20Cal.pdf"
+    },
+    {
+     "name": "Cal Pre-Vet Club",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "pre-vet club"
+     ],
+     "source": "https://nature.berkeley.edu/sites/default/files/Getting%20Involved%20at%20Cal.pdf"
+    },
+    {
+     "name": "Foresight Pre-Optometry Club",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "foresight"
+     ],
+     "source": "https://nature.berkeley.edu/sites/default/files/Getting%20Involved%20at%20Cal.pdf"
+    },
+    {
+     "name": "Student Health Advisory Committee",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "shac"
+     ],
+     "source": "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf",
+     "note": "advises University Health Services"
+    },
+    {
+     "name": "Asian Community Health",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "ach"
+     ],
+     "source": "https://ach.studentorg.berkeley.edu/",
+     "note": "founded 2023"
+    },
+    {
+     "name": "Partners In Health Engage Berkeley",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "pih engage",
+      "pihe"
+     ],
+     "source": "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf"
+    },
+    {
+     "name": "Berkeley Medical Journal",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "bmj"
+     ],
+     "source": "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf"
+    },
+    {
+     "name": "Students vs Pandemics",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "svp"
+     ],
+     "source": "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf"
+    },
+    {
+     "name": "Black Advocates for Equity in Health",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "source": "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf"
+    },
+    {
+     "name": "Minorities in Health Conference",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "mihc"
+     ],
+     "source": "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf"
+    },
+    {
+     "name": "United for Health",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "source": "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf"
+    },
+    {
+     "name": "Global Health Brigades",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "source": "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf"
+    },
+    {
+     "name": "The Period Project",
+     "tier": "One in a Krillion",
+     "points": 100,
+     "aliases": [
+      "period project"
+     ],
+     "source": "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf"
+    }
+   ],
+   "rejected": [
+    {
+     "name": "RSF",
+     "reason": "campus gym, not a club"
+    },
+    {
+     "name": "Berkeley Free Clinic",
+     "reason": "community volunteer clinic, not a registered student org"
+    }
+   ]
+  }
+ }
+}

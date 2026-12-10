@@ -2,8 +2,8 @@
  * BERKRILLION prompt dataset: questions from ./questions.ts joined with answers from
  * ./answers/<category>.json (keyed by prompt id).
  *
- * Answer files store the original 1–100 rarity; it is bucketed into point tiers here:
- * <=10 -> 10, <=25 -> 15, <=50 -> 35, <=75 -> 65, <=92 -> 85, else 100.
+ * Each answer has a `tier` by name (see TIER_POINTS); research notes, strategies and rejected
+ * answers behind each file live in /research/answers/<category>.json.
  * Prompts with no answers go to UPCOMING_PROMPTS and are not playable.
  */
 import type { CategoryId, Entity, Prompt, Tier } from "./schema";
@@ -19,9 +19,11 @@ import people from "./answers/people.json";
 /** One answer as written in an answers/*.json file. */
 export interface RawAnswer {
   name: string;
-  rarity: number;
+  tier: TierName;
   note?: string;
   aliases?: string[];
+  /** URL that confirms the answer (not shown in the game). */
+  source?: string;
 }
 
 type AnswerFile = Record<string, unknown>;
@@ -36,14 +38,18 @@ const ANSWER_FILES: Partial<Record<CategoryId, AnswerFile>> = {
   people,
 };
 
-export function rarityToTier(rarity: number): Tier {
-  if (rarity <= 10) return 10;
-  if (rarity <= 25) return 15;
-  if (rarity <= 50) return 35;
-  if (rarity <= 75) return 65;
-  if (rarity <= 92) return 85;
-  return 100;
-}
+export const TIER_POINTS = {
+  "One in a Krillion": 100,
+  "Deep Cut": 85,
+  Rare: 60,
+  Schooler: 30,
+  "Too Clever": 15,
+  Plankton: 10,
+} as const satisfies Record<string, Tier>;
+
+export type TierName = keyof typeof TIER_POINTS;
+
+const isTierName = (t: unknown): t is TierName => typeof t === "string" && Object.hasOwn(TIER_POINTS, t);
 
 function isRawAnswer(a: unknown): a is RawAnswer {
   if (!a || typeof a !== "object") return false;
@@ -51,9 +57,8 @@ function isRawAnswer(a: unknown): a is RawAnswer {
   return (
     typeof r.name === "string" &&
     r.name.trim() !== "" &&
-    typeof r.rarity === "number" &&
-    r.rarity >= 1 &&
-    r.rarity <= 100 &&
+    isTierName(r.tier) &&
+    (r.source === undefined || typeof r.source === "string") &&
     (r.note === undefined || typeof r.note === "string") &&
     (r.aliases === undefined || (Array.isArray(r.aliases) && r.aliases.every((s) => typeof s === "string")))
   );
@@ -69,7 +74,7 @@ function entitiesFor(category: CategoryId, id: string): Entity[] {
     if (!isRawAnswer(a)) {
       throw new Error(`answers/${category}.json → "${id}"[${i}] is invalid: ${JSON.stringify(a)}`);
     }
-    return { name: a.name, pts: rarityToTier(a.rarity), note: a.note ?? "", aliases: a.aliases ?? [] };
+    return { name: a.name, pts: TIER_POINTS[a.tier], note: a.note ?? "", aliases: a.aliases ?? [] };
   });
 }
 

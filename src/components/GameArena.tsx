@@ -12,6 +12,7 @@ import {
   ROUND_SECONDS,
   scoreRound,
   snapTier,
+  tierInfo,
   speedBonus,
   type RoundResult,
 } from "@/lib/resolver";
@@ -246,7 +247,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
               className={`flex h-5 flex-1 items-center text-xs sm:h-7 sm:text-sm justify-center rounded-md border-2 border-ink ${i === idx ? "bg-gold" : "bg-surface"}`}
             >
               {r ? (
-                <span aria-label={`${r.total} points`}>{r.tier === 0 ? "❌" : ["🧳", "🤡", "🚲", "🌲", "🦉", "✨"][[10, 15, 35, 65, 85, 100].indexOf(r.tier)]}</span>
+                <span aria-label={`${r.total} points`}>{r.tier === 0 ? "❌" : tierInfo(r.tier).emoji}</span>
               ) : (
                 <span className="font-mono text-[11px] font-bold text-muted">{i + 1}</span>
               )}

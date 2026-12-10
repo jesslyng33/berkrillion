@@ -1,0 +1,2154 @@
+{
+  "category": "food",
+  "strategy": {
+    "general": "Tier by how fast a typical Cal undergrad would name it in 25 seconds: Yelp review count, how often it shows up in Daily Cal / Berkeleyside student guides and r/berkeley, and whether it sits on the Telegraph/Durant/Bancroft/Downtown student routes. Only places in the city of Berkeley that are currently open (closures checked against Berkeleyside 2024-2026 closure roundups). Places that serve several prompts appear in each with prompt-relative tiers.",
+    "One in a Krillion": "Real, open, genuinely fun and rarely named (e.g. Thai temple Sunday brunch); 0-1 per prompt.",
+    "Deep Cut": "2026 openings, tiny or low-review spots, building cafes, places only locals/regulars know.",
+    "Rare": "Good, recognizable spots off the main student strip (Fourth St, Solano, Elmwood, North Shattuck) or foodie destinations.",
+    "Schooler": "Well-known places with big review counts that regular students eat at but aren't the first blurt.",
+    "Too Clever": "The 'gotcha' picks people think are sneaky but are common: dining halls, Berkeley Bowl, Peet's-founded-here, Chez Panisse for pizza, Cheese Board for dessert, Boba Ninja for boba, Insomnia Cookies.",
+    "Plankton": "The first 3-10 names everyone says: Cheese Board, Top Dog, Chez Panisse, Sliver, Asha, Strada, CREAM, King Pin, etc."
+  },
+  "prompts": {
+    "food-berkeley-food-spot": {
+      "text": "Name a Berkeley food spot",
+      "strategy": "Broadest prompt: any eatery in the city (restaurants, boba, pizza, dessert, cafes). Plankton = the Cheese Board/Top Dog/Chez Panisse/Sliver tier plus the Durant-Telegraph staples freshmen hit in week one. Schooler = well-known Southside/Downtown/Gourmet Ghetto places with 1k+ Yelp reviews. Rare = good places off the main student routes or known mainly to foodies. Deep Cut = 2026 openings and tiny/old-timer spots. Too Clever = dining halls and Berkeley Bowl (the 'technically a food spot' loophole). One in a Krillion = Thai temple Sunday brunch.",
+      "answers": [
+        {
+          "name": "Cheese Board Pizza",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "cheeseboard",
+            "cheese board",
+            "cheese board collective",
+            "cheeseboard pizza",
+            "cheese board pizza collective",
+            "the cheese board"
+          ],
+          "note": "Gourmet Ghetto co-op; one veggie pizza a day; ~6.2k Yelp reviews",
+          "source": "https://cheeseboardcollective.coop/"
+        },
+        {
+          "name": "Top Dog",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "topdog",
+            "top dog berkeley",
+            "top dog hot dogs"
+          ],
+          "note": "Durant Ave original; new downtown outpost inside The BreakRoom (2026); Center St closed 2024",
+          "source": "https://richmondside.org/2026/10/13/top-dog-cere-buenos-aires-world-hoagies-delage-upstairs-open/"
+        },
+        {
+          "name": "Chez Panisse",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "chez panisse cafe",
+            "chez",
+            "alice waters restaurant",
+            "chez panisse restaurant"
+          ],
+          "note": "Alice Waters' Gourmet Ghetto landmark",
+          "source": "https://www.chezpanisse.com/"
+        },
+        {
+          "name": "Sliver Pizzeria",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "sliver",
+            "sliver pizza"
+          ],
+          "note": "Telegraph location closed Oct 2026; downtown (Center St) location still open",
+          "source": "https://www.berkeleyside.org/2026/11/09/nabolom-sliver-elis-mile-high-oeste-oh-g-admiral-maltings-close"
+        },
+        {
+          "name": "Artichoke Basille's Pizza",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "artichoke",
+            "artichoke pizza",
+            "artichoke basilles",
+            "artichoke basille's"
+          ],
+          "note": "2590 Durant Ave; giant slices, open late",
+          "source": "https://order.online/store/-991957/"
+        },
+        {
+          "name": "King Pin Donuts",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "kingpin",
+            "kingpin donuts",
+            "king pin",
+            "king pin donut",
+            "kingpin donut"
+          ],
+          "note": "2521 Durant Ave; open ~7am-2/3am",
+          "source": "https://bartable.bart.gov/node/107906"
+        },
+        {
+          "name": "Asha Tea House",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "asha",
+            "asha tea",
+            "asha teahouse"
+          ],
+          "note": "2086 University Ave, downtown",
+          "source": "https://www.downtownberkeley.com/bizdirectory/asha-tea-house/"
+        },
+        {
+          "name": "CREAM",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "cream berkeley",
+            "cream ice cream sandwiches",
+            "c.r.e.a.m."
+          ],
+          "note": "Telegraph & Durant ice cream sandwiches",
+          "source": "https://www.tripadvisor.com/Restaurants-g32066-zfd9899-Berkeley_California-Ice_Cream.html"
+        },
+        {
+          "name": "Yogurt Park",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "yogurt park berkeley",
+            "yogurtpark"
+          ],
+          "note": "2433 Durant; open until ~11-11:30pm",
+          "source": "https://www.mapquest.com/us/california/yogurt-park-11931455"
+        },
+        {
+          "name": "Caffe Strada",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "strada",
+            "cafe strada",
+            "caffè strada"
+          ],
+          "note": "College & Bancroft patio",
+          "source": "https://www.rajproperties.com/blog/best-coffee-shops-near-uc-berkeley/"
+        },
+        {
+          "name": "Crossroads",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "crossroads dining hall",
+            "xroads"
+          ],
+          "note": "Dining hall",
+          "source": "https://dining.berkeley.edu/"
+        },
+        {
+          "name": "Berkeley Bowl",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "the bowl",
+            "berkeley bowl west"
+          ],
+          "note": "Grocery with hot bar",
+          "source": "https://www.berkeleybowl.com/"
+        },
+        {
+          "name": "Cafe 3",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "cafe three",
+            "c3"
+          ],
+          "note": "Dining hall",
+          "source": "https://dining.berkeley.edu/"
+        },
+        {
+          "name": "Blondie's Pizza",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "blondies",
+            "blondie's",
+            "blondies pizza"
+          ],
+          "note": "2340 Telegraph; listed open to 1am (3am Fri/Sat)",
+          "source": "https://joinpearl.co/restaurants/berkeley/blondie-s-pizza"
+        },
+        {
+          "name": "Tacos Sinaloa",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "sinaloa",
+            "taqueria sinaloa",
+            "tacos sinaloa berkeley"
+          ],
+          "note": "2384 Telegraph; open to midnight most nights",
+          "source": "https://www.berkeleyside.org/2026/09/02/where-to-eat-if-you-are-new-to-berkeley"
+        },
+        {
+          "name": "Saul's Restaurant & Delicatessen",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "sauls",
+            "saul's",
+            "sauls deli",
+            "saul's deli"
+          ],
+          "note": "Gourmet Ghetto Jewish deli",
+          "source": "https://www.berkeleyside.org/2026/09/02/where-to-eat-if-you-are-new-to-berkeley"
+        },
+        {
+          "name": "Comal",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "comal berkeley"
+          ],
+          "note": "Downtown Oaxacan-inspired Mexican",
+          "source": "https://restaurantsforkings.com/city/berkeley/"
+        },
+        {
+          "name": "Jupiter",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "jupiter berkeley",
+            "jupiter beer garden"
+          ],
+          "note": "Downtown beer garden + pizza",
+          "source": "https://www.yelp.com/search?find_desc=Pizza&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Imm Thai Street Food",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "imm thai",
+            "imm"
+          ],
+          "note": "Thai near campus (Euclid)",
+          "source": "https://www.berkeleyside.org/2026/09/02/where-to-eat-if-you-are-new-to-berkeley"
+        },
+        {
+          "name": "Noodle Dynasty",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "noodle dynasty berkeley"
+          ],
+          "note": "Telegraph hand-pulled noodles; same team opened Pin Rice",
+          "source": "https://richmondside.org/2026/10/13/top-dog-cere-buenos-aires-world-hoagies-delage-upstairs-open/"
+        },
+        {
+          "name": "Gypsy's Trattoria Italiana",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "gypsys",
+            "gypsy's",
+            "gypsy's trattoria",
+            "gypsies"
+          ],
+          "note": "2519 Durant; cheap pasta, listed open to midnight. Some listings conflicting; re-verify periodically",
+          "source": "https://visitberkeley.com/directory/gypsys-trattoria-italiano"
+        },
+        {
+          "name": "Little Gem Belgian Waffles",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "little gem",
+            "little gem waffles",
+            "little gem belgian waffles"
+          ],
+          "note": "Telegraph outdoor waffle window; listed open to midnight",
+          "source": "https://www.tripadvisor.com/Restaurants-g32066-zfd9899-Berkeley_California-Ice_Cream.html"
+        },
+        {
+          "name": "Boba Ninja",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "boba ninja berkeley"
+          ],
+          "note": "2519B Durant; wings + boba, open to ~1am",
+          "source": "https://www.yelp.com/biz/boba-ninja-berkeley"
+        },
+        {
+          "name": "Zachary's Chicago Pizza",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "zacharys",
+            "zachary's",
+            "zachary's pizza",
+            "zacharys pizza"
+          ],
+          "note": "1853 Solano Ave (North Berkeley); famous deep dish",
+          "source": "https://www.visitberkeley.com/directory/zacharys-chicago-pizza"
+        },
+        {
+          "name": "TP Tea",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "tptea",
+            "tp tea berkeley",
+            "tea pot tea"
+          ],
+          "note": "Telegraph; Daily Cal budget pick (Apr 2026)",
+          "source": "https://www.dailycal.org/lifestyle/local_guides/berkeley-s-best-boba-on-a-budget/article_28133e4e-dc2f-4f9e-9706-18a504e102e3.html"
+        },
+        {
+          "name": "Chicha San Chen",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "chicha",
+            "chicha san chen berkeley"
+          ],
+          "note": "Bancroft/Berkeley Way; 'Michelin' boba",
+          "source": "https://www.dailycal.org/lifestyle/local_guides/berkeley-s-best-boba-on-a-budget/article_28133e4e-dc2f-4f9e-9706-18a504e102e3.html"
+        },
+        {
+          "name": "Brewed Awakening",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "brewed awakening berkeley",
+            "brewed"
+          ],
+          "note": "Northside (Euclid) study cafe",
+          "source": "https://www.rajproperties.com/blog/best-coffee-shops-near-uc-berkeley/"
+        },
+        {
+          "name": "Yali's Cafe",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "yalis",
+            "yali's",
+            "yali",
+            "yalis cafe"
+          ],
+          "note": "Stanley/Qualcomm Hall campus cafes plus Oxford/Durant",
+          "source": "https://joe.coffee/locations/ca/berkeley/"
+        },
+        {
+          "name": "Great China",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "great china restaurant",
+            "great china berkeley"
+          ],
+          "note": "Downtown; famous Peking duck",
+          "source": "https://www.tripadvisor.com/Restaurants-g32066-Berkeley_California.html"
+        },
+        {
+          "name": "Smokehouse",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "smokehouse berkeley",
+            "the smokehouse"
+          ],
+          "note": "3115 Telegraph at Woolsey; open to midnight Fri/Sat",
+          "source": "https://www.kqed.org/arts/13985780/smokehouse-berkeley-late-night-burgers-hot-dogs-shakes"
+        },
+        {
+          "name": "Insomnia Cookies",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "insomnia",
+            "insomnia cookie"
+          ],
+          "note": "2580 Bancroft; open to 1-3am",
+          "source": "https://reviews.birdeye.com/insomnia-cookies-173504820026095"
+        },
+        {
+          "name": "Impression of Lanzhou",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "lanzhou",
+            "impression lanzhou"
+          ],
+          "note": "Hand-pulled beef noodles",
+          "source": "https://www.berkeleyside.org/2026/09/02/where-to-eat-if-you-are-new-to-berkeley"
+        },
+        {
+          "name": "Bongo Burger",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "bongo",
+            "bongo burgers"
+          ],
+          "note": "2154 Center St; 50-year Persian-ish burger joint",
+          "source": "https://visitberkeley.com/directory/bongo-burger"
+        },
+        {
+          "name": "Ippuku",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "ippuku berkeley"
+          ],
+          "note": "Downtown yakitori/izakaya",
+          "source": "https://www.restaurantji.com/ca/berkeley/"
+        },
+        {
+          "name": "Iyasare",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "iyasare berkeley"
+          ],
+          "note": "Fourth Street Japanese",
+          "source": "https://www.tripadvisor.com/Restaurants-g32066-Berkeley_California.html"
+        },
+        {
+          "name": "Rose Pizzeria",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "rose pizza",
+            "rose pizzeria berkeley"
+          ],
+          "note": "Downtown",
+          "source": "https://www.yelp.com/search?find_desc=Pizza&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Gioia Pizzeria",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "gioia",
+            "gioia pizza"
+          ],
+          "note": "North Berkeley (Hopkins St)",
+          "source": "https://www.yelp.com/search?find_desc=Pizza&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Lucia's",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "lucias",
+            "lucia's berkeley",
+            "lucias pizzeria"
+          ],
+          "note": "Downtown/ South Berkeley wood-fired pizza",
+          "source": "https://www.yelp.com/search?find_desc=Pizza&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Northside Cafe",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "northside cafe berkeley"
+          ],
+          "note": "1878 Euclid brunch",
+          "source": "https://spoonuniversity.com/lifestyle/spoons-guide-northside"
+        },
+        {
+          "name": "Mind Coffee",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "mind coffee berkeley",
+            "mind cafe"
+          ],
+          "note": "1816 Euclid; nonprofit employing refugees",
+          "source": "https://mycoffeeexplorer.com/guides/berkeley"
+        },
+        {
+          "name": "Elaichi Co.",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "elaichi",
+            "elaichi co",
+            "elaichi company",
+            "elaichi coffee"
+          ],
+          "note": "Bancroft cardamom cafe",
+          "source": "https://mycoffeeexplorer.com/guides/berkeley"
+        },
+        {
+          "name": "Almare Gelato Italiano",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "almare",
+            "almare gelato"
+          ],
+          "note": "Downtown; open to 11pm",
+          "source": "https://www.yelp.com/search?cflt=desserts&find_loc=Downtown+Berkeley%2C+Berkeley%2C+CA+94704"
+        },
+        {
+          "name": "Humphry Slocombe",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "humphry slocombe berkeley",
+            "humphrey slocombe",
+            "humphrys"
+          ],
+          "note": "2948 College Ave (Elmwood), in the old Ici space",
+          "source": "https://www.tripadvisor.com/Restaurants-g32066-zfd9899-Berkeley_California-Ice_Cream.html"
+        },
+        {
+          "name": "Third Culture Bakery",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "third culture",
+            "mochi muffin place"
+          ],
+          "note": "West Berkeley; mochi muffins",
+          "source": "https://www.yelp.com/search?cflt=desserts&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Masse's Pastries",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "masses",
+            "masse's",
+            "masses pastries"
+          ],
+          "note": "North Shattuck patisserie",
+          "source": "https://www.yelp.com/search?cflt=desserts&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Campus Burgers",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "campus burger"
+          ],
+          "note": "Telegraph; Yelp lists open to 2am",
+          "source": "https://www.yelp.com/search?find_desc=Restaurants+Open+Late&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704"
+        },
+        {
+          "name": "Sheng Kee Bakery",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "sheng kee",
+            "sheng kee berkeley"
+          ],
+          "note": "Telegraph bakery; cheap milk tea with free add-ons",
+          "source": "https://www.dailycal.org/lifestyle/local_guides/berkeley-s-best-boba-on-a-budget/article_28133e4e-dc2f-4f9e-9706-18a504e102e3.html"
+        },
+        {
+          "name": "La Val's Pizza",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "la vals",
+            "lavals",
+            "la val's",
+            "la val's pizza"
+          ],
+          "note": "1834 Euclid since 1955; basement theater. Status listings mixed; re-verify",
+          "source": "https://menupages.com/la-vals-pizza/1834-euclid-ave-berkeley"
+        },
+        {
+          "name": "Pin Rice",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "pin rice berkeley",
+            "rice dynasty"
+          ],
+          "note": "2428 Telegraph; Noodle Dynasty team, opened fall 2026",
+          "source": "https://richmondside.org/2026/10/13/top-dog-cere-buenos-aires-world-hoagies-delage-upstairs-open/"
+        },
+        {
+          "name": "Hoagie's World of Hoagies",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "hoagies world of hoagies",
+            "world of hoagies",
+            "hoagie's"
+          ],
+          "note": "2618 Telegraph; opened Sept 2026 in old Kuboba Spot",
+          "source": "https://richmondside.org/2026/10/13/top-dog-cere-buenos-aires-world-hoagies-delage-upstairs-open/"
+        },
+        {
+          "name": "Kash Cafe",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "kash",
+            "kash cafe berkeley"
+          ],
+          "note": "2482 Bancroft; South Asian cafe, opened Sept 2026",
+          "source": "https://richmondside.org/2026/10/13/top-dog-cere-buenos-aires-world-hoagies-delage-upstairs-open/"
+        },
+        {
+          "name": "El Talpense",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "talpense"
+          ],
+          "note": "1841 Euclid; Northside Mexican (source is 2023 list; re-verify)",
+          "source": "https://www.law.berkeley.edu/wp-content/uploads/archive/2023/08/places-to-eat-2023.pdf"
+        },
+        {
+          "name": "Homemade Cafe",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "homemade"
+          ],
+          "note": "Sacramento St breakfast; closed Jan 2024, reopened Feb 2025 with limited menu",
+          "source": "https://en.wikipedia.org/wiki/Homemade_Cafe"
+        },
+        {
+          "name": "Nonos Doughnuts",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "nonos",
+            "nono's",
+            "nonos donuts"
+          ],
+          "note": "Filipino doughnut chain's US debut, opened Dec 2026",
+          "source": "https://www.berkeleyside.org/2026/12/04/nonos-doughnuts-eggys-burger-fix-chix-wagyu-open"
+        },
+        {
+          "name": "Emilia's Pizzeria",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "emilias",
+            "emilia's"
+          ],
+          "note": "South Berkeley tiny NY-style shop; 4.6 Yelp",
+          "source": "https://www.yelp.com/search?find_desc=Pizza&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "State Flour Pizza",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "state flour"
+          ],
+          "note": "4.8 Yelp on small review count",
+          "source": "https://www.yelp.com/search?find_desc=Pizza&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Wat Mongkolratanaram Sunday Thai brunch",
+          "tier": "One in a Krillion",
+          "points": 100,
+          "aliases": [
+            "thai temple",
+            "thai temple brunch",
+            "wat mongkolratanaram",
+            "wat mongkol",
+            "berkeley thai temple"
+          ],
+          "note": "Russell St Buddhist temple's Sunday food court; pay in tokens",
+          "source": "https://www.berkeleyside.org/2026/09/02/where-to-eat-if-you-are-new-to-berkeley"
+        }
+      ],
+      "rejected": []
+    },
+    "food-berkeley-restaurant": {
+      "text": "Name a Berkeley restaurant",
+      "strategy": "Sit-down or full-meal places (boba/dessert-only shops excluded). Plankton = Chez Panisse, Cheese Board, Top Dog, Sliver. Schooler = established Downtown/Southside/Gourmet Ghetto names a regular student eats at. Rare = foodie/destination or off-route (Fourth St, Solano, Elmwood). Deep Cut = 2026 openings or tiny Northside/old-timer spots. Too Clever = dining halls. One in a Krillion = Thai temple Sunday food court.",
+      "answers": [
+        {
+          "name": "Chez Panisse",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "chez panisse cafe",
+            "chez",
+            "alice waters restaurant",
+            "chez panisse restaurant"
+          ],
+          "note": "Alice Waters' Gourmet Ghetto landmark",
+          "source": "https://www.chezpanisse.com/"
+        },
+        {
+          "name": "Cheese Board Pizza",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "cheeseboard",
+            "cheese board",
+            "cheese board collective",
+            "cheeseboard pizza",
+            "cheese board pizza collective",
+            "the cheese board"
+          ],
+          "note": "Gourmet Ghetto co-op; one veggie pizza a day; ~6.2k Yelp reviews",
+          "source": "https://cheeseboardcollective.coop/"
+        },
+        {
+          "name": "Top Dog",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "topdog",
+            "top dog berkeley",
+            "top dog hot dogs"
+          ],
+          "note": "Durant Ave original; new downtown outpost inside The BreakRoom (2026); Center St closed 2024",
+          "source": "https://richmondside.org/2026/10/13/top-dog-cere-buenos-aires-world-hoagies-delage-upstairs-open/"
+        },
+        {
+          "name": "Sliver Pizzeria",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "sliver",
+            "sliver pizza"
+          ],
+          "note": "Telegraph location closed Oct 2026; downtown (Center St) location still open",
+          "source": "https://www.berkeleyside.org/2026/11/09/nabolom-sliver-elis-mile-high-oeste-oh-g-admiral-maltings-close"
+        },
+        {
+          "name": "Artichoke Basille's Pizza",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "artichoke",
+            "artichoke pizza",
+            "artichoke basilles",
+            "artichoke basille's"
+          ],
+          "note": "2590 Durant Ave; giant slices, open late",
+          "source": "https://order.online/store/-991957/"
+        },
+        {
+          "name": "Crossroads",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "crossroads dining hall",
+            "xroads"
+          ],
+          "note": "Dining hall",
+          "source": "https://dining.berkeley.edu/"
+        },
+        {
+          "name": "Cafe 3",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "cafe three",
+            "c3"
+          ],
+          "note": "Dining hall",
+          "source": "https://dining.berkeley.edu/"
+        },
+        {
+          "name": "Saul's Restaurant & Delicatessen",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "sauls",
+            "saul's",
+            "sauls deli",
+            "saul's deli"
+          ],
+          "note": "Gourmet Ghetto Jewish deli",
+          "source": "https://www.berkeleyside.org/2026/09/02/where-to-eat-if-you-are-new-to-berkeley"
+        },
+        {
+          "name": "Comal",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "comal berkeley"
+          ],
+          "note": "Downtown Oaxacan-inspired Mexican",
+          "source": "https://restaurantsforkings.com/city/berkeley/"
+        },
+        {
+          "name": "Jupiter",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "jupiter berkeley",
+            "jupiter beer garden"
+          ],
+          "note": "Downtown beer garden + pizza",
+          "source": "https://www.yelp.com/search?find_desc=Pizza&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Imm Thai Street Food",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "imm thai",
+            "imm"
+          ],
+          "note": "Thai near campus (Euclid)",
+          "source": "https://www.berkeleyside.org/2026/09/02/where-to-eat-if-you-are-new-to-berkeley"
+        },
+        {
+          "name": "Noodle Dynasty",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "noodle dynasty berkeley"
+          ],
+          "note": "Telegraph hand-pulled noodles; same team opened Pin Rice",
+          "source": "https://richmondside.org/2026/10/13/top-dog-cere-buenos-aires-world-hoagies-delage-upstairs-open/"
+        },
+        {
+          "name": "Gypsy's Trattoria Italiana",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "gypsys",
+            "gypsy's",
+            "gypsy's trattoria",
+            "gypsies"
+          ],
+          "note": "2519 Durant; cheap pasta, listed open to midnight. Some listings conflicting; re-verify periodically",
+          "source": "https://visitberkeley.com/directory/gypsys-trattoria-italiano"
+        },
+        {
+          "name": "Tacos Sinaloa",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "sinaloa",
+            "taqueria sinaloa",
+            "tacos sinaloa berkeley"
+          ],
+          "note": "2384 Telegraph; open to midnight most nights",
+          "source": "https://www.berkeleyside.org/2026/09/02/where-to-eat-if-you-are-new-to-berkeley"
+        },
+        {
+          "name": "Great China",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "great china restaurant",
+            "great china berkeley"
+          ],
+          "note": "Downtown; famous Peking duck",
+          "source": "https://www.tripadvisor.com/Restaurants-g32066-Berkeley_California.html"
+        },
+        {
+          "name": "Zachary's Chicago Pizza",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "zacharys",
+            "zachary's",
+            "zachary's pizza",
+            "zacharys pizza"
+          ],
+          "note": "1853 Solano Ave (North Berkeley); famous deep dish",
+          "source": "https://www.visitberkeley.com/directory/zacharys-chicago-pizza"
+        },
+        {
+          "name": "Blondie's Pizza",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "blondies",
+            "blondie's",
+            "blondies pizza"
+          ],
+          "note": "2340 Telegraph; listed open to 1am (3am Fri/Sat)",
+          "source": "https://joinpearl.co/restaurants/berkeley/blondie-s-pizza"
+        },
+        {
+          "name": "Smokehouse",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "smokehouse berkeley",
+            "the smokehouse"
+          ],
+          "note": "3115 Telegraph at Woolsey; open to midnight Fri/Sat",
+          "source": "https://www.kqed.org/arts/13985780/smokehouse-berkeley-late-night-burgers-hot-dogs-shakes"
+        },
+        {
+          "name": "Impression of Lanzhou",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "lanzhou",
+            "impression lanzhou"
+          ],
+          "note": "Hand-pulled beef noodles",
+          "source": "https://www.berkeleyside.org/2026/09/02/where-to-eat-if-you-are-new-to-berkeley"
+        },
+        {
+          "name": "Bongo Burger",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "bongo",
+            "bongo burgers"
+          ],
+          "note": "2154 Center St; 50-year Persian-ish burger joint",
+          "source": "https://visitberkeley.com/directory/bongo-burger"
+        },
+        {
+          "name": "Ippuku",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "ippuku berkeley"
+          ],
+          "note": "Downtown yakitori/izakaya",
+          "source": "https://www.restaurantji.com/ca/berkeley/"
+        },
+        {
+          "name": "Iyasare",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "iyasare berkeley"
+          ],
+          "note": "Fourth Street Japanese",
+          "source": "https://www.tripadvisor.com/Restaurants-g32066-Berkeley_California.html"
+        },
+        {
+          "name": "Rose Pizzeria",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "rose pizza",
+            "rose pizzeria berkeley"
+          ],
+          "note": "Downtown",
+          "source": "https://www.yelp.com/search?find_desc=Pizza&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Gioia Pizzeria",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "gioia",
+            "gioia pizza"
+          ],
+          "note": "North Berkeley (Hopkins St)",
+          "source": "https://www.yelp.com/search?find_desc=Pizza&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Lucia's",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "lucias",
+            "lucia's berkeley",
+            "lucias pizzeria"
+          ],
+          "note": "Downtown/ South Berkeley wood-fired pizza",
+          "source": "https://www.yelp.com/search?find_desc=Pizza&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Northside Cafe",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "northside cafe berkeley"
+          ],
+          "note": "1878 Euclid brunch",
+          "source": "https://spoonuniversity.com/lifestyle/spoons-guide-northside"
+        },
+        {
+          "name": "La Val's Pizza",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "la vals",
+            "lavals",
+            "la val's",
+            "la val's pizza"
+          ],
+          "note": "1834 Euclid since 1955; basement theater. Status listings mixed; re-verify",
+          "source": "https://menupages.com/la-vals-pizza/1834-euclid-ave-berkeley"
+        },
+        {
+          "name": "Campus Burgers",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "campus burger"
+          ],
+          "note": "Telegraph; Yelp lists open to 2am",
+          "source": "https://www.yelp.com/search?find_desc=Restaurants+Open+Late&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704"
+        },
+        {
+          "name": "Pin Rice",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "pin rice berkeley",
+            "rice dynasty"
+          ],
+          "note": "2428 Telegraph; Noodle Dynasty team, opened fall 2026",
+          "source": "https://richmondside.org/2026/10/13/top-dog-cere-buenos-aires-world-hoagies-delage-upstairs-open/"
+        },
+        {
+          "name": "Hoagie's World of Hoagies",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "hoagies world of hoagies",
+            "world of hoagies",
+            "hoagie's"
+          ],
+          "note": "2618 Telegraph; opened Sept 2026 in old Kuboba Spot",
+          "source": "https://richmondside.org/2026/10/13/top-dog-cere-buenos-aires-world-hoagies-delage-upstairs-open/"
+        },
+        {
+          "name": "El Talpense",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "talpense"
+          ],
+          "note": "1841 Euclid; Northside Mexican (source is 2023 list; re-verify)",
+          "source": "https://www.law.berkeley.edu/wp-content/uploads/archive/2023/08/places-to-eat-2023.pdf"
+        },
+        {
+          "name": "Homemade Cafe",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "homemade"
+          ],
+          "note": "Sacramento St breakfast; closed Jan 2024, reopened Feb 2025 with limited menu",
+          "source": "https://en.wikipedia.org/wiki/Homemade_Cafe"
+        },
+        {
+          "name": "Emilia's Pizzeria",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "emilias",
+            "emilia's"
+          ],
+          "note": "South Berkeley tiny NY-style shop; 4.6 Yelp",
+          "source": "https://www.yelp.com/search?find_desc=Pizza&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Pizzeria da Laura",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "da laura",
+            "pizzeria da laura berkeley"
+          ],
+          "note": "Downtown; Neapolitan",
+          "source": "https://www.yelp.com/search?find_desc=Pizza&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Wat Mongkolratanaram Sunday Thai brunch",
+          "tier": "One in a Krillion",
+          "points": 100,
+          "aliases": [
+            "thai temple",
+            "thai temple brunch",
+            "wat mongkolratanaram",
+            "wat mongkol",
+            "berkeley thai temple"
+          ],
+          "note": "Russell St Buddhist temple's Sunday food court; pay in tokens",
+          "source": "https://www.berkeleyside.org/2026/09/02/where-to-eat-if-you-are-new-to-berkeley"
+        }
+      ],
+      "rejected": []
+    },
+    "food-berkeley-boba-spot": {
+      "text": "Name a Berkeley boba spot",
+      "strategy": "Small universe (~20). Plankton = Telegraph/downtown boba everyone names (TP Tea, Asha, Sharetea, Yifang). Schooler = other well-reviewed chains near campus. Rare = shops off the Telegraph core or in North Berkeley. Deep Cut = on-campus or non-boba-first places that serve it. Too Clever = Boba Ninja (wings joint with boba in the name). One in a Krillion = Sheng Kee Bakery (bakery milk tea with free toppings).",
+      "answers": [
+        {
+          "name": "TP Tea",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "tptea",
+            "tp tea berkeley",
+            "tea pot tea"
+          ],
+          "note": "Telegraph; Daily Cal budget pick (Apr 2026)",
+          "source": "https://www.dailycal.org/lifestyle/local_guides/berkeley-s-best-boba-on-a-budget/article_28133e4e-dc2f-4f9e-9706-18a504e102e3.html"
+        },
+        {
+          "name": "Asha Tea House",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "asha",
+            "asha tea",
+            "asha teahouse"
+          ],
+          "note": "2086 University Ave, downtown",
+          "source": "https://www.downtownberkeley.com/bizdirectory/asha-tea-house/"
+        },
+        {
+          "name": "Sharetea",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "share tea"
+          ],
+          "note": "Telegraph",
+          "source": "https://www.dailycal.org/lifestyle/local_guides/berkeley-s-best-boba-on-a-budget/article_28133e4e-dc2f-4f9e-9706-18a504e102e3.html"
+        },
+        {
+          "name": "Yifang Taiwan Fruit Tea",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "yifang",
+            "yi fang",
+            "yi fang fruit tea"
+          ],
+          "note": "Bancroft",
+          "source": "https://www.dailycal.org/lifestyle/local_guides/berkeley-s-best-boba-on-a-budget/article_28133e4e-dc2f-4f9e-9706-18a504e102e3.html"
+        },
+        {
+          "name": "Boba Ninja",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "boba ninja berkeley"
+          ],
+          "note": "2519B Durant; wings + boba, open to ~1am",
+          "source": "https://www.yelp.com/biz/boba-ninja-berkeley"
+        },
+        {
+          "name": "Chicha San Chen",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "chicha",
+            "chicha san chen berkeley"
+          ],
+          "note": "Bancroft/Berkeley Way; 'Michelin' boba",
+          "source": "https://www.dailycal.org/lifestyle/local_guides/berkeley-s-best-boba-on-a-budget/article_28133e4e-dc2f-4f9e-9706-18a504e102e3.html"
+        },
+        {
+          "name": "Heytea",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "hey tea",
+            "heytea berkeley"
+          ],
+          "note": "Shattuck; frequent BOGO",
+          "source": "https://www.dailycal.org/lifestyle/local_guides/berkeley-s-best-boba-on-a-budget/article_28133e4e-dc2f-4f9e-9706-18a504e102e3.html"
+        },
+        {
+          "name": "Purple Kow",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "purple cow",
+            "purplekow"
+          ],
+          "note": "Telegraph-area boba",
+          "source": "https://www.yelp.com/search?find_desc=Boba&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704"
+        },
+        {
+          "name": "Plentea",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "plen tea"
+          ],
+          "note": "Telegraph-area boba",
+          "source": "https://www.yelp.com/search?find_desc=Boba&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704"
+        },
+        {
+          "name": "Sweetheart Cafe",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "sweetheart",
+            "sweet heart cafe"
+          ],
+          "note": "Telegraph-area boba",
+          "source": "https://www.yelp.com/search?find_desc=Boba&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704"
+        },
+        {
+          "name": "Tibear",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "tibear tea",
+            "ti bear"
+          ],
+          "note": "Downtown boba",
+          "source": "https://www.yelp.com/search?find_desc=Boba&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704"
+        },
+        {
+          "name": "Cha Thai Tea",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "cha thai",
+            "chathai"
+          ],
+          "note": "Gourmet Ghetto Thai tea (4.7 Yelp)",
+          "source": "https://www.yelp.com/search?find_desc=Boba&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704"
+        },
+        {
+          "name": "Ceré Tea",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "cere tea",
+            "cere"
+          ],
+          "note": "2106 Shattuck; matcha/ube drinks in former Happy Lemon (opened 2026)",
+          "source": "https://richmondside.org/2026/10/13/top-dog-cere-buenos-aires-world-hoagies-delage-upstairs-open/"
+        },
+        {
+          "name": "Cafe Think (Ladle and Leaf)",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "cafe think",
+            "ladle and leaf",
+            "haas cafe"
+          ],
+          "note": "Inside Haas School of Business; recently added boba",
+          "source": "https://www.dailycal.org/lifestyle/local_guides/berkeley-s-best-boba-on-a-budget/article_28133e4e-dc2f-4f9e-9706-18a504e102e3.html"
+        },
+        {
+          "name": "Sheng Kee Bakery",
+          "tier": "One in a Krillion",
+          "points": 100,
+          "aliases": [
+            "sheng kee",
+            "sheng kee berkeley"
+          ],
+          "note": "Telegraph bakery; cheap milk tea with free add-ons",
+          "source": "https://www.dailycal.org/lifestyle/local_guides/berkeley-s-best-boba-on-a-budget/article_28133e4e-dc2f-4f9e-9706-18a504e102e3.html"
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Kuboba Spot",
+          "reason": "closed June 2026 (now Hoagie's World of Hoagies)"
+        },
+        {
+          "name": "Pink Cloud Tea & More",
+          "reason": "closed spring 2026"
+        },
+        {
+          "name": "Happy Lemon",
+          "reason": "Shattuck location replaced by Ceré Tea (2026)"
+        },
+        {
+          "name": "Vietnam House",
+          "reason": "closed Feb 2026"
+        },
+        {
+          "name": "Boba Guys",
+          "reason": "no current Berkeley location found"
+        }
+      ]
+    },
+    "food-berkeley-coffee-shop": {
+      "text": "Name a Berkeley coffee shop",
+      "strategy": "Plankton = Strada, Yali's, Blue Bottle (the near-campus defaults). Schooler = well-known study cafes (Brewed Awakening, Mind, Elaichi, 1951, Victory Point). Rare = roasters and cafes off the student routes. Deep Cut = new 2026 cafes and building cafes. Too Clever = Peet's ('it was founded in Berkeley!') and Philz. No One in a Krillion — nothing both obscure and fun enough.",
+      "answers": [
+        {
+          "name": "Caffe Strada",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "strada",
+            "cafe strada",
+            "caffè strada"
+          ],
+          "note": "College & Bancroft patio",
+          "source": "https://www.rajproperties.com/blog/best-coffee-shops-near-uc-berkeley/"
+        },
+        {
+          "name": "Yali's Cafe",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "yalis",
+            "yali's",
+            "yali",
+            "yalis cafe"
+          ],
+          "note": "Stanley/Qualcomm Hall campus cafes plus Oxford/Durant",
+          "source": "https://joe.coffee/locations/ca/berkeley/"
+        },
+        {
+          "name": "Blue Bottle Coffee",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "blue bottle",
+            "blue bottle berkeley"
+          ],
+          "note": "Downtown (2118 University) closing Dec 31, 2026; Morse cafe closed Sept 2026 — drop after Dec 2026",
+          "source": "https://www.berkeleyside.org/2026/12/03/blue-bottle-downtown-berkeley-closing-union-dispute"
+        },
+        {
+          "name": "Peet's Coffee",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "peets",
+            "peet's",
+            "peets coffee",
+            "peet's vine and walnut"
+          ],
+          "note": "Founded at Vine & Walnut in 1966 — the 'Berkeley original' pick; Telegraph/Dwight store closed Jan 2026",
+          "source": "https://www.peets.com/"
+        },
+        {
+          "name": "Philz Coffee",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "philz",
+            "philz berkeley"
+          ],
+          "note": "Only Berkeley Philz is 1313 Ninth St (West Berkeley); Shattuck store closed years ago",
+          "source": "https://joe.coffee/locations/ca/berkeley/philz-coffee-berkeley-1e2d338e-2319-4541-9246-cd08149adf7c/"
+        },
+        {
+          "name": "Brewed Awakening",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "brewed awakening berkeley",
+            "brewed"
+          ],
+          "note": "Northside (Euclid) study cafe",
+          "source": "https://www.rajproperties.com/blog/best-coffee-shops-near-uc-berkeley/"
+        },
+        {
+          "name": "Mind Coffee",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "mind coffee berkeley",
+            "mind cafe"
+          ],
+          "note": "1816 Euclid; nonprofit employing refugees",
+          "source": "https://mycoffeeexplorer.com/guides/berkeley"
+        },
+        {
+          "name": "Elaichi Co.",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "elaichi",
+            "elaichi co",
+            "elaichi company",
+            "elaichi coffee"
+          ],
+          "note": "Bancroft cardamom cafe",
+          "source": "https://mycoffeeexplorer.com/guides/berkeley"
+        },
+        {
+          "name": "1951 Coffee Company",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "1951 coffee",
+            "1951"
+          ],
+          "note": "Nonprofit cafe training refugees; Southside",
+          "source": "https://www.yelp.com/search?find_desc=Coffee+Houses&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Victory Point Cafe",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "victory point"
+          ],
+          "note": "Gourmet Ghetto",
+          "source": "https://www.yelp.com/search?find_desc=Coffee+Houses&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Asha Tea House",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "asha",
+            "asha tea",
+            "asha teahouse"
+          ],
+          "note": "2086 University Ave, downtown",
+          "source": "https://www.downtownberkeley.com/bizdirectory/asha-tea-house/"
+        },
+        {
+          "name": "MY Coffee Roastery",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "my coffee roastery",
+            "my coffee"
+          ],
+          "note": "Berkeley roastery",
+          "source": "https://www.yelp.com/search?find_desc=Coffee+Houses&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Jaffa Coffee Roasters",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "jaffa",
+            "jaffa coffee"
+          ],
+          "note": "4.7 Yelp",
+          "source": "https://www.yelp.com/search?find_desc=Coffee+Houses&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Binge Coffee House",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "binge",
+            "binge coffee"
+          ],
+          "note": "Berkeley coffee house",
+          "source": "https://www.yelp.com/search?find_desc=Coffee+Houses&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Northside Cafe",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "northside cafe berkeley"
+          ],
+          "note": "1878 Euclid brunch",
+          "source": "https://spoonuniversity.com/lifestyle/spoons-guide-northside"
+        },
+        {
+          "name": "Kash Cafe",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "kash",
+            "kash cafe berkeley"
+          ],
+          "note": "2482 Bancroft; South Asian cafe, opened Sept 2026",
+          "source": "https://richmondside.org/2026/10/13/top-dog-cere-buenos-aires-world-hoagies-delage-upstairs-open/"
+        },
+        {
+          "name": "Cafe Think (Ladle and Leaf)",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "cafe think",
+            "ladle and leaf",
+            "haas cafe"
+          ],
+          "note": "Inside Haas School of Business; recently added boba",
+          "source": "https://www.dailycal.org/lifestyle/local_guides/berkeley-s-best-boba-on-a-budget/article_28133e4e-dc2f-4f9e-9706-18a504e102e3.html"
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Caffe Mediterraneum",
+          "reason": "closed 2016/17"
+        },
+        {
+          "name": "Musical Offering",
+          "reason": "closed Nov 2024"
+        },
+        {
+          "name": "Guerilla Cafe",
+          "reason": "closed Dec 2025"
+        },
+        {
+          "name": "Delah Coffee",
+          "reason": "Euclid cafe closed Jan 2026"
+        },
+        {
+          "name": "Cabañas Cafe",
+          "reason": "closed 2024"
+        },
+        {
+          "name": "Milyar Cafe",
+          "reason": "closed June 2026"
+        },
+        {
+          "name": "Zing Cafe",
+          "reason": "closed July 2026"
+        },
+        {
+          "name": "Philz (Shattuck)",
+          "reason": "Shattuck store closed; only Ninth St remains (listed as Philz)"
+        }
+      ]
+    },
+    "food-berkeley-late-night-food-spot": {
+      "text": "Name a Berkeley late night food spot",
+      "strategy": "Must be listed open past ~11pm. Plankton = Top Dog, King Pin, Artichoke (the 1am Southside reflexes). Schooler = other Telegraph/Durant spots open to midnight+. Rare = places whose late hours only regulars know. Deep Cut = dessert spots open till 11-11:30. Too Clever = Insomnia Cookies (chain everyone thinks is a sneaky pick). No One in a Krillion.",
+      "answers": [
+        {
+          "name": "Top Dog",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "topdog",
+            "top dog berkeley",
+            "top dog hot dogs"
+          ],
+          "note": "Durant Ave original; new downtown outpost inside The BreakRoom (2026); Center St closed 2024",
+          "source": "https://richmondside.org/2026/10/13/top-dog-cere-buenos-aires-world-hoagies-delage-upstairs-open/"
+        },
+        {
+          "name": "King Pin Donuts",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "kingpin",
+            "kingpin donuts",
+            "king pin",
+            "king pin donut",
+            "kingpin donut"
+          ],
+          "note": "2521 Durant Ave; open ~7am-2/3am",
+          "source": "https://bartable.bart.gov/node/107906"
+        },
+        {
+          "name": "Artichoke Basille's Pizza",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "artichoke",
+            "artichoke pizza",
+            "artichoke basilles",
+            "artichoke basille's"
+          ],
+          "note": "2590 Durant Ave; giant slices, open late",
+          "source": "https://order.online/store/-991957/"
+        },
+        {
+          "name": "Insomnia Cookies",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "insomnia",
+            "insomnia cookie"
+          ],
+          "note": "2580 Bancroft; open to 1-3am",
+          "source": "https://reviews.birdeye.com/insomnia-cookies-173504820026095"
+        },
+        {
+          "name": "Blondie's Pizza",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "blondies",
+            "blondie's",
+            "blondies pizza"
+          ],
+          "note": "2340 Telegraph; listed open to 1am (3am Fri/Sat)",
+          "source": "https://joinpearl.co/restaurants/berkeley/blondie-s-pizza"
+        },
+        {
+          "name": "Tacos Sinaloa",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "sinaloa",
+            "taqueria sinaloa",
+            "tacos sinaloa berkeley"
+          ],
+          "note": "2384 Telegraph; open to midnight most nights",
+          "source": "https://www.berkeleyside.org/2026/09/02/where-to-eat-if-you-are-new-to-berkeley"
+        },
+        {
+          "name": "Boba Ninja",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "boba ninja berkeley"
+          ],
+          "note": "2519B Durant; wings + boba, open to ~1am",
+          "source": "https://www.yelp.com/biz/boba-ninja-berkeley"
+        },
+        {
+          "name": "Gypsy's Trattoria Italiana",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "gypsys",
+            "gypsy's",
+            "gypsy's trattoria",
+            "gypsies"
+          ],
+          "note": "2519 Durant; cheap pasta, listed open to midnight. Some listings conflicting; re-verify periodically",
+          "source": "https://visitberkeley.com/directory/gypsys-trattoria-italiano"
+        },
+        {
+          "name": "Campus Burgers",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "campus burger"
+          ],
+          "note": "Telegraph; Yelp lists open to 2am",
+          "source": "https://www.yelp.com/search?find_desc=Restaurants+Open+Late&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704"
+        },
+        {
+          "name": "Smokehouse",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "smokehouse berkeley",
+            "the smokehouse"
+          ],
+          "note": "3115 Telegraph at Woolsey; open to midnight Fri/Sat",
+          "source": "https://www.kqed.org/arts/13985780/smokehouse-berkeley-late-night-burgers-hot-dogs-shakes"
+        },
+        {
+          "name": "Little Gem Belgian Waffles",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "little gem",
+            "little gem waffles",
+            "little gem belgian waffles"
+          ],
+          "note": "Telegraph outdoor waffle window; listed open to midnight",
+          "source": "https://www.tripadvisor.com/Restaurants-g32066-zfd9899-Berkeley_California-Ice_Cream.html"
+        },
+        {
+          "name": "IB's Hoagies",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "ibs",
+            "ib's",
+            "ibs hoagies"
+          ],
+          "note": "Telegraph hoagies; Yelp lists open to midnight",
+          "source": "https://www.yelp.com/search?find_desc=Restaurants+Open+Late&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704"
+        },
+        {
+          "name": "KoStop",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "ko stop",
+            "kostop berkeley"
+          ],
+          "note": "Korean fast food; Yelp lists open to midnight",
+          "source": "https://www.yelp.com/search?find_desc=Restaurants+Open+Late&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704"
+        },
+        {
+          "name": "Almare Gelato Italiano",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "almare",
+            "almare gelato"
+          ],
+          "note": "Downtown; open to 11pm",
+          "source": "https://www.yelp.com/search?cflt=desserts&find_loc=Downtown+Berkeley%2C+Berkeley%2C+CA+94704"
+        },
+        {
+          "name": "Yogurt Park",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "yogurt park berkeley",
+            "yogurtpark"
+          ],
+          "note": "2433 Durant; open until ~11-11:30pm",
+          "source": "https://www.mapquest.com/us/california/yogurt-park-11931455"
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Sliver (Telegraph)",
+          "reason": "Telegraph location closed Oct 2026; downtown closes earlier"
+        },
+        {
+          "name": "Seniore's Pizza",
+          "reason": "Durant location closed Oct 2026"
+        },
+        {
+          "name": "Fat Slice",
+          "reason": "closed 2019"
+        },
+        {
+          "name": "Blake's on Telegraph",
+          "reason": "closed"
+        }
+      ]
+    },
+    "food-berkeley-pizza-spot": {
+      "text": "Name a Berkeley pizza spot",
+      "strategy": "Plankton = Cheese Board, Sliver, Artichoke. Schooler = Blondie's, Zachary's, Jupiter, Gioia, Rose, La Val's. Rare = foodie/downtown Neapolitan and neighborhood spots. Deep Cut = tiny or low-review places. Too Clever = Chez Panisse (the upstairs Café does pizza — the 'gotcha' pick). No One in a Krillion.",
+      "answers": [
+        {
+          "name": "Cheese Board Pizza",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "cheeseboard",
+            "cheese board",
+            "cheese board collective",
+            "cheeseboard pizza",
+            "cheese board pizza collective",
+            "the cheese board"
+          ],
+          "note": "Gourmet Ghetto co-op; one veggie pizza a day; ~6.2k Yelp reviews",
+          "source": "https://cheeseboardcollective.coop/"
+        },
+        {
+          "name": "Sliver Pizzeria",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "sliver",
+            "sliver pizza"
+          ],
+          "note": "Telegraph location closed Oct 2026; downtown (Center St) location still open",
+          "source": "https://www.berkeleyside.org/2026/11/09/nabolom-sliver-elis-mile-high-oeste-oh-g-admiral-maltings-close"
+        },
+        {
+          "name": "Artichoke Basille's Pizza",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "artichoke",
+            "artichoke pizza",
+            "artichoke basilles",
+            "artichoke basille's"
+          ],
+          "note": "2590 Durant Ave; giant slices, open late",
+          "source": "https://order.online/store/-991957/"
+        },
+        {
+          "name": "Blondie's Pizza",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "blondies",
+            "blondie's",
+            "blondies pizza"
+          ],
+          "note": "2340 Telegraph; listed open to 1am (3am Fri/Sat)",
+          "source": "https://joinpearl.co/restaurants/berkeley/blondie-s-pizza"
+        },
+        {
+          "name": "Zachary's Chicago Pizza",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "zacharys",
+            "zachary's",
+            "zachary's pizza",
+            "zacharys pizza"
+          ],
+          "note": "1853 Solano Ave (North Berkeley); famous deep dish",
+          "source": "https://www.visitberkeley.com/directory/zacharys-chicago-pizza"
+        },
+        {
+          "name": "Jupiter",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "jupiter berkeley",
+            "jupiter beer garden"
+          ],
+          "note": "Downtown beer garden + pizza",
+          "source": "https://www.yelp.com/search?find_desc=Pizza&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Gioia Pizzeria",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "gioia",
+            "gioia pizza"
+          ],
+          "note": "North Berkeley (Hopkins St)",
+          "source": "https://www.yelp.com/search?find_desc=Pizza&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Rose Pizzeria",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "rose pizza",
+            "rose pizzeria berkeley"
+          ],
+          "note": "Downtown",
+          "source": "https://www.yelp.com/search?find_desc=Pizza&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "La Val's Pizza",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "la vals",
+            "lavals",
+            "la val's",
+            "la val's pizza"
+          ],
+          "note": "1834 Euclid since 1955; basement theater. Status listings mixed; re-verify",
+          "source": "https://menupages.com/la-vals-pizza/1834-euclid-ave-berkeley"
+        },
+        {
+          "name": "Pizzeria da Laura",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "da laura",
+            "pizzeria da laura berkeley"
+          ],
+          "note": "Downtown; Neapolitan",
+          "source": "https://www.yelp.com/search?find_desc=Pizza&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Lucia's",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "lucias",
+            "lucia's berkeley",
+            "lucias pizzeria"
+          ],
+          "note": "Downtown/ South Berkeley wood-fired pizza",
+          "source": "https://www.yelp.com/search?find_desc=Pizza&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Emilia's Pizzeria",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "emilias",
+            "emilia's"
+          ],
+          "note": "South Berkeley tiny NY-style shop; 4.6 Yelp",
+          "source": "https://www.yelp.com/search?find_desc=Pizza&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "North Beach Pizza",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "north beach pizza berkeley"
+          ],
+          "note": "Shattuck location reported open in 2026",
+          "source": "https://www.berkeleyside.org/2026/08/03/popbar-sanaa-palmetto-skula-enssaro-sweet-fingers-open"
+        },
+        {
+          "name": "Extreme Pizza",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "extreme pizza berkeley"
+          ],
+          "note": "Chain, Berkeley location",
+          "source": "https://www.yelp.com/search?find_desc=Pizza&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "State Flour Pizza",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "state flour"
+          ],
+          "note": "4.8 Yelp on small review count",
+          "source": "https://www.yelp.com/search?find_desc=Pizza&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Bigotes Pizza",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "bigotes"
+          ],
+          "note": "Small Berkeley pizza spot",
+          "source": "https://www.yelp.com/search?find_desc=Pizza&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Chez Panisse",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "chez panisse cafe",
+            "chez",
+            "alice waters restaurant",
+            "chez panisse restaurant"
+          ],
+          "note": "Chez Panisse Café (upstairs) serves wood-fired pizza — the 'gotcha' answer",
+          "source": "https://www.chezpanisse.com/"
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Nabolom Bakery & Pizzeria",
+          "reason": "closed Oct 2026"
+        },
+        {
+          "name": "Seniore's Pizza",
+          "reason": "closed Oct 2026"
+        },
+        {
+          "name": "Fat Slice",
+          "reason": "closed 2019"
+        },
+        {
+          "name": "Sliver (Telegraph)",
+          "reason": "closed Oct 2026 — answer still valid via downtown location"
+        }
+      ]
+    },
+    "food-berkeley-dessert-spot": {
+      "text": "Name a Berkeley dessert spot",
+      "strategy": "Plankton = Telegraph sweets every student knows (CREAM, Yogurt Park, Little Gem). Schooler = donut/gelato/ice cream names with big review counts. Rare = smaller dessert shops off the main strip. Deep Cut = 2026 openings and niche bakeries. Too Clever = Cheese Board (the bakery side; 'technically dessert') and Insomnia Cookies. No One in a Krillion.",
+      "answers": [
+        {
+          "name": "CREAM",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "cream berkeley",
+            "cream ice cream sandwiches",
+            "c.r.e.a.m."
+          ],
+          "note": "Telegraph & Durant ice cream sandwiches",
+          "source": "https://www.tripadvisor.com/Restaurants-g32066-zfd9899-Berkeley_California-Ice_Cream.html"
+        },
+        {
+          "name": "Yogurt Park",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "yogurt park berkeley",
+            "yogurtpark"
+          ],
+          "note": "2433 Durant; open until ~11-11:30pm",
+          "source": "https://www.mapquest.com/us/california/yogurt-park-11931455"
+        },
+        {
+          "name": "Little Gem Belgian Waffles",
+          "tier": "Plankton",
+          "points": 10,
+          "aliases": [
+            "little gem",
+            "little gem waffles",
+            "little gem belgian waffles"
+          ],
+          "note": "Telegraph outdoor waffle window; listed open to midnight",
+          "source": "https://www.tripadvisor.com/Restaurants-g32066-zfd9899-Berkeley_California-Ice_Cream.html"
+        },
+        {
+          "name": "Cheese Board Collective",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "cheeseboard",
+            "cheese board",
+            "cheese board collective",
+            "cheeseboard pizza",
+            "cheese board pizza collective",
+            "the cheese board",
+            "cheese board bakery"
+          ],
+          "note": "Bakery side (scones, cookies) — 'technically dessert'",
+          "source": "https://cheeseboardcollective.coop/"
+        },
+        {
+          "name": "Insomnia Cookies",
+          "tier": "Too Clever",
+          "points": 15,
+          "aliases": [
+            "insomnia",
+            "insomnia cookie"
+          ],
+          "note": "2580 Bancroft; open to 1-3am",
+          "source": "https://reviews.birdeye.com/insomnia-cookies-173504820026095"
+        },
+        {
+          "name": "King Pin Donuts",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "kingpin",
+            "kingpin donuts",
+            "king pin",
+            "king pin donut",
+            "kingpin donut"
+          ],
+          "note": "2521 Durant Ave; open ~7am-2/3am",
+          "source": "https://bartable.bart.gov/node/107906"
+        },
+        {
+          "name": "Almare Gelato Italiano",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "almare",
+            "almare gelato"
+          ],
+          "note": "Downtown; open to 11pm",
+          "source": "https://www.yelp.com/search?cflt=desserts&find_loc=Downtown+Berkeley%2C+Berkeley%2C+CA+94704"
+        },
+        {
+          "name": "Humphry Slocombe",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "humphry slocombe berkeley",
+            "humphrey slocombe",
+            "humphrys"
+          ],
+          "note": "2948 College Ave (Elmwood), in the old Ici space",
+          "source": "https://www.tripadvisor.com/Restaurants-g32066-zfd9899-Berkeley_California-Ice_Cream.html"
+        },
+        {
+          "name": "Menchie's Frozen Yogurt",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "menchies",
+            "menchie's"
+          ],
+          "note": "1862 Euclid, Northside",
+          "source": "https://www.visitberkeley.com/directory/menchies-frozen-yogurt-berkeley"
+        },
+        {
+          "name": "Third Culture Bakery",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "third culture",
+            "mochi muffin place"
+          ],
+          "note": "West Berkeley; mochi muffins",
+          "source": "https://www.yelp.com/search?cflt=desserts&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Masse's Pastries",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "masses",
+            "masse's",
+            "masses pastries"
+          ],
+          "note": "North Shattuck patisserie",
+          "source": "https://www.yelp.com/search?cflt=desserts&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Tara's Organic Ice Cream",
+          "tier": "Schooler",
+          "points": 30,
+          "aliases": [
+            "taras",
+            "tara's",
+            "taras organic"
+          ],
+          "note": "Odd flavors; Berkeley + Oakland",
+          "source": "https://www.tripadvisor.com/Restaurants-g32066-zfd9899-Berkeley_California-Ice_Cream.html"
+        },
+        {
+          "name": "Scoop N Chill",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "scoop and chill",
+            "scoop n chill"
+          ],
+          "source": "https://www.tripadvisor.com/Restaurants-g32066-zfd9899-Berkeley_California-Ice_Cream.html"
+        },
+        {
+          "name": "Endless Summer Sweets",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "endless summer"
+          ],
+          "note": "Funnel cakes / fried Oreos",
+          "source": "https://www.yelp.com/search?cflt=desserts&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Melt Me Creamery",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "melt me"
+          ],
+          "source": "https://www.yelp.com/search?cflt=desserts&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Hui Lau Shan",
+          "tier": "Rare",
+          "points": 60,
+          "aliases": [
+            "hui lau shan berkeley",
+            "hls"
+          ],
+          "note": "HK mango dessert chain",
+          "source": "https://www.yelp.com/search?cflt=desserts&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Nonos Doughnuts",
+          "tier": "Deep Cut",
+          "points": 85,
+          "aliases": [
+            "nonos",
+            "nono's",
+            "nonos donuts"
+          ],
+          "note": "Filipino doughnut chain's US debut, opened Dec 2026",
+          "source": "https://www.berkeleyside.org/2026/12/04/nonos-doughnuts-eggys-burger-fix-chix-wagyu-open"
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Ici Ice Cream",
+          "reason": "closed; space now Humphry Slocombe"
+        },
+        {
+          "name": "Crixa Cakes",
+          "reason": "closed May 2025"
+        },
+        {
+          "name": "Dessert N Spice",
+          "reason": "University Ave shop closed 2026 (moving into Dera Cafe)"
+        },
+        {
+          "name": "Xocolate Bar",
+          "reason": "closed Feb 2026"
+        }
+      ]
+    }
+  }
+}

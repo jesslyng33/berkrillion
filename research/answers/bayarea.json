@@ -1,0 +1,3246 @@
+{
+ "category": "bayarea",
+ "strategy": {
+  "general": "Tier = how likely a typical Cal undergrad is to type it within 25 seconds. Signals: on the student BART/AC Transit corridor or a world-famous landmark (Plankton); places students visit or hear about regularly (Schooler); places locals and Bay Area natives know, but students rarely think of (Rare); obscure micro-places, end-of-line stops, tiny towns (Deep Cut); one hand-picked obscure answer with a fun story (One in a Krillion). Too Clever = the 'fun fact' or 'technicality' pick players think is sneaky (the home city, the meme city, terminus names off train headsigns, the defunct-stadium pick).",
+  "One in a Krillion": "At most 1-2 per prompt: genuinely obscure AND has a fun hook (an off-grid hamlet, wave-powered sculpture, slides you ride on cardboard, an 1883 tilted saloon, the least-known BART stop).",
+  "Deep Cut": "Requires living in or exploring the area: unincorporated places, tiny incorporated towns, far-end BART stations, micro-neighborhoods and hidden staircases/parks.",
+  "Rare": "Recognizable to a Bay Area native but rarely blurted by students: mid-size suburbs, secondary museums, local parks, second-tier neighborhoods.",
+  "Schooler": "Solid places a regular student knows from weekend trips, sports games, concerts, or BART rides beyond Berkeley.",
+  "Too Clever": "Predictable 'clever' picks: Berkeley itself, Colma/Emeryville/Atherton fun facts, BART terminus names on headsigns, OAK, Dolores Park, Tenderloin, Treasure Island, defunct sports venues, Telegraph Ave.",
+  "Plankton": "The first 4-12 things anyone types: SF/Oakland/San Jose, the Berkeley-area BART stops plus downtown SF stations, Golden Gate Bridge/Park, Mission/Castro/Haight, Lake Merritt/Jack London Square."
+ },
+ "prompts": {
+  "bayarea-city-near-berkeley": {
+   "text": "Name a city near Berkeley",
+   "strategy": "Cutoff: within ~20-25 min off-peak drive of campus OR a one-seat BART ride (Red/Orange from Downtown Berkeley) of <= ~40 min. Unincorporated communities (Kensington, El Sobrante, Rodeo, Castro Valley, Canyon) are accepted because players treat them as towns. Plankton = immediate neighbors + SF; Schooler = East Bay cities students drive or BART to; Rare = farther I-80/24 corridor and the BART-reachable edges; Deep Cut = unincorporated/borderline places; Too Clever = Piedmont (enclave fun fact) and Kensington ('not even a city').",
+   "answers": [
+    {
+     "name": "Oakland",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "oak",
+      "oaktown",
+      "the town"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Oakland,_California"
+    },
+    {
+     "name": "San Francisco",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "sf",
+      "san fran",
+      "the city",
+      "frisco"
+     ],
+     "note": "One-seat Red Line ride (~20-25 min) from Downtown Berkeley",
+     "source": "https://en.wikipedia.org/wiki/San_Francisco"
+    },
+    {
+     "name": "Emeryville",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "emeryville ca",
+      "e-ville"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Emeryville,_California"
+    },
+    {
+     "name": "Albany",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "albany ca"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Albany,_California"
+    },
+    {
+     "name": "El Cerrito",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "el cerito",
+      "elcerrito"
+     ],
+     "source": "https://en.wikipedia.org/wiki/El_Cerrito,_California"
+    },
+    {
+     "name": "Richmond",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "richmond ca"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Richmond,_California"
+    },
+    {
+     "name": "Alameda",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "alameda island"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Alameda,_California"
+    },
+    {
+     "name": "Orinda",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "~15 min through the Caldecott Tunnel; Yellow Line (transfer) but within the drive cutoff",
+     "source": "https://en.wikipedia.org/wiki/Orinda,_California"
+    },
+    {
+     "name": "Walnut Creek",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "wc"
+     ],
+     "note": "Borderline: ~20-25 min off-peak drive via CA-24",
+     "source": "https://en.wikipedia.org/wiki/Walnut_Creek,_California"
+    },
+    {
+     "name": "Lafayette",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Lafayette,_California"
+    },
+    {
+     "name": "San Leandro",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "sl"
+     ],
+     "note": "One-seat Orange Line ride",
+     "source": "https://en.wikipedia.org/wiki/San_Leandro,_California"
+    },
+    {
+     "name": "Piedmont",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "piedmont ca"
+     ],
+     "note": "The 'city entirely surrounded by Oakland' fun-fact pick",
+     "source": "https://en.wikipedia.org/wiki/Piedmont,_California"
+    },
+    {
+     "name": "Kensington",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "kensington ca"
+     ],
+     "note": "Unincorporated community bordering north Berkeley; counted as a valid place, the sneaky 'it's not even a city' pick",
+     "source": "https://en.wikipedia.org/wiki/Kensington,_California"
+    },
+    {
+     "name": "San Pablo",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/San_Pablo,_California"
+    },
+    {
+     "name": "Pinole",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Pinole,_California"
+    },
+    {
+     "name": "Moraga",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "Home of Saint Mary's College; ~20-25 min drive",
+     "source": "https://en.wikipedia.org/wiki/Moraga,_California"
+    },
+    {
+     "name": "Hercules",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Hercules,_California"
+    },
+    {
+     "name": "Hayward",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "One-seat Orange Line ride (~35 min)",
+     "source": "https://en.wikipedia.org/wiki/Hayward,_California"
+    },
+    {
+     "name": "Daly City",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "note": "One-seat Red Line ride (~35-40 min)",
+     "source": "https://en.wikipedia.org/wiki/Daly_City,_California"
+    },
+    {
+     "name": "El Sobrante",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "Unincorporated community in western Contra Costa",
+     "source": "https://en.wikipedia.org/wiki/El_Sobrante,_California"
+    },
+    {
+     "name": "Rodeo",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "Unincorporated, near Hercules; borderline ~22 min drive",
+     "source": "https://en.wikipedia.org/wiki/Rodeo,_California"
+    },
+    {
+     "name": "Castro Valley",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "cv"
+     ],
+     "note": "Unincorporated; ~20-25 min via I-580",
+     "source": "https://en.wikipedia.org/wiki/Castro_Valley,_California"
+    },
+    {
+     "name": "Pleasant Hill",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "Borderline ~25 min drive",
+     "source": "https://en.wikipedia.org/wiki/Pleasant_Hill,_California"
+    },
+    {
+     "name": "Canyon",
+     "tier": "One in a Krillion",
+     "points": 100,
+     "aliases": [
+      "canyon ca"
+     ],
+     "note": "Tiny off-grid redwood hamlet in the hills between Oakland and Moraga, reached by Pinehurst Rd",
+     "source": "https://en.wikipedia.org/wiki/Canyon,_California"
+    }
+   ],
+   "rejected": [
+    {
+     "name": "Berkeley",
+     "reason": "The prompt asks for a city NEAR Berkeley"
+    },
+    {
+     "name": "Rockridge / Temescal / Montclair",
+     "reason": "Oakland neighborhoods, not cities (Oakland itself counts)"
+    },
+    {
+     "name": "Point Richmond",
+     "reason": "Neighborhood of Richmond"
+    },
+    {
+     "name": "San Jose / Milpitas / Fremont / Union City",
+     "reason": "Direct Orange Line but 45-60+ min; beyond the cutoff"
+    },
+    {
+     "name": "Colma / South San Francisco / San Bruno / Millbrae",
+     "reason": "Direct Red Line but 40-55 min; beyond the cutoff"
+    },
+    {
+     "name": "Concord / Danville / San Ramon / Martinez",
+     "reason": "30+ min drive, no one-seat BART ride"
+    },
+    {
+     "name": "Crockett",
+     "reason": "~25-30 min drive; just outside the cutoff"
+    },
+    {
+     "name": "Treasure Island",
+     "reason": "Part of the City of San Francisco, not a separate city"
+    }
+   ]
+  },
+  "bayarea-bay-area-city": {
+   "text": "Name a Bay Area city",
+   "strategy": "Universe = the 101 incorporated cities/towns in the nine Bay Area counties. Plankton = the big three + top Silicon Valley/East Bay names; Too Clever = Berkeley (home answer), Colma, Emeryville, Atherton (fun-fact picks); Schooler = well-known cities, wine country hubs; Rare = mid suburbs; Deep Cut = small towns, far North Bay/Solano/Delta; OIAK = Rio Vista.",
+   "answers": [
+    {
+     "name": "San Francisco",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "sf",
+      "san fran",
+      "the city",
+      "frisco"
+     ],
+     "source": "https://en.wikipedia.org/wiki/San_Francisco"
+    },
+    {
+     "name": "Oakland",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "the town"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Oakland,_California"
+    },
+    {
+     "name": "San Jose",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "sj",
+      "san josé"
+     ],
+     "source": "https://en.wikipedia.org/wiki/San_Jose,_California"
+    },
+    {
+     "name": "Palo Alto",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Palo_Alto,_California"
+    },
+    {
+     "name": "Fremont",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Fremont,_California"
+    },
+    {
+     "name": "Mountain View",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "mtv"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Mountain_View,_California"
+    },
+    {
+     "name": "Cupertino",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Cupertino,_California"
+    },
+    {
+     "name": "Sunnyvale",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Sunnyvale,_California"
+    },
+    {
+     "name": "Santa Clara",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Santa_Clara,_California"
+    },
+    {
+     "name": "Walnut Creek",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Walnut_Creek,_California"
+    },
+    {
+     "name": "Daly City",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Daly_City,_California"
+    },
+    {
+     "name": "Berkeley",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "berkley"
+     ],
+     "note": "The home-team answer every player reaches for in a Berkeley game",
+     "source": "https://en.wikipedia.org/wiki/Berkeley,_California"
+    },
+    {
+     "name": "Colma",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [],
+     "note": "The 'city of the dead' (more residents underground) fun-fact pick",
+     "source": "https://en.wikipedia.org/wiki/Colma,_California"
+    },
+    {
+     "name": "Emeryville",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [],
+     "note": "The tiny-city-next-door pick that feels clever",
+     "source": "https://en.wikipedia.org/wiki/Emeryville,_California"
+    },
+    {
+     "name": "Atherton",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [],
+     "note": "The 'richest ZIP code in America' fun-fact pick",
+     "source": "https://en.wikipedia.org/wiki/Atherton,_California"
+    },
+    {
+     "name": "Alameda",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Alameda,_California"
+    },
+    {
+     "name": "Richmond",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Richmond,_California"
+    },
+    {
+     "name": "Hayward",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Hayward,_California"
+    },
+    {
+     "name": "Albany",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Albany,_California"
+    },
+    {
+     "name": "El Cerrito",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/El_Cerrito,_California"
+    },
+    {
+     "name": "Redwood City",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Redwood_City,_California"
+    },
+    {
+     "name": "Menlo Park",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Menlo_Park,_California"
+    },
+    {
+     "name": "San Mateo",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/San_Mateo,_California"
+    },
+    {
+     "name": "Milpitas",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Milpitas,_California"
+    },
+    {
+     "name": "Pleasanton",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Pleasanton,_California"
+    },
+    {
+     "name": "Dublin",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Dublin,_California"
+    },
+    {
+     "name": "Livermore",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Livermore,_California"
+    },
+    {
+     "name": "Sausalito",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Sausalito,_California"
+    },
+    {
+     "name": "Mill Valley",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Mill_Valley,_California"
+    },
+    {
+     "name": "San Rafael",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/San_Rafael,_California"
+    },
+    {
+     "name": "South San Francisco",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "ssf",
+      "south city"
+     ],
+     "source": "https://en.wikipedia.org/wiki/South_San_Francisco,_California"
+    },
+    {
+     "name": "Half Moon Bay",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "hmb"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Half_Moon_Bay,_California"
+    },
+    {
+     "name": "Pacifica",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Pacifica,_California"
+    },
+    {
+     "name": "Vallejo",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Vallejo,_California"
+    },
+    {
+     "name": "Napa",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Napa,_California"
+    },
+    {
+     "name": "Santa Rosa",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Santa_Rosa,_California"
+    },
+    {
+     "name": "Concord",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Concord,_California"
+    },
+    {
+     "name": "Los Gatos",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Los_Gatos,_California"
+    },
+    {
+     "name": "Gilroy",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "note": "Garlic capital",
+     "source": "https://en.wikipedia.org/wiki/Gilroy,_California"
+    },
+    {
+     "name": "Petaluma",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Petaluma,_California"
+    },
+    {
+     "name": "San Leandro",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/San_Leandro,_California"
+    },
+    {
+     "name": "Burlingame",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Burlingame,_California"
+    },
+    {
+     "name": "Millbrae",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Millbrae,_California"
+    },
+    {
+     "name": "Orinda",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Orinda,_California"
+    },
+    {
+     "name": "Lafayette",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Lafayette,_California"
+    },
+    {
+     "name": "Piedmont",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Piedmont,_California"
+    },
+    {
+     "name": "Danville",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Danville,_California"
+    },
+    {
+     "name": "San Ramon",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/San_Ramon,_California"
+    },
+    {
+     "name": "Union City",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Union_City,_California"
+    },
+    {
+     "name": "Newark",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Newark,_California"
+    },
+    {
+     "name": "Campbell",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Campbell,_California"
+    },
+    {
+     "name": "Saratoga",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Saratoga,_California"
+    },
+    {
+     "name": "Morgan Hill",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Morgan_Hill,_California"
+    },
+    {
+     "name": "Foster City",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Foster_City,_California"
+    },
+    {
+     "name": "San Carlos",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/San_Carlos,_California"
+    },
+    {
+     "name": "Belmont",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Belmont,_California"
+    },
+    {
+     "name": "East Palo Alto",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "epa"
+     ],
+     "source": "https://en.wikipedia.org/wiki/East_Palo_Alto,_California"
+    },
+    {
+     "name": "Tiburon",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Tiburon,_California"
+    },
+    {
+     "name": "Novato",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Novato,_California"
+    },
+    {
+     "name": "Larkspur",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Larkspur,_California"
+    },
+    {
+     "name": "Moraga",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Moraga,_California"
+    },
+    {
+     "name": "Martinez",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Martinez,_California"
+    },
+    {
+     "name": "Pleasant Hill",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Pleasant_Hill,_California"
+    },
+    {
+     "name": "Antioch",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Antioch,_California"
+    },
+    {
+     "name": "Pittsburg",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Pittsburg,_California"
+    },
+    {
+     "name": "Brentwood",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Brentwood,_California"
+    },
+    {
+     "name": "Benicia",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Benicia,_California"
+    },
+    {
+     "name": "Fairfield",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Fairfield,_California"
+    },
+    {
+     "name": "Vacaville",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Vacaville,_California"
+    },
+    {
+     "name": "Sonoma",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Sonoma,_California"
+    },
+    {
+     "name": "Sebastopol",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Sebastopol,_California"
+    },
+    {
+     "name": "Healdsburg",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Healdsburg,_California"
+    },
+    {
+     "name": "St. Helena",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "saint helena"
+     ],
+     "source": "https://en.wikipedia.org/wiki/St._Helena,_California"
+    },
+    {
+     "name": "Calistoga",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Calistoga,_California"
+    },
+    {
+     "name": "Pinole",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Pinole,_California"
+    },
+    {
+     "name": "Hercules",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Hercules,_California"
+    },
+    {
+     "name": "San Pablo",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/San_Pablo,_California"
+    },
+    {
+     "name": "Brisbane",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Brisbane,_California"
+    },
+    {
+     "name": "Belvedere",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Belvedere,_California"
+    },
+    {
+     "name": "Corte Madera",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Corte_Madera,_California"
+    },
+    {
+     "name": "Fairfax",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Fairfax,_California"
+    },
+    {
+     "name": "San Anselmo",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/San_Anselmo,_California"
+    },
+    {
+     "name": "Ross",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "Marin's tiny town of ~2,300",
+     "source": "https://en.wikipedia.org/wiki/Ross,_California"
+    },
+    {
+     "name": "Clayton",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Clayton,_California"
+    },
+    {
+     "name": "Oakley",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Oakley,_California"
+    },
+    {
+     "name": "Suisun City",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Suisun_City,_California"
+    },
+    {
+     "name": "American Canyon",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/American_Canyon,_California"
+    },
+    {
+     "name": "Yountville",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Yountville,_California"
+    },
+    {
+     "name": "Cotati",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Cotati,_California"
+    },
+    {
+     "name": "Cloverdale",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "Northernmost city in Sonoma County",
+     "source": "https://en.wikipedia.org/wiki/Cloverdale,_California"
+    },
+    {
+     "name": "Hillsborough",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Hillsborough,_California"
+    },
+    {
+     "name": "Portola Valley",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Portola_Valley,_California"
+    },
+    {
+     "name": "Woodside",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Woodside,_California"
+    },
+    {
+     "name": "Los Altos Hills",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Los_Altos_Hills,_California"
+    },
+    {
+     "name": "Monte Sereno",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Monte_Sereno,_California"
+    },
+    {
+     "name": "Dixon",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "Solano County farm town; technically Bay Area",
+     "source": "https://en.wikipedia.org/wiki/Dixon,_California"
+    },
+    {
+     "name": "Rio Vista",
+     "tier": "One in a Krillion",
+     "points": 100,
+     "aliases": [],
+     "note": "Delta river town on the far edge of Solano County: about as 'Bay Area' as Bay Area gets technically",
+     "source": "https://en.wikipedia.org/wiki/Rio_Vista,_California"
+    }
+   ],
+   "rejected": [
+    {
+     "name": "Sacramento / Davis / Stockton / Tracy / Santa Cruz / Monterey",
+     "reason": "Outside the nine Bay Area counties"
+    },
+    {
+     "name": "Silicon Valley",
+     "reason": "A region, not a city"
+    },
+    {
+     "name": "Castro Valley / Kensington / El Sobrante / Alamo",
+     "reason": "Unincorporated communities, not cities (accept only if owner allows CDPs)"
+    },
+    {
+     "name": "Bolinas / Stinson Beach / Point Reyes Station",
+     "reason": "Unincorporated Marin communities, not cities"
+    }
+   ]
+  },
+  "bayarea-bart-stop": {
+   "text": "Name a BART stop",
+   "strategy": "All 50 stations from bart.gov/stations. Plankton = Berkeley/North Oakland stops on the student's line + the downtown SF stations + SFO; Too Clever = terminus names read off headsigns (Richmond, Daly City, Millbrae, Antioch) and OAK; Schooler = Oakland/Mission stations and common transfer points; Rare = suburban stops; Deep Cut = far-end eBART/Dublin/Hayward/Fremont stops; OIAK = Pittsburg Center (2018 infill).",
+   "answers": [
+    {
+     "name": "Downtown Berkeley",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "berkeley",
+      "downtown berkeley bart",
+      "dtb",
+      "berkeley bart"
+     ],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "North Berkeley",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "n berkeley"
+     ],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Ashby",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "ashby bart"
+     ],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Rockridge",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "MacArthur",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "mcarthur",
+      "macarthur bart"
+     ],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Embarcadero",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Powell St.",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "powell",
+      "powell street",
+      "powell st"
+     ],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Montgomery St.",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "montgomery",
+      "montgomery street",
+      "montgomery st"
+     ],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Civic Center/UN Plaza",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "civic center",
+      "un plaza",
+      "civic center un plaza"
+     ],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "San Francisco International Airport (SFO)",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "sfo",
+      "sfo airport",
+      "san francisco airport",
+      "san francisco international airport"
+     ],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Richmond",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "richmond bart"
+     ],
+     "note": "Terminus seen on every Red/Orange headsign at Downtown Berkeley: the 'clever' pick everyone has seen",
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Daly City",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [],
+     "note": "Terminus name on Blue/Green headsigns",
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Millbrae",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [],
+     "note": "Terminus name on Red headsigns",
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Antioch",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [],
+     "note": "Yellow Line terminus name on every headsign",
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Oakland International Airport (OAK)",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "oakland airport",
+      "oak",
+      "oak airport",
+      "oakland international airport"
+     ],
+     "note": "Reached only by the Coliseum-OAK people mover (Beige line): the technicality pick",
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "16th St./Mission",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "16th st mission",
+      "16th street mission",
+      "16th street",
+      "16th and mission",
+      "16th st"
+     ],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "24th St./Mission",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "24th st mission",
+      "24th street mission",
+      "24th street",
+      "24th and mission",
+      "24th st"
+     ],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "12th St./Oakland City Center",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "12th street",
+      "12th st",
+      "oakland city center",
+      "12th st oakland",
+      "12th street oakland city center"
+     ],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "19th St./Oakland",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "19th street",
+      "19th st",
+      "19th st oakland",
+      "19th street oakland"
+     ],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "West Oakland",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Lake Merritt",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "lake merritt bart"
+     ],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "El Cerrito Plaza",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "ec plaza"
+     ],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "El Cerrito del Norte",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "del norte",
+      "ec del norte"
+     ],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Fruitvale",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Coliseum",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "oakland coliseum",
+      "coliseum bart"
+     ],
+     "note": "A's and Raiders are gone, but the station remains",
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Glen Park",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Balboa Park",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Walnut Creek",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Orinda",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Fremont",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Lafayette",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Hayward",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "San Leandro",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Dublin/Pleasanton",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "dublin pleasanton",
+      "dublin",
+      "pleasanton"
+     ],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Concord",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Pleasant Hill/Contra Costa Centre",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "pleasant hill",
+      "contra costa centre",
+      "pleasant hill contra costa centre"
+     ],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Colma",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "South San Francisco",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "south sf",
+      "ssf"
+     ],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "San Bruno",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Berryessa/North San José",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "berryessa",
+      "north san jose",
+      "berryessa north san jose"
+     ],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Milpitas",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Union City",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Bay Fair",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "bayfair"
+     ],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Castro Valley",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Warm Springs/South Fremont",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "warm springs",
+      "south fremont",
+      "warm springs south fremont"
+     ],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Pittsburg/Bay Point",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "pittsburg bay point",
+      "bay point"
+     ],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "West Dublin/Pleasanton",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "west dublin pleasanton",
+      "west dublin"
+     ],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "South Hayward",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "North Concord/Martinez",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "north concord martinez",
+      "north concord"
+     ],
+     "source": "https://www.bart.gov/stations"
+    },
+    {
+     "name": "Pittsburg Center",
+     "tier": "One in a Krillion",
+     "points": 100,
+     "aliases": [
+      "pittsburg center station"
+     ],
+     "note": "eBART infill station opened 2018; least-known stop in the system",
+     "source": "https://www.bart.gov/stations"
+    }
+   ],
+   "rejected": [
+    {
+     "name": "Irvington",
+     "reason": "Planned Fremont infill station, not open"
+    },
+    {
+     "name": "Downtown San Jose / Santa Clara",
+     "reason": "Silicon Valley Phase II not open (2030s)"
+    },
+    {
+     "name": "Transbay / Salesforce Transit Center",
+     "reason": "Not a BART station"
+    }
+   ]
+  },
+  "bayarea-bart-line": {
+   "text": "Name a BART line",
+   "strategy": "Six lines: five colored trunk lines on bart.gov (Yellow Antioch–SFO, Red Richmond–Millbrae+SFO, Orange Richmond–Berryessa/North San José, Green Berryessa/North San José–Daly City, Blue Dublin/Pleasanton–Daly City) plus the Beige Coliseum–OAK people mover. Plankton = the lines through Berkeley (Red, Orange) and the heavily used Yellow; Schooler = Blue, Green; Rare = Beige. No OIAK: nothing in a 6-item universe is fun and obscure enough. Color and route-name aliases accepted.",
+   "answers": [
+    {
+     "name": "Yellow Line",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "yellow",
+      "yellow line",
+      "antioch-sfo",
+      "antioch–sfo",
+      "antioch sfo",
+      "antioch-sfo/millbrae",
+      "antioch line",
+      "pittsburg/bay point-sfo",
+      "ebart"
+     ],
+     "note": "Antioch–SFO (evenings after 9pm terminate at Millbrae). eBART (Pittsburg/Bay Point–Antioch) is part of this line.",
+     "source": "https://www.bart.gov/schedules/pdfs"
+    },
+    {
+     "name": "Red Line",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "red",
+      "red line",
+      "richmond-millbrae",
+      "richmond–millbrae + sfo",
+      "richmond-sfo",
+      "richmond-millbrae/sfo",
+      "richmond millbrae sfo"
+     ],
+     "note": "Richmond–Millbrae + SFO; serves Downtown Berkeley",
+     "source": "https://www.bart.gov/schedules/pdfs"
+    },
+    {
+     "name": "Orange Line",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "orange",
+      "orange line",
+      "richmond-berryessa",
+      "richmond–berryessa/north san josé",
+      "richmond-berryessa/north san jose",
+      "richmond berryessa",
+      "richmond-fremont",
+      "richmond-warm springs"
+     ],
+     "note": "Richmond–Berryessa/North San José; serves Downtown Berkeley",
+     "source": "https://www.bart.gov/schedules/pdfs"
+    },
+    {
+     "name": "Blue Line",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "blue",
+      "blue line",
+      "dublin/pleasanton-daly city",
+      "dublin pleasanton daly city",
+      "dublin-daly city"
+     ],
+     "note": "Dublin/Pleasanton–Daly City",
+     "source": "https://www.bart.gov/schedules/pdfs"
+    },
+    {
+     "name": "Green Line",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "green",
+      "green line",
+      "berryessa-daly city",
+      "berryessa/north san jose-daly city",
+      "berryessa daly city",
+      "warm springs-daly city",
+      "fremont-daly city"
+     ],
+     "note": "Berryessa/North San José–Daly City",
+     "source": "https://www.bart.gov/schedules/pdfs"
+    },
+    {
+     "name": "Beige Line",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "beige",
+      "beige line",
+      "grey line",
+      "gray line",
+      "gray",
+      "grey",
+      "silver line",
+      "coliseum-oakland airport",
+      "coliseum–oak",
+      "coliseum-oak",
+      "oakland airport connector",
+      "oak airport connector",
+      "oac"
+     ],
+     "note": "Coliseum–Oakland International Airport (OAK) automated people mover; shown as Beige on BART's map key/route API",
+     "source": "https://api.bart.gov/docs/route/routes.aspx"
+    }
+   ],
+   "rejected": [
+    {
+     "name": "Purple Line",
+     "reason": "No such BART line"
+    },
+    {
+     "name": "eBART",
+     "reason": "Not a separate line; it is the Antioch extension of the Yellow Line (accepted as a Yellow alias)"
+    },
+    {
+     "name": "Muni Metro lines (N Judah, K/T, etc.) / Caltrain",
+     "reason": "Not BART"
+    }
+   ]
+  },
+  "bayarea-spot-in-sf": {
+   "text": "Name a spot in SF",
+   "strategy": "Named attractions, parks, venues, streets, markets. Plankton = postcard landmarks; Too Clever = 'local' picks everybody makes (Dolores Park, Twin Peaks, Sutro Baths, Salesforce Park); Schooler = museums, stadiums, beaches; Rare = secondary landmarks, murals, staircases; Deep Cut = hidden steps/hilltop parks/the Giant Camera; OIAK = Wave Organ, Seward Street Slides.",
+   "answers": [
+    {
+     "name": "Golden Gate Bridge",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "ggb",
+      "the golden gate"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge"
+    },
+    {
+     "name": "Golden Gate Park",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "ggp"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Golden_Gate_Park"
+    },
+    {
+     "name": "Fisherman's Wharf",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "fishermans wharf",
+      "the wharf"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Fisherman%27s_Wharf,_San_Francisco"
+    },
+    {
+     "name": "Pier 39",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "pier39"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Pier_39"
+    },
+    {
+     "name": "Alcatraz",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "alcatraz island"
+     ],
+     "note": "Closed for ferry-dock repairs Oct 26-Nov 18 2026; still an operating NPS site",
+     "source": "https://www.nps.gov/alca/"
+    },
+    {
+     "name": "Lombard Street",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "lombard",
+      "crookedest street",
+      "lombard st"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Lombard_Street"
+    },
+    {
+     "name": "Union Square",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Union_Square,_San_Francisco"
+    },
+    {
+     "name": "Ferry Building",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "ferry building marketplace",
+      "the ferry building"
+     ],
+     "source": "https://en.wikipedia.org/wiki/San_Francisco_Ferry_Building"
+    },
+    {
+     "name": "Painted Ladies",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "alamo square",
+      "alamo square park",
+      "full house houses"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Painted_ladies"
+    },
+    {
+     "name": "Coit Tower",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Coit_Tower"
+    },
+    {
+     "name": "Dolores Park",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "mission dolores park",
+      "dolo"
+     ],
+     "note": "The 'I'm basically a local' pick every Cal student says",
+     "source": "https://en.wikipedia.org/wiki/Mission_Dolores_Park"
+    },
+    {
+     "name": "Twin Peaks",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [],
+     "note": "The 'I've been to the viewpoint' pick",
+     "source": "https://en.wikipedia.org/wiki/Twin_Peaks_(San_Francisco)"
+    },
+    {
+     "name": "Sutro Baths",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "sutro bath ruins"
+     ],
+     "note": "The Instagram 'hidden gem' that isn't hidden",
+     "source": "https://en.wikipedia.org/wiki/Sutro_Baths"
+    },
+    {
+     "name": "Salesforce Park",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "salesforce transit center park",
+      "transbay park"
+     ],
+     "note": "Rooftop park on the transit center; the 'new SF' pick",
+     "source": "https://en.wikipedia.org/wiki/Salesforce_Park"
+    },
+    {
+     "name": "Palace of Fine Arts",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Palace_of_Fine_Arts"
+    },
+    {
+     "name": "Ghirardelli Square",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "ghirardelli"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Ghirardelli_Square"
+    },
+    {
+     "name": "Oracle Park",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "att park",
+      "at&t park",
+      "giants stadium"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Oracle_Park"
+    },
+    {
+     "name": "Chase Center",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "warriors arena"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Chase_Center"
+    },
+    {
+     "name": "Crissy Field",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Crissy_Field"
+    },
+    {
+     "name": "Baker Beach",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Baker_Beach"
+    },
+    {
+     "name": "Ocean Beach",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Ocean_Beach,_San_Francisco"
+    },
+    {
+     "name": "The Presidio",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "presidio"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Presidio_of_San_Francisco"
+    },
+    {
+     "name": "de Young Museum",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "de young",
+      "deyoung"
+     ],
+     "source": "https://en.wikipedia.org/wiki/de_Young_Museum"
+    },
+    {
+     "name": "SFMOMA",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "san francisco museum of modern art",
+      "moma"
+     ],
+     "source": "https://en.wikipedia.org/wiki/San_Francisco_Museum_of_Modern_Art"
+    },
+    {
+     "name": "California Academy of Sciences",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "cal academy",
+      "academy of sciences"
+     ],
+     "source": "https://en.wikipedia.org/wiki/California_Academy_of_Sciences"
+    },
+    {
+     "name": "Exploratorium",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Exploratorium"
+    },
+    {
+     "name": "Haight Street",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "haight",
+      "haight and ashbury"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Haight-Ashbury"
+    },
+    {
+     "name": "Japan Center",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "japantown mall",
+      "japan center malls",
+      "peace pagoda"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Japan_Center_(San_Francisco)"
+    },
+    {
+     "name": "City Hall",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "sf city hall"
+     ],
+     "source": "https://en.wikipedia.org/wiki/San_Francisco_City_Hall"
+    },
+    {
+     "name": "Lands End",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "land's end"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Lands_End_(San_Francisco)"
+    },
+    {
+     "name": "Transamerica Pyramid",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "transamerica building"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Transamerica_Pyramid"
+    },
+    {
+     "name": "Salesforce Tower",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Salesforce_Tower"
+    },
+    {
+     "name": "Japanese Tea Garden",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Japanese_Tea_Garden_(San_Francisco)"
+    },
+    {
+     "name": "Castro Theatre",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "castro theater"
+     ],
+     "note": "Reopened 2025 after renovation",
+     "source": "https://en.wikipedia.org/wiki/Castro_Theatre"
+    },
+    {
+     "name": "Legion of Honor",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "california palace of the legion of honor"
+     ],
+     "source": "https://en.wikipedia.org/wiki/California_Palace_of_the_Legion_of_Honor"
+    },
+    {
+     "name": "Musée Mécanique",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "musee mecanique"
+     ],
+     "note": "Antique arcade at Pier 45",
+     "source": "https://www.atlasobscura.com/places/musee-mecanique-san-francisco"
+    },
+    {
+     "name": "Fort Point",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Fort_Point,_San_Francisco"
+    },
+    {
+     "name": "Grace Cathedral",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Grace_Cathedral,_San_Francisco"
+    },
+    {
+     "name": "Yerba Buena Gardens",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "ybg"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Yerba_Buena_Gardens"
+    },
+    {
+     "name": "Conservatory of Flowers",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Conservatory_of_Flowers"
+    },
+    {
+     "name": "Stow Lake",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Stow_Lake"
+    },
+    {
+     "name": "Mission Dolores",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "mission san francisco de asis",
+      "mission dolores basilica"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Mission_San_Francisco_de_As%C3%ADs"
+    },
+    {
+     "name": "Lyon Street Steps",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "lyon steps"
+     ],
+     "source": "https://www.atlasobscura.com/places/lyon-street-steps"
+    },
+    {
+     "name": "Filbert Street Steps",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "filbert steps"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Filbert_Street"
+    },
+    {
+     "name": "Clarion Alley",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://www.atlasobscura.com/places/clarion-alley"
+    },
+    {
+     "name": "Balmy Alley",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://www.atlasobscura.com/places/balmy-alley-murals"
+    },
+    {
+     "name": "The Fillmore",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "fillmore auditorium"
+     ],
+     "source": "https://en.wikipedia.org/wiki/The_Fillmore"
+    },
+    {
+     "name": "Asian Art Museum",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Asian_Art_Museum_(San_Francisco)"
+    },
+    {
+     "name": "Bernal Heights Park",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "bernal hill"
+     ],
+     "source": "https://sfrecpark.org/Facilities/Facility/Details/Bernal-Heights-Park-161"
+    },
+    {
+     "name": "Great Highway",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "upper great highway",
+      "sunset dunes"
+     ],
+     "note": "Upper Great Highway became car-free Sunset Dunes park in 2025",
+     "source": "https://en.wikipedia.org/wiki/Great_Highway"
+    },
+    {
+     "name": "Sutro Tower",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Sutro_Tower"
+    },
+    {
+     "name": "16th Avenue Tiled Steps",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "16th ave steps",
+      "moraga steps",
+      "tiled steps"
+     ],
+     "source": "https://www.atlasobscura.com/places/16th-avenue-tiled-steps"
+    },
+    {
+     "name": "Hidden Garden Steps",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "source": "https://www.atlasobscura.com/places/hidden-garden-steps"
+    },
+    {
+     "name": "Giant Camera",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "camera obscura",
+      "giant camera obscura"
+     ],
+     "note": "Walk-in camera obscura behind the Cliff House; storm-damaged, current hours unclear",
+     "source": "https://en.wikipedia.org/wiki/Camera_Obscura_(San_Francisco)"
+    },
+    {
+     "name": "Tank Hill",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "source": "https://sfrecpark.org/Facilities/Facility/Details/Tank-Hill-171"
+    },
+    {
+     "name": "Corona Heights Park",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "corona heights"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Corona_Heights,_San_Francisco"
+    },
+    {
+     "name": "Glen Canyon Park",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "glen canyon"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Glen_Canyon_Park"
+    },
+    {
+     "name": "McLaren Park",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "john mclaren park"
+     ],
+     "source": "https://en.wikipedia.org/wiki/McLaren_Park"
+    },
+    {
+     "name": "Sutro Heights Park",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "sutro heights"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Sutro_Heights_Park"
+    },
+    {
+     "name": "Heron's Head Park",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "herons head"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Heron%27s_Head_Park"
+    },
+    {
+     "name": "Vulcan Street Steps",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "vulcan steps"
+     ],
+     "source": "https://www.atlasobscura.com/places/vulcan-street-steps"
+    },
+    {
+     "name": "Wave Organ",
+     "tier": "One in a Krillion",
+     "points": 100,
+     "aliases": [
+      "the wave organ"
+     ],
+     "note": "1986 Exploratorium sculpture on a Marina jetty; pipes play the tide",
+     "source": "https://en.wikipedia.org/wiki/Wave_Organ"
+    },
+    {
+     "name": "Seward Street Slides",
+     "tier": "One in a Krillion",
+     "points": 100,
+     "aliases": [
+      "seward slides",
+      "seward mini park",
+      "seward street slide"
+     ],
+     "note": "Concrete slides in the Castro you ride on cardboard; designed by a 14-year-old in 1973",
+     "source": "https://www.atlasobscura.com/places/seward-street-slides"
+    }
+   ],
+   "rejected": [
+    {
+     "name": "Westfield San Francisco Centre",
+     "reason": "Westfield gave up the mall in 2023; largely shuttered/renamed"
+    },
+    {
+     "name": "Cliff House (restaurant)",
+     "reason": "Restaurant closed 2020; building reopened only partially. The Giant Camera behind it is listed instead"
+    },
+    {
+     "name": "Candlestick Park",
+     "reason": "Demolished 2015"
+    },
+    {
+     "name": "Mission / Castro / Chinatown (as neighborhoods)",
+     "reason": "Neighborhoods belong to the SF-neighborhood prompt; accept the specific spot names instead"
+    }
+   ]
+  },
+  "bayarea-sf-neighborhood": {
+   "text": "Name an SF neighborhood",
+   "strategy": "Commonly recognized names per Wikipedia's list of SF neighborhoods (plus NoPa). Inner/Outer variants count as aliases of the parent. Plankton = tourist and student-nightlife neighborhoods; Too Clever = Tenderloin, Treasure Island; Schooler = well-known residential/commercial districts; Rare = smaller named districts; Deep Cut = southern/western residential pockets; OIAK = Little Hollywood.",
+   "answers": [
+    {
+     "name": "The Mission",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "mission",
+      "mission district",
+      "the mission district"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "The Castro",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "castro",
+      "castro district"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Haight-Ashbury",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "haight ashbury",
+      "the haight",
+      "haight"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Chinatown",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "china town"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "North Beach",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "South of Market",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "soma",
+      "south of market"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "The Marina",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "marina",
+      "marina district"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Fisherman's Wharf",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "fishermans wharf"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Union Square",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "The Tenderloin",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "tenderloin",
+      "the tl",
+      "tl"
+     ],
+     "note": "The edgy 'I know the real SF' pick",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Treasure Island",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "ti"
+     ],
+     "note": "The 'technically part of SF' island loophole",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Nob Hill",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Russian Hill",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Pacific Heights",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "pac heights"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Hayes Valley",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Japantown",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "j-town",
+      "nihonmachi"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Financial District",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "fidi",
+      "fi di",
+      "the financial district"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Noe Valley",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "The Richmond",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "richmond district",
+      "inner richmond",
+      "outer richmond",
+      "the avenues"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "The Sunset",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "sunset district",
+      "outer sunset",
+      "inner sunset",
+      "sunset"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Dogpatch",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Potrero Hill",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "potrero"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Bernal Heights",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "bernal"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Cole Valley",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Mission Bay",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "The Embarcadero",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "embarcadero"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Lower Haight",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Cow Hollow",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "The Presidio",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "presidio"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Twin Peaks",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Western Addition",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "the fillmore",
+      "fillmore",
+      "fillmore district"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Telegraph Hill",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Duboce Triangle",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Bayview",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "the bayview",
+      "bayview-hunters point",
+      "bvhp"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Hunters Point",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "hunter's point"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Excelsior",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "the excelsior"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Glen Park",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "West Portal",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Sea Cliff",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "seacliff"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Presidio Heights",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Laurel Heights",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "laurel village"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Alamo Square",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "NoPa",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "nopa",
+      "north of the panhandle",
+      "north panhandle"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Lower Pacific Heights",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "lower pac heights"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Visitacion Valley",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "vis valley"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Diamond Heights",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Rincon Hill",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "South Beach",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Civic Center",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Jackson Square",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Mid-Market",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "mid market"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Polk Gulch",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "polk street",
+      "lower polk"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Eureka Valley",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Portola",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "the portola"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Parkside",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "the parkside"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Forest Hill",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Ingleside",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Oceanview",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "ocean view"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Crocker-Amazon",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "crocker amazon"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Miraloma Park",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Saint Francis Wood",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "st francis wood",
+      "st. francis wood"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Cathedral Hill",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Anza Vista",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Lone Mountain",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Corona Heights",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Golden Gate Heights",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Silver Terrace",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Parkmerced",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "park merced"
+     ],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Sunnyside",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Dolores Heights",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Clarendon Heights",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "India Basin",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    },
+    {
+     "name": "Little Hollywood",
+     "tier": "One in a Krillion",
+     "points": 100,
+     "aliases": [],
+     "note": "Tiny enclave by Visitacion Valley, named for its 1920s-30s stucco houses",
+     "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+    }
+   ],
+   "rejected": [
+    {
+     "name": "Silicon Valley / Peninsula",
+     "reason": "Regions outside SF"
+    },
+    {
+     "name": "Mint Hill",
+     "reason": "Real micro-area but not commonly recognized; not on standard neighborhood lists"
+    },
+    {
+     "name": "Rockridge / Temescal",
+     "reason": "Oakland neighborhoods"
+    }
+   ]
+  },
+  "bayarea-spot-in-oakland": {
+   "text": "Name a spot in Oakland",
+   "strategy": "Named attractions, parks, venues, streets, markets inside Oakland city limits. Plankton = Lake Merritt, Jack London Square, Zoo, Fox; Too Clever = defunct-sports venues (Coliseum, Oakland Arena) and Telegraph Ave; Schooler = theaters, museums, shopping streets near Berkeley; Rare = hills parks, cathedrals, plazas; Deep Cut = rooftop garden, shoreline parks, Raimondi Park; OIAK = Heinold's First and Last Chance Saloon.",
+   "answers": [
+    {
+     "name": "Lake Merritt",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "lake merrit",
+      "the lake"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Lake_Merritt"
+    },
+    {
+     "name": "Jack London Square",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "jls",
+      "jack london"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Jack_London_Square"
+    },
+    {
+     "name": "Oakland Zoo",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Oakland_Zoo"
+    },
+    {
+     "name": "Fox Theater",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "fox oakland",
+      "the fox",
+      "fox theatre"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Fox_Oakland_Theatre"
+    },
+    {
+     "name": "Oakland Coliseum",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "coliseum",
+      "the coliseum",
+      "ring central coliseum",
+      "oco coliseum"
+     ],
+     "note": "A's left after 2024 and Raiders in 2019: the 'RIP Oakland sports' pick",
+     "source": "https://en.wikipedia.org/wiki/Oakland_Coliseum"
+    },
+    {
+     "name": "Oakland Arena",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "oracle arena",
+      "the arena"
+     ],
+     "note": "Warriors left in 2019; still a concert venue",
+     "source": "https://en.wikipedia.org/wiki/Oakland_Arena"
+    },
+    {
+     "name": "Telegraph Avenue",
+     "tier": "Too Clever",
+     "points": 15,
+     "aliases": [
+      "telegraph",
+      "telegraph ave"
+     ],
+     "note": "The Berkeley-student 'it's also in Oakland' loophole; it runs through Temescal and Uptown",
+     "source": "https://en.wikipedia.org/wiki/Telegraph_Avenue"
+    },
+    {
+     "name": "Paramount Theatre",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "the paramount",
+      "paramount theater"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Paramount_Theatre_(Oakland,_California)"
+    },
+    {
+     "name": "Grand Lake Theatre",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "grand lake theater",
+      "grand lake"
+     ],
+     "note": "Turned 100 in March 2026",
+     "source": "https://en.wikipedia.org/wiki/Grand_Lake_Theatre"
+    },
+    {
+     "name": "Chabot Space & Science Center",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "chabot",
+      "chabot space and science center"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Chabot_Space_%26_Science_Center"
+    },
+    {
+     "name": "Oakland Museum of California",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "omca",
+      "oakland museum"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Oakland_Museum_of_California"
+    },
+    {
+     "name": "Redwood Regional Park",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "redwood park"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Redwood_Regional_Park"
+    },
+    {
+     "name": "Children's Fairyland",
+     "tier": "Plankton",
+     "points": 10,
+     "aliases": [
+      "fairyland"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Children%27s_Fairyland"
+    },
+    {
+     "name": "College Avenue",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "college ave"
+     ],
+     "note": "Rockridge shopping strip (shared with Berkeley)",
+     "source": "https://localwiki.org/oakland/College_Avenue"
+    },
+    {
+     "name": "Piedmont Avenue",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "piedmont ave"
+     ],
+     "source": "https://localwiki.org/oakland/Piedmont_Avenue"
+    },
+    {
+     "name": "Temescal Alleys",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "temescal alley",
+      "alley 49"
+     ],
+     "source": "https://localwiki.org/oakland/Temescal_Alley"
+    },
+    {
+     "name": "Rockridge Market Hall",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "market hall"
+     ],
+     "source": "https://localwiki.org/oakland/Market_Hall"
+    },
+    {
+     "name": "Oakland Chinatown",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [
+      "chinatown"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Chinatown,_Oakland,_California"
+    },
+    {
+     "name": "Lakeside Park",
+     "tier": "Schooler",
+     "points": 30,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Lakeside_Park_(Oakland,_California)"
+    },
+    {
+     "name": "Joaquin Miller Park",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "joaquin miller"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Joaquin_Miller_Park"
+    },
+    {
+     "name": "Lake Temescal",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "temescal lake"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Lake_Temescal"
+    },
+    {
+     "name": "Mountain View Cemetery",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://en.wikipedia.org/wiki/Mountain_View_Cemetery_(Oakland,_California)"
+    },
+    {
+     "name": "Oakland California Temple",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "mormon temple",
+      "lds temple",
+      "oakland temple"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Oakland_California_Temple"
+    },
+    {
+     "name": "Cathedral of Christ the Light",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "christ the light"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Light"
+    },
+    {
+     "name": "Yoshi's",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "yoshis",
+      "yoshi's oakland"
+     ],
+     "note": "Jazz club at Jack London Square",
+     "source": "https://en.wikipedia.org/wiki/Yoshi%27s"
+    },
+    {
+     "name": "Frank Ogawa Plaza",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "oscar grant plaza",
+      "ogawa plaza",
+      "city hall plaza"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Frank_H._Ogawa_Plaza"
+    },
+    {
+     "name": "Gardens at Lake Merritt",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "lake merritt garden"
+     ],
+     "source": "https://www.gardensatlakemerritt.org/"
+    },
+    {
+     "name": "Oakland Rose Garden",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "morcom rose garden",
+      "morcom amphitheater of roses"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Morcom_Rose_Garden"
+    },
+    {
+     "name": "Sibley Volcanic Regional Preserve",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "sibley",
+      "sibley volcanic"
+     ],
+     "note": "Oakland/Orinda border off Skyline Blvd",
+     "source": "https://en.wikipedia.org/wiki/Robert_Sibley_Volcanic_Regional_Preserve"
+    },
+    {
+     "name": "Tribune Tower",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "oakland tribune tower"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Tribune_Tower_(Oakland)"
+    },
+    {
+     "name": "Mosswood Park",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [],
+     "source": "https://localwiki.org/oakland/Mosswood_Park"
+    },
+    {
+     "name": "Swan's Market",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "swans market"
+     ],
+     "source": "https://localwiki.org/oakland/Swan%27s_Market"
+    },
+    {
+     "name": "Port of Oakland",
+     "tier": "Rare",
+     "points": 60,
+     "aliases": [
+      "oakland cranes",
+      "the cranes"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Port_of_Oakland"
+    },
+    {
+     "name": "Kaiser Roof Garden",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "kaiser center roof garden",
+      "kaiser rooftop garden"
+     ],
+     "note": "3.5-acre 1960 garden on top of a parking garage",
+     "source": "https://www.tclf.org/landscapes/kaiser-center-roof-garden"
+    },
+    {
+     "name": "Woodminster Amphitheater",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "woodminster"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Woodminster_Amphitheater"
+    },
+    {
+     "name": "Middle Harbor Shoreline Park",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "middle harbor"
+     ],
+     "source": "https://www.portofoakland.com/community/parks-public-access/middle-harbor-shoreline-park/"
+    },
+    {
+     "name": "Arrowhead Marsh",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "mlk shoreline",
+      "martin luther king jr regional shoreline"
+     ],
+     "source": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr._Regional_Shoreline"
+    },
+    {
+     "name": "Dimond Park",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "source": "https://localwiki.org/oakland/Dimond_Park"
+    },
+    {
+     "name": "Bonsai Garden at Lake Merritt",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [
+      "lake merritt bonsai garden"
+     ],
+     "source": "https://www.gsbg.org/"
+    },
+    {
+     "name": "Raimondi Park",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "note": "West Oakland ballpark, home of the Oakland Ballers since 2024",
+     "source": "https://en.wikipedia.org/wiki/Oakland_Ballers"
+    },
+    {
+     "name": "Snow Park",
+     "tier": "Deep Cut",
+     "points": 85,
+     "aliases": [],
+     "source": "https://localwiki.org/oakland/Snow_Park"
+    },
+    {
+     "name": "Heinold's First and Last Chance Saloon",
+     "tier": "One in a Krillion",
+     "points": 100,
+     "aliases": [
+      "heinolds",
+      "heinold's",
+      "first and last chance",
+      "last chance saloon"
+     ],
+     "note": "Bar open since 1883 with a tilted floor (1906 quake); Jack London drank and wrote there",
+     "source": "https://en.wikipedia.org/wiki/Heinold%27s_First_and_Last_Chance_Saloon"
+    }
+   ],
+   "rejected": [
+    {
+     "name": "Rockridge / Temescal / Uptown / Montclair",
+     "reason": "Neighborhoods; accept specific streets/spots instead"
+    },
+    {
+     "name": "Oakland Raiders / A's stadium (new)",
+     "reason": "Teams moved to Las Vegas"
+    },
+    {
+     "name": "Oakland International Airport",
+     "reason": "Not counted as a 'spot' (transport hub); owner may override"
+    },
+    {
+     "name": "Bay Bridge",
+     "reason": "Spans SF to Oakland; not a spot in Oakland"
+    }
+   ]
+  }
+ }
+}

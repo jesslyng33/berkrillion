@@ -14,24 +14,28 @@ export interface TierInfo {
 
 export const TIER_LIST: TierInfo[] = [
   { pts: 0, label: "Out of Bounds", emoji: "❌", color: "#D9381E", ink: "#FFFFFF" },
-  { pts: 10, label: "Freshman / Tourist", emoji: "🧳", color: "#64748B", ink: "#FFFFFF" },
+  { pts: 10, label: "Plankton", emoji: "🦐", color: "#64748B", ink: "#FFFFFF" },
   { pts: 15, label: "Too Clever", emoji: "🤡", color: "#B45309", ink: "#FFFFFF" },
-  { pts: 35, label: "Southside Regular", emoji: "🚲", color: "#003262", ink: "#FFFFFF" },
-  { pts: 65, label: "Fire Trail Local", emoji: "🌲", color: "#2E6F40", ink: "#FFFFFF" },
-  { pts: 85, label: "Hella Deep Cut", emoji: "🦉", color: "#5B3A8C", ink: "#FFFFFF" },
-  { pts: 100, label: "One in a Berkrillion", emoji: "✨", color: "#FDB515", ink: "#18181B" },
+  { pts: 30, label: "Schooler", emoji: "🚲", color: "#003262", ink: "#FFFFFF" },
+  { pts: 60, label: "Rare", emoji: "🌲", color: "#2E6F40", ink: "#FFFFFF" },
+  { pts: 85, label: "Deep Cut", emoji: "🦉", color: "#5B3A8C", ink: "#FFFFFF" },
+  { pts: 100, label: "One in a Krillion", emoji: "✨", color: "#FDB515", ink: "#18181B" },
 ];
 
+/** Saved games from before the tier change used 35 and 65. */
+const LEGACY_TIER: Record<number, number> = { 35: 30, 65: 60 };
+
 export function tierInfo(pts: number): TierInfo {
-  return TIER_LIST.find((t) => t.pts === pts) ?? TIER_LIST[0];
+  const p = LEGACY_TIER[pts] ?? pts;
+  return TIER_LIST.find((t) => t.pts === p) ?? TIER_LIST[0];
 }
 
 /** Snap an arbitrary score (e.g. from the LLM arbiter) to a real tier. */
-export function snapTier(pts: number): 35 | 65 | 85 | 100 {
+export function snapTier(pts: number): 30 | 60 | 85 | 100 {
   if (pts >= 93) return 100;
   if (pts >= 75) return 85;
-  if (pts >= 50) return 65;
-  return 35;
+  if (pts >= 50) return 60;
+  return 30;
 }
 
 /* ---------- Scoring ---------- */
@@ -58,7 +62,7 @@ export interface RoundResult {
   /** Canonical entity name when valid. */
   entityName: string | null;
   note: string | null;
-  /** Rarity tier: 0, 10, 15, 35, 65, 85 or 100. */
+  /** Rarity tier: 0, 10, 15, 30, 60, 85 or 100. */
   tier: number;
   mult: number;
   bonusLabel: string;

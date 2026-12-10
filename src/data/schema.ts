@@ -1,4 +1,4 @@
-export type Tier = 10 | 15 | 35 | 65 | 85 | 100;
+export type Tier = 10 | 15 | 30 | 60 | 85 | 100;
 export type PackId = "eats" | "lore" | "hills" | "gilman";
 export type CategoryId = "eats" | "coffee" | "campus" | "lore" | "outdoors" | "culture" | "life" | "academic" | "clubs" | "people" | "greek" | "food" | "location" | "bayarea";
 

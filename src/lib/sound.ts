@@ -125,13 +125,13 @@ export function tierChime(pts: number): void {
   const a = audio();
   if (!a) return;
   const scale = [261.63, 329.63, 392.0, 523.25, 659.25, 783.99];
-  const count = pts >= 85 ? 5 : pts >= 65 ? 4 : pts >= 35 ? 3 : pts >= 15 ? 2 : 1;
-  const base = pts >= 65 ? 1 : 0;
+  const count = pts >= 85 ? 5 : pts >= 60 ? 4 : pts >= 30 ? 3 : pts >= 15 ? 2 : 1;
+  const base = pts >= 60 ? 1 : 0;
   for (let i = 0; i < count; i++) {
     const f = scale[Math.min(scale.length - 1, base + i)];
     const start = i * 0.085;
     tone(a, { freq: f, start, dur: 0.5, gain: 0.16, type: "triangle" });
-    if (pts >= 35) tone(a, { freq: f * 2, start, dur: 0.35, gain: 0.05 });
+    if (pts >= 30) tone(a, { freq: f * 2, start, dur: 0.35, gain: 0.05 });
     if (pts >= 85) tone(a, { freq: f * 3, start, dur: 0.25, gain: 0.025 });
   }
 }

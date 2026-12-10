@@ -10,7 +10,7 @@ import { z } from "zod";
 
 export const runtime = "nodejs";
 
-const RARITY_POINTS = { solid: 35, deep: 65, insider: 85, ultra: 100 } as const;
+const RARITY_POINTS = { solid: 30, deep: 60, insider: 85, ultra: 100 } as const;
 
 const VerdictSchema = z.object({
   valid: z.boolean(),

@@ -144,14 +144,14 @@ export function ghostTurn(match: GhostMatch, prompt: Prompt, rand: () => number 
   const weights: [number, number][] = [
     [10, (1 - s) * 3],
     [15, (1 - s) * 2 + 0.5],
-    [35, 2],
-    [65, 0.6 + 2 * s],
+    [30, 2],
+    [60, 0.6 + 2 * s],
     [85, 0.2 + 1.6 * s],
     [100, 0.05 + 0.7 * s],
   ];
   const totalW = weights.reduce((acc, w) => acc + w[1], 0);
   let roll = rand() * totalW;
-  let tier = 35;
+  let tier = 30;
   for (const [t, w] of weights) {
     roll -= w;
     if (roll <= 0) {
@@ -160,7 +160,7 @@ export function ghostTurn(match: GhostMatch, prompt: Prompt, rand: () => number 
     }
   }
   let pool: Entity[] = prompt.entities.filter((x) => x.pts === tier);
-  if (!pool.length) pool = prompt.entities.filter((x) => x.pts === 35);
+  if (!pool.length) pool = prompt.entities.filter((x) => x.pts === 30);
   if (!pool.length) pool = prompt.entities;
   const ent = pool[Math.floor(rand() * pool.length)];
   return { entityName: ent.name, tier: ent.pts, total: scoreRound(ent.pts, elapsed).total, elapsed };
@@ -272,7 +272,7 @@ export interface Badge {
 
 export const BADGES: Badge[] = [
   { id: "first-ascent", name: "First Ascent", emoji: "🥾", how: "Finish a Daily Climb." },
-  { id: "carillon", name: "Noon Carillon", emoji: "🔔", how: "Land a One in a Berkrillion." },
+  { id: "carillon", name: "Noon Carillon", emoji: "🔔", how: "Land a One in a Krillion." },
   { id: "express", name: "Express 51B", emoji: "🚌", how: "Lock a valid answer in 3 seconds or less." },
   { id: "above-fog", name: "Above the Fog", emoji: "🌁", how: "Climb past Grizzly Peak (1,754 ft) in one run." },
   { id: "clean-sheet", name: "Clean Sheet", emoji: "🧾", how: "Finish a run with no Out of Bounds." },
