@@ -65,9 +65,9 @@
       "url": "https://basicneeds.berkeley.edu/calfresh",
       "site": "basicneeds.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-deal"
       ],
@@ -79,9 +79,9 @@
       "url": "https://basicneeds.berkeley.edu/pantry",
       "site": "basicneeds.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-deal"
       ],
@@ -107,9 +107,9 @@
       "url": "https://www.berkeleyfoodpantry.org/",
       "site": "berkeleyfoodpantry.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-deal"
       ],
@@ -200,9 +200,9 @@
       "url": "https://betalounge.net",
       "site": "betalounge.net",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-deal"
       ],
@@ -289,9 +289,9 @@
       "url": "https://dining.berkeley.edu/locations/",
       "site": "dining.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-dining-hall",
         "food-berkeley-pizza-spot"
@@ -457,9 +457,9 @@
       "url": "https://www.openstreetmap.org/node/10104531860",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-spot",
         "food-berkeley-restaurant"
@@ -472,9 +472,9 @@
       "url": "https://www.openstreetmap.org/node/10205094247",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-boba-spot"
       ],
@@ -486,9 +486,9 @@
       "url": "https://www.openstreetmap.org/node/10555191279",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-late-night-food-spot"
       ],
@@ -500,9 +500,9 @@
       "url": "https://www.openstreetmap.org/node/10592570803",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -514,9 +514,9 @@
       "url": "https://www.openstreetmap.org/node/10679966671",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-grocery-store"
       ],
@@ -528,9 +528,9 @@
       "url": "https://www.openstreetmap.org/node/10876095870",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-boba-spot"
       ],
@@ -542,9 +542,9 @@
       "url": "https://www.openstreetmap.org/node/10969667014",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-grocery-store"
       ],
@@ -556,9 +556,9 @@
       "url": "https://www.openstreetmap.org/node/11230453092",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-dessert-spot"
       ],
@@ -570,9 +570,9 @@
       "url": "https://www.openstreetmap.org/node/11247451358",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-coffee-shop"
       ],
@@ -584,9 +584,9 @@
       "url": "https://www.openstreetmap.org/node/11845776353",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-pizza-spot"
       ],
@@ -598,9 +598,9 @@
       "url": "https://www.openstreetmap.org/node/12035126951",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-boba-spot"
       ],
@@ -612,9 +612,9 @@
       "url": "https://www.openstreetmap.org/node/12065477778",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -626,9 +626,9 @@
       "url": "https://www.openstreetmap.org/node/12110803269",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -640,9 +640,9 @@
       "url": "https://www.openstreetmap.org/node/12198278636",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-spot",
         "food-berkeley-restaurant"
@@ -655,9 +655,9 @@
       "url": "https://www.openstreetmap.org/node/12383756077",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-grocery-store"
       ],
@@ -669,9 +669,9 @@
       "url": "https://www.openstreetmap.org/node/12550873894",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-dessert-spot"
       ],
@@ -683,9 +683,9 @@
       "url": "https://www.openstreetmap.org/node/12594452807",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -697,9 +697,9 @@
       "url": "https://www.openstreetmap.org/node/12596386402",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-dessert-spot"
       ],
@@ -711,9 +711,9 @@
       "url": "https://www.openstreetmap.org/node/12645782955",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-boba-spot"
       ],
@@ -725,9 +725,9 @@
       "url": "https://www.openstreetmap.org/node/12717366198",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-grocery-store"
       ],
@@ -739,9 +739,9 @@
       "url": "https://www.openstreetmap.org/node/12756347392",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-spot",
         "food-berkeley-restaurant"
@@ -754,9 +754,9 @@
       "url": "https://www.openstreetmap.org/node/12793538442",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-boba-spot"
       ],
@@ -768,9 +768,9 @@
       "url": "https://www.openstreetmap.org/node/12793734595",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -782,9 +782,9 @@
       "url": "https://www.openstreetmap.org/node/12839034469",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-coffee-shop"
       ],
@@ -796,9 +796,9 @@
       "url": "https://www.openstreetmap.org/node/12994531935",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -810,9 +810,9 @@
       "url": "https://www.openstreetmap.org/node/13061272707",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-boba-spot"
       ],
@@ -824,9 +824,9 @@
       "url": "https://www.openstreetmap.org/node/1349552622",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-grocery-store"
       ],
@@ -838,9 +838,9 @@
       "url": "https://www.openstreetmap.org/node/13958618210",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-dessert-spot"
       ],
@@ -852,9 +852,9 @@
       "url": "https://www.openstreetmap.org/node/14262761592",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-grocery-store"
       ],
@@ -866,9 +866,9 @@
       "url": "https://www.openstreetmap.org/node/14291339601",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-dessert-spot"
       ],
@@ -880,9 +880,9 @@
       "url": "https://www.openstreetmap.org/node/14330139686",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-dessert-spot"
       ],
@@ -894,9 +894,9 @@
       "url": "https://www.openstreetmap.org/node/1519114464",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -908,9 +908,9 @@
       "url": "https://www.openstreetmap.org/node/1669803326",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-pizza-spot"
       ],
@@ -922,9 +922,9 @@
       "url": "https://www.openstreetmap.org/node/1669812484",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-grocery-store"
       ],
@@ -936,9 +936,9 @@
       "url": "https://www.openstreetmap.org/node/2174314527",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-coffee-shop"
       ],
@@ -950,9 +950,9 @@
       "url": "https://www.openstreetmap.org/node/2186231182",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-pizza-spot"
       ],
@@ -964,9 +964,9 @@
       "url": "https://www.openstreetmap.org/node/2193950100",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-coffee-shop"
       ],
@@ -978,9 +978,9 @@
       "url": "https://www.openstreetmap.org/node/2195112504",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-coffee-shop"
       ],
@@ -992,9 +992,9 @@
       "url": "https://www.openstreetmap.org/node/2235910278",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-grocery-store"
       ],
@@ -1006,9 +1006,9 @@
       "url": "https://www.openstreetmap.org/node/2263422860",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-pizza-spot"
       ],
@@ -1020,9 +1020,9 @@
       "url": "https://www.openstreetmap.org/node/2336118596",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -1034,9 +1034,9 @@
       "url": "https://www.openstreetmap.org/node/2340738115",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-dessert-spot"
       ],
@@ -1048,9 +1048,9 @@
       "url": "https://www.openstreetmap.org/node/2379687561",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -1062,9 +1062,9 @@
       "url": "https://www.openstreetmap.org/node/2437969084",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-late-night-food-spot"
       ],
@@ -1076,9 +1076,9 @@
       "url": "https://www.openstreetmap.org/node/2512329707",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-boba-spot"
       ],
@@ -1090,9 +1090,9 @@
       "url": "https://www.openstreetmap.org/node/2557860419",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-grocery-store"
       ],
@@ -1104,9 +1104,9 @@
       "url": "https://www.openstreetmap.org/node/2640325788",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-coffee-shop"
       ],
@@ -1118,9 +1118,9 @@
       "url": "https://www.openstreetmap.org/node/2688829746",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-late-night-food-spot"
       ],
@@ -1132,9 +1132,9 @@
       "url": "https://www.openstreetmap.org/node/2819609607",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-spot",
         "food-berkeley-restaurant"
@@ -1147,9 +1147,9 @@
       "url": "https://www.openstreetmap.org/node/282601069",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -1161,9 +1161,9 @@
       "url": "https://www.openstreetmap.org/node/2849740423",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-grocery-store"
       ],
@@ -1175,9 +1175,9 @@
       "url": "https://www.openstreetmap.org/node/286080783",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -1189,9 +1189,9 @@
       "url": "https://www.openstreetmap.org/node/286632448",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-coffee-shop"
       ],
@@ -1203,9 +1203,9 @@
       "url": "https://www.openstreetmap.org/node/288991105",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-late-night-food-spot"
       ],
@@ -1217,9 +1217,9 @@
       "url": "https://www.openstreetmap.org/node/3036917827",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-spot",
         "food-berkeley-restaurant"
@@ -1232,9 +1232,9 @@
       "url": "https://www.openstreetmap.org/node/3075614341",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-spot",
         "food-berkeley-restaurant"
@@ -1247,9 +1247,9 @@
       "url": "https://www.openstreetmap.org/node/308813308",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -1261,9 +1261,9 @@
       "url": "https://www.openstreetmap.org/node/308995420",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -1275,9 +1275,9 @@
       "url": "https://www.openstreetmap.org/node/314115388",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-pizza-spot"
       ],
@@ -1289,9 +1289,9 @@
       "url": "https://www.openstreetmap.org/node/314115415",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-dessert-spot"
       ],
@@ -1303,9 +1303,9 @@
       "url": "https://www.openstreetmap.org/node/314115432",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -1317,9 +1317,9 @@
       "url": "https://www.openstreetmap.org/node/314115470",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-grocery-store"
       ],
@@ -1331,9 +1331,9 @@
       "url": "https://www.openstreetmap.org/node/314115558",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-spot",
         "food-berkeley-restaurant"
@@ -1346,9 +1346,9 @@
       "url": "https://www.openstreetmap.org/node/314115561",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-dessert-spot"
       ],
@@ -1360,9 +1360,9 @@
       "url": "https://www.openstreetmap.org/node/314115665",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-dessert-spot"
       ],
@@ -1374,9 +1374,9 @@
       "url": "https://www.openstreetmap.org/node/314115682",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-coffee-shop"
       ],
@@ -1388,9 +1388,9 @@
       "url": "https://www.openstreetmap.org/node/3143039763",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -1402,9 +1402,9 @@
       "url": "https://www.openstreetmap.org/node/3148784805",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-dessert-spot"
       ],
@@ -1416,9 +1416,9 @@
       "url": "https://www.openstreetmap.org/node/3191146332",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -1430,9 +1430,9 @@
       "url": "https://www.openstreetmap.org/node/3430431123",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-late-night-food-spot"
       ],
@@ -1444,9 +1444,9 @@
       "url": "https://www.openstreetmap.org/node/343610938",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-coffee-shop"
       ],
@@ -1458,9 +1458,9 @@
       "url": "https://www.openstreetmap.org/node/3509555873",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -1472,9 +1472,9 @@
       "url": "https://www.openstreetmap.org/node/3516376983",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-grocery-store"
       ],
@@ -1486,9 +1486,9 @@
       "url": "https://www.openstreetmap.org/node/3520885167",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -1500,9 +1500,9 @@
       "url": "https://www.openstreetmap.org/node/3520889350",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-dessert-spot"
       ],
@@ -1514,9 +1514,9 @@
       "url": "https://www.openstreetmap.org/node/354639996",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-coffee-shop"
       ],
@@ -1528,9 +1528,9 @@
       "url": "https://www.openstreetmap.org/node/354702929",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-spot",
         "food-berkeley-restaurant"
@@ -1543,9 +1543,9 @@
       "url": "https://www.openstreetmap.org/node/365795396",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-spot",
         "food-berkeley-restaurant"
@@ -1558,9 +1558,9 @@
       "url": "https://www.openstreetmap.org/node/366086636",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-spot",
         "food-berkeley-restaurant"
@@ -1573,9 +1573,9 @@
       "url": "https://www.openstreetmap.org/node/366088651",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -1587,9 +1587,9 @@
       "url": "https://www.openstreetmap.org/node/368199832",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-spot",
         "food-berkeley-restaurant"
@@ -1602,9 +1602,9 @@
       "url": "https://www.openstreetmap.org/node/3781573621",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -1616,9 +1616,9 @@
       "url": "https://www.openstreetmap.org/node/3921100197",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-coffee-shop"
       ],
@@ -1630,9 +1630,9 @@
       "url": "https://www.openstreetmap.org/node/417709342",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-grocery-store"
       ],
@@ -1644,9 +1644,9 @@
       "url": "https://www.openstreetmap.org/node/420034459",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-spot",
         "food-berkeley-restaurant"
@@ -1659,9 +1659,9 @@
       "url": "https://www.openstreetmap.org/node/4218253001",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-spot",
         "food-berkeley-late-night-food-spot",
@@ -1675,9 +1675,9 @@
       "url": "https://www.openstreetmap.org/node/4390546116",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-late-night-food-spot"
       ],
@@ -1689,9 +1689,9 @@
       "url": "https://www.openstreetmap.org/node/4578653090",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-grocery-store"
       ],
@@ -1703,9 +1703,9 @@
       "url": "https://www.openstreetmap.org/node/4934580890",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -1717,9 +1717,9 @@
       "url": "https://www.openstreetmap.org/node/5072636672",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-spot",
         "food-berkeley-restaurant"
@@ -1732,9 +1732,9 @@
       "url": "https://www.openstreetmap.org/node/5305392975",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-dessert-spot"
       ],
@@ -1746,9 +1746,9 @@
       "url": "https://www.openstreetmap.org/node/540535763",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-spot",
         "food-berkeley-restaurant"
@@ -1761,9 +1761,9 @@
       "url": "https://www.openstreetmap.org/node/540608832",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -1775,9 +1775,9 @@
       "url": "https://www.openstreetmap.org/node/5791412962",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -1789,9 +1789,9 @@
       "url": "https://www.openstreetmap.org/node/623752524",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-spot",
         "food-berkeley-restaurant"
@@ -1804,9 +1804,9 @@
       "url": "https://www.openstreetmap.org/node/6257279907",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -1818,9 +1818,9 @@
       "url": "https://www.openstreetmap.org/node/6308626056",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-coffee-shop"
       ],
@@ -1832,9 +1832,9 @@
       "url": "https://www.openstreetmap.org/node/6522127294",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-dessert-spot"
       ],
@@ -1846,9 +1846,9 @@
       "url": "https://www.openstreetmap.org/node/661753960",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-grocery-store"
       ],
@@ -1860,9 +1860,9 @@
       "url": "https://www.openstreetmap.org/node/6654037890",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-spot",
         "food-berkeley-restaurant"
@@ -1875,9 +1875,9 @@
       "url": "https://www.openstreetmap.org/node/7471934966",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-spot",
         "food-berkeley-restaurant"
@@ -1890,9 +1890,9 @@
       "url": "https://www.openstreetmap.org/node/775881481",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-grocery-store"
       ],
@@ -1904,9 +1904,9 @@
       "url": "https://www.openstreetmap.org/node/7863174321",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-pizza-spot"
       ],
@@ -1918,9 +1918,9 @@
       "url": "https://www.openstreetmap.org/node/7926192173",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-spot",
         "food-berkeley-restaurant"
@@ -1933,9 +1933,9 @@
       "url": "https://www.openstreetmap.org/node/7926253272",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-coffee-shop"
       ],
@@ -1947,9 +1947,9 @@
       "url": "https://www.openstreetmap.org/node/7946005788",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -1961,9 +1961,9 @@
       "url": "https://www.openstreetmap.org/node/7988427212",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-pizza-spot"
       ],
@@ -1975,9 +1975,9 @@
       "url": "https://www.openstreetmap.org/node/8023118913",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-late-night-food-spot"
       ],
@@ -1989,9 +1989,9 @@
       "url": "https://www.openstreetmap.org/node/8121733052",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-boba-spot"
       ],
@@ -2003,9 +2003,9 @@
       "url": "https://www.openstreetmap.org/node/8197278077",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-grocery-store"
       ],
@@ -2017,9 +2017,9 @@
       "url": "https://www.openstreetmap.org/node/8316933705",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-coffee-shop",
         "food-berkeley-late-night-food-spot"
@@ -2032,9 +2032,9 @@
       "url": "https://www.openstreetmap.org/node/8787289254",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-grocery-store"
       ],
@@ -2046,9 +2046,9 @@
       "url": "https://www.openstreetmap.org/node/910883477",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-grocery-store"
       ],
@@ -2060,9 +2060,9 @@
       "url": "https://www.openstreetmap.org/node/910883497",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-grocery-store"
       ],
@@ -2074,9 +2074,9 @@
       "url": "https://www.openstreetmap.org/node/926977575",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -2088,9 +2088,9 @@
       "url": "https://www.openstreetmap.org/node/9347384613",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-pizza-spot"
       ],
@@ -2102,9 +2102,9 @@
       "url": "https://www.openstreetmap.org/node/9462746178",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-boba-spot"
       ],
@@ -2116,9 +2116,9 @@
       "url": "https://www.openstreetmap.org/node/9528614134",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-grocery-store"
       ],
@@ -2130,9 +2130,9 @@
       "url": "https://www.openstreetmap.org/node/9574578734",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-spot",
         "food-berkeley-restaurant"
@@ -2145,9 +2145,9 @@
       "url": "https://www.openstreetmap.org/node/9574578736",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-spot",
         "food-berkeley-restaurant"
@@ -2160,9 +2160,9 @@
       "url": "https://www.openstreetmap.org/node/9756197484",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -2174,9 +2174,9 @@
       "url": "https://www.openstreetmap.org/node/9830192820",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-coffee-shop"
       ],
@@ -2188,9 +2188,9 @@
       "url": "https://www.openstreetmap.org/node/9910789304",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -2202,9 +2202,9 @@
       "url": "https://www.openstreetmap.org/node/9921987067",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-coffee-shop"
       ],
@@ -2216,9 +2216,9 @@
       "url": "https://www.openstreetmap.org/way/1022312146",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -2230,9 +2230,9 @@
       "url": "https://www.openstreetmap.org/way/23226440",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-grocery-store"
       ],
@@ -2244,9 +2244,9 @@
       "url": "https://www.openstreetmap.org/way/24221445",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-grocery-store"
       ],
@@ -2258,9 +2258,9 @@
       "url": "https://www.openstreetmap.org/way/264221297",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-late-night-food-spot"
       ],
@@ -2272,9 +2272,9 @@
       "url": "https://www.openstreetmap.org/way/310635103",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-grocery-store"
       ],
@@ -2286,9 +2286,9 @@
       "url": "https://www.openstreetmap.org/way/317092789",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-spot",
         "food-berkeley-restaurant"
@@ -2301,9 +2301,9 @@
       "url": "https://www.openstreetmap.org/way/32456726",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-grocery-store"
       ],
@@ -2315,9 +2315,9 @@
       "url": "https://www.openstreetmap.org/way/376181030",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-grocery-store"
       ],
@@ -2329,9 +2329,9 @@
       "url": "https://www.openstreetmap.org/way/37994792",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-grocery-store"
       ],
@@ -2343,9 +2343,9 @@
       "url": "https://www.openstreetmap.org/way/43313850",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-dessert-spot"
       ],
@@ -2357,9 +2357,9 @@
       "url": "https://www.openstreetmap.org/way/443718719",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-spot",
         "food-berkeley-restaurant"
@@ -2372,9 +2372,9 @@
       "url": "https://www.openstreetmap.org/way/771876291",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-bar"
       ],
@@ -2502,9 +2502,9 @@
       "url": "https://www.sliverpizzeria.com/lunch-deals",
       "site": "sliverpizzeria.com",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-deal"
       ],
@@ -2532,9 +2532,9 @@
       "url": "https://tokyofish.net/",
       "site": "tokyofish.net",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-grocery-store"
       ],
@@ -2582,9 +2582,9 @@
       "url": "https://triplerock.com/",
       "site": "triplerock.com",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-deal"
       ],
@@ -2596,9 +2596,9 @@
       "url": "https://www.tupperandreed.com/",
       "site": "tupperandreed.com",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "food-berkeley-food-deal"
       ],

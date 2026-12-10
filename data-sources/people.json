@@ -268,8 +268,8 @@
       "url": "https://www.collegemagazine.com/?p=118649",
       "site": "collegemagazine.com",
       "kind": "source",
-      "status": "live",
-      "http": 200,
+      "status": "dead",
+      "http": 0,
       "checked": "2026-12-10",
       "prompts": [
         "people-berkeley-content-creator"
@@ -355,9 +355,9 @@
       "url": "https://en.wikipedia.org/wiki/Abbie_Hoffman",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-famous-berkeley-alum"
       ],
@@ -411,9 +411,9 @@
       "url": "https://en.wikipedia.org/wiki/Alejandro_Mayorkas",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-famous-berkeley-alum"
       ],
@@ -425,9 +425,9 @@
       "url": "https://en.wikipedia.org/wiki/Alex_Honnold",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-famous-berkeley-alum"
       ],
@@ -512,9 +512,9 @@
       "url": "https://en.wikipedia.org/wiki/Allen_Craig",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-berkeley-cal-athlete"
       ],
@@ -668,9 +668,9 @@
       "url": "https://en.wikipedia.org/wiki/Andy_Hertzfeld",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-famous-berkeley-alum"
       ],
@@ -815,9 +815,9 @@
       "url": "https://en.wikipedia.org/wiki/Betty_Friedan",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-famous-berkeley-alum"
       ],
@@ -843,9 +843,9 @@
       "url": "https://en.wikipedia.org/wiki/Bill_Bixby",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-famous-berkeley-alum"
       ],
@@ -872,9 +872,9 @@
       "url": "https://en.wikipedia.org/wiki/Bob_Melvin",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-berkeley-cal-athlete"
       ],
@@ -928,9 +928,9 @@
       "url": "https://en.wikipedia.org/wiki/Brett_Jackson",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-berkeley-cal-athlete"
       ],
@@ -1163,9 +1163,9 @@
       "url": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-famous-berkeley-alum"
       ],
@@ -1236,9 +1236,9 @@
       "url": "https://en.wikipedia.org/wiki/Conor_Jackson",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-berkeley-cal-athlete"
       ],
@@ -1250,9 +1250,9 @@
       "url": "https://en.wikipedia.org/wiki/Craig_Federighi",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-famous-berkeley-alum"
       ],
@@ -1321,9 +1321,9 @@
       "url": "https://en.wikipedia.org/wiki/Dante_Hughes",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-cal-football-player"
       ],
@@ -1379,9 +1379,9 @@
       "url": "https://en.wikipedia.org/wiki/David_Kravish",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-cal-basketball-player"
       ],
@@ -1393,9 +1393,9 @@
       "url": "https://en.wikipedia.org/wiki/David_X._Cohen",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-famous-berkeley-alum"
       ],
@@ -1463,9 +1463,9 @@
       "url": "https://en.wikipedia.org/wiki/DeNesha_Stallworth",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-cal-basketball-player"
       ],
@@ -1506,9 +1506,9 @@
       "url": "https://en.wikipedia.org/wiki/DeVon_Hardin",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-cal-basketball-player"
       ],
@@ -1815,9 +1815,9 @@
       "url": "https://en.wikipedia.org/wiki/Geoff_Blum",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-berkeley-cal-athlete"
       ],
@@ -1871,9 +1871,9 @@
       "url": "https://en.wikipedia.org/wiki/Gloria_Stuart",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-famous-berkeley-alum"
       ],
@@ -1999,9 +1999,9 @@
       "url": "https://en.wikipedia.org/wiki/Harold_Camping",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-berkeley-founder"
       ],
@@ -2013,9 +2013,9 @@
       "url": "https://en.wikipedia.org/wiki/Herm_Edwards",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-cal-football-player"
       ],
@@ -2244,9 +2244,9 @@
       "url": "https://en.wikipedia.org/wiki/Jay_Miner",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-berkeley-founder"
       ],
@@ -2305,9 +2305,9 @@
       "url": "https://en.wikipedia.org/wiki/Jeff_Hawkins",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-berkeley-founder"
       ],
@@ -2333,9 +2333,9 @@
       "url": "https://en.wikipedia.org/wiki/Jené_Morris",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-cal-basketball-player"
       ],
@@ -2361,9 +2361,9 @@
       "url": "https://en.wikipedia.org/wiki/Jernej_Godec",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-cal-olympian"
       ],
@@ -2474,9 +2474,9 @@
       "url": "https://en.wikipedia.org/wiki/Jimmy_Doolittle",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-famous-berkeley-alum"
       ],
@@ -2588,9 +2588,9 @@
       "url": "https://en.wikipedia.org/wiki/John_Garamendi",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-cal-football-player"
       ],
@@ -2616,9 +2616,9 @@
       "url": "https://en.wikipedia.org/wiki/John_Kenneth_Galbraith",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-famous-berkeley-alum"
       ],
@@ -2672,9 +2672,9 @@
       "url": "https://en.wikipedia.org/wiki/Jordan_Kunaszyk",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-cal-football-player"
       ],
@@ -2686,9 +2686,9 @@
       "url": "https://en.wikipedia.org/wiki/Jordan_Mathews",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-cal-basketball-player"
       ],
@@ -2798,9 +2798,9 @@
       "url": "https://en.wikipedia.org/wiki/Karen_Grassle",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-famous-berkeley-alum"
       ],
@@ -2826,9 +2826,9 @@
       "url": "https://en.wikipedia.org/wiki/Kathy_Baker",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-famous-berkeley-alum"
       ],
@@ -2884,9 +2884,9 @@
       "url": "https://en.wikipedia.org/wiki/Kevin_Langford",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-cal-basketball-player"
       ],
@@ -2913,9 +2913,9 @@
       "url": "https://en.wikipedia.org/wiki/Ki_Hong_Lee",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-famous-berkeley-alum"
       ],
@@ -3309,9 +3309,9 @@
       "url": "https://en.wikipedia.org/wiki/Lynn_Margulis",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-famous-berkeley-alum"
       ],
@@ -3323,9 +3323,9 @@
       "url": "https://en.wikipedia.org/wiki/Marcus_Lee",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-cal-basketball-player"
       ],
@@ -3351,9 +3351,9 @@
       "url": "https://en.wikipedia.org/wiki/Mario_Molina",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-famous-berkeley-alum"
       ],
@@ -3380,9 +3380,9 @@
       "url": "https://en.wikipedia.org/wiki/Mark_Canha",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-berkeley-cal-athlete"
       ],
@@ -3497,9 +3497,9 @@
       "url": "https://en.wikipedia.org/wiki/Matt_Giordano",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-cal-football-player"
       ],
@@ -3553,9 +3553,9 @@
       "url": "https://en.wikipedia.org/wiki/Melissa_Mathison",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-famous-berkeley-alum"
       ],
@@ -3870,9 +3870,9 @@
       "url": "https://en.wikipedia.org/wiki/Pauline_Kael",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-famous-berkeley-alum"
       ],
@@ -3942,9 +3942,9 @@
       "url": "https://en.wikipedia.org/wiki/Peter_Norvig",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-famous-berkeley-alum"
       ],
@@ -3956,9 +3956,9 @@
       "url": "https://en.wikipedia.org/wiki/Peter_Schiff",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-berkeley-founder"
       ],
@@ -4054,9 +4054,9 @@
       "url": "https://en.wikipedia.org/wiki/Richard_Moll",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-famous-berkeley-alum"
       ],
@@ -4068,9 +4068,9 @@
       "url": "https://en.wikipedia.org/wiki/Richard_Solomon_(basketball)",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-cal-basketball-player"
       ],
@@ -4110,9 +4110,9 @@
       "url": "https://en.wikipedia.org/wiki/Robbie_Jones_(actor)",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-cal-basketball-player"
       ],
@@ -4124,9 +4124,9 @@
       "url": "https://en.wikipedia.org/wiki/Robert_Greene_(American_author)",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-famous-berkeley-alum"
       ],
@@ -4180,9 +4180,9 @@
       "url": "https://en.wikipedia.org/wiki/Rod_Benson",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-cal-basketball-player"
       ],
@@ -4492,9 +4492,9 @@
       "url": "https://en.wikipedia.org/wiki/Sheryl_Johnson",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-cal-basketball-player"
       ],
@@ -4520,9 +4520,9 @@
       "url": "https://en.wikipedia.org/wiki/Sophie_von_Saldern",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-cal-basketball-player"
       ],
@@ -4633,9 +4633,9 @@
       "url": "https://en.wikipedia.org/wiki/Susan_Sontag",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-famous-berkeley-alum"
       ],
@@ -4689,9 +4689,9 @@
       "url": "https://en.wikipedia.org/wiki/Terence_McKenna",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-famous-berkeley-alum"
       ],
@@ -4774,9 +4774,9 @@
       "url": "https://en.wikipedia.org/wiki/Tim_Kang",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-famous-berkeley-alum"
       ],
@@ -4788,9 +4788,9 @@
       "url": "https://en.wikipedia.org/wiki/Tim_Schafer",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-famous-berkeley-alum"
       ],
@@ -4802,9 +4802,9 @@
       "url": "https://en.wikipedia.org/wiki/Timothy_Leary",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-famous-berkeley-alum"
       ],
@@ -4905,9 +4905,9 @@
       "url": "https://en.wikipedia.org/wiki/Tyson_Ross",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-berkeley-cal-athlete"
       ],
@@ -5003,9 +5003,9 @@
       "url": "https://en.wikipedia.org/wiki/Xavier_Nady",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-berkeley-cal-athlete"
       ],
@@ -5032,9 +5032,9 @@
       "url": "https://en.wikipedia.org/wiki/Zach_Maynard",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-cal-football-player"
       ],
@@ -5074,9 +5074,9 @@
       "url": "https://en.wikipedia.org/wiki/Zelda_Rubinstein",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "people-famous-berkeley-alum"
       ],

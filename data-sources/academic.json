@@ -73,9 +73,9 @@
       "url": "https://als.lbl.gov/",
       "site": "als.lbl.gov",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -87,9 +87,9 @@
       "url": "https://www.amazon.com/amazonprime?planOptimizationId=WLPStudentMonthlyEligiblePlans",
       "site": "amazon.com",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-student-discount"
       ],
@@ -101,9 +101,9 @@
       "url": "https://amplab.cs.berkeley.edu/",
       "site": "amplab.cs.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "dead",
+      "http": 0,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -115,9 +115,9 @@
       "url": "https://www.apple.com/us-edu/store",
       "site": "apple.com",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-student-discount"
       ],
@@ -129,9 +129,9 @@
       "url": "https://bair.berkeley.edu/",
       "site": "bair.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -143,9 +143,9 @@
       "url": "https://bampfa.org/visit",
       "site": "bampfa.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-free-thing-berkeley-students-get"
       ],
@@ -157,9 +157,9 @@
       "url": "https://basicneeds.berkeley.edu/pantry",
       "site": "basicneeds.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-free-thing-berkeley-students-get"
       ],
@@ -171,9 +171,9 @@
       "url": "https://bconnected.berkeley.edu/",
       "site": "bconnected.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-free-thing-berkeley-students-get"
       ],
@@ -187,9 +187,9 @@
       "url": "https://bella.lbl.gov/",
       "site": "bella.lbl.gov",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "blocked",
+      "http": 403,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -201,9 +201,9 @@
       "url": "https://belonging.berkeley.edu/",
       "site": "belonging.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -215,9 +215,9 @@
       "url": "https://www.berkeley.edu/academics/schools-colleges/",
       "site": "berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-college"
       ],
@@ -243,9 +243,9 @@
       "url": "https://www.berkeleycitycollege.edu/",
       "site": "berkeleycitycollege.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-college"
       ],
@@ -257,9 +257,9 @@
       "url": "https://berkeleydecal.com/api/approvedCourses?semester=Fall%202026",
       "site": "berkeleydecal.com",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-decal"
       ],
@@ -316,9 +316,9 @@
       "url": "https://berkeleydecal.com/api/approvedCourses?semester=Spring%202026",
       "site": "berkeleydecal.com",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-decal"
       ],
@@ -503,9 +503,9 @@
       "url": "https://www.berkeleyrep.org/",
       "site": "berkeleyrep.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "blocked",
+      "http": 403,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-student-discount"
       ],
@@ -517,9 +517,9 @@
       "url": "https://bids.berkeley.edu/",
       "site": "bids.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -531,9 +531,9 @@
       "url": "https://botanicalgarden.berkeley.edu/visit",
       "site": "botanicalgarden.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-free-thing-berkeley-students-get"
       ],
@@ -545,9 +545,9 @@
       "url": "https://bwrc.eecs.berkeley.edu/",
       "site": "bwrc.eecs.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -559,9 +559,9 @@
       "url": "https://calbears.com/sports/2018/5/23/tickets-student-tickets.aspx",
       "site": "calbears.com",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-student-discount",
         "academic-free-thing-berkeley-students-get"
@@ -575,9 +575,9 @@
       "url": "https://calperformances.org/tickets/discounts/",
       "site": "calperformances.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-student-discount"
       ],
@@ -589,9 +589,9 @@
       "url": "https://calperformances.org/tickets/ucb-students/",
       "site": "calperformances.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-student-discount"
       ],
@@ -632,9 +632,9 @@
       "url": "https://cega.berkeley.edu/",
       "site": "cega.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -660,9 +660,9 @@
       "url": "https://citris-uc.org/",
       "site": "citris-uc.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -733,9 +733,9 @@
       "url": "https://cltc.berkeley.edu/",
       "site": "cltc.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -775,9 +775,9 @@
       "url": "https://cyclotron.lbl.gov/",
       "site": "cyclotron.lbl.gov",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -817,9 +817,9 @@
       "url": "https://dlab.berkeley.edu/",
       "site": "dlab.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -831,9 +831,9 @@
       "url": "https://ebi.berkeley.edu/",
       "site": "ebi.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "dead",
+      "http": 0,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -873,9 +873,9 @@
       "url": "https://education.github.com/pack",
       "site": "education.github.com",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-student-discount"
       ],
@@ -949,9 +949,9 @@
       "url": "https://essig.berkeley.edu/",
       "site": "essig.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -1020,9 +1020,9 @@
       "url": "https://foundry.lbl.gov/",
       "site": "foundry.lbl.gov",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "blocked",
+      "http": 403,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -1368,9 +1368,9 @@
       "url": "https://humancompatible.ai/",
       "site": "humancompatible.ai",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -1396,9 +1396,9 @@
       "url": "https://www.icsi.berkeley.edu/",
       "site": "icsi.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -1410,9 +1410,9 @@
       "url": "https://innovativegenomics.org/",
       "site": "innovativegenomics.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "blocked",
+      "http": 403,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -1442,9 +1442,9 @@
       "url": "https://www.jbei.org/",
       "site": "jbei.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -1456,9 +1456,9 @@
       "url": "https://jgi.doe.gov/",
       "site": "jgi.doe.gov",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -1485,9 +1485,9 @@
       "url": "https://www.lawrencehallofscience.org/",
       "site": "lawrencehallofscience.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab",
         "academic-berkeley-student-discount"
@@ -1500,9 +1500,9 @@
       "url": "https://www.lbl.gov/",
       "site": "lbl.gov",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "blocked",
+      "http": 403,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -1558,9 +1558,9 @@
       "url": "https://www.moorea.berkeley.edu/",
       "site": "moorea.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -1600,9 +1600,9 @@
       "url": "https://mvz.berkeley.edu/",
       "site": "mvz.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -1629,9 +1629,9 @@
       "url": "https://www.nersc.gov/",
       "site": "nersc.gov",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -1643,9 +1643,9 @@
       "url": "https://neuroscience.berkeley.edu/",
       "site": "neuroscience.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -1685,9 +1685,9 @@
       "url": "https://www.notion.com/product/notion-for-education",
       "site": "notion.com",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-student-discount"
       ],
@@ -1713,9 +1713,9 @@
       "url": "https://peer.berkeley.edu/",
       "site": "peer.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -1741,9 +1741,9 @@
       "url": "https://pt.berkeley.edu/",
       "site": "pt.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-free-thing-berkeley-students-get"
       ],
@@ -1756,9 +1756,9 @@
       "url": "https://pt.berkeley.edu/active-transport/baywheels-berkeley",
       "site": "pt.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-student-discount",
         "academic-free-thing-berkeley-students-get"
@@ -1772,9 +1772,9 @@
       "url": "https://pt.berkeley.edu/baypass",
       "site": "pt.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-free-thing-berkeley-students-get"
       ],
@@ -1787,9 +1787,9 @@
       "url": "https://pt.berkeley.edu/public-transportation/bear-transit",
       "site": "pt.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-free-thing-berkeley-students-get"
       ],
@@ -1801,9 +1801,9 @@
       "url": "https://qb3.berkeley.edu/",
       "site": "qb3.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -1815,9 +1815,9 @@
       "url": "https://ral.berkeley.edu/",
       "site": "ral.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -1829,9 +1829,9 @@
       "url": "https://recwell.berkeley.edu/memberships",
       "site": "recwell.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-free-thing-berkeley-students-get"
       ],
@@ -1843,9 +1843,9 @@
       "url": "https://rise.cs.berkeley.edu/",
       "site": "rise.cs.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "dead",
+      "http": 0,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -1857,9 +1857,9 @@
       "url": "https://sagehen.ucnrs.org/",
       "site": "sagehen.ucnrs.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -1871,9 +1871,9 @@
       "url": "https://seismo.berkeley.edu/",
       "site": "seismo.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -1885,9 +1885,9 @@
       "url": "https://seti.berkeley.edu/",
       "site": "seti.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -1899,9 +1899,9 @@
       "url": "https://www.seti.org/ata",
       "site": "seti.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -1913,9 +1913,9 @@
       "url": "https://www.sfsymphony.org/",
       "site": "sfsymphony.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-student-discount"
       ],
@@ -1927,9 +1927,9 @@
       "url": "https://simons.berkeley.edu/",
       "site": "simons.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -1941,9 +1941,9 @@
       "url": "https://sky.cs.berkeley.edu/",
       "site": "sky.cs.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "dead",
+      "http": 0,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -1955,9 +1955,9 @@
       "url": "https://skydeck.berkeley.edu/",
       "site": "skydeck.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -1969,9 +1969,9 @@
       "url": "https://slc.berkeley.edu/",
       "site": "slc.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-free-thing-berkeley-students-get"
       ],
@@ -1983,9 +1983,9 @@
       "url": "https://www.slmath.org/",
       "site": "slmath.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -1997,9 +1997,9 @@
       "url": "https://software.berkeley.edu/adobe",
       "site": "software.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-free-thing-berkeley-students-get"
       ],
@@ -2011,9 +2011,9 @@
       "url": "https://software.berkeley.edu/software-catalog",
       "site": "software.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-free-thing-berkeley-students-get"
       ],
@@ -2039,9 +2039,9 @@
       "url": "https://www.spotify.com/us/student/",
       "site": "spotify.com",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-student-discount"
       ],
@@ -2054,9 +2054,9 @@
       "url": "https://www.ssl.berkeley.edu/",
       "site": "ssl.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -2082,9 +2082,9 @@
       "url": "https://technology.berkeley.edu/",
       "site": "technology.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-free-thing-berkeley-students-get"
       ],
@@ -2096,9 +2096,9 @@
       "url": "https://ucjeps.berkeley.edu/",
       "site": "ucjeps.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -2110,9 +2110,9 @@
       "url": "https://ucmp.berkeley.edu/",
       "site": "ucmp.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-research-lab"
       ],
@@ -2124,9 +2124,9 @@
       "url": "https://uhs.berkeley.edu/counseling",
       "site": "uhs.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-free-thing-berkeley-students-get"
       ],
@@ -2296,9 +2296,9 @@
       "url": "https://www.youtube.com/premium/student",
       "site": "youtube.com",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "academic-berkeley-student-discount"
       ],

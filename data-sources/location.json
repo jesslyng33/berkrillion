@@ -49,9 +49,9 @@
       "url": "https://www.924gilman.org/",
       "site": "924gilman.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
@@ -63,9 +63,9 @@
       "url": "https://www.amtrak.com/stations/bky",
       "site": "amtrak.com",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-way-to-get-around-berkeley"
       ],
@@ -120,9 +120,9 @@
       "url": "https://bampfa.org/",
       "site": "bampfa.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
@@ -134,9 +134,9 @@
       "url": "https://www.bart.gov/stations/dbrk",
       "site": "bart.gov",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-way-to-get-around-berkeley"
       ],
@@ -148,9 +148,9 @@
       "url": "https://berkeleyca.gov/community-recreation/parks-recreation/adventure-playground",
       "site": "berkeleyca.gov",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
       "prompts": [
         "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
@@ -162,9 +162,9 @@
       "url": "https://berkeleyca.gov/community-recreation/parks-recreation/berkeley-marina",
       "site": "berkeleyca.gov",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-live-in-berkeley",
         "location-thing-to-do-in-berkeley-on-a-weekend"
@@ -178,9 +178,9 @@
       "url": "https://berkeleyca.gov/community-recreation/parks-recreation/shorebird-park-nature-center",
       "site": "berkeleyca.gov",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
       "prompts": [
         "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
@@ -192,9 +192,9 @@
       "url": "https://berkeleyca.gov/search?search=scooter",
       "site": "berkeleyca.gov",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-way-to-get-around-berkeley"
       ],
@@ -207,9 +207,9 @@
       "url": "https://www.berkeleypaths.org/",
       "site": "berkeleypaths.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
@@ -236,9 +236,9 @@
       "url": "https://www.berkeleyrep.org/",
       "site": "berkeleyrep.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "blocked",
+      "http": 403,
+      "checked": "2026-12-10",
       "prompts": [
         "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
@@ -250,9 +250,9 @@
       "url": "https://botanicalgarden.berkeley.edu/",
       "site": "botanicalgarden.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
@@ -300,9 +300,9 @@
       "url": "https://www.cal-sailing.org/",
       "site": "cal-sailing.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
@@ -314,9 +314,9 @@
       "url": "https://calbears.com/facilities/california-memorial-stadium/1",
       "site": "calbears.com",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-work-out-in-berkeley"
       ],
@@ -328,9 +328,9 @@
       "url": "https://calbears.com/sports/football",
       "site": "calbears.com",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
@@ -342,9 +342,9 @@
       "url": "https://calbears.com/sports/mens-basketball",
       "site": "calbears.com",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
@@ -370,9 +370,9 @@
       "url": "https://dac.berkeley.edu/wayfinding/loop-golf-cart",
       "site": "dac.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-way-to-get-around-berkeley"
       ],
@@ -384,9 +384,9 @@
       "url": "https://www.ebparks.org/parks/claremont",
       "site": "ebparks.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-work-out-in-berkeley"
       ],
@@ -398,9 +398,9 @@
       "url": "https://www.ebparks.org/parks/tilden",
       "site": "ebparks.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-work-out-in-berkeley",
         "location-thing-to-do-in-berkeley-on-a-weekend"
@@ -414,9 +414,9 @@
       "url": "https://www.ebparks.org/parks/tilden/botanic-garden",
       "site": "ebparks.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
@@ -428,9 +428,9 @@
       "url": "https://www.ebparks.org/parks/tilden/lake-anza",
       "site": "ebparks.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-work-out-in-berkeley",
         "location-thing-to-do-in-berkeley-on-a-weekend"
@@ -443,9 +443,9 @@
       "url": "https://www.ebparks.org/parks/tilden/little-farm",
       "site": "ebparks.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
       "prompts": [
         "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
@@ -457,9 +457,9 @@
       "url": "https://ecologycenter.org/fm/",
       "site": "ecologycenter.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
@@ -798,9 +798,9 @@
       "url": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley",
       "site": "en.wikipedia.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-neighborhood",
         "location-place-to-live-in-berkeley"
@@ -1043,9 +1043,9 @@
       "url": "https://essig.berkeley.edu/",
       "site": "essig.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
@@ -1057,9 +1057,9 @@
       "url": "https://www.fourthstreet.com/",
       "site": "fourthstreet.com",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-neighborhood",
         "location-thing-to-do-in-berkeley-on-a-weekend"
@@ -1102,9 +1102,9 @@
       "url": "https://hearstmuseum.berkeley.edu/",
       "site": "hearstmuseum.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
@@ -1233,9 +1233,9 @@
       "url": "https://lawrencehallofscience.org/",
       "site": "lawrencehallofscience.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
@@ -1247,9 +1247,9 @@
       "url": "https://lead.berkeley.edu/greek-life/",
       "site": "lead.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-live-in-berkeley"
       ],
@@ -1429,9 +1429,9 @@
       "url": "https://www.lyft.com/rider/cities/san-francisco-ca",
       "site": "lyft.com",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-way-to-get-around-berkeley"
       ],
@@ -1443,9 +1443,9 @@
       "url": "https://music.berkeley.edu/carillon/",
       "site": "music.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
       "prompts": [
         "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
@@ -1545,9 +1545,9 @@
       "url": "https://www.openstreetmap.org/search?query=510%20Skate%20Shop%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -1559,9 +1559,9 @@
       "url": "https://www.openstreetmap.org/search?query=Amoeba%20Music%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -1573,9 +1573,9 @@
       "url": "https://www.openstreetmap.org/search?query=Andronico%27s%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -1587,9 +1587,9 @@
       "url": "https://www.openstreetmap.org/search?query=Anthropologie%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -1601,9 +1601,9 @@
       "url": "https://www.openstreetmap.org/search?query=Anytime%20Fitness%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-work-out-in-berkeley"
       ],
@@ -1615,9 +1615,9 @@
       "url": "https://www.openstreetmap.org/search?query=Apple%20Store%20Fourth%20Street%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -1629,9 +1629,9 @@
       "url": "https://www.openstreetmap.org/search?query=Aquatic%20Park%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
@@ -1643,9 +1643,9 @@
       "url": "https://www.openstreetmap.org/search?query=Bancroft%20Clothing%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -1657,9 +1657,9 @@
       "url": "https://www.openstreetmap.org/search?query=Benchmark%20Climbing%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-work-out-in-berkeley"
       ],
@@ -1671,9 +1671,9 @@
       "url": "https://www.openstreetmap.org/search?query=Berkeley%20Barbell%20Club%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-work-out-in-berkeley"
       ],
@@ -1685,9 +1685,9 @@
       "url": "https://www.openstreetmap.org/search?query=Berkeley%20Bowl%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store",
         "location-thing-to-do-in-berkeley-on-a-weekend"
@@ -1701,9 +1701,9 @@
       "url": "https://www.openstreetmap.org/search?query=Berkeley%20Flea%20Market%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store",
         "location-thing-to-do-in-berkeley-on-a-weekend"
@@ -1716,9 +1716,9 @@
       "url": "https://www.openstreetmap.org/search?query=Berkeley%20Ironworks%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-work-out-in-berkeley"
       ],
@@ -1730,9 +1730,9 @@
       "url": "https://www.openstreetmap.org/search?query=Berkeley%20Lawn%20Bowling%20Club%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-work-out-in-berkeley"
       ],
@@ -1744,9 +1744,9 @@
       "url": "https://www.openstreetmap.org/search?query=Berkeley%20Marina%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-work-out-in-berkeley"
       ],
@@ -1758,9 +1758,9 @@
       "url": "https://www.openstreetmap.org/search?query=Berkeley%20Musical%20Instrument%20Exchange%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -1772,9 +1772,9 @@
       "url": "https://www.openstreetmap.org/search?query=Berkeley%20Rose%20Garden%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
@@ -1786,9 +1786,9 @@
       "url": "https://www.openstreetmap.org/search?query=Berkeley%20Student%20Food%20Collective%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -1800,9 +1800,9 @@
       "url": "https://www.openstreetmap.org/search?query=Berkeley%20YMCA%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-work-out-in-berkeley"
       ],
@@ -1814,9 +1814,9 @@
       "url": "https://www.openstreetmap.org/search?query=Big%20C%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-work-out-in-berkeley",
         "location-thing-to-do-in-berkeley-on-a-weekend"
@@ -1830,9 +1830,9 @@
       "url": "https://www.openstreetmap.org/search?query=Blick%20Art%20Materials%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -1844,9 +1844,9 @@
       "url": "https://www.openstreetmap.org/search?query=Builders%20Booksource%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -1858,9 +1858,9 @@
       "url": "https://www.openstreetmap.org/search?query=Cal%20Student%20Store%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -1872,9 +1872,9 @@
       "url": "https://www.openstreetmap.org/search?query=Cesar%20Chavez%20Park%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
@@ -1886,9 +1886,9 @@
       "url": "https://www.openstreetmap.org/search?query=Cheese%20Board%20Collective%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store",
         "location-thing-to-do-in-berkeley-on-a-weekend"
@@ -1902,9 +1902,9 @@
       "url": "https://www.openstreetmap.org/search?query=Codornices%20Park%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
@@ -1916,9 +1916,9 @@
       "url": "https://www.openstreetmap.org/search?query=CorePower%20Yoga%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-work-out-in-berkeley"
       ],
@@ -1930,9 +1930,9 @@
       "url": "https://www.openstreetmap.org/search?query=Cragmont%20Rock%20Park%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
@@ -1944,9 +1944,9 @@
       "url": "https://www.openstreetmap.org/search?query=Crossroads%20Trading%20Co.%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -1958,9 +1958,9 @@
       "url": "https://www.openstreetmap.org/search?query=CycleBar%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-work-out-in-berkeley"
       ],
@@ -1972,9 +1972,9 @@
       "url": "https://www.openstreetmap.org/search?query=Dark%20Carnival%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -1986,9 +1986,9 @@
       "url": "https://www.openstreetmap.org/search?query=Ecology%20Center%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2000,9 +2000,9 @@
       "url": "https://www.openstreetmap.org/search?query=Equinox%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-work-out-in-berkeley"
       ],
@@ -2014,9 +2014,9 @@
       "url": "https://www.openstreetmap.org/search?query=Fantastic%20Comics%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2028,9 +2028,9 @@
       "url": "https://www.openstreetmap.org/search?query=Funky%20Door%20Yoga%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-work-out-in-berkeley"
       ],
@@ -2042,9 +2042,9 @@
       "url": "https://www.openstreetmap.org/search?query=Games%20of%20Berkeley%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2056,9 +2056,9 @@
       "url": "https://www.openstreetmap.org/search?query=Goodwill%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2070,9 +2070,9 @@
       "url": "https://www.openstreetmap.org/search?query=Grizzly%20Peak%20Boulevard%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-work-out-in-berkeley",
         "location-thing-to-do-in-berkeley-on-a-weekend"
@@ -2085,9 +2085,9 @@
       "url": "https://www.openstreetmap.org/search?query=Halcyon%20Commons%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-neighborhood"
       ],
@@ -2099,9 +2099,9 @@
       "url": "https://www.openstreetmap.org/search?query=Halmar%20Work%20Clothes%20Center%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2113,9 +2113,9 @@
       "url": "https://www.openstreetmap.org/search?query=Indian%20Rock%20Park%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-work-out-in-berkeley",
         "location-thing-to-do-in-berkeley-on-a-weekend"
@@ -2128,9 +2128,9 @@
       "url": "https://www.openstreetmap.org/search?query=Kathmandu%20Imports%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2142,9 +2142,9 @@
       "url": "https://www.openstreetmap.org/search?query=Kermit%20Lynch%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2156,9 +2156,9 @@
       "url": "https://www.openstreetmap.org/search?query=King%20Pool%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-work-out-in-berkeley"
       ],
@@ -2170,9 +2170,9 @@
       "url": "https://www.openstreetmap.org/search?query=Lark%20in%20the%20Morning%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2184,9 +2184,9 @@
       "url": "https://www.openstreetmap.org/search?query=Mighty%20bear%20Mini%20Mart%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2198,9 +2198,9 @@
       "url": "https://www.openstreetmap.org/search?query=Mike%27s%20Bikes%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2212,9 +2212,9 @@
       "url": "https://www.openstreetmap.org/search?query=Moe%27s%20Books%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2226,9 +2226,9 @@
       "url": "https://www.openstreetmap.org/search?query=Monterey%20Market%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2240,9 +2240,9 @@
       "url": "https://www.openstreetmap.org/search?query=Mosaic%20Boulders%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-work-out-in-berkeley"
       ],
@@ -2254,9 +2254,9 @@
       "url": "https://www.openstreetmap.org/search?query=Mr.%20Mopps%27%20Toy%20Shop%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2268,9 +2268,9 @@
       "url": "https://www.openstreetmap.org/search?query=Mrs.%20Dalloway%27s%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2282,9 +2282,9 @@
       "url": "https://www.openstreetmap.org/search?query=Orangetheory%20Fitness%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-work-out-in-berkeley"
       ],
@@ -2296,9 +2296,9 @@
       "url": "https://www.openstreetmap.org/search?query=Out%20of%20the%20Closet%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2310,9 +2310,9 @@
       "url": "https://www.openstreetmap.org/search?query=Paper%20Source%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2324,9 +2324,9 @@
       "url": "https://www.openstreetmap.org/search?query=Pegasus%20Books%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2338,9 +2338,9 @@
       "url": "https://www.openstreetmap.org/search?query=Pure%20Barre%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-work-out-in-berkeley"
       ],
@@ -2352,9 +2352,9 @@
       "url": "https://www.openstreetmap.org/search?query=Rasputin%20Music%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2366,9 +2366,9 @@
       "url": "https://www.openstreetmap.org/search?query=REI%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2380,9 +2380,9 @@
       "url": "https://www.openstreetmap.org/search?query=Revolution%20Books%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2394,9 +2394,9 @@
       "url": "https://www.openstreetmap.org/search?query=Safeway%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2408,9 +2408,9 @@
       "url": "https://www.openstreetmap.org/search?query=San%20Pablo%20Park%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-neighborhood"
       ],
@@ -2422,9 +2422,9 @@
       "url": "https://www.openstreetmap.org/search?query=Sports%20Basement%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2436,9 +2436,9 @@
       "url": "https://www.openstreetmap.org/search?query=Standard%20and%20Strange%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2450,9 +2450,9 @@
       "url": "https://www.openstreetmap.org/search?query=Strawberry%20Canyon%20Fire%20Trail%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-work-out-in-berkeley",
         "location-thing-to-do-in-berkeley-on-a-weekend"
@@ -2465,9 +2465,9 @@
       "url": "https://www.openstreetmap.org/search?query=Subway%20Guitars%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2479,9 +2479,9 @@
       "url": "https://www.openstreetmap.org/search?query=Takara%20Sake%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
@@ -2493,9 +2493,9 @@
       "url": "https://www.openstreetmap.org/search?query=Target%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2507,9 +2507,9 @@
       "url": "https://www.openstreetmap.org/search?query=Telegraph%20Avenue%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
@@ -2521,9 +2521,9 @@
       "url": "https://www.openstreetmap.org/search?query=The%20Bar%20Method%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-work-out-in-berkeley"
       ],
@@ -2535,9 +2535,9 @@
       "url": "https://www.openstreetmap.org/search?query=The%20Caning%20Shop%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2549,9 +2549,9 @@
       "url": "https://www.openstreetmap.org/search?query=The%20Escapist%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2563,9 +2563,9 @@
       "url": "https://www.openstreetmap.org/search?query=The%20Oaks%20Climbing%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-work-out-in-berkeley"
       ],
@@ -2577,9 +2577,9 @@
       "url": "https://www.openstreetmap.org/search?query=Trader%20Joe%27s%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2591,9 +2591,9 @@
       "url": "https://www.openstreetmap.org/search?query=Urban%20Ore%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2605,9 +2605,9 @@
       "url": "https://www.openstreetmap.org/search?query=West%20Campus%20Pool%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-work-out-in-berkeley"
       ],
@@ -2619,9 +2619,9 @@
       "url": "https://www.openstreetmap.org/search?query=Westbrae%20Nursery%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2633,9 +2633,9 @@
       "url": "https://www.openstreetmap.org/search?query=Whole%20Foods%20Market%2C%20Berkeley%2C%20California",
       "site": "openstreetmap.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2647,9 +2647,9 @@
       "url": "https://pt.berkeley.edu/ac-transit-route-info",
       "site": "pt.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-way-to-get-around-berkeley"
       ],
@@ -2674,9 +2674,9 @@
       "url": "https://pt.berkeley.edu/active-transport/baywheels-berkeley",
       "site": "pt.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-way-to-get-around-berkeley"
       ],
@@ -2688,9 +2688,9 @@
       "url": "https://pt.berkeley.edu/actransit",
       "site": "pt.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-way-to-get-around-berkeley"
       ],
@@ -2702,9 +2702,9 @@
       "url": "https://pt.berkeley.edu/night-safety",
       "site": "pt.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-way-to-get-around-berkeley"
       ],
@@ -2716,9 +2716,9 @@
       "url": "https://pt.berkeley.edu/public-transportation/bear-transit",
       "site": "pt.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-way-to-get-around-berkeley"
       ],
@@ -2735,9 +2735,9 @@
       "url": "https://pt.berkeley.edu/transit",
       "site": "pt.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-way-to-get-around-berkeley"
       ],
@@ -2771,9 +2771,9 @@
       "url": "https://recwell.berkeley.edu/facilities/",
       "site": "recwell.berkeley.edu",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-place-to-work-out-in-berkeley"
       ],
@@ -2795,9 +2795,9 @@
       "url": "https://www.redwoodvalleyrailway.com/",
       "site": "redwoodvalleyrailway.com",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
@@ -2809,9 +2809,9 @@
       "url": "https://www.solanoavenueassn.org/",
       "site": "solanoavenueassn.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-neighborhood",
         "location-thing-to-do-in-berkeley-on-a-weekend"
@@ -2838,9 +2838,9 @@
       "url": "https://thefreight.org/",
       "site": "thefreight.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "blocked",
+      "http": 403,
+      "checked": "2026-12-10",
       "prompts": [
         "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
@@ -2852,9 +2852,9 @@
       "url": "https://thegreekberkeley.com/",
       "site": "thegreekberkeley.com",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
@@ -2866,9 +2866,9 @@
       "url": "https://www.theuctheatre.org/",
       "site": "theuctheatre.org",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "live",
+      "http": 200,
+      "checked": "2026-12-10",
       "prompts": [
         "location-thing-to-do-in-berkeley-on-a-weekend"
       ],
@@ -2880,9 +2880,9 @@
       "url": "https://www.uber.com/global/en/cities/san-francisco/",
       "site": "uber.com",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "dead",
+      "http": 406,
+      "checked": "2026-12-10",
       "prompts": [
         "location-way-to-get-around-berkeley"
       ],
@@ -2894,9 +2894,9 @@
       "url": "https://www.urbanoutfitters.com/stores",
       "site": "urbanoutfitters.com",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "blocked",
+      "http": 403,
+      "checked": "2026-12-10",
       "prompts": [
         "location-berkeley-store"
       ],
@@ -2977,9 +2977,9 @@
       "url": "https://www.zipcar.com/universities/uc-berkeley",
       "site": "zipcar.com",
       "kind": "source",
-      "status": "unchecked",
-      "http": null,
-      "checked": null,
+      "status": "dead",
+      "http": 404,
+      "checked": "2026-12-10",
       "prompts": [
         "location-way-to-get-around-berkeley"
       ],

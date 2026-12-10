@@ -156,8 +156,8 @@
       "url": "https://ach.studentorg.berkeley.edu",
       "site": "ach.studentorg.berkeley.edu",
       "kind": "website",
-      "status": "dead",
-      "http": 0,
+      "status": "live",
+      "http": 200,
       "checked": "2026-12-10",
       "prompts": [
         "clubs-berkeley-health-club"
@@ -268,8 +268,8 @@
       "url": "https://asme.berkeley.edu",
       "site": "asme.berkeley.edu",
       "kind": "website",
-      "status": "blocked",
-      "http": 500,
+      "status": "dead",
+      "http": 0,
       "checked": "2026-12-10",
       "prompts": [
         "clubs-berkeley-engineering-club"
@@ -296,8 +296,8 @@
       "url": "https://awe.berkeley.edu",
       "site": "awe.berkeley.edu",
       "kind": "website",
-      "status": "live",
-      "http": 200,
+      "status": "dead",
+      "http": 0,
       "checked": "2026-12-10",
       "prompts": [
         "clubs-berkeley-engineering-club"
@@ -661,8 +661,8 @@
       "url": "https://blockchain.berkeley.edu/",
       "site": "blockchain.berkeley.edu",
       "kind": "website",
-      "status": "dead",
-      "http": 0,
+      "status": "live",
+      "http": 200,
       "checked": "2026-12-10",
       "prompts": [
         "clubs-berkeley-club",
@@ -678,8 +678,8 @@
       "url": "https://blockchain.studentorg.berkeley.edu/",
       "site": "blockchain.studentorg.berkeley.edu",
       "kind": "source",
-      "status": "dead",
-      "http": 0,
+      "status": "live",
+      "http": 200,
       "checked": "2026-12-10",
       "prompts": [
         "clubs-berkeley-club",
@@ -1666,8 +1666,8 @@
       "url": "https://chemecar.studentorg.berkeley.edu",
       "site": "chemecar.studentorg.berkeley.edu",
       "kind": "website",
-      "status": "live",
-      "http": 200,
+      "status": "dead",
+      "http": 0,
       "checked": "2026-12-10",
       "prompts": [
         "clubs-berkeley-engineering-club"
@@ -1848,8 +1848,8 @@
       "url": "https://concretecanoe.studentorg.berkeley.edu",
       "site": "concretecanoe.studentorg.berkeley.edu",
       "kind": "website",
-      "status": "dead",
-      "http": 0,
+      "status": "live",
+      "http": 200,
       "checked": "2026-12-10",
       "prompts": [
         "clubs-berkeley-engineering-club"
@@ -2130,8 +2130,8 @@
       "url": "https://dfa.studentorg.berkeley.edu",
       "site": "dfa.studentorg.berkeley.edu",
       "kind": "website",
-      "status": "live",
-      "http": 200,
+      "status": "dead",
+      "http": 0,
       "checked": "2026-12-10",
       "prompts": [
         "clubs-berkeley-tech-consulting-club"
@@ -2383,8 +2383,8 @@
       "url": "https://esc.studentorg.berkeley.edu",
       "site": "esc.studentorg.berkeley.edu",
       "kind": "website",
-      "status": "live",
-      "http": 200,
+      "status": "dead",
+      "http": 0,
       "checked": "2026-12-10",
       "prompts": [
         "clubs-berkeley-engineering-club"
@@ -2430,8 +2430,8 @@
       "url": "https://ewb.studentorg.berkeley.edu",
       "site": "ewb.studentorg.berkeley.edu",
       "kind": "website",
-      "status": "live",
-      "http": 200,
+      "status": "dead",
+      "http": 0,
       "checked": "2026-12-10",
       "prompts": [
         "clubs-berkeley-engineering-club"
@@ -2572,8 +2572,8 @@
       "url": "https://haas.berkeley.edu/undergrad/community/blog/posts/inclusivity-is-in-women-on-wall-street-at-berkeley-redefines-excellence/",
       "site": "haas.berkeley.edu",
       "kind": "source",
-      "status": "live",
-      "http": 200,
+      "status": "dead",
+      "http": 0,
       "checked": "2026-12-10",
       "prompts": [
         "clubs-berkeley-business-club",
@@ -2587,8 +2587,8 @@
       "url": "https://haas.berkeley.edu/undergrad/community/blog/posts/nextgen-consulting-a-club-spotlight/",
       "site": "haas.berkeley.edu",
       "kind": "source",
-      "status": "live",
-      "http": 200,
+      "status": "dead",
+      "http": 0,
       "checked": "2026-12-10",
       "prompts": [
         "clubs-berkeley-consulting-club"
@@ -3268,8 +3268,8 @@
       "url": "https://medlife.studentorg.berkeley.edu/",
       "site": "medlife.studentorg.berkeley.edu",
       "kind": "website",
-      "status": "dead",
-      "http": 0,
+      "status": "live",
+      "http": 200,
       "checked": "2026-12-10",
       "prompts": [
         "clubs-berkeley-club",
@@ -3390,8 +3390,8 @@
       "url": "https://neurotech.berkeley.edu/",
       "site": "neurotech.berkeley.edu",
       "kind": "website",
-      "status": "live",
-      "http": 200,
+      "status": "dead",
+      "http": 0,
       "checked": "2026-12-10",
       "prompts": [
         "clubs-berkeley-club",
@@ -3533,8 +3533,8 @@
       "url": "https://ocf.berkeley.edu/~salsa/come-dance/performance-teams",
       "site": "ocf.berkeley.edu",
       "kind": "source",
-      "status": "dead",
-      "http": 0,
+      "status": "blocked",
+      "http": 500,
       "checked": "2026-12-10",
       "prompts": [
         "clubs-berkeley-dance-team"
@@ -3604,8 +3604,8 @@
       "url": "https://www.ocf.berkeley.edu/~construction/",
       "site": "ocf.berkeley.edu",
       "kind": "website",
-      "status": "blocked",
-      "http": 500,
+      "status": "dead",
+      "http": 0,
       "checked": "2026-12-10",
       "prompts": [
         "clubs-berkeley-engineering-club"
@@ -3633,8 +3633,8 @@
       "url": "https://www.ocf.berkeley.edu/~medlife/club",
       "site": "ocf.berkeley.edu",
       "kind": "source",
-      "status": "blocked",
-      "http": 500,
+      "status": "live",
+      "http": 200,
       "checked": "2026-12-10",
       "prompts": [
         "clubs-berkeley-club",
@@ -3771,8 +3771,8 @@
       "url": "https://peace.studentorg.berkeley.edu/2016/02/01/berkeley-investment-group/",
       "site": "peace.studentorg.berkeley.edu",
       "kind": "source",
-      "status": "dead",
-      "http": 0,
+      "status": "blocked",
+      "http": 500,
       "checked": "2026-12-10",
       "prompts": [
         "clubs-berkeley-business-club",
@@ -3786,8 +3786,8 @@
       "url": "https://peace.studentorg.berkeley.edu/2016/02/01/pre-medical-honor-society/",
       "site": "peace.studentorg.berkeley.edu",
       "kind": "source",
-      "status": "blocked",
-      "http": 500,
+      "status": "dead",
+      "http": 0,
       "checked": "2026-12-10",
       "prompts": [
         "clubs-berkeley-health-club"
@@ -3800,8 +3800,8 @@
       "url": "https://phoenix.studentorg.berkeley.edu/",
       "site": "phoenix.studentorg.berkeley.edu",
       "kind": "source",
-      "status": "live",
-      "http": 200,
+      "status": "dead",
+      "http": 0,
       "checked": "2026-12-10",
       "prompts": [
         "clubs-berkeley-consulting-club",
@@ -4537,8 +4537,8 @@
       "url": "https://stac.berkeley.edu/",
       "site": "stac.berkeley.edu",
       "kind": "website",
-      "status": "live",
-      "http": 200,
+      "status": "dead",
+      "http": 0,
       "checked": "2026-12-10",
       "prompts": [
         "clubs-berkeley-club",
@@ -4601,8 +4601,8 @@
       "url": "https://stars.berkeley.edu",
       "site": "stars.berkeley.edu",
       "kind": "website",
-      "status": "live",
-      "http": 200,
+      "status": "dead",
+      "http": 0,
       "checked": "2026-12-10",
       "prompts": [
         "clubs-berkeley-engineering-club"
@@ -4615,8 +4615,8 @@
       "url": "https://startup.studentorg.berkeley.edu",
       "site": "startup.studentorg.berkeley.edu",
       "kind": "source+website",
-      "status": "dead",
-      "http": 0,
+      "status": "live",
+      "http": 200,
       "checked": "2026-12-10",
       "prompts": [
         "clubs-berkeley-startup-club"
@@ -4788,8 +4788,8 @@
       "url": "https://traders.studentorg.berkeley.edu/",
       "site": "traders.studentorg.berkeley.edu",
       "kind": "source+website",
-      "status": "dead",
-      "http": 0,
+      "status": "live",
+      "http": 200,
       "checked": "2026-12-10",
       "prompts": [
         "clubs-berkeley-business-club",
@@ -4803,8 +4803,8 @@
       "url": "https://transpo.studentorg.berkeley.edu",
       "site": "transpo.studentorg.berkeley.edu",
       "kind": "website",
-      "status": "live",
-      "http": 200,
+      "status": "dead",
+      "http": 0,
       "checked": "2026-12-10",
       "prompts": [
         "clubs-berkeley-engineering-club"
@@ -5356,8 +5356,8 @@
       "url": "https://vcg.studentorg.berkeley.edu/contact",
       "site": "vcg.studentorg.berkeley.edu",
       "kind": "source",
-      "status": "dead",
-      "http": 0,
+      "status": "live",
+      "http": 200,
       "checked": "2026-12-10",
       "prompts": [
         "clubs-person-in-a-berkeley-consulting-club",
@@ -5491,8 +5491,8 @@
       "url": "http://xr.berkeley.edu",
       "site": "xr.berkeley.edu",
       "kind": "website",
-      "status": "dead",
-      "http": 0,
+      "status": "live",
+      "http": 200,
       "checked": "2026-12-10",
       "prompts": [
         "clubs-berkeley-engineering-club"
