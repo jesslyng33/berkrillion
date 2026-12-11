@@ -1,0 +1,11 @@
+{
+  "_about": "One-word Berkeley/Bay Area street and place names. On their own they mostly mean the street or place, so a one-word phrase here never counts as a mention (\"The Shattuck\" apartments ≠ Shattuck Ave). Multi-word names (\"Shattuck Hotel\") still count.",
+  "words": [
+    "shattuck", "telegraph", "durant", "bancroft", "channing", "haste", "dwight", "college", "piedmont", "euclid", "hearst",
+    "oxford", "university", "ashby", "alcatraz", "gilman", "sacramento", "adeline", "fulton", "ellsworth", "bowditch", "dana",
+    "milvia", "allston", "addison", "kittredge", "cedar", "vine", "rose", "hopkins", "solano", "marin", "spruce", "claremont",
+    "derby", "parker", "blake", "carleton", "ward", "russell", "prince", "woolsey", "stuart", "regent", "warring", "prospect",
+    "gayley", "cragmont", "tunnel", "berkeley", "oakland", "emeryville", "albany", "richmond", "elmwood", "rockridge",
+    "temescal", "southside", "northside", "downtown", "campus", "cal", "uc", "bay", "sf", "frisco", "mission", "marina"
+  ]
+}

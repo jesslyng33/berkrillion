@@ -1,0 +1,336 @@
+{
+  "prompt": "clubs-person-in-a-berkeley-tech-club",
+  "category": "clubs",
+  "description": "Names (and listed roles) only, from each club's OWN public website, read with Firecrawl (site map → roster pages → JSON extraction of name and role, each name verified on the page). No emails, photos, handles, LinkedIn, majors, years or third-party sites. Club websites come from the berkeleygoggles.org directory. Officers are tiered by role; members by signals (Deep Cut).",
+  "sources": [
+    {
+      "type": "roster",
+      "org": "AI Entrepreneurs at Berkeley",
+      "site": "http://aientrepreneurs.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Ai Robotics @ Berkeley",
+      "site": "https://github.com/airobotics-ucberkeley",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "AI Safety at Berkeley",
+      "site": "https://berkeleyaisafety.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "ANova",
+      "site": "https://www.berkeleyanova.org/join",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Association of Women in EECS",
+      "site": "https://awe.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "BERKE1337 Cyber Security Team",
+      "site": "https://1337.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "The IT Club at Berkeley",
+      "site": "https://berkeley.the-it-club.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "BCS Organizing Committee",
+      "site": "https://www.berkeleychinasummit.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Generative AI at Berkeley",
+      "site": "https://www.berkeleygenai.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Berkeley Innovation",
+      "site": "https://www.berkeleyinnovation.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Berkeleytime",
+      "site": "https://berkeleytime.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Beta at Berkeley",
+      "site": "http://betaucb.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Blueprint, Technology for Nonprofits",
+      "site": "https://calblueprint.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Business and Technology Association",
+      "site": "https://berkeley.campuslabs.com/engage/organization/businessandtechnologyassociation/contact",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "CALICO Informatics Competition",
+      "site": "https://calico.cs.berkeley.edu/?utm_source=ig",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Codebase",
+      "site": "https://codebase.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Code for Good",
+      "site": "https://codeforgoodberkeley.github.io/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Codeology",
+      "site": "https://codeology.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Codify",
+      "site": "https://codifyberkeley.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Computational Biology at Berkeley",
+      "site": "https://compbioatberkeley.github.io/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "CSGE (Computer Science Graduate Entrepreneurs)",
+      "site": "https://csge.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "CSGSA (Computer Science Graduate Student Association)",
+      "site": "https://people.eecs.berkeley.edu/~csgsa/oldpage/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "CS KickStart",
+      "site": "https://www.cskickstart.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "CSM (Computer Science Mentors)",
+      "site": "https://csmentors.studentorg.berkeley.edu/#/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "DataGood at Berkeley",
+      "site": "https://datagood.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Data Science Undergraduate Association",
+      "site": "https://dsua-berkeley.github.io/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Entrepreneurs @ Berkeley",
+      "site": "https://www.entrepreneursatberkeley.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Extended Reality @ Berkeley",
+      "site": "https://xr.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Women in Computer Science and Electrical Engineering",
+      "site": "https://wicse.eecs.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "GDSCB (Google Developer Student Club at Berkeley)",
+      "site": "https://gdg.community.dev/gdg-on-campus-university-of-california-berkeley-united-states/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Girls Who Code @ Berkeley",
+      "site": "https://gwcberkeley.github.io/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Haas Artificial Intelligence Club",
+      "site": "https://haas-ai-club.webflow.io/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Haas Fintech Club",
+      "site": "https://www.haasfintech.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Hackathons at Berkeley",
+      "site": "https://hackberkeley.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Eta Kappa Nu",
+      "site": "https://hkn.eecs.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "IEEE Student Branch",
+      "site": "https://ieee.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Korean-American Scientists and Engineers Association )",
+      "site": "https://ksea-cal.github.io/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Launchpad",
+      "site": "https://www.callaunchpad.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Legal Innovation and Entrepreneurship at Berkeley",
+      "site": "https://www.law.berkeley.edu/students/student-support-services/student-organizations/#bb5-legal-innovation-entrepreneurship-line-7",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "MDB (Mobile Developers of Berkeley)",
+      "site": "https://www.mdb.dev/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "National Security Innovation Society at Berkeley",
+      "site": "https://nsisberkeley.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Open Project",
+      "site": "https://openprojectberkeley.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "OSTEM (Out in Science, Technology, Engineering, and Mathematics)",
+      "site": "https://tinyurl.com/berkeleyostem",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "PASAE (Pilipinx Association of Scientists, Architects, and Engineers)",
+      "site": "https://pasae.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Pioneers in Engineering",
+      "site": "https://pioneers.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Product Space",
+      "site": "https://product.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "QCB (Quantum Computing at Berkeley)",
+      "site": "https://qcb.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "SAGB (Sports Analytics Group at Berkeley)",
+      "site": "https://sportsanalytics.studentorg.berkeley.edu/index.html",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Society of Engineers, Scientists, and Entrepreneurs",
+      "site": "https://sese.tech/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Space Technologies and Rocketry",
+      "site": "https://stars.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Unmanned Aerial Vehicles at Berkeley",
+      "site": "https://uav.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "UPE (Upsilon Pi Epsilon)",
+      "site": "https://upe.cs.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Web Development at Berkeley",
+      "site": "https://webatberkeley.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Women in Computing and Data Science at Berkeley",
+      "site": "https://berkeleywicds.wixsite.com/home",
+      "fromDirectory": true
+    }
+  ],
+  "signals": {
+    "mentions": 1.0
+  },
+  "corePool": 30,
+  "roleTiers": true
+}

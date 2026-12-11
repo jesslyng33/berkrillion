@@ -1,0 +1,317 @@
+{
+  "prompt": "location-berkeley-building",
+  "category": "location",
+  "description": "UC Berkeley campus buildings: every named OpenStreetMap building inside the UC Berkeley campus outline (OSM relation 2814221; numbered Berkeley Lab/utility buildings, parking, greenhouses and housing blocks filtered out), plus city-wide buildings operated by UC Berkeley/the Regents, plus every article in Wikipedia's 'University of California, Berkeley buildings' category. Ranked mostly by how often students and local press mention them, with Wikipedia pageviews and OSM detail as support.",
+  "sources": [
+    {
+      "type": "overpass",
+      "areaRelation": 2814221,
+      "selectors": [
+        "[\"building\"][\"name\"][\"name\"!~\"^[0-9]|Parking|Garage|Structure|Gate$|Greenhouse|Rochdale|Foothill\"]"
+      ]
+    },
+    {
+      "type": "overpass",
+      "areaRelation": 2833528,
+      "selectors": [
+        "[\"building\"][\"name\"][\"operator\"~\"Berkeley|Regents\",i]",
+        "[\"building\"~\"university|college\"][\"name\"]"
+      ]
+    },
+    {
+      "type": "wikipedia-category",
+      "category": "University of California, Berkeley buildings"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Sather Tower",
+          "source": "https://en.wikipedia.org/wiki/Sather_Tower",
+          "aliases": [
+            "the campanile",
+            "campanile"
+          ],
+          "wikipedia": "Sather Tower"
+        },
+        {
+          "name": "Doe Library",
+          "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_buildings",
+          "aliases": [
+            "doe",
+            "doe memorial library"
+          ],
+          "wikipedia": "Doe Library"
+        },
+        {
+          "name": "Moffitt Library",
+          "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_buildings",
+          "aliases": [
+            "moffitt",
+            "moffitt undergraduate library"
+          ],
+          "wikipedia": "Moffitt Undergraduate Library"
+        },
+        {
+          "name": "Haas Pavilion",
+          "source": "https://en.wikipedia.org/wiki/Haas_Pavilion",
+          "wikipedia": "Haas Pavilion"
+        },
+        {
+          "name": "Zellerbach Hall",
+          "source": "https://en.wikipedia.org/wiki/Zellerbach_Hall",
+          "aliases": [
+            "zellerbach"
+          ],
+          "wikipedia": "Zellerbach Hall"
+        },
+        {
+          "name": "Chou Hall",
+          "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_buildings",
+          "aliases": [
+            "chou",
+            "connie and kevin chou hall",
+            "chou hall (north academic building)"
+          ]
+        },
+        {
+          "name": "Wurster Hall",
+          "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_buildings",
+          "aliases": [
+            "wurster",
+            "bauer wurster hall"
+          ],
+          "wikipedia": "Wurster Hall"
+        },
+        {
+          "name": "Sutardja Dai Hall",
+          "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_buildings",
+          "aliases": [
+            "sdh",
+            "sutardja dai hall (citris)"
+          ]
+        },
+        {
+          "name": "Tang Center",
+          "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_buildings",
+          "aliases": [
+            "university health services"
+          ]
+        },
+        {
+          "name": "Physics North / Physics South",
+          "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_buildings",
+          "aliases": [
+            "physics north & physics south",
+            "physics north",
+            "physics south"
+          ]
+        },
+        {
+          "name": "Grimes Engineering Center",
+          "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_buildings",
+          "aliases": [
+            "grimes"
+          ]
+        },
+        {
+          "name": "Bechtel Engineering Center",
+          "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_buildings",
+          "aliases": [
+            "bechtel"
+          ]
+        },
+        {
+          "name": "Durant Hall",
+          "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_buildings",
+          "aliases": [
+            "durant"
+          ]
+        },
+        {
+          "name": "Valley Life Sciences Building",
+          "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_buildings",
+          "aliases": [
+            "vlsb"
+          ]
+        },
+        {
+          "name": "Genetics and Plant Biology Building",
+          "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_buildings",
+          "aliases": [
+            "genetics and plant biology",
+            "gpb"
+          ]
+        },
+        {
+          "name": "California Memorial Stadium",
+          "source": "https://en.wikipedia.org/wiki/California_Memorial_Stadium",
+          "aliases": [
+            "memorial stadium"
+          ],
+          "wikipedia": "California Memorial Stadium"
+        },
+        {
+          "name": "Hearst Greek Theatre",
+          "source": "https://en.wikipedia.org/wiki/Hearst_Greek_Theatre",
+          "aliases": [
+            "greek theatre",
+            "the greek"
+          ],
+          "wikipedia": "Hearst Greek Theatre"
+        },
+        {
+          "name": "Recreational Sports Facility",
+          "source": "https://recsports.berkeley.edu/",
+          "aliases": [
+            "rsf"
+          ]
+        },
+        {
+          "name": "Berkeley Art Museum and Pacific Film Archive",
+          "source": "https://en.wikipedia.org/wiki/Berkeley_Art_Museum_and_Pacific_Film_Archive",
+          "aliases": [
+            "bampfa",
+            "berkeley art museum - pacific film archive"
+          ]
+        },
+        {
+          "name": "Cory Hall",
+          "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_buildings",
+          "aliases": [
+            "cory"
+          ]
+        },
+        {
+          "name": "Soda Hall",
+          "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_buildings",
+          "aliases": [
+            "soda"
+          ]
+        },
+        {
+          "name": "Wheeler Hall",
+          "source": "https://en.wikipedia.org/wiki/List_of_University_of_California,_Berkeley_buildings",
+          "aliases": [
+            "wheeler"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "pins": true,
+      "items": [
+        {
+          "name": "Lawrence Hall of Science",
+          "tier": "Schooler"
+        },
+        {
+          "name": "International House",
+          "tier": "Schooler"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 0.6,
+    "pageviews": 0.25,
+    "osm": 0.15
+  },
+  "corePool": 60,
+  "exclude": [
+    "Martin Luther King Jr. Civic Center Building",
+    "North Berkeley Senior Center",
+    "Frances Albrier Community Center",
+    "Judge Henry Ramsey Jr. South Berkeley Senior Center",
+    "Claremont Branch Berkeley Public Library",
+    "Berkeley Public Library -Tool Lending Library",
+    "Berkeley Public Library North Branch",
+    "West Branch Berkeley Public Library",
+    "Berkeley Public Library - Tarea Hall Pittman South Branch",
+    "Telegraph Channing Garage",
+    "Center Street Garage",
+    "Bancroft Parking Structure",
+    "Underhill Parking & Field",
+    "Dona Spring Animal Shelter",
+    "Andres Castro Arms",
+    "James Kenney Recreation Center",
+    "Creekside Center",
+    "Berkeley Public Health Clinic",
+    "Fire Station Number 4",
+    "Berkeley Fire Warehouse",
+    "Banway Building",
+    "Berkelely City College West",
+    "Graduate Theological Union Hewlett Library",
+    "GTU Student Services and Bookstore",
+    "The Wright Institute",
+    "The Convent",
+    "Wolf House",
+    "Davis House",
+    "Cloyne Court",
+    "African American Theme House",
+    "The Gateway",
+    "A Building",
+    "G Building",
+    "H Building",
+    "Manville Hall",
+    "Residence Hall",
+    "Child Care",
+    "Child Care Center",
+    "Suites",
+    "Conference Center",
+    "Ticket Office",
+    "Health Services",
+    "Architects & Engineers",
+    "Recreation Maintenance",
+    "Press Coffee",
+    "Residence Inn by Marriott Berkeley",
+    "Graduate by Hilton Berkeley",
+    "Faculty Apartments",
+    "Building 21",
+    "Dining Center & Suites",
+    "Founder's Building",
+    "Northwest Animal Facility",
+    "Oxford Research Unit",
+    "Berkeley Ground Station",
+    "Channing / Bowditch Apartments",
+    "Cupola of the Old Chemistry Building",
+    "East Gate",
+    "Tropical House",
+    "Arid House & Xerophytic Fern Display",
+    "Orchid, Fern, & Carniverous Plant House",
+    "Water Pavilion",
+    "Anna Head School Building",
+    "Haas Clubhouse",
+    "Administration & Academic Center",
+    "Residential & Student Services Building",
+    "Insectary Greenhouse",
+    "Genetics & Plant Biology Greenhouse",
+    "Advanced Light Source",
+    "ALS User Support Building",
+    "National Energy Research Scientific Computing Center (NERSC)",
+    "Joint Genome Institute",
+    "Molecular Foundry",
+    "88-Inch Cyclotron",
+    "Berkeley Lab Guest House",
+    "General Purpose Laboratory",
+    "Hazardous Materials Facility",
+    "Shipping and Receiving",
+    "Site Access Office",
+    "Steam Plant",
+    "Visitors' Center & Gift Shop",
+    "Golden Bear Gymnastics",
+    "Simon Hall",
+    "Calvin Laboratory",
+    "Berkeley Haas Entrepreneurship Hub",
+    "The Kittredge",
+    "Lower Hearst Structure",
+    "Upper Hearst Parking Structure",
+    "Ellsworth Parking Structure",
+    "Stadium Parking Garage",
+    "Strawberry Canyon Center",
+    "Blackberry Canyon Gate",
+    "Bancroft Fulton Student Housing",
+    "Archives"
+  ]
+}

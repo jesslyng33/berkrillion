@@ -1,0 +1,118 @@
+{
+  "prompt": "academic-berkeley-professor",
+  "category": "academic",
+  "description": "People Wikidata lists as employed by UC Berkeley (Q168756) whose occupation is university teacher (Q1622272) or a subclass (professor, etc.), with an English Wikipedia article. Current and famous past faculty both count. Ranked by English Wikipedia pageviews (fame) and Berkeley-corpus mentions.",
+  "sources": [
+    {
+      "type": "wikidata",
+      "query": "SELECT ?item ?itemLabel ?article ?alias WHERE { ?item wdt:P108 wd:Q168756 ; wdt:P106 ?occ . VALUES ?occ { wd:Q1622272 wd:Q121594 wd:Q3400985 } ?item wdt:P31 wd:Q5 . ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . OPTIONAL { ?item skos:altLabel ?alias . FILTER(LANG(?alias) = \"en\") } SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Erwin Chemerinsky",
+          "source": "https://www.law.berkeley.edu/our-faculty/faculty-profiles/erwin-chemerinsky/",
+          "aliases": [
+            "chemerinsky"
+          ]
+        },
+        {
+          "name": "Hany Farid",
+          "source": "https://www.ischool.berkeley.edu/people/hany-farid",
+          "aliases": [
+            "farid"
+          ]
+        },
+        {
+          "name": "Ion Stoica",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Homepages/istoica.html",
+          "aliases": [
+            "stoica"
+          ]
+        },
+        {
+          "name": "Janet Yellen",
+          "source": "https://www.econ.berkeley.edu/profile/janet-l-yellen",
+          "aliases": [
+            "yellen",
+            "janet l. yellen"
+          ]
+        },
+        {
+          "name": "Daniel Kammen",
+          "source": "https://rael.berkeley.edu/daniel-kammen/",
+          "aliases": [
+            "kammen",
+            "dan kammen"
+          ]
+        },
+        {
+          "name": "Robert Full",
+          "source": "https://polypedal.berkeley.edu/",
+          "aliases": [
+            "full",
+            "robert j. full"
+          ]
+        },
+        {
+          "name": "Michael Eisen",
+          "source": "https://eisenlab.org/",
+          "aliases": [
+            "eisen"
+          ]
+        },
+        {
+          "name": "Shafi Goldwasser",
+          "source": "https://simons.berkeley.edu/people/shafi-goldwasser",
+          "aliases": [
+            "goldwasser"
+          ]
+        },
+        {
+          "name": "Michael Omi",
+          "source": "https://ethnicstudies.berkeley.edu/people/michael-omi/",
+          "aliases": [
+            "omi"
+          ]
+        },
+        {
+          "name": "John Clarke",
+          "source": "https://physics.berkeley.edu/people/faculty/john-clarke",
+          "aliases": [
+            "clarke",
+            "john clarke physicist"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "pins": true,
+      "items": [
+        {
+          "name": "June Jordan",
+          "tier": "Rare"
+        },
+        {
+          "name": "Michael I. Jordan",
+          "tier": "Schooler"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "pageviews": 0.6,
+    "mentions": 0.4
+  },
+  "corePool": 60,
+  "exclude": [
+    "Albert Einstein",
+    "Hannah Arendt",
+    "Seamus Heaney",
+    "Fernando Henrique Cardoso",
+    "Ram Dass",
+    "Daniel Kahneman",
+    "Ashraf Ghani"
+  ]
+}

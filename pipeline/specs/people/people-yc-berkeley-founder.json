@@ -1,0 +1,674 @@
+{
+  "prompt": "people-yc-berkeley-founder",
+  "category": "people",
+  "description": "Public founders of Y Combinator-backed companies who studied at UC Berkeley, hand-listed (no structured source marks YC backing: Wikidata has no YC property and Wikipedia's YC category could not be queried), each with a ycombinator.com founder/company page or press source confirming YC batch and Berkeley degree. Ranked by pageviews (founder or company article) and Berkeley-corpus mentions.",
+  "sources": [
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Tony Xu",
+          "aliases": [
+            "xu",
+            "doordash"
+          ],
+          "source": "https://www.ycombinator.com/companies/doordash",
+          "wikipedia": "Tony Xu"
+        },
+        {
+          "name": "Ryan Petersen",
+          "aliases": [
+            "petersen",
+            "flexport"
+          ],
+          "source": "https://www.ycombinator.com/companies/flexport",
+          "wikipedia": "Flexport"
+        },
+        {
+          "name": "Jessica Mah",
+          "aliases": [
+            "jess mah",
+            "mah",
+            "indinero"
+          ],
+          "source": "https://blog.ycombinator.com/female-founder-stories-jessica-mah-founder-of-indinero-yc-s10",
+          "wikipedia": "InDinero"
+        },
+        {
+          "name": "Igor Marinelli",
+          "aliases": [
+            "marinelli",
+            "tractian"
+          ],
+          "source": "https://www.ycombinator.com/founders/igor-marinelli"
+        },
+        {
+          "name": "Jarrett Streebin",
+          "aliases": [
+            "streebin",
+            "easypost"
+          ],
+          "source": "https://www.ycombinator.com/founders/jarrett-streebin",
+          "wikipedia": "EasyPost"
+        },
+        {
+          "name": "Kevin Lacker",
+          "aliases": [
+            "lacker",
+            "parse"
+          ],
+          "source": "https://www.ycombinator.com/founders/kevin-lacker",
+          "wikipedia": "Parse (platform)"
+        },
+        {
+          "name": "Andy Su",
+          "aliases": [
+            "su"
+          ],
+          "source": "https://en.wikipedia.org/wiki/InDinero",
+          "wikipedia": "InDinero"
+        },
+        {
+          "name": "Alexis Gauba",
+          "aliases": [
+            "gauba",
+            "opyn"
+          ],
+          "source": "https://www.ycombinator.com/founders/alexis-gauba"
+        },
+        {
+          "name": "Daniel Ho",
+          "source": "https://www.ycombinator.com/founders/daniel-ho"
+        },
+        {
+          "name": "Alex Lee",
+          "aliases": [
+            "truewind"
+          ],
+          "source": "https://www.ycombinator.com/founders/alex-lee"
+        },
+        {
+          "name": "Christian Mathiesen",
+          "aliases": [
+            "frigade"
+          ],
+          "source": "https://www.ycombinator.com/founders/christian-mathiesen"
+        },
+        {
+          "name": "Jason Zhou",
+          "aliases": [
+            "swerve"
+          ],
+          "source": "https://www.ycombinator.com/founders/jason-zhou"
+        },
+        {
+          "name": "Akkshay Khoslaa",
+          "aliases": [
+            "asha health"
+          ],
+          "source": "https://www.ycombinator.com/founders/akkshay-khoslaa"
+        },
+        {
+          "name": "Richard Berwick",
+          "aliases": [
+            "marker"
+          ],
+          "source": "https://www.ycombinator.com/founders/richard-berwick"
+        },
+        {
+          "name": "Alex Forman",
+          "source": "https://www.ycombinator.com/founders/alex-forman"
+        },
+        {
+          "name": "Anthea Guo",
+          "aliases": [
+            "lumeria"
+          ],
+          "source": "https://scet.berkeley.edu/from-berkeley-to-y-combinator-lumeria-founders-build-the-oura-ring-for-skin/"
+        },
+        {
+          "name": "Skyler Chan",
+          "aliases": [
+            "gru space",
+            "moon hotel guy"
+          ],
+          "source": "https://www.ycombinator.com/founders/skyler-chan"
+        },
+        {
+          "name": "Victor Ho",
+          "aliases": [
+            "fivestars"
+          ],
+          "source": "https://www.ycombinator.com/companies/fivestars",
+          "wikipedia": "Fivestars"
+        },
+        {
+          "name": "Michael Heinrich",
+          "aliases": [
+            "garten"
+          ],
+          "source": "https://www.ycombinator.com/companies/garten"
+        },
+        {
+          "name": "Jin Chang",
+          "aliases": [
+            "fieldguide"
+          ],
+          "source": "https://www.ycombinator.com/companies/fieldguide"
+        },
+        {
+          "name": "Abhi Arora",
+          "aliases": [
+            "fleek"
+          ],
+          "source": "https://www.ycombinator.com/companies/fleek"
+        },
+        {
+          "name": "Raj Patel",
+          "source": "https://www.ycombinator.com/companies/human-archive"
+        },
+        {
+          "name": "Rushil Agarwal",
+          "source": "https://www.ycombinator.com/companies/human-archive"
+        },
+        {
+          "name": "Eric Steen",
+          "aliases": [
+            "lygos"
+          ],
+          "source": "https://www.ycombinator.com/companies/lygos"
+        },
+        {
+          "name": "Isabella Maceda-Ali",
+          "aliases": [
+            "taxgpt"
+          ],
+          "source": "https://www.ycombinator.com/companies/taxgpt"
+        },
+        {
+          "name": "Russell Nibbelink",
+          "aliases": [
+            "overview"
+          ],
+          "source": "https://www.ycombinator.com/companies/overview"
+        },
+        {
+          "name": "Alexandra Griffon",
+          "aliases": [
+            "bluecargo"
+          ],
+          "source": "https://www.ycombinator.com/companies/bluecargo"
+        },
+        {
+          "name": "Abhinav Ayalur",
+          "source": "https://www.ycombinator.com/companies/sieve"
+        },
+        {
+          "name": "Mokshith Voodarla",
+          "source": "https://www.ycombinator.com/companies/sieve"
+        },
+        {
+          "name": "Scott Milliken",
+          "aliases": [
+            "mixrank"
+          ],
+          "source": "https://www.ycombinator.com/companies/mixrank"
+        },
+        {
+          "name": "Sriharsha Guduguntla",
+          "aliases": [
+            "hyperbound"
+          ],
+          "source": "https://www.ycombinator.com/companies/hyperbound"
+        },
+        {
+          "name": "Sindhuja Jeyabal",
+          "source": "https://www.ycombinator.com/companies/dost-education"
+        },
+        {
+          "name": "Sneha Sheth",
+          "source": "https://www.ycombinator.com/companies/dost-education"
+        },
+        {
+          "name": "Santiago Pezzoni",
+          "aliases": [
+            "digi"
+          ],
+          "source": "https://www.ycombinator.com/companies/digi"
+        },
+        {
+          "name": "Maciej Szymczyk",
+          "aliases": [
+            "salespatriot"
+          ],
+          "source": "https://www.ycombinator.com/companies/salespatriot"
+        },
+        {
+          "name": "Tony Yang",
+          "aliases": [
+            "syntheticfi"
+          ],
+          "source": "https://www.ycombinator.com/companies/syntheticfi"
+        },
+        {
+          "name": "Sid Manchkanti",
+          "source": "https://www.ycombinator.com/companies/pulse-3"
+        },
+        {
+          "name": "Anuja Verma",
+          "aliases": [
+            "truva"
+          ],
+          "source": "https://www.ycombinator.com/companies/truva"
+        },
+        {
+          "name": "Sol Eun",
+          "aliases": [
+            "uiflow"
+          ],
+          "source": "https://www.ycombinator.com/companies/uiflow"
+        },
+        {
+          "name": "Yuxin Zhu",
+          "aliases": [
+            "replo"
+          ],
+          "source": "https://www.ycombinator.com/companies/replo"
+        },
+        {
+          "name": "Steven Walentino",
+          "aliases": [
+            "materee"
+          ],
+          "source": "https://www.ycombinator.com/companies/materee"
+        },
+        {
+          "name": "Edward Tiong",
+          "aliases": [
+            "readily"
+          ],
+          "source": "https://www.ycombinator.com/companies/readily"
+        },
+        {
+          "name": "Reinaldo Tendean",
+          "aliases": [
+            "finku"
+          ],
+          "source": "https://www.ycombinator.com/companies/finku"
+        },
+        {
+          "name": "Amir Zohrenejad",
+          "source": "https://www.ycombinator.com/companies/dataherald"
+        },
+        {
+          "name": "Anuj Saigal",
+          "source": "https://www.ycombinator.com/companies/dataherald"
+        },
+        {
+          "name": "Alice Deng",
+          "aliases": [
+            "slope"
+          ],
+          "source": "https://www.ycombinator.com/companies/slope"
+        },
+        {
+          "name": "Bennett Cohen",
+          "aliases": [
+            "maintouch"
+          ],
+          "source": "https://www.ycombinator.com/companies/maintouch"
+        },
+        {
+          "name": "Daniel Hensley",
+          "aliases": [
+            "driver"
+          ],
+          "source": "https://www.ycombinator.com/companies/driver"
+        },
+        {
+          "name": "Nitish Sahni",
+          "aliases": [
+            "paasa"
+          ],
+          "source": "https://www.ycombinator.com/companies/paasa"
+        },
+        {
+          "name": "Tim Hermes",
+          "aliases": [
+            "tabula"
+          ],
+          "source": "https://www.ycombinator.com/companies/tabula"
+        },
+        {
+          "name": "Eduardo Faraday",
+          "aliases": [
+            "aivideo.com"
+          ],
+          "source": "https://www.ycombinator.com/companies/aivideo-com"
+        },
+        {
+          "name": "Inigo Lenderking",
+          "source": "https://www.ycombinator.com/companies/luel"
+        },
+        {
+          "name": "William Namgyal",
+          "source": "https://www.ycombinator.com/companies/luel"
+        },
+        {
+          "name": "Anu Sridharan",
+          "aliases": [
+            "nextdrop"
+          ],
+          "source": "https://www.ycombinator.com/companies/nextdrop"
+        },
+        {
+          "name": "Emir Karabeg",
+          "source": "https://www.ycombinator.com/companies/sim"
+        },
+        {
+          "name": "Waleed Latif",
+          "source": "https://www.ycombinator.com/companies/sim"
+        },
+        {
+          "name": "Lisha Li",
+          "aliases": [
+            "rosebud ai"
+          ],
+          "source": "https://www.ycombinator.com/companies/rosebud-ai"
+        },
+        {
+          "name": "Sahil Hasan",
+          "aliases": [
+            "dots 💸"
+          ],
+          "source": "https://www.ycombinator.com/companies/dots-2"
+        },
+        {
+          "name": "Arjun Sahai",
+          "source": "https://www.ycombinator.com/companies/surface-labs"
+        },
+        {
+          "name": "Saharsh Agrawal",
+          "source": "https://www.ycombinator.com/companies/surface-labs"
+        },
+        {
+          "name": "Bora Mutluoglu",
+          "aliases": [
+            "reacher"
+          ],
+          "source": "https://www.ycombinator.com/companies/reacher"
+        },
+        {
+          "name": "Chirag Mahapatra",
+          "aliases": [
+            "blaze"
+          ],
+          "source": "https://www.ycombinator.com/companies/blaze"
+        },
+        {
+          "name": "Brad Brenner",
+          "source": "https://www.ycombinator.com/companies/joon-health"
+        },
+        {
+          "name": "Isaac Eaves",
+          "source": "https://www.ycombinator.com/companies/joon-health"
+        },
+        {
+          "name": "Kevin Bunarjo",
+          "source": "https://www.ycombinator.com/companies/joon-health"
+        },
+        {
+          "name": "Victor Santos",
+          "aliases": [
+            "onyx private"
+          ],
+          "source": "https://www.ycombinator.com/companies/onyx-private"
+        },
+        {
+          "name": "Abhinav Gopal",
+          "source": "https://www.ycombinator.com/companies/rubbrband"
+        },
+        {
+          "name": "Darren Hsu",
+          "source": "https://www.ycombinator.com/companies/rubbrband"
+        },
+        {
+          "name": "Jeremy Lee",
+          "source": "https://www.ycombinator.com/companies/rubbrband"
+        },
+        {
+          "name": "Steve Roger",
+          "aliases": [
+            "scanbase"
+          ],
+          "source": "https://www.ycombinator.com/companies/scanbase"
+        },
+        {
+          "name": "Shelby Bons",
+          "source": "https://www.ycombinator.com/companies/feldy"
+        },
+        {
+          "name": "Zayne Sagar",
+          "source": "https://www.ycombinator.com/companies/feldy"
+        },
+        {
+          "name": "Gatik Trivedi",
+          "aliases": [
+            "lance"
+          ],
+          "source": "https://www.ycombinator.com/companies/lance"
+        },
+        {
+          "name": "Ray Liu",
+          "aliases": [
+            "vena vitals"
+          ],
+          "source": "https://www.ycombinator.com/companies/vena-vitals"
+        },
+        {
+          "name": "Zubin Koticha",
+          "source": "https://www.ycombinator.com/companies/raindrop"
+        },
+        {
+          "name": "Richard Meng",
+          "source": "https://www.ycombinator.com/companies/roe"
+        },
+        {
+          "name": "Anas Bouassami",
+          "aliases": [
+            "bravi"
+          ],
+          "source": "https://www.ycombinator.com/companies/bravi"
+        },
+        {
+          "name": "David Pastewka",
+          "source": "https://www.ycombinator.com/companies/drapr"
+        },
+        {
+          "name": "Will Drevno",
+          "source": "https://www.ycombinator.com/companies/drapr"
+        },
+        {
+          "name": "Marco Lobba",
+          "aliases": [
+            "catena biosciences"
+          ],
+          "source": "https://www.ycombinator.com/companies/catena-biosciences"
+        },
+        {
+          "name": "Geoffrey Negiar",
+          "aliases": [
+            "the forecasting company"
+          ],
+          "source": "https://www.ycombinator.com/companies/the-forecasting-company"
+        },
+        {
+          "name": "Adith Sundram",
+          "source": "https://www.ycombinator.com/companies/tensr"
+        },
+        {
+          "name": "C.K. Wolfe",
+          "source": "https://www.ycombinator.com/companies/tensr"
+        },
+        {
+          "name": "Vivek Nair",
+          "aliases": [
+            "multifactor"
+          ],
+          "source": "https://www.ycombinator.com/companies/multifactor"
+        },
+        {
+          "name": "Shehbaz Virk",
+          "aliases": [
+            "cair health"
+          ],
+          "source": "https://www.ycombinator.com/companies/cair-health"
+        },
+        {
+          "name": "Roshan Kumaraswamy",
+          "source": "https://www.ycombinator.com/companies/apten"
+        },
+        {
+          "name": "Kamal Nahas",
+          "aliases": [
+            "serve ai"
+          ],
+          "source": "https://www.ycombinator.com/companies/serve-ai"
+        },
+        {
+          "name": "Abdullah Al Zandani",
+          "aliases": [
+            "abdullah zandani"
+          ],
+          "source": "https://www.ycombinator.com/companies/coperniq"
+        },
+        {
+          "name": "Max Kazakov",
+          "source": "https://www.ycombinator.com/companies/coperniq"
+        },
+        {
+          "name": "Aakash Prasad",
+          "aliases": [
+            "inspectmind ai"
+          ],
+          "source": "https://www.ycombinator.com/companies/inspectmind-ai"
+        },
+        {
+          "name": "Luofei Chen",
+          "source": "https://www.ycombinator.com/companies/oki"
+        },
+        {
+          "name": "Ghita Houir Alami",
+          "aliases": [
+            "ghita alami",
+            "zeroentropy"
+          ],
+          "source": "https://www.ycombinator.com/companies/zeroentropy"
+        },
+        {
+          "name": "Dylan Ma",
+          "source": "https://www.ycombinator.com/companies/polymath"
+        },
+        {
+          "name": "Naren Yenuganti",
+          "source": "https://www.ycombinator.com/companies/polymath"
+        },
+        {
+          "name": "Sam Kanner",
+          "aliases": [
+            "aikido technologies"
+          ],
+          "source": "https://www.ycombinator.com/companies/aikido-technologies"
+        },
+        {
+          "name": "Jeffrey Dietrich",
+          "aliases": [
+            "rarebird"
+          ],
+          "source": "https://www.ycombinator.com/companies/rarebird"
+        },
+        {
+          "name": "David Winer",
+          "aliases": [
+            "ciro"
+          ],
+          "source": "https://www.ycombinator.com/companies/ciro"
+        },
+        {
+          "name": "Abhay Kalra",
+          "aliases": [
+            "avent"
+          ],
+          "source": "https://www.ycombinator.com/companies/avent"
+        },
+        {
+          "name": "Paul Shin",
+          "aliases": [
+            "f4 industries"
+          ],
+          "source": "https://www.ycombinator.com/companies/f4-industries"
+        },
+        {
+          "name": "Steven Segawa",
+          "aliases": [
+            "wedge"
+          ],
+          "source": "https://www.ycombinator.com/companies/wedge"
+        },
+        {
+          "name": "George McLean",
+          "source": "https://www.ycombinator.com/companies/applied-electrodynamics-inc"
+        },
+        {
+          "name": "Paul Leutheuser",
+          "source": "https://www.ycombinator.com/companies/applied-electrodynamics-inc"
+        },
+        {
+          "name": "Peter Flo",
+          "aliases": [
+            "audun"
+          ],
+          "source": "https://www.ycombinator.com/companies/audun"
+        },
+        {
+          "name": "Robert Qiu",
+          "source": "https://www.ycombinator.com/companies/mochi"
+        },
+        {
+          "name": "Rushil Srivastava",
+          "aliases": [
+            "simplify"
+          ],
+          "source": "https://www.ycombinator.com/companies/simplify"
+        },
+        {
+          "name": "Aamir Hudda",
+          "source": "https://www.ycombinator.com/companies/attain"
+        },
+        {
+          "name": "Joseph Yeh",
+          "source": "https://www.ycombinator.com/companies/attain"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "pageviews": 0.55,
+    "sitelinks": 0.3,
+    "mentions": 0.15
+  },
+  "corePool": 40,
+  "retier": true,
+  "relevance": [
+    "University of California, Berkeley",
+    "California Golden Bears",
+    "California Golden Bears football",
+    "California Golden Bears men's basketball",
+    "California Golden Bears women's basketball",
+    "Haas School of Business",
+    "UC Berkeley School of Law",
+    "UC Berkeley College of Engineering",
+    "Berkeley, California"
+  ],
+  "demoteUnseen": true
+}

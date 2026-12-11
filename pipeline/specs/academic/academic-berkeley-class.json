@@ -1,0 +1,2436 @@
+{
+  "prompt": "academic-berkeley-class",
+  "category": "academic",
+  "description": "Berkeley classes a student could name: the big lower-division and breadth courses plus popular upper-division and major-gateway classes across departments, hand-curated and cross-checked against the public class schedule (classes.berkeley.edu) and the EECS course list. No public JSON API for the schedule is openly documented, so the list is transcribed here with code aliases (CS 61A / 61a / cs61a). Ranked by Berkeley-corpus mentions; the huge famous classes (Data 8, CS 61A, Econ 1, Chem 1A, Math 1A) rise to the top.",
+  "sources": [
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "CS 61A",
+          "aliases": [
+            "compsci 61a",
+            "cs61a",
+            "sicp",
+            "structure and interpretation of computer programs"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "CS 61B",
+          "aliases": [
+            "cs61b",
+            "data structures"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "CS 61C",
+          "aliases": [
+            "cs61c",
+            "great ideas in computer architecture",
+            "machine structures"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "CS 70",
+          "aliases": [
+            "cs70",
+            "discrete math",
+            "discrete mathematics and probability theory"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "CS 10",
+          "aliases": [
+            "beauty and joy of computing",
+            "bjc",
+            "cs10"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "CS 88",
+          "aliases": [
+            "computational structures in data science",
+            "cs88"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "CS 188",
+          "aliases": [
+            "artificial intelligence",
+            "cs188",
+            "intro to artificial intelligence"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "CS 161",
+          "aliases": [
+            "computer security",
+            "cs161",
+            "security"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "CS 162",
+          "aliases": [
+            "cs162",
+            "operating systems"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "CS 170",
+          "aliases": [
+            "algorithms",
+            "cs170",
+            "efficient algorithms and intractable problems"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "CS 189",
+          "aliases": [
+            "cs189",
+            "intro to machine learning",
+            "machine learning"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "CS 186",
+          "aliases": [
+            "cs186",
+            "database systems",
+            "databases"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "CS 160",
+          "aliases": [
+            "cs160",
+            "user interface design"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "CS 164",
+          "aliases": [
+            "cs164",
+            "programming languages and compilers"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "CS 168",
+          "aliases": [
+            "cs168",
+            "internet architecture",
+            "networking"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "CS 169A",
+          "aliases": [
+            "cs169a",
+            "software engineering"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "CS 182",
+          "aliases": [
+            "cs182",
+            "deep learning",
+            "deep neural networks"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "CS 184",
+          "aliases": [
+            "computer graphics",
+            "cs184",
+            "foundations of computer graphics"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "Data 8",
+          "aliases": [
+            "cs c8",
+            "data c8",
+            "data8",
+            "foundations of data science",
+            "stat c8"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "Data 100",
+          "aliases": [
+            "cs c100",
+            "data c100",
+            "data100",
+            "principles and techniques of data science",
+            "stat c100"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "Data C104",
+          "aliases": [
+            "data 104",
+            "datac104",
+            "hce",
+            "human contexts and ethics of data"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "Data 101",
+          "aliases": [
+            "data engineering",
+            "data101"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "Data C102",
+          "aliases": [
+            "data 102",
+            "data inference and decisions",
+            "datac102"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "EECS 16A",
+          "aliases": [
+            "16a",
+            "designing information devices and systems i",
+            "eecs16a"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "EECS 16B",
+          "aliases": [
+            "designing information devices and systems ii",
+            "eecs16b"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "EECS 126",
+          "aliases": [
+            "cs 126",
+            "eecs126",
+            "probability and random processes"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "EECS 127",
+          "aliases": [
+            "eecs127",
+            "optimization models"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "EECS 120",
+          "aliases": [
+            "eecs120",
+            "signals and systems"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "EECS 151",
+          "aliases": [
+            "digital design",
+            "eecs151"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "EECS 106A",
+          "aliases": [
+            "eecs106a",
+            "robotics"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Courses/"
+        },
+        {
+          "name": "Math 1A",
+          "aliases": [
+            "calc 1a",
+            "calculus",
+            "calculus 1a",
+            "math1a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Math 1B",
+          "aliases": [
+            "calc 1b",
+            "calculus 1b",
+            "math1b"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Math 10A",
+          "aliases": [
+            "math10a",
+            "methods of mathematics calculus"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Math 10B",
+          "aliases": [
+            "math10b"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Math 16A",
+          "aliases": [
+            "analytic geometry and calculus",
+            "math16a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Math 16B",
+          "aliases": [
+            "math16b"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Math 32",
+          "aliases": [
+            "math32",
+            "precalculus"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Math 53",
+          "aliases": [
+            "math53",
+            "multivar",
+            "multivariable calculus"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Math 54",
+          "aliases": [
+            "linear algebra",
+            "linear algebra and differential equations",
+            "math54"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Math 55",
+          "aliases": [
+            "discrete mathematics",
+            "math55"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Math 56",
+          "aliases": [
+            "math56"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Math 74",
+          "aliases": [
+            "math74",
+            "transition to upper division mathematics"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Math 104",
+          "aliases": [
+            "intro to analysis",
+            "math104",
+            "real analysis"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Math 110",
+          "aliases": [
+            "linear algebra",
+            "math110"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Math 113",
+          "aliases": [
+            "abstract algebra",
+            "intro to abstract algebra",
+            "math113"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Math 185",
+          "aliases": [
+            "complex analysis",
+            "math185"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Math 128A",
+          "aliases": [
+            "math128a",
+            "numerical analysis"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Stat 20",
+          "aliases": [
+            "introduction to probability and statistics",
+            "stat20"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Stat 88",
+          "aliases": [
+            "probability and mathematical statistics in data science",
+            "stat88"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Stat 134",
+          "aliases": [
+            "concepts of probability",
+            "probability",
+            "stat134"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Stat 135",
+          "aliases": [
+            "concepts of statistics",
+            "stat135"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Stat 133",
+          "aliases": [
+            "concepts in computing with data",
+            "stat133"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Stat 150",
+          "aliases": [
+            "stat150",
+            "stochastic processes"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Stat 153",
+          "aliases": [
+            "stat153",
+            "time series"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Stat 154",
+          "aliases": [
+            "modern statistical prediction and machine learning",
+            "stat154"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Physics 7A",
+          "aliases": [
+            "phys 7a",
+            "physics for scientists and engineers",
+            "physics7a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Physics 7B",
+          "aliases": [
+            "phys 7b",
+            "physics7b"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Physics 7C",
+          "aliases": [
+            "phys 7c",
+            "physics7c"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Physics 8A",
+          "aliases": [
+            "introductory physics",
+            "physics8a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Physics 137A",
+          "aliases": [
+            "physics137a",
+            "quantum mechanics"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Physics for Future Presidents",
+          "aliases": [
+            "l&s c70v",
+            "ls c70v",
+            "pffp",
+            "physics 10",
+            "physics c10",
+            "physics c10 future presidents",
+            "physicsforfuturepresidents"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Chem 1A",
+          "aliases": [
+            "chem1a",
+            "chemistry 1a",
+            "general chemistry"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Chem 1B",
+          "aliases": [
+            "chem1b",
+            "chemistry 1b"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Chem 3A",
+          "aliases": [
+            "chem3a",
+            "chemical structure and reactivity",
+            "organic chemistry",
+            "orgo"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Chem 3B",
+          "aliases": [
+            "chem3b",
+            "organic chemistry b"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Chem 120A",
+          "aliases": [
+            "chem120a",
+            "physical chemistry"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Chem 135",
+          "aliases": [
+            "chem135",
+            "chemical biology"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Bio 1A",
+          "aliases": [
+            "bio1a",
+            "biology",
+            "biology 1a",
+            "general biology"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Bio 1AL",
+          "aliases": [
+            "bio1al",
+            "general biology lab"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Bio 1B",
+          "aliases": [
+            "bio1b",
+            "biology 1b",
+            "general biology evolution"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "MCB 32",
+          "aliases": [
+            "human physiology",
+            "introduction to human physiology",
+            "mcb 32 human physiology",
+            "mcb32"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "MCB 102",
+          "aliases": [
+            "biochemistry and molecular biology",
+            "mcb102"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "MCB 104",
+          "aliases": [
+            "genetics genomics and cell biology",
+            "mcb104"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "MCB 110",
+          "aliases": [
+            "mcb110"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "MCB 140",
+          "aliases": [
+            "immunology",
+            "mcb140"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "MCB 130",
+          "aliases": [
+            "cell biology",
+            "mcb130"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "MCB C100A",
+          "aliases": [
+            "biochemistry",
+            "mcbc100a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "IB 35AC",
+          "aliases": [
+            "ib35ac",
+            "sustaining natural resources"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "IB 131",
+          "aliases": [
+            "ib131",
+            "integrative biology 131"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "IB C32",
+          "aliases": [
+            "ibc32",
+            "integrative biology 32"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Econ 1",
+          "aliases": [
+            "econ1",
+            "economics 1",
+            "intro econ",
+            "introduction to economics"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Econ 2",
+          "aliases": [
+            "econ2",
+            "introduction to economics analytical"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Econ 100A",
+          "aliases": [
+            "econ100a",
+            "economics 100a",
+            "intermediate microeconomics"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Econ 100B",
+          "aliases": [
+            "econ100b",
+            "economics 100b",
+            "intermediate macroeconomics"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Econ 136",
+          "aliases": [
+            "econ136",
+            "financial economics"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Econ 140",
+          "aliases": [
+            "econ140",
+            "econometrics"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Econ 160",
+          "aliases": [
+            "econ160",
+            "game theory"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Econ C110",
+          "aliases": [
+            "econc110",
+            "game theory in the social sciences"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Psych 1",
+          "aliases": [
+            "general psychology",
+            "psych1",
+            "psychology 1"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Psych 2",
+          "aliases": [
+            "principles of psychology",
+            "psych2",
+            "psychology 2"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Psych 110",
+          "aliases": [
+            "cognitive neuroscience",
+            "psych110"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Psych 130",
+          "aliases": [
+            "clinical psychology",
+            "psych130"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "UGBA 10",
+          "aliases": [
+            "business 10",
+            "haas 10",
+            "principles of business",
+            "ugba10"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "UGBA 101A",
+          "aliases": [
+            "ugba101a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "UGBA 102A",
+          "aliases": [
+            "financial accounting",
+            "ugba102a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "UGBA 103",
+          "aliases": [
+            "introduction to finance",
+            "ugba103"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "UGBA 104",
+          "aliases": [
+            "ugba104"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "UGBA 105",
+          "aliases": [
+            "leading people",
+            "ugba105"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "UGBA 106",
+          "aliases": [
+            "marketing",
+            "ugba106"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "UGBA 120AC",
+          "aliases": [
+            "ugba120ac"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "UGBA 107",
+          "aliases": [
+            "ugba107"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "UGBA 196",
+          "aliases": [
+            "ugba196"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "College Writing R1A",
+          "aliases": [
+            "collegewritingr1a",
+            "engl r1a",
+            "english r1a",
+            "r1a",
+            "reading and composition r1a",
+            "rhetoric r1a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "College Writing R1B",
+          "aliases": [
+            "collegewritingr1b",
+            "english r1b",
+            "r1b",
+            "reading and composition r1b",
+            "rhetoric r1b"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Rhetoric 10",
+          "aliases": [
+            "rhetoric 10 introduction to rhetoric",
+            "rhetoric10"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Rhetoric 20",
+          "aliases": [
+            "rhetoric20"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Rhetoric 103B",
+          "aliases": [
+            "rhetoric103b"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "English 45B",
+          "aliases": [
+            "english 45a",
+            "english45b"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "English 130",
+          "aliases": [
+            "english130"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "English 31AC",
+          "aliases": [
+            "english31ac"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "English 1B",
+          "aliases": [
+            "english1b"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "ESPM 50AC",
+          "aliases": [
+            "cultural diversity and the environment",
+            "espm50ac"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "ESPM 6",
+          "aliases": [
+            "espm6"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "ESPM 15",
+          "aliases": [
+            "espm15"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "ESPM 42",
+          "aliases": [
+            "espm42"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "ESPM 102A",
+          "aliases": [
+            "espm102a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "ENVECON 1",
+          "aliases": [
+            "envecon1"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Geography 4",
+          "aliases": [
+            "geography4"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Geography 80",
+          "aliases": [
+            "geography80"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Nutritional Science 10",
+          "aliases": [
+            "nus 10",
+            "nusctx 10",
+            "nutrition 10",
+            "nutrition and health",
+            "nutritionalscience10"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Nutritional Science 20",
+          "aliases": [
+            "nutritionalscience20"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Music 27",
+          "aliases": [
+            "intro to music",
+            "introduction to music",
+            "music 27 intro",
+            "music27"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Music 26AC",
+          "aliases": [
+            "music26ac"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Music 25",
+          "aliases": [
+            "music25"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Music 29",
+          "aliases": [
+            "music29"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Music 70",
+          "aliases": [
+            "music70"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Anthro 3AC",
+          "aliases": [
+            "anthro3ac",
+            "anthropology 3ac",
+            "cultural anthropology"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Anthro 2",
+          "aliases": [
+            "anthro2",
+            "anthropology 2",
+            "archaeology"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Anthro 1",
+          "aliases": [
+            "anthro1",
+            "anthropology 1",
+            "biological anthropology"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Anthro 3",
+          "aliases": [
+            "anthro3",
+            "anthropology 3"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Anthro 5",
+          "aliases": [
+            "anthro5"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "History 7A",
+          "aliases": [
+            "history of the united states to 1877",
+            "history7a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "History 7B",
+          "aliases": [
+            "history of the united states since 1877",
+            "history7b",
+            "us history"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "History 5",
+          "aliases": [
+            "history5"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "History 100",
+          "aliases": [
+            "history100"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "History 4A",
+          "aliases": [
+            "history4a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "History 6B",
+          "aliases": [
+            "history6b"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "History 100AC",
+          "aliases": [
+            "history100ac"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "History 175",
+          "aliases": [
+            "history175"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Sociology 1",
+          "aliases": [
+            "intro to sociology",
+            "introduction to sociology",
+            "soc 1",
+            "sociology1"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Sociology 3AC",
+          "aliases": [
+            "sociology3ac"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Sociology 5",
+          "aliases": [
+            "sociology5"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Sociology 130",
+          "aliases": [
+            "sociology130"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Sociology 108",
+          "aliases": [
+            "sociology108"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Sociology 150",
+          "aliases": [
+            "sociology150"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Political Science 1",
+          "aliases": [
+            "intro to political science",
+            "introduction to political theory",
+            "poli sci 1",
+            "polisci 1",
+            "politicalscience1"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Political Science 2",
+          "aliases": [
+            "comparative politics",
+            "poli sci 2",
+            "polisci 2",
+            "politicalscience2"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Political Science 3",
+          "aliases": [
+            "international relations",
+            "poli sci 3",
+            "polisci 3",
+            "politicalscience3"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Political Science 4",
+          "aliases": [
+            "poli sci 4",
+            "polisci 4",
+            "politicalscience4"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Political Science 5",
+          "aliases": [
+            "poli sci 5",
+            "polisci 5",
+            "politicalscience5"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Political Science 179",
+          "aliases": [
+            "politicalscience179"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Political Science 101",
+          "aliases": [
+            "politicalscience101"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Ethnic Studies 21AC",
+          "aliases": [
+            "ethnic studies c21ac",
+            "ethnicstudies21ac",
+            "ethstd 21ac",
+            "race and ethnic relations"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Ethnic Studies 10AC",
+          "aliases": [
+            "ethnicstudies10ac"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Ethnic Studies 11AC",
+          "aliases": [
+            "ethnicstudies11ac"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "African American Studies 5A",
+          "aliases": [
+            "africanamericanstudies5a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Asian American Studies 20A",
+          "aliases": [
+            "asianamericanstudies20a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Gender and Women's Studies 14",
+          "aliases": [
+            "genderandwomen'sstudies14"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Gender and Women's Studies 103",
+          "aliases": [
+            "genderandwomen'sstudies103"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Philosophy 2",
+          "aliases": [
+            "introduction to philosophy",
+            "philosophy 2 problems of philosophy",
+            "philosophy2"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Philosophy 3",
+          "aliases": [
+            "introduction to ethics",
+            "philosophy3"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Philosophy 12A",
+          "aliases": [
+            "ancient philosophy",
+            "philosophy12a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Philosophy 25A",
+          "aliases": [
+            "philosophy25a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Philosophy 140",
+          "aliases": [
+            "philosophy140"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Philosophy 7",
+          "aliases": [
+            "logic",
+            "philosophy 12",
+            "philosophy7"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Philosophy 6",
+          "aliases": [
+            "philosophy6"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Philosophy 109",
+          "aliases": [
+            "philosophy109"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Linguistics 5",
+          "aliases": [
+            "linguistics 100",
+            "linguistics5"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Linguistics 100",
+          "aliases": [
+            "linguistics100"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Linguistics 1",
+          "aliases": [
+            "linguistics1"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Linguistics 55",
+          "aliases": [
+            "linguistics55"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Cognitive Science C100",
+          "aliases": [
+            "cog sci c100",
+            "cognitivesciencec100",
+            "cogsci c100"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Cognitive Science 1",
+          "aliases": [
+            "cog sci 1",
+            "cognitivescience1",
+            "cogsci 1"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Cognitive Science C101",
+          "aliases": [
+            "cognitivesciencec101"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Cognitive Science C127",
+          "aliases": [
+            "cognitivesciencec127"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "EPS 82 (Oceans)",
+          "aliases": [
+            "eps 82",
+            "eps 82 oceans",
+            "eps c82",
+            "eps n82",
+            "eps82(oceans)",
+            "ib c82",
+            "integbi c82",
+            "oceans"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "EPS 50",
+          "aliases": [
+            "eps50"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "EPS 80",
+          "aliases": [
+            "eps80"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "EPS C20",
+          "aliases": [
+            "dinosaurs",
+            "epsc20"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "EPS 100",
+          "aliases": [
+            "eps100"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "EPS 4",
+          "aliases": [
+            "eps4"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Astronomy C10",
+          "aliases": [
+            "astro 10",
+            "astro c10",
+            "astron c10",
+            "astronomy 10",
+            "astronomyc10",
+            "filippenko class",
+            "intro astronomy",
+            "l&s c70u",
+            "ls c70u"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Astronomy 7A",
+          "aliases": [
+            "astronomy7a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Astronomy C12",
+          "aliases": [
+            "astronomyc12"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Astronomy 7B",
+          "aliases": [
+            "astronomy7b"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Astronomy C161",
+          "aliases": [
+            "astronomyc161"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Public Health 5",
+          "aliases": [
+            "publichealth5"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Public Health 150A",
+          "aliases": [
+            "publichealth150a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Public Health 142",
+          "aliases": [
+            "publichealth142"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Public Health 116",
+          "aliases": [
+            "publichealth116"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Public Health 162A",
+          "aliases": [
+            "publichealth162a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Public Policy C103",
+          "aliases": [
+            "pub pol c103",
+            "public policy 103",
+            "publicpolicyc103"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Public Policy 101",
+          "aliases": [
+            "publicpolicy101"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Public Policy 150",
+          "aliases": [
+            "publicpolicy150"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Legal Studies 100",
+          "aliases": [
+            "legalstudies100"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Legal Studies 103",
+          "aliases": [
+            "legalstudies103"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Legal Studies 123",
+          "aliases": [
+            "legalstudies123"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Legal Studies 146",
+          "aliases": [
+            "legalstudies146"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Legal Studies 175",
+          "aliases": [
+            "legalstudies175"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Journalism 100",
+          "aliases": [
+            "journalism100"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Media Studies 10",
+          "aliases": [
+            "mediastudies10"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Media Studies 104",
+          "aliases": [
+            "mediastudies104"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Film 50",
+          "aliases": [
+            "film 50 introduction to film",
+            "film50"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Film 100",
+          "aliases": [
+            "film100"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Film 108",
+          "aliases": [
+            "film108"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Art Practice 8",
+          "aliases": [
+            "artpractice8"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Art History 1",
+          "aliases": [
+            "arthistory1"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Art History 192",
+          "aliases": [
+            "arthistory192"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Dance 25",
+          "aliases": [
+            "dance25"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Theater 10",
+          "aliases": [
+            "introduction to theater",
+            "theater10"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Theater 107",
+          "aliases": [
+            "theater107"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Theater 40",
+          "aliases": [
+            "theater40"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Architecture 11A",
+          "aliases": [
+            "architecture11a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Architecture 1",
+          "aliases": [
+            "architecture1"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Landscape Architecture 1",
+          "aliases": [
+            "landscapearchitecture1"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "City Planning 110",
+          "aliases": [
+            "cityplanning110"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "City Planning 115",
+          "aliases": [
+            "cityplanning115"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Urban Studies 5",
+          "aliases": [
+            "urbanstudies5"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Civil Engineering 11",
+          "aliases": [
+            "civilengineering11"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Mechanical Engineering 40",
+          "aliases": [
+            "me 40",
+            "mechanicalengineering40",
+            "thermodynamics"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Mechanical Engineering 104",
+          "aliases": [
+            "mechanicalengineering104"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Mechanical Engineering 106",
+          "aliases": [
+            "mechanicalengineering106"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Mechanical Engineering 108",
+          "aliases": [
+            "mechanicalengineering108"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Engineering 7",
+          "aliases": [
+            "e7",
+            "engin 7",
+            "engineering7",
+            "introduction to computer programming for scientists and engineers"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Engineering 10",
+          "aliases": [
+            "engineering10"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Engineering 26",
+          "aliases": [
+            "engineering26"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Engineering 29",
+          "aliases": [
+            "engineering29"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Engineering 45",
+          "aliases": [
+            "e 45",
+            "engineering45",
+            "properties of materials"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Engineering 125",
+          "aliases": [
+            "engineering125"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Engineering 117",
+          "aliases": [
+            "engineering117"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Engineering 120",
+          "aliases": [
+            "engineering120"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Engineering 100",
+          "aliases": [
+            "engineering 100 engin 100",
+            "engineering100"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Bioengineering 10",
+          "aliases": [
+            "bioe 10",
+            "bioengineering10"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Bioengineering 11",
+          "aliases": [
+            "bioe 11",
+            "bioengineering11"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Bioengineering 25",
+          "aliases": [
+            "bioe 25",
+            "bioengineering25"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Bioengineering 100",
+          "aliases": [
+            "bioe 100",
+            "bioengineering100"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Materials Science 45",
+          "aliases": [
+            "materialsscience45"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "IEOR 160",
+          "aliases": [
+            "ieor160"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "IEOR 162",
+          "aliases": [
+            "ieor162"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "IEOR 130",
+          "aliases": [
+            "ieor130"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "IEOR 115",
+          "aliases": [
+            "ieor115"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "IEOR 171",
+          "aliases": [
+            "ieor171"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "IEOR 173",
+          "aliases": [
+            "ieor173"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "IEOR 190A",
+          "aliases": [
+            "ieor190a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Chemical Engineering 140",
+          "aliases": [
+            "chemicalengineering140",
+            "chme 140"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "CBE 140",
+          "aliases": [
+            "cbe140"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "CBE 141",
+          "aliases": [
+            "cbe141"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "NE 101",
+          "aliases": [
+            "ne101"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Environmental Economics and Policy 1",
+          "aliases": [
+            "eep 1",
+            "enveco 1",
+            "environmentaleconomicsandpolicy1"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Environmental Economics and Policy 100",
+          "aliases": [
+            "eep 100",
+            "environmentaleconomicsandpolicy100"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Social Welfare 100",
+          "aliases": [
+            "socialwelfare100"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Social Welfare 110",
+          "aliases": [
+            "socialwelfare110"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Social Welfare 120",
+          "aliases": [
+            "socialwelfare120"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Education 190",
+          "aliases": [
+            "education190"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Education 130",
+          "aliases": [
+            "education130"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Education 180",
+          "aliases": [
+            "education180"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Education 151",
+          "aliases": [
+            "education151"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Education 140",
+          "aliases": [
+            "education140"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Education 98",
+          "aliases": [
+            "education98"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Italian 1",
+          "aliases": [
+            "italian1"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Spanish 1",
+          "aliases": [
+            "spanish1"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Spanish 2",
+          "aliases": [
+            "spanish2"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "French 1",
+          "aliases": [
+            "french1"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "French 2",
+          "aliases": [
+            "french2"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "German 1",
+          "aliases": [
+            "german1"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Japanese 1A",
+          "aliases": [
+            "japanese1a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Japanese 1",
+          "aliases": [
+            "japanese1"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Korean 1A",
+          "aliases": [
+            "korean1a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Korean 1",
+          "aliases": [
+            "korean1"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Arabic 1A",
+          "aliases": [
+            "arabic1a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Arabic 1",
+          "aliases": [
+            "arabic1"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Russian 1",
+          "aliases": [
+            "russian1"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Vietnamese 1A",
+          "aliases": [
+            "vietnamese1a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Hindi-Urdu 1A",
+          "aliases": [
+            "hindi-urdu1a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Latin 1",
+          "aliases": [
+            "latin1"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Greek 1",
+          "aliases": [
+            "greek1"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Hebrew 1",
+          "aliases": [
+            "hebrew1"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Sanskrit 1A",
+          "aliases": [
+            "sanskrit1a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Persian 1A",
+          "aliases": [
+            "persian1a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Tagalog 1",
+          "aliases": [
+            "tagalog1"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Classics 28",
+          "aliases": [
+            "classics 28 mythology",
+            "classics28",
+            "greek mythology"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Classics 10A",
+          "aliases": [
+            "classics10a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Classics 17A",
+          "aliases": [
+            "classics17a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Classics 20",
+          "aliases": [
+            "classics20"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Environmental Design 1",
+          "aliases": [
+            "ed 1",
+            "environmentaldesign1"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Environmental Design 4",
+          "aliases": [
+            "ed 4",
+            "environmentaldesign4"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Peace and Conflict Studies 164A",
+          "aliases": [
+            "pacs 164",
+            "pacs 164a",
+            "peaceandconflictstudies164a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Demography 175",
+          "aliases": [
+            "demography175"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Demography C175",
+          "aliases": [
+            "demographyc175"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Demography 120",
+          "aliases": [
+            "demography120"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Demography 5",
+          "aliases": [
+            "demography5"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "L&S 22",
+          "aliases": [
+            "l&s22",
+            "ls 22",
+            "ls c22",
+            "lsc 22"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "L&S C70U",
+          "aliases": [
+            "l&sc70u"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "L&S 25A",
+          "aliases": [
+            "l&s25a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "L&S C70V",
+          "aliases": [
+            "l&sc70v"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "L&S 1",
+          "aliases": [
+            "l&s1"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "L&S C70T",
+          "aliases": [
+            "l&sc70t"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "L&S 39A",
+          "aliases": [
+            "l&s39a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "L&S 40A",
+          "aliases": [
+            "l&s40a"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "L&S 40B",
+          "aliases": [
+            "l&s40b"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Legal Studies 5",
+          "aliases": [
+            "legalstudies5"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Legal Studies 10",
+          "aliases": [
+            "legalstudies10"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Environmental Science 100",
+          "aliases": [
+            "environmentalscience100",
+            "es 100"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Environmental Science 102",
+          "aliases": [
+            "environmentalscience102"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Energy and Resources Group 100",
+          "aliases": [
+            "energyandresourcesgroup100",
+            "erg 100"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "Energy and Resources Group 102",
+          "aliases": [
+            "energyandresourcesgroup102",
+            "erg 102"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "American Studies 10",
+          "aliases": [
+            "americanstudies10"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "American Studies 101",
+          "aliases": [
+            "americanstudies101"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        },
+        {
+          "name": "American Studies 25",
+          "aliases": [
+            "americanstudies25"
+          ],
+          "source": "https://classes.berkeley.edu/"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 1.0
+  },
+  "corePool": 60,
+  "retier": false,
+  "exclude": []
+}

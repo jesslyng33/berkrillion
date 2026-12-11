@@ -1,0 +1,676 @@
+{
+  "prompt": "clubs-person-in-a-berkeley-consulting-club",
+  "category": "clubs",
+  "description": "People named on the OFFICIAL public team/members/leadership page of a Berkeley consulting club: name only (the club name and role stay on the club's page, which is the answer's source). Nothing else is collected: no emails, photos, handles, LinkedIn, majors or years; no third-party sites. Plain page fetches for TBG, 180DC, Delta, TAMID, UpSync, Berkeley Innovation, SBC, Consult Your Community, CMG, Atlas and Core; Firecrawl-rendered pages (the clubs' own public pages) for VCG, Net Impact and DiversaTech, which load their rosters by JavaScript. Berkeley Consulting, Voyager, GRC and Phoenix show no names on their rendered pages (names sit in an Airtable embed that does not render), so they are skipped. NextGen (names split over two upper-case lines) and the VCG placements list are not re-read; their existing answers are kept. Existing answers keep their curated tiers; new names are tiered from signals (mostly Deep Cut). Directory roster pass: Names (and listed roles) only, from each club's OWN public website, read with Firecrawl (site map → roster pages → JSON extraction of name and role, each name verified on the page). No emails, photos, handles, LinkedIn, majors, years or third-party sites. Club websites come from the berkeleygoggles.org directory. Officers are tiered by role; members by signals (Deep Cut).",
+  "sources": [
+    {
+      "type": "page",
+      "url": "https://theberkeleygroup.org/meet-us",
+      "itemPattern": "^(?!(?:Development|Professional|VP|Molecular|APPLY|Click|External|Projects|Executive|Project|Senior|Meet|Our|Past|Board|Members|Directors|Leadership|Advisors|Analysts|Consultants|Team|Business|Technical|Co-|Vice|Join|Apply|Open|Close|Folder|Coffee)\\b)([A-ZÀ-Þ][A-Za-zÀ-ÿ'’.-]+(?: [A-Za-zÀ-ÿ'’.-]+){1,3})\\n(?=(?:Co-)?(?:President|Vice President|VP|External|Internal|Project|Senior|Consultant|Director|Chair|Associate|Analyst|Business|Technical|Marketing|Operations|Consulting|Development|Education|Professional|Branding|Events|Strategy|Financial|Biotech|Treasurer|Finance|Social)[^\\n]*$)"
+    },
+    {
+      "type": "page",
+      "url": "https://www.180dcberkeley.com/our-people",
+      "itemPattern": "^(?!(?:Development|Professional|VP|Molecular|APPLY|Click|External|Projects|Executive|Project|Senior|Meet|Our|Past|Board|Members|Directors|Leadership|Advisors|Analysts|Consultants|Team|Business|Technical|Co-|Vice|Join|Apply|Open|Close|Folder|Coffee)\\b)([A-Za-zÀ-ÿ'’.-]+(?: [A-Za-zÀ-ÿ'’.-]+){1,3})\\n(?:(?![Ll][Ii][Nn][Kk][Ee][Dd][Ii][Nn])[^\\n]*\\n){1,2}[Ll][Ii][Nn][Kk][Ee][Dd][Ii][Nn]$"
+    },
+    {
+      "type": "page",
+      "url": "http://delta.studentorg.berkeley.edu/team/",
+      "itemPattern": "^(?!(?:Development|Professional|VP|Molecular|APPLY|Click|External|Projects|Executive|Project|Senior|Meet|Our|Past|Board|Members|Directors|Leadership|Advisors|Analysts|Consultants|Team|Business|Technical|Co-|Vice|Join|Apply|Open|Close|Folder|Coffee)\\b)([A-ZÀ-Þ][A-Za-zÀ-ÿ'’.-]+(?: [A-Za-zÀ-ÿ'’.-]+){1,3})\\n(?=(?:Co-)?(?:President|Vice President|VP|External|Internal|Project|Senior|Consultant|Director|Chair|Associate|Analyst|Business|Technical|Marketing|Operations|Consulting|Development|Education|Professional|Branding|Events|Strategy|Financial|Biotech|Treasurer|Finance|Social)[^\\n]*$)"
+    },
+    {
+      "type": "page",
+      "url": "https://www.ucbtamid.com/members",
+      "itemPattern": "^(?!(?:Development|Professional|VP|Molecular|APPLY|Click|External|Projects|Executive|Project|Senior|Meet|Our|Past|Board|Members|Directors|Leadership|Advisors|Analysts|Consultants|Team|Business|Technical|Co-|Vice|Join|Apply|Open|Close|Folder|Coffee)\\b)([A-ZÀ-Þ][A-Za-zÀ-ÿ'’.-]+(?: [A-Za-zÀ-ÿ'’.-]+){1,3})\\n(?=(?:Co-)?(?:President|Vice President|VP|External|Internal|Project|Senior|Consultant|Director|Chair|Associate|Analyst|Business|Technical|Marketing|Operations|Consulting|Development|Education|Professional|Branding|Events|Strategy|Financial|Biotech|Treasurer|Finance|Social)[^\\n]*$)"
+    },
+    {
+      "type": "page",
+      "url": "https://www.upsyncberkeley.com/our-team-1",
+      "itemPattern": "^(?!(?:Development|Professional|VP|Molecular|APPLY|Click|External|Projects|Executive|Project|Senior|Meet|Our|Past|Board|Members|Directors|Leadership|Advisors|Analysts|Consultants|Team|Business|Technical|Co-|Vice|Join|Apply|Open|Close|Folder|Coffee)\\b)([A-ZÀ-Þ][A-Za-zÀ-ÿ'’.-]+(?: [A-Za-zÀ-ÿ'’.-]+){1,3})\\n(?=(?:Co-)?(?:President|Vice President|VP|External|Internal|Project|Senior|Consultant|Director|Chair|Associate|Analyst|Business|Technical|Marketing|Operations|Consulting|Development|Education|Professional|Branding|Events|Strategy|Financial|Biotech|Treasurer|Finance|Social)[^\\n]*\\n)"
+    },
+    {
+      "type": "page",
+      "url": "https://www.berkeleyinnovation.org/about",
+      "itemPattern": "^(?!(?:Development|Professional|VP|Molecular|APPLY|Click|External|Projects|Executive|Project|Senior|Meet|Our|Past|Board|Members|Directors|Leadership|Advisors|Analysts|Consultants|Team|Business|Technical|Co-|Vice|Join|Apply|Open|Close|Folder|Coffee)\\b)([A-ZÀ-Þ][A-Za-zÀ-ÿ'’.-]+(?: [A-Za-zÀ-ÿ'’.-]+){1,3})\\n[^\\n]*(?:·|Science|Engineering|Business|Economics|Design|Sociology|Architecture|Studies|Psychology|Mathematics|Media|BCDI)[^\\n]*$"
+    },
+    {
+      "type": "page",
+      "url": "https://www.sbcberkeley.org/team",
+      "itemPattern": "\\b([A-Z][a-z'’]+ [A-Z][a-z'’]+) - (?:President|Internal VP|VP|Project Manager)"
+    },
+    {
+      "type": "page",
+      "url": "https://www.cycberkeley.org/meet-us-1",
+      "itemPattern": "^(?!(?:Development|Professional|VP|Molecular|APPLY|Click|External|Projects|Executive|Project|Senior|Meet|Our|Past|Board|Members|Directors|Leadership|Advisors|Analysts|Consultants|Team|Business|Technical|Co-|Vice|Join|Apply|Open|Close|Folder|Coffee)\\b)([A-ZÀ-Þ][A-Za-zÀ-ÿ'’.-]+(?: [A-Za-zÀ-ÿ'’.-]+){1,3})\\n[^\\n]+\\nLinkedIn"
+    },
+    {
+      "type": "page",
+      "url": "https://www.cmgstrategyconsulting.com/team.html",
+      "itemPattern": "^(?!(?:Development|Professional|VP|Molecular|APPLY|Click|External|Projects|Executive|Project|Senior|Meet|Our|Past|Board|Members|Directors|Leadership|Advisors|Analysts|Consultants|Team|Business|Technical|Co-|Vice|Join|Apply|Open|Close|Folder|Coffee)\\b)([A-ZÀ-Þ][A-Za-zÀ-ÿ'’.-]+(?: [A-Za-zÀ-ÿ'’.-]+){1,3})\\n(?=(?:Co-)?(?:President|Vice President|VP|External|Internal|Project|Senior|Consultant|Director|Chair|Associate|Analyst|Business|Technical|Marketing|Operations|Consulting|Development|Education|Professional|Branding|Events|Strategy|Financial|Biotech|Treasurer|Finance|Social)[^\\n]*$)"
+    },
+    {
+      "type": "page",
+      "url": "https://www.atlasstrategy.org/team",
+      "itemPattern": "^(?!(?:Development|Professional|VP|Molecular|APPLY|Click|External|Projects|Executive|Project|Senior|Meet|Our|Past|Board|Members|Directors|Leadership|Advisors|Analysts|Consultants|Team|Business|Technical|Co-|Vice|Join|Apply|Open|Close|Folder|Coffee)\\b)([A-ZÀ-Þ][A-Za-zÀ-ÿ'’.-]+(?: [A-Za-zÀ-ÿ'’.-]+){1,3})\\n(?:(?:Co-)?(?:President|Vice President|VP|External|Internal|Project|Senior|Consultant|Director|Chair|Associate|Analyst|Business|Technical|Marketing|Operations|Consulting|Development|Education|Professional|Branding|Events|Strategy|Financial|Biotech|Treasurer|Finance|Social)[^\\n]*|Alum)\\n"
+    },
+    {
+      "type": "page",
+      "url": "https://www.ccgberkeley.org/our-team",
+      "itemPattern": "^(?!(?:Development|Professional|VP|Molecular|APPLY|Click|External|Projects|Executive|Project|Senior|Meet|Our|Past|Board|Members|Directors|Leadership|Advisors|Analysts|Consultants|Team|Business|Technical|Co-|Vice|Join|Apply|Open|Close|Folder|Coffee)\\b)([A-ZÀ-Þ][A-Za-zÀ-ÿ'’.-]+(?: [A-Za-zÀ-ÿ'’.-]+){1,3})\\n(?=(?:Co-)?(?:President|Vice President|VP|External|Internal|Project|Senior|Consultant|Director|Chair|Associate|Analyst|Business|Technical|Marketing|Operations|Consulting|Development|Education|Professional|Branding|Events|Strategy|Financial|Biotech|Treasurer|Finance|Social)[^\\n]*$)"
+    },
+    {
+      "type": "page",
+      "url": "https://vcg.studentorg.berkeley.edu/contact",
+      "itemPattern": "^(?!(?:Development|Professional|VP|Molecular|APPLY|Click|External|Projects|Executive|Project|Senior|Meet|Our|Past|Board|Members|Directors|Leadership|Advisors|Analysts|Consultants|Team|Business|Technical|Co-|Vice|Join|Apply|Open|Close|Folder|Coffee)\\b)([A-ZÀ-Þ][A-Za-zÀ-ÿ'’.-]+(?: [A-Za-zÀ-ÿ'’.-]+){1,3})\\n+(?:(?!\\[Email\\])[^\\n]+\\n+){0,2}\\[Email\\]",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://nib.studentorg.berkeley.edu/members",
+      "itemPattern": "^#### (?!(?:Development|Professional|VP|Molecular|APPLY|Click|External|Projects|Executive|Project|Senior|Meet|Our|Past|Board|Members|Directors|Leadership|Advisors|Analysts|Consultants|Team|Business|Technical|Co-|Vice|Join|Apply|Open|Close|Folder|Coffee)\\b)([A-ZÀ-Þ][A-Za-zÀ-ÿ'’.-]+(?: [A-Za-zÀ-ÿ'’.-]+){1,3})$",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://www.diversatech.org/ourteam",
+      "itemPattern": "^\\[([A-ZÀ-Þ][A-Za-zÀ-ÿ'’.-]+(?: [A-Za-zÀ-ÿ'’.-]+){1,3})\\]\\(https://airtable\\.com/embed/",
+      "render": true
+    },
+    {
+      "type": "roster",
+      "org": "Berkeley Consulting",
+      "site": "https://bc.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "ABA",
+      "site": "https://www.berkeleyaba.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "ACG Tech Consulting",
+      "site": "https://ascendgroup.co/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "American Chemical Society at Berkeley Student Chapter",
+      "site": "https://acs.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Alpha Epsilon Zeta Fraternity, Inc.",
+      "site": "https://www.aezberkeley.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "imagiCal",
+      "site": "https://www.imagical.club/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Anre AI Berkeley",
+      "site": "https://anreai.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "ASCEND",
+      "site": "http://www.ascendberkeley.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "ASRB (Association for Socially Responsible Business)",
+      "site": "http://asrbatberkeley.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Azure",
+      "site": "https://www.azureberkeley.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Bay Area Environmentally Aware Consulting Network",
+      "site": "http://www.beacn.org/join",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Behavioral Economics Association at Berkeley",
+      "site": "https://www.beaberkeley.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Berkeley Energy and Resources Collaborative (Graduate group)",
+      "site": "https://berc.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Beta Alpha Psi",
+      "site": "http://berkeleybap.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Berkeley Business Society",
+      "site": "http://berkeleybusinesssociety.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Haas Business School Association",
+      "site": "http://berkeleyhbsa.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "International Consulting Club at Berkeley",
+      "site": "https://berkeleyint.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Nova Consulting",
+      "site": "http://berkeleynova.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Undergraduate Business Group",
+      "site": "https://www.berkeleyubg.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Berkeley Women in Business",
+      "site": "https://www.berkeleywomeninbusiness.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Big Data at Berkeley",
+      "site": "https://bd.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Blockchain at Berkeley",
+      "site": "https://blockchain.berkeley.edu",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Business and Film Association",
+      "site": "https://www.ucbbafa.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Cub Consulting at Berkeley",
+      "site": "https://www.cubconsultingberkeley.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Dana Street Consulting",
+      "site": "https://danastreetconsulting.org/?utm_source=ig",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "DataStory",
+      "site": "https://www.datastoryberkeley.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Data Science Society at Berkeley",
+      "site": "https://www.dssberkeley.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Engineering Solutions at Berkeley",
+      "site": "https://esberkeley.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "FEED (Food, Equity, Entrepreneurship, and Development)",
+      "site": "https://feedberkeley.wordpress.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Global Research and Consulting Group at Berkeley",
+      "site": "https://grc.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Haas Consulting Club",
+      "site": "https://haas.campusgroups.com/consulting/home/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Healthcare Consulting Group at Berkeley",
+      "site": "https://www.berkeleyhcg.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Healthcare Business Association at Berkeley",
+      "site": "https://www.healthcarebusinessatberkeley.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Invention Corps of Berkeley",
+      "site": "https://inventioncorps.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "International Software Product Management Association at Berkeley",
+      "site": "https://spcberkeley.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "MEBA (Middle Eastern Business Association)",
+      "site": "https://www.middleeasternbusinessassociation.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Microfinance at Berkeley",
+      "site": "https://microfinanceatberkeley.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Machine Learning at Berkeley",
+      "site": "https://ml.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "MTC (Muslim Tech Collaborative)",
+      "site": "https://mtc.so/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Myriad Legal Consulting",
+      "site": "https://myriadlc.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Neurotechnology at Berkeley",
+      "site": "https://neurotech.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Next Generation Consulting at Berkeley",
+      "site": "https://www.nextgenconsulting.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Optimir Consulting",
+      "site": "http://optimirconsulting.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Phoenix Consulting Group",
+      "site": "https://www.phoenixconsultinggroup.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Piedmont Consulting Group",
+      "site": "https://piedmontgroup.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "PlexTech",
+      "site": "https://plextech.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Roots Consulting",
+      "site": "https://slu296.wixsite.com/rootsconsulting",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "SAAS (Student Association for Applied Statistics)",
+      "site": "https://saas.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Sustainable Entrepreneurship at Berkeley",
+      "site": "https://www.ocf.berkeley.edu/~siadihenia/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "The Eclipse Group",
+      "site": "http://eclipseberkeley.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Latinx Business Student Association",
+      "site": "http://www.ucblbsa.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "UEA (Undergraduate Economics Association)",
+      "site": "http://www.berkeleyuea.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Undergraduate Marketing Association",
+      "site": "https://www.umaberkeley.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "UX @ Berkeley",
+      "site": "http://uxab.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Venture Strategy Solutions Consulting",
+      "site": "https://www.berkeleyvss.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Voyager Consulting",
+      "site": "http://www.voyagerconsulting.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "list",
+      "gallery": "https://www.phoenixconsultinggroup.org/membershome",
+      "note": "Phoenix Consulting Group: names and roles read in a browser from the member galleries embedded on the club's own page (gstack /browse). Nothing else kept.",
+      "items": [
+        {
+          "name": "Norah Pham",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Jasmine Xu",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Plankton"
+        },
+        {
+          "name": "Saleh Syed",
+          "source": "https://www.phoenixconsultinggroup.org/membershome"
+        },
+        {
+          "name": "Frances Kueper",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Max Zhuang",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Plankton"
+        },
+        {
+          "name": "Andy Qin",
+          "source": "https://www.phoenixconsultinggroup.org/membershome"
+        },
+        {
+          "name": "Annie Zhang",
+          "source": "https://www.phoenixconsultinggroup.org/membershome"
+        },
+        {
+          "name": "Armaan Chaudhry",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Alexa Vargas",
+          "source": "https://www.phoenixconsultinggroup.org/membershome"
+        },
+        {
+          "name": "Sabrina Soh",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Eihab Rodgers",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Snehan Majumder",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Ethan Yu",
+          "source": "https://www.phoenixconsultinggroup.org/membershome"
+        },
+        {
+          "name": "Kamil Sikora",
+          "source": "https://www.phoenixconsultinggroup.org/membershome"
+        },
+        {
+          "name": "Varnika Sirasala",
+          "source": "https://www.phoenixconsultinggroup.org/membershome"
+        },
+        {
+          "name": "Ziad de Clerck",
+          "source": "https://www.phoenixconsultinggroup.org/membershome"
+        },
+        {
+          "name": "Brenda Mao",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Shelby Lind",
+          "source": "https://www.phoenixconsultinggroup.org/membershome"
+        },
+        {
+          "name": "Ruhi Samudra",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Rare"
+        },
+        {
+          "name": "Luke To",
+          "source": "https://www.phoenixconsultinggroup.org/membershome"
+        },
+        {
+          "name": "Ashton Kong",
+          "source": "https://www.phoenixconsultinggroup.org/membershome"
+        },
+        {
+          "name": "Justin Choi",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Rare"
+        },
+        {
+          "name": "Emily Qi",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Rare"
+        },
+        {
+          "name": "Sophia Si-Yi Qiu Perrella",
+          "source": "https://www.phoenixconsultinggroup.org/membershome"
+        },
+        {
+          "name": "Skanda Kabilan Swamy",
+          "source": "https://www.phoenixconsultinggroup.org/membershome"
+        },
+        {
+          "name": "Eshan Badwal",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Rare"
+        },
+        {
+          "name": "Aakash Kondaka",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Rare"
+        },
+        {
+          "name": "Parmis Tabibiazar",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Rare"
+        },
+        {
+          "name": "Ryan Tom",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Rare"
+        },
+        {
+          "name": "Vivek Nalluri",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Rare"
+        },
+        {
+          "name": "Xuan Zhuang",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Rare"
+        },
+        {
+          "name": "Jodie Cai",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Rare"
+        },
+        {
+          "name": "Eli Levy",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Rare"
+        },
+        {
+          "name": "Jayden Lim",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Rare"
+        },
+        {
+          "name": "Arjun Gurjar",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Rare"
+        },
+        {
+          "name": "Farah Al Asadi",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Rare"
+        },
+        {
+          "name": "Nina Kizler",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Rare"
+        },
+        {
+          "name": "Kellsey Ogu",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Rare"
+        },
+        {
+          "name": "Shaun Liechty",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Rare"
+        },
+        {
+          "name": "Sasha Sengelmann",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Rare"
+        },
+        {
+          "name": "Hadi Ammar",
+          "source": "https://www.phoenixconsultinggroup.org/membershome"
+        },
+        {
+          "name": "Lyna Wais",
+          "source": "https://www.phoenixconsultinggroup.org/membershome"
+        },
+        {
+          "name": "Kia Arfania",
+          "source": "https://www.phoenixconsultinggroup.org/membershome"
+        },
+        {
+          "name": "Will Sperling",
+          "source": "https://www.phoenixconsultinggroup.org/membershome"
+        },
+        {
+          "name": "Shaurya Bhartia",
+          "source": "https://www.phoenixconsultinggroup.org/membershome"
+        },
+        {
+          "name": "Ram Jhawar",
+          "source": "https://www.phoenixconsultinggroup.org/membershome"
+        },
+        {
+          "name": "Alexander Naar",
+          "source": "https://www.phoenixconsultinggroup.org/membershome"
+        },
+        {
+          "name": "Aakash Suresh",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Evan Yen",
+          "source": "https://www.phoenixconsultinggroup.org/membershome"
+        },
+        {
+          "name": "Avaneesh Tisgaonkar",
+          "source": "https://www.phoenixconsultinggroup.org/membershome"
+        },
+        {
+          "name": "Prithvi Dixit",
+          "source": "https://www.phoenixconsultinggroup.org/membershome",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Yumin Lee",
+          "source": "https://www.phoenixconsultinggroup.org/membershome"
+        },
+        {
+          "name": "Sriya Amati",
+          "source": "https://www.phoenixconsultinggroup.org/membershome"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 1
+  },
+  "corePool": 30,
+  "retier": false,
+  "exclude": [
+    "Molecular Environmental Biology",
+    "APPLY NOW",
+    "Click Here",
+    "GET IN TOUCH"
+  ],
+  "roleTiers": true
+}

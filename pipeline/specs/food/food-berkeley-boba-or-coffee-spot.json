@@ -1,0 +1,214 @@
+{
+  "prompt": "food-berkeley-boba-or-coffee-spot",
+  "category": "food",
+  "description": "Merged so the prompt has 50+ answers: food-berkeley-boba-spot, food-berkeley-coffee-shop.",
+  "sources": [
+    {
+      "type": "overpass",
+      "areaRelation": 2833528,
+      "selectors": [
+        "[\"cuisine\"~\"bubble_tea|tea\"][\"name\"]",
+        "[\"shop\"=\"tea\"][\"name\"]",
+        "[\"amenity\"~\"^(cafe|fast_food|restaurant|ice_cream)$\"][\"name\"~\"Boba|Bubble|Tea ?(House|Bar|Station|Shop|Cafe)|Cha |Teahouse\",i]"
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "TP Tea",
+          "aliases": [
+            "tptea"
+          ],
+          "source": "https://www.dailycal.org/lifestyle/local_guides/berkeley-s-best-boba-on-a-budget/article_28133e4e-dc2f-4f9e-9706-18a504e102e3.html"
+        },
+        {
+          "name": "Asha Tea House",
+          "aliases": [
+            "asha"
+          ],
+          "source": "https://www.yelp.com/biz/asha-tea-house-berkeley"
+        },
+        {
+          "name": "Sharetea",
+          "aliases": [
+            "share tea"
+          ],
+          "source": "https://www.dailycal.org/lifestyle/local_guides/berkeley-s-best-boba-on-a-budget/article_28133e4e-dc2f-4f9e-9706-18a504e102e3.html"
+        },
+        {
+          "name": "Yifang Taiwan Fruit Tea",
+          "aliases": [
+            "yifang",
+            "yi fang",
+            "yi fang tea"
+          ],
+          "source": "https://www.dailycal.org/lifestyle/local_guides/berkeley-s-best-boba-on-a-budget/article_28133e4e-dc2f-4f9e-9706-18a504e102e3.html"
+        },
+        {
+          "name": "Boba Ninja",
+          "source": "https://www.yelp.com/biz/boba-ninja-berkeley"
+        },
+        {
+          "name": "Chicha San Chen",
+          "aliases": [
+            "chicha"
+          ],
+          "source": "https://www.dailycal.org/lifestyle/local_guides/berkeley-s-best-boba-on-a-budget/article_28133e4e-dc2f-4f9e-9706-18a504e102e3.html"
+        },
+        {
+          "name": "Heytea",
+          "aliases": [
+            "hey tea"
+          ],
+          "source": "https://www.dailycal.org/lifestyle/local_guides/berkeley-s-best-boba-on-a-budget/article_28133e4e-dc2f-4f9e-9706-18a504e102e3.html"
+        },
+        {
+          "name": "Purple Kow",
+          "aliases": [
+            "purple cow"
+          ],
+          "source": "https://www.yelp.com/search?find_desc=Boba&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704"
+        },
+        {
+          "name": "Plentea",
+          "source": "https://www.yelp.com/search?find_desc=Boba&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704"
+        },
+        {
+          "name": "Sweetheart Cafe",
+          "aliases": [
+            "sweetheart"
+          ],
+          "source": "https://www.yelp.com/search?find_desc=Boba&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704"
+        },
+        {
+          "name": "Tibear",
+          "aliases": [
+            "t-bear"
+          ],
+          "source": "https://www.yelp.com/search?find_desc=Boba&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704"
+        },
+        {
+          "name": "Cha Thai Tea",
+          "source": "https://www.yelp.com/search?find_desc=Boba&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704"
+        },
+        {
+          "name": "Ceré Tea",
+          "aliases": [
+            "cere tea"
+          ],
+          "source": "https://www.yelp.com/search?find_desc=Boba&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704"
+        },
+        {
+          "name": "Teaspoon",
+          "source": "https://www.yelp.com/search?find_desc=Boba&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "RareTea",
+          "aliases": [
+            "rare tea"
+          ],
+          "source": "https://www.yelp.com/search?find_desc=Boba&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Presotea",
+          "source": "https://www.yelp.com/search?find_desc=Boba&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "ChaHalo",
+          "source": "https://www.yelp.com/search?find_desc=Boba&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Mochinut",
+          "source": "https://www.yelp.com/search?find_desc=Boba&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Taiwan Professional Tea",
+          "source": "https://www.yelp.com/search?find_desc=Boba&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Tea Hut",
+          "source": "https://www.yelp.com/search?find_desc=Boba&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Forest Tea Bar",
+          "source": "https://www.yelp.com/search?find_desc=Boba&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Cafe Think (Ladle and Leaf)",
+          "aliases": [
+            "cafe think",
+            "ladle and leaf"
+          ],
+          "source": "https://www.yelp.com/search?find_desc=Boba&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Happy Lemon",
+          "source": "https://bubbleteas.moe/boba-in-berkeley/"
+        },
+        {
+          "name": "J's Snacks and Tea",
+          "aliases": [
+            "js snacks and tea",
+            "j's snacks"
+          ],
+          "source": "https://bubbleteas.moe/boba-in-berkeley/"
+        }
+      ]
+    },
+    {
+      "type": "overpass",
+      "areaRelation": 2833528,
+      "selectors": [
+        "[\"amenity\"=\"cafe\"][\"cuisine\"!~\"bubble_tea|tea|crepe|bagel|donut|ice_cream|frozen_yogurt|breakfast|diner|sandwich|juice|dessert|pastry|cake|bakery\"][\"name\"]",
+        "[\"shop\"=\"coffee\"][\"name\"]",
+        "[\"amenity\"~\"^(cafe|fast_food|restaurant)$\"][\"cuisine\"~\"coffee\"][\"name\"]",
+        "[\"amenity\"~\"^(cafe|restaurant|fast_food|bar)$\"][\"name\"~\"Coffee|Espresso|Roaster|Roasting|Caffe|Caffè|Latte\",i]"
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 0.6,
+    "osm": 0.25,
+    "pageviews": 0.15
+  },
+  "corePool": 60,
+  "exclude": [
+    "Afghan Burrito",
+    "Amausaan Uji Matcha",
+    "Binge Coffee House",
+    "Blue Willow Teaspot",
+    "Cafe 3",
+    "Cafe Rio",
+    "Cafe Tibet",
+    "Cha Ya",
+    "Crepes a Go Go",
+    "De Matcha",
+    "Dessert Cafe",
+    "Eggys",
+    "Elaichi",
+    "Far Leaves Tea",
+    "Great Notion Brewing",
+    "Helacio's Deli & Cafe",
+    "Homemade Cafe",
+    "Local X Design",
+    "Lox Stock & Bagel",
+    "Middle East Café",
+    "Nono’s Doughnuts & Cafe",
+    "Nudi Blue",
+    "Oceanview Diner",
+    "Penelope's Coffee and Tea",
+    "Qualcomm Cafe",
+    "Racha Cafe",
+    "Raxakoul Coffee & Cheese",
+    "Sweetheart Cafe",
+    "Teance",
+    "Teance Fine Teas",
+    "The Hidden Café",
+    "The Yard Milkshake Bar",
+    "U : Dessert Story",
+    "Vault Cafe",
+    "Yi Fang Tea",
+    "Yume Mori Matcha"
+  ]
+}

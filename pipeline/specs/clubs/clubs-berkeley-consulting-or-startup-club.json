@@ -1,0 +1,1353 @@
+{
+  "prompt": "clubs-berkeley-consulting-or-startup-club",
+  "category": "clubs",
+  "description": "Merged so the prompt has 50+ answers: clubs-berkeley-tech-consulting-club, clubs-berkeley-startup-club, clubs-berkeley-consulting-club.",
+  "sources": [
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=1",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=2",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=3",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=4",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=5",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=6",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=7",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=8",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=9",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=10",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=11",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=12",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=13",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=14",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=15",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=16",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=17",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=18",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=19",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=20",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=21",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=22",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=23",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=24",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=25",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=26",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=27",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=28",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=29",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=30",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=31",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=32",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=33",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=34",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=35",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=36",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=37",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=38",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=39",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=40",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=41",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=42",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=43",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=44",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=45",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=46",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=47",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult[^*\\n]*(?:tech|digital|data|software)|(?:tech|digital|data|software)[^*\\n]*consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:(?:tech|technology|digital|data|software)[ -]consulting|consulting[^\\]]{0,80}?(?:technolog|software|engineering|product))))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "DiversaTech",
+          "aliases": [
+            "dt",
+            "diversa tech"
+          ],
+          "source": "https://www.diversatech.org/"
+        },
+        {
+          "name": "Valley Consulting Group",
+          "aliases": [
+            "vcg",
+            "valley consulting"
+          ],
+          "source": "https://vcg.studentorg.berkeley.edu/index.html"
+        },
+        {
+          "name": "Codebase",
+          "aliases": [
+            "code base",
+            "codebase berkeley"
+          ],
+          "source": "https://codebase.studentorg.berkeley.edu"
+        },
+        {
+          "name": "Blueprint",
+          "aliases": [
+            "cal blueprint",
+            "bp",
+            "blueprint technology for nonprofits"
+          ],
+          "source": "https://calblueprint.org/"
+        },
+        {
+          "name": "Blockchain at Berkeley",
+          "aliases": [
+            "b@b",
+            "blockchain@berkeley",
+            "bab"
+          ],
+          "source": "https://blockchain.berkeley.edu/"
+        },
+        {
+          "name": "Launchpad",
+          "aliases": [
+            "launchpad berkeley",
+            "launch pad"
+          ],
+          "source": "https://www.callaunchpad.org/"
+        },
+        {
+          "name": "Machine Learning at Berkeley",
+          "aliases": [
+            "ml@b",
+            "mlab",
+            "ml at berkeley",
+            "mlb"
+          ],
+          "source": "https://ml.berkeley.edu/"
+        },
+        {
+          "name": "Web Development at Berkeley",
+          "aliases": [
+            "wdb",
+            "web dev at berkeley",
+            "webdev"
+          ],
+          "source": "https://webatberkeley.org/"
+        },
+        {
+          "name": "Delta Consulting",
+          "aliases": [
+            "delta",
+            "delta consulting group"
+          ],
+          "source": "https://delta.studentorg.berkeley.edu/about/"
+        },
+        {
+          "name": "Berkeley Innovation",
+          "aliases": [
+            "bi"
+          ],
+          "source": "https://jacobsinstitute.berkeley.edu/student_community/berkeley-innovation/"
+        },
+        {
+          "name": "Data Science Society",
+          "aliases": [
+            "dss",
+            "data science society at berkeley"
+          ],
+          "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+        },
+        {
+          "name": "Mobile Developers of Berkeley",
+          "aliases": [
+            "mdb",
+            "mobile developers"
+          ],
+          "source": "https://eecs.berkeley.edu/people/students-2/organizations/"
+        },
+        {
+          "name": "UpSync",
+          "aliases": [
+            "upsync consulting",
+            "upsync berkeley"
+          ],
+          "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-upsync/"
+        },
+        {
+          "name": "Innovative Design",
+          "aliases": [
+            "innod",
+            "innovative design berkeley"
+          ],
+          "source": "https://jacobsinstitute.berkeley.edu/student_community/innovative-design/"
+        },
+        {
+          "name": "Invention Corps of Berkeley",
+          "aliases": [
+            "icb",
+            "invention corps"
+          ],
+          "source": "https://designatberkeley.substack.com/p/design-clubs-at-berkeley-5e5"
+        },
+        {
+          "name": "Design for America",
+          "aliases": [
+            "dfa",
+            "design for america berkeley"
+          ],
+          "source": "https://dfa.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Chec Consulting",
+          "aliases": [
+            "chec"
+          ],
+          "source": "https://axs.studentorg.berkeley.edu/cocclasses/studentlife/chec.html"
+        }
+      ]
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=1",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=2",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=3",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=4",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=5",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=6",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=7",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=8",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=9",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=10",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=11",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=12",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=13",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=14",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=15",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=16",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=17",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=18",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=19",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=20",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=21",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=22",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=23",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=24",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=25",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=26",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=27",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=28",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=29",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=30",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=31",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=32",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=33",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=34",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=35",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=36",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=37",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=38",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=39",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=40",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=41",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=42",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=43",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=44",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=45",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=46",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=47",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:startup|start-up|venture|entrepreneur|founder|accelerator|incubator|\\bvc\\b|innovat))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:startup|start-up|venture capital|entrepreneur|founders|accelerator|incubator)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Free Ventures",
+          "source": "https://begin.berkeley.edu/resources/free-ventures",
+          "aliases": [
+            "fv",
+            "free ventures accelerator"
+          ]
+        },
+        {
+          "name": "Entrepreneurs at Berkeley",
+          "source": "https://haas.berkeley.edu/undergrad/student-experience/student-government-organizations/",
+          "aliases": [
+            "eab",
+            "entrepreneurs at berkeley club"
+          ]
+        },
+        {
+          "name": "Cal Hacks",
+          "source": "https://eecs.berkeley.edu/people/students-2/organizations/",
+          "aliases": [
+            "calhacks",
+            "hack the bay"
+          ]
+        },
+        {
+          "name": "Launchpad",
+          "source": "https://launchpad.studentorg.berkeley.edu",
+          "aliases": [
+            "launchpad berkeley",
+            "launch pad"
+          ]
+        },
+        {
+          "name": "Berkeley Entrepreneurs Association",
+          "source": "https://bea.berkeley.edu/about/",
+          "aliases": [
+            "bea"
+          ]
+        },
+        {
+          "name": "Venture Strategy Solutions",
+          "source": "https://newsroom.haas.berkeley.edu/undergrads-start-consulting-group-help-startups/",
+          "aliases": [
+            "vss"
+          ]
+        },
+        {
+          "name": "Sigma Eta Pi",
+          "source": "https://begin.berkeley.edu/",
+          "aliases": [
+            "sep",
+            "sigma eta pi berkeley"
+          ]
+        },
+        {
+          "name": "Codebase",
+          "source": "https://codebase.studentorg.berkeley.edu",
+          "aliases": [
+            "code base",
+            "codebase berkeley"
+          ]
+        },
+        {
+          "name": "Berkeley Venture Capital",
+          "source": "https://begin.berkeley.edu/resources/berkeley-venture-capital/",
+          "aliases": [
+            "bvc"
+          ]
+        },
+        {
+          "name": "Valley Consulting Group",
+          "source": "https://vcg.studentorg.berkeley.edu/index.html",
+          "aliases": [
+            "vcg",
+            "valley consulting"
+          ]
+        },
+        {
+          "name": "Blockchain at Berkeley",
+          "source": "https://blockchain.studentorg.berkeley.edu/",
+          "aliases": [
+            "b@b",
+            "blockchain@berkeley",
+            "bab"
+          ]
+        },
+        {
+          "name": "Startup@Berkeley",
+          "source": "https://startup.studentorg.berkeley.edu",
+          "aliases": [
+            "st@b",
+            "startup at berkeley"
+          ]
+        },
+        {
+          "name": "Berkeley Innovation",
+          "source": "https://www.berkeleyinnovation.org/"
+        },
+        {
+          "name": "Hackers at Berkeley",
+          "source": "https://eecs.berkeley.edu/people/students-2/organizations/",
+          "aliases": [
+            "h@b"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "page",
+      "url": "https://umbrex.com/resources/directory-of-consulting-clubs/",
+      "itemPattern": "^UC Berkeley\\s+(.+?)(?:\\s*\\(([A-Z]+)\\))?$"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=1",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=2",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=3",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=4",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=5",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=6",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=7",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=8",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=9",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=10",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=11",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=12",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=13",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=14",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=15",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=16",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=17",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=18",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=19",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=20",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=21",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=22",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=23",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=24",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=25",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=26",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=27",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=28",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=29",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=30",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=31",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=32",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=33",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=34",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=35",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=36",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=37",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=38",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=39",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=40",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=41",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=42",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=43",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=44",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=45",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=46",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=47",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:consult))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:consulting)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Berkeley Consulting",
+          "aliases": [
+            "bc",
+            "berkeley consulting group"
+          ],
+          "source": "https://bc.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "The Berkeley Group",
+          "aliases": [
+            "tbg"
+          ],
+          "source": "https://theberkeleygroup.org/"
+        },
+        {
+          "name": "180 Degrees Consulting",
+          "aliases": [
+            "180dc",
+            "180 degrees"
+          ],
+          "source": "https://www.180dcberkeley.com/"
+        },
+        {
+          "name": "Valley Consulting Group",
+          "aliases": [
+            "vcg",
+            "valley consulting"
+          ],
+          "source": "https://vcg.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Haas Consulting Club",
+          "aliases": [
+            "hcc"
+          ],
+          "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-haas-consulting-club/"
+        },
+        {
+          "name": "Codebase",
+          "aliases": [
+            "code base"
+          ],
+          "source": "https://codebase.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Voyager Consulting",
+          "aliases": [
+            "voyager"
+          ],
+          "source": "https://www.voyagerconsulting.org/"
+        },
+        {
+          "name": "DiversaTech",
+          "aliases": [
+            "dt",
+            "diversa tech"
+          ],
+          "source": "https://www.diversatech.org/"
+        },
+        {
+          "name": "Net Impact Berkeley",
+          "aliases": [
+            "nib",
+            "net impact"
+          ],
+          "source": "https://umbrex.com/resources/directory-of-consulting-clubs/net-impact-berkeley/"
+        },
+        {
+          "name": "Consult Your Community",
+          "aliases": [
+            "cyc"
+          ],
+          "source": "https://www.cycberkeley.org/"
+        },
+        {
+          "name": "Delta Consulting",
+          "aliases": [
+            "delta"
+          ],
+          "source": "https://delta.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Venture Strategy Solutions",
+          "aliases": [
+            "vss"
+          ],
+          "source": "https://life.berkeley.edu/consulting-clubs-101-find-your-fit/"
+        },
+        {
+          "name": "Core Consulting Group",
+          "aliases": [
+            "core"
+          ],
+          "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-core-consulting-group/"
+        },
+        {
+          "name": "Global Research and Consulting",
+          "aliases": [
+            "grc"
+          ],
+          "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-global-research-and-consulting/"
+        },
+        {
+          "name": "NextGen Consulting",
+          "aliases": [
+            "ngc",
+            "next generation consulting"
+          ],
+          "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-next-generation-consulting/"
+        },
+        {
+          "name": "Atlas Strategy Group",
+          "aliases": [
+            "atlas"
+          ],
+          "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-atlas-strategy-group/"
+        },
+        {
+          "name": "CMG Strategy Consulting",
+          "aliases": [
+            "cmg"
+          ],
+          "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-cmg-strategy-consulting/"
+        },
+        {
+          "name": "SBC Strategy Consulting",
+          "aliases": [
+            "sbc"
+          ],
+          "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-sbc-strategy-consulting/"
+        },
+        {
+          "name": "TAMID Group",
+          "aliases": [
+            "tamid"
+          ],
+          "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-tamid-group/"
+        },
+        {
+          "name": "Undergraduate Marketing Association",
+          "aliases": [
+            "uma"
+          ],
+          "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-undergraduate-marketing-association/"
+        },
+        {
+          "name": "UpSync",
+          "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-upsync/"
+        },
+        {
+          "name": "Phoenix Consulting Group",
+          "aliases": [
+            "phoenix"
+          ],
+          "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-phoenix-consulting-group/"
+        },
+        {
+          "name": "BEACN",
+          "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-beacn/"
+        },
+        {
+          "name": "BIS Consulting Group",
+          "aliases": [
+            "bis"
+          ],
+          "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-bis-consulting-group/"
+        },
+        {
+          "name": "Business Careers in Entertainment Club",
+          "source": "https://life.berkeley.edu/consulting-clubs-101-find-your-fit/",
+          "aliases": [
+            "bcec",
+            "business careers in entertainment"
+          ]
+        },
+        {
+          "name": "Phalanx",
+          "source": "https://life.berkeley.edu/consulting-clubs-101-find-your-fit/",
+          "aliases": [
+            "phalanx pre-medical consulting"
+          ]
+        },
+        {
+          "name": "Berkeley Innovation",
+          "source": "https://jacobsinstitute.berkeley.edu/student_community/berkeley-innovation/"
+        },
+        {
+          "name": "Roots Consulting",
+          "source": "https://haas.berkeley.edu/undergrad/student-experience/student-government-organizations/"
+        },
+        {
+          "name": "Invention Corps of Berkeley",
+          "source": "https://designatberkeley.substack.com/p/design-clubs-at-berkeley-5e5"
+        }
+      ]
+    },
+    {
+      "type": "sitemap",
+      "url": "https://berkeleygoggles.org/sitemap.xml",
+      "urlPattern": "^https://berkeleygoggles\\.org/clubs/",
+      "namePattern": "<title>([^<]+)</title>",
+      "stripFromName": " — UC Berkeley Club \\| Berkeley Goggles$",
+      "aliasesPattern": "\\\\\"tags\\\\\":(\\[[^\\]]*\\])",
+      "filterPattern": "\\\\\"filters\\\\\":(\\[[^\\]]*\\])",
+      "include": [
+        "Consulting",
+        "Entrepreneurship"
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 1
+  },
+  "corePool": 60,
+  "exclude": [
+    "180 Degrees Consulting at Berkeley",
+    "ABA",
+    "Arts and Innovation Representation",
+    "Consult Your Community (CYC) at Berkeley",
+    "Cre8 Innovations at Berkeley",
+    "Diverse Business Society",
+    "Entrepreneurs @ Berkeley",
+    "Food, Equity, Entrepreneurship, & Development",
+    "Global Research and Consulting Group at Berkeley",
+    "IDEA Factory",
+    "Innovative Solutions Consulting at Berkeley",
+    "Management, Entrepreneurship & Technology Student Board",
+    "Neurotechnology at Berkeley",
+    "Next Generation Consulting at Berkeley",
+    "Phoenix Consulting Group",
+    "Political Strategy at Berkeley",
+    "Startup Law Initiative",
+    "The Beauty Hub at Berkeley",
+    "Undergraduate Finance Association",
+    "Venture Capital at Berkeley",
+    "Venture Strategy Solutions Consulting",
+    "YEP @ Berkeley"
+  ]
+}

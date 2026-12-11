@@ -1,0 +1,519 @@
+{
+  "prompt": "academic-berkeley-minor",
+  "category": "academic",
+  "description": "Every undergraduate minor (incl. summer minors) in the official Berkeley Academic Guide Degree Programs index (2024-25 archive of guide.berkeley.edu; the live guide is now a JS catalog). Items are the entries the guide tags 'Minors'. The page is a mixed majors/minors list whose minor tag is only in HTML classes, which the page source strips, so the list is transcribed here. Ranked by Berkeley-corpus mentions.",
+  "sources": [
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Aerospace Engineering",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/aerospace-engineering"
+        },
+        {
+          "name": "African American Studies",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/african-american-studies"
+        },
+        {
+          "name": "American Studies",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/american-studies"
+        },
+        {
+          "name": "Ancient Greek and Roman Studies",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/ancient-greek-roman-studies"
+        },
+        {
+          "name": "Anthropology",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/anthropology"
+        },
+        {
+          "name": "Applied Language Studies",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/applied-language-studies"
+        },
+        {
+          "name": "Arabic",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/arabic"
+        },
+        {
+          "name": "Architecture",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/architecture"
+        },
+        {
+          "name": "Armenian Studies",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/armenian-studies"
+        },
+        {
+          "name": "Art History",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/art-history"
+        },
+        {
+          "name": "Asian American and Asian Diaspora Studies",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/asian-american-diaspora-studies"
+        },
+        {
+          "name": "Astrophysics",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/astrophysics"
+        },
+        {
+          "name": "Atmospheric Science",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/atmospheric-science"
+        },
+        {
+          "name": "Bioengineering",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/bioengineering"
+        },
+        {
+          "name": "Buddhist Studies",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/buddhism"
+        },
+        {
+          "name": "Celtic Studies",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/celtic-studies"
+        },
+        {
+          "name": "Chemical Engineering",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/chemical-engineering"
+        },
+        {
+          "name": "Chemistry",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/chemistry"
+        },
+        {
+          "name": "Chicanx Latinx Studies",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/chicanx-latinx-studies"
+        },
+        {
+          "name": "Chinese Language",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/chinese-language"
+        },
+        {
+          "name": "City Planning",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/city-planning"
+        },
+        {
+          "name": "Climate Science",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/climate-science"
+        },
+        {
+          "name": "Comparative Literature",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/comparative-literature"
+        },
+        {
+          "name": "Computer Science",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/computer-science",
+          "aliases": [
+            "cs",
+            "cs minor",
+            "compsci"
+          ]
+        },
+        {
+          "name": "Conservation and Resource Studies",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/conservation-resource-studies"
+        },
+        {
+          "name": "Creative Writing",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/creative-writing",
+          "aliases": [
+            "cw"
+          ]
+        },
+        {
+          "name": "Dance and Performance Studies",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/dance-performance-studies"
+        },
+        {
+          "name": "Data Science",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/data-science",
+          "aliases": [
+            "data sci",
+            "ds"
+          ]
+        },
+        {
+          "name": "Demography",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/demography"
+        },
+        {
+          "name": "Digital Humanities",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/digital-humanities"
+        },
+        {
+          "name": "Disability Studies",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/disability-studies"
+        },
+        {
+          "name": "Dutch Studies",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/dutch-studies"
+        },
+        {
+          "name": "Earth and Planetary Science",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/earth-planetary-science"
+        },
+        {
+          "name": "East European/Eurasian Languages and/or Cultures",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/east-european-eurasian-languages-cultures"
+        },
+        {
+          "name": "Ecosystem Management and Forestry",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/ecosystem-management-forestry"
+        },
+        {
+          "name": "Education",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/education",
+          "aliases": [
+            "edu"
+          ]
+        },
+        {
+          "name": "Electrical Engineering & Computer Sciences",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/electrical-engineering-computer-sciences",
+          "aliases": [
+            "eecs"
+          ]
+        },
+        {
+          "name": "Electronic Intelligent Systems",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/electronic-intelligent-systems"
+        },
+        {
+          "name": "Energy Engineering",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/energy-engineering"
+        },
+        {
+          "name": "Energy and Resources",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/energy-resources"
+        },
+        {
+          "name": "English",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/english"
+        },
+        {
+          "name": "Environmental Design & Urbanism in Developing Countries",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/environmental-design-urbanism-developing-countries"
+        },
+        {
+          "name": "Environmental Earth Science",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/environmental-earth-science"
+        },
+        {
+          "name": "Environmental Economics and Policy",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/environmental-economics-policy"
+        },
+        {
+          "name": "Environmental Engineering",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/environmental-engineering"
+        },
+        {
+          "name": "Ethnic Studies",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/ethnic-studies"
+        },
+        {
+          "name": "Food Systems",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/food-systems"
+        },
+        {
+          "name": "French",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/french"
+        },
+        {
+          "name": "Gender and Women's Studies",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/gender-womens-studies",
+          "aliases": [
+            "gws"
+          ]
+        },
+        {
+          "name": "Geography",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/geography"
+        },
+        {
+          "name": "Geology",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/geology"
+        },
+        {
+          "name": "Geophysics",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/geophysics"
+        },
+        {
+          "name": "Geospatial Information Science and Technology",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/geospatial-information-science-technology"
+        },
+        {
+          "name": "Geotechnical Engineering",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/geotechnical-engineering"
+        },
+        {
+          "name": "German",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/german"
+        },
+        {
+          "name": "Global Poverty and Practice",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/global-poverty-practice",
+          "aliases": [
+            "gpp"
+          ]
+        },
+        {
+          "name": "Global Studies",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/global-studies"
+        },
+        {
+          "name": "Greek",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/greek"
+        },
+        {
+          "name": "Health and Wellness",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/health-wellness"
+        },
+        {
+          "name": "Hebrew",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/hebrew"
+        },
+        {
+          "name": "Hispanic Languages, Linguistics, and Bilingualism",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/hispanic-languages-linguistics-bilingualism"
+        },
+        {
+          "name": "History",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/history"
+        },
+        {
+          "name": "History of the Built Environment",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/history-built-environment"
+        },
+        {
+          "name": "Human Rights Interdisciplinary",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/human-rights-interdisciplinary"
+        },
+        {
+          "name": "Industrial Engineering & Operations Research",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/industrial-engineering-operations-research"
+        },
+        {
+          "name": "Israel Studies",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/israel-studies"
+        },
+        {
+          "name": "Italian Studies",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/italian-studies"
+        },
+        {
+          "name": "Japanese Language",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/japanese-language"
+        },
+        {
+          "name": "Jewish Studies",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/jewish-studies"
+        },
+        {
+          "name": "Journalism",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/journalism"
+        },
+        {
+          "name": "Korean Language",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/korean-language"
+        },
+        {
+          "name": "Landscape Architecture",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/landscape-architecture"
+        },
+        {
+          "name": "Latin",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/latin"
+        },
+        {
+          "name": "Lesbian, Gay, Bisexual, & Transgender Studies",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/lesbian-gay-bisexual-transgender-studies"
+        },
+        {
+          "name": "Linguistics",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/linguistics",
+          "aliases": [
+            "ling"
+          ]
+        },
+        {
+          "name": "Logic",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/logic"
+        },
+        {
+          "name": "Marine Science",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/marine-science"
+        },
+        {
+          "name": "Materials Science & Engineering",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/materials-science-engineering"
+        },
+        {
+          "name": "Mathematics",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/mathematics",
+          "aliases": [
+            "math"
+          ]
+        },
+        {
+          "name": "Mechanical Engineering",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/mechanical-engineering"
+        },
+        {
+          "name": "Medieval Studies",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/medieval-studies"
+        },
+        {
+          "name": "Middle Eastern Languages & Cultures",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/middle-eastern-languages-cultures"
+        },
+        {
+          "name": "Music",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/music"
+        },
+        {
+          "name": "Native American Studies",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/native-american-studies"
+        },
+        {
+          "name": "Nuclear Engineering",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/nuclear-engineering"
+        },
+        {
+          "name": "Nutritional Sciences: Physiology & Metabolism",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/physiology-and-metabolism"
+        },
+        {
+          "name": "Persian",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/persian"
+        },
+        {
+          "name": "Philosophy",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/philosophy"
+        },
+        {
+          "name": "Physics",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/physics"
+        },
+        {
+          "name": "Planetary Science",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/planetary-science"
+        },
+        {
+          "name": "Political Economy",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/political-economy"
+        },
+        {
+          "name": "Politics, Philosophy, and Law",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/politics-philosophy-law"
+        },
+        {
+          "name": "Portuguese Language, Literature, and Cultures",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/languages-literatures-cultures-portuguese-speaking-world",
+          "aliases": [
+            "portuguese"
+          ]
+        },
+        {
+          "name": "Psychology",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/psychology",
+          "aliases": [
+            "psych"
+          ]
+        },
+        {
+          "name": "Public Health",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/public-health"
+        },
+        {
+          "name": "Public Policy",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/public-policy",
+          "aliases": [
+            "pub pol",
+            "goldman"
+          ]
+        },
+        {
+          "name": "Race and the Law",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/race-and-law"
+        },
+        {
+          "name": "Rhetoric",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/rhetoric"
+        },
+        {
+          "name": "Russian Culture",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/russian-culture"
+        },
+        {
+          "name": "Russian Language",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/russian-language"
+        },
+        {
+          "name": "Russian Literature",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/russian-literature"
+        },
+        {
+          "name": "Scandinavian",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/scandinavian"
+        },
+        {
+          "name": "Science and Math Education",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/science-math-education"
+        },
+        {
+          "name": "Science, Technology, and Society",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/science-technology-society"
+        },
+        {
+          "name": "Social & Cultural Factors in Environmental Design",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/social-cultural-factors-environmental-design"
+        },
+        {
+          "name": "South and Southeast Asian Studies",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/south-southeast-asian-studies"
+        },
+        {
+          "name": "Spanish Languages, Literatures, & Cultures",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/languages-literatures-cultures-spanish-speaking-world",
+          "aliases": [
+            "spanish"
+          ]
+        },
+        {
+          "name": "Statistics",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/statistics",
+          "aliases": [
+            "stats",
+            "stat"
+          ]
+        },
+        {
+          "name": "Structural Engineering",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/structural-engineering"
+        },
+        {
+          "name": "Sustainable Business and Policy",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/sustainable-business-policy"
+        },
+        {
+          "name": "Sustainable Design",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/sustainable-design"
+        },
+        {
+          "name": "Theater and Performance Studies",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/theater-performance-studies"
+        },
+        {
+          "name": "Tibetan",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/tibetan"
+        },
+        {
+          "name": "Turkish",
+          "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/turkish"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 1.0
+  },
+  "corePool": 50
+}

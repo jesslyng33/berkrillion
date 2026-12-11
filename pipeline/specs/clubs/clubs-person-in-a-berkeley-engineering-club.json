@@ -1,0 +1,342 @@
+{
+  "prompt": "clubs-person-in-a-berkeley-engineering-club",
+  "category": "clubs",
+  "description": "Names (and listed roles) only, from each club's OWN public website, read with Firecrawl (site map → roster pages → JSON extraction of name and role, each name verified on the page). No emails, photos, handles, LinkedIn, majors, years or third-party sites. Club websites come from the berkeleygoggles.org directory. Officers are tiered by role; members by signals (Deep Cut).",
+  "sources": [
+    {
+      "type": "roster",
+      "org": "American Institute of Chemical Engineers",
+      "site": "http://aicheucb.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "American Nuclear Society",
+      "site": "https://ans.nuc.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "American Railway Engineering and Maintenance-of-Way Association at Berkeley",
+      "site": "https://asce.berkeley.edu/arema",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Aerospace SAE",
+      "site": "https://www.sae.org/industries/aerospace",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "ASCE (American Society of Civil Engineers)",
+      "site": "https://asce.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Board of Activities for Energy, Civil Infrastructure, and Climate (BAECIC)",
+      "site": "https://ce.berkeley.edu/programs/ecic",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Engineers and Mentors of Berkeley",
+      "site": "https://beam.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "BioEngineering Association of Students",
+      "site": "https://ucbeast.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "BESSA (Black Engineering and Science Students Association)",
+      "site": "http://www.ucberkeleybessa.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Bike Builders of Berkeley",
+      "site": "https://bikebuilders.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Bioengineering Honor Society",
+      "site": "https://bioehs.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Biofuels Technology Club",
+      "site": "https://btc.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Bioprinting at Berkeley",
+      "site": "https://bioprinting.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Biomedical Engineering Society",
+      "site": "https://bmes.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Alpha Rho Chi",
+      "site": "http://calapx.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Cal Seismic Design Team",
+      "site": "https://seismicatberkeley.wordpress.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "CalSol",
+      "site": "https://calsol.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "CBEGSAC (Chemical and Biomolecular Engineering Graduate Student Advisory Committee)",
+      "site": "https://www.cbe-gsac.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Civil and Environmental Engineering For Anti-Racism",
+      "site": "https://sites.google.com/berkeley.edu/cee-far/home",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "ChemE Car",
+      "site": "https://chemecar.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Chi Epsilon - Civil Engineering Honor Society",
+      "site": "https://xe.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Combat Robotics at Berkeley",
+      "site": "https://combatrobotics.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "U.S. Association for Computational Mechanics at Berkeley",
+      "site": "https://mechanics-berkeley.github.io/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Concrete Canoe",
+      "site": "https://concretecanoe.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Electrochemical Society, Student Chapter of Berkeley",
+      "site": "https://electrochemistry.berkeley.edu/ecs-student-chapter",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "EnableTech",
+      "site": "https://enabletech.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Engineering Student Council",
+      "site": "https://esc.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Engineers Without Borders at Berkeley",
+      "site": "https://ewbucb.wixsite.com/uc-berkeley-engineer",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Formula Electric at Berkeley",
+      "site": "https://ev.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "CNMAT Users Group",
+      "site": "https://cnmat.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "GeoWall at Berkeley",
+      "site": "https://geowall.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "GWE (Graduate Women of Engineering)",
+      "site": "https://gwe.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "IEEE Power and Energy at Berkeley",
+      "site": "https://powerandenergy.studentorg.berkeley.edu/index.html",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "IISE (Institute of Industrial and Systems Engineers)",
+      "site": "https://iise.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Mechanical Engineering Graduate Student Council",
+      "site": "https://me.berkeley.edu/graduate/graduate-resources/megsco/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Motorsport Mechanics of Berkeley",
+      "site": "https://sites.google.com/berkeley.edu/calsuperbikes/home",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "MotoStudent of California",
+      "site": "https://msoc.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Materials Science and Engineering Graduate Student Council",
+      "site": "https://ucbmse-gsc.netlify.app/about/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Nuclear Is Clean Energy Club",
+      "site": "https://niceucb.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Pi Tau Sigma",
+      "site": "https://pts.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Space Enterprise at Berkeley",
+      "site": "https://asparchives.org/nu",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Sustainable Housing at California",
+      "site": "https://shac.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Society of Engineering Sciences",
+      "site": "https://ses.studentorg.berkeley.edu/#/Home",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Society of Women Engineers",
+      "site": "https://swe.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "SPACE at Berkeley",
+      "site": "https://www.spaceatberkeley.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Space Technologies at California",
+      "site": "https://stac.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Steel Bridge Competition Team",
+      "site": "https://steelbridge.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Surge - Electric Motorcycles at Berkeley",
+      "site": "http://surgeemb.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Tau Beta Pi",
+      "site": "https://tbp.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Theta Tau",
+      "site": "http://www.calthetatau.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Transportation Team at Berkeley",
+      "site": "https://transpo.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "PhotoCubs",
+      "site": "http://www.spie.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Underwater Robotics at Berkeley",
+      "site": "https://urobotics.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Vertical Farming at Berkeley",
+      "site": "https://verticalfarmingatberkeley.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Vertical Takeoff and Landing at Berkeley",
+      "site": "http://www.vtolatberkeley.org/",
+      "fromDirectory": true
+    }
+  ],
+  "signals": {
+    "mentions": 1.0
+  },
+  "corePool": 30,
+  "roleTiers": true
+}

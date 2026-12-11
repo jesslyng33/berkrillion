@@ -1,0 +1,565 @@
+{
+  "prompt": "bayarea-bay-area-sports-team-or-athlete",
+  "category": "bayarea",
+  "description": "Merged so the prompt has 50+ answers: bayarea-bay-area-sports-team, bayarea-bay-area-athlete.",
+  "sources": [
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Golden State Warriors",
+          "source": "https://en.wikipedia.org/wiki/Golden_State_Warriors"
+        },
+        {
+          "name": "San Francisco 49ers",
+          "source": "https://en.wikipedia.org/wiki/San_Francisco_49ers"
+        },
+        {
+          "name": "San Francisco Giants",
+          "source": "https://en.wikipedia.org/wiki/San_Francisco_Giants"
+        },
+        {
+          "name": "Oakland Athletics",
+          "source": "https://en.wikipedia.org/wiki/Oakland_Athletics"
+        },
+        {
+          "name": "Oakland Raiders",
+          "source": "https://en.wikipedia.org/wiki/Las_Vegas_Raiders"
+        },
+        {
+          "name": "San Jose Sharks",
+          "source": "https://en.wikipedia.org/wiki/San_Jose_Sharks"
+        },
+        {
+          "name": "Golden State Valkyries",
+          "source": "https://en.wikipedia.org/wiki/Golden_State_Valkyries"
+        },
+        {
+          "name": "Cal Golden Bears",
+          "source": "https://en.wikipedia.org/wiki/California_Golden_Bears"
+        },
+        {
+          "name": "Oakland Ballers",
+          "source": "https://en.wikipedia.org/wiki/Oakland_Ballers"
+        },
+        {
+          "name": "San Jose Earthquakes",
+          "source": "https://en.wikipedia.org/wiki/San_Jose_Earthquakes"
+        },
+        {
+          "name": "Bay FC",
+          "source": "https://en.wikipedia.org/wiki/Bay_FC"
+        },
+        {
+          "name": "Stanford Cardinal",
+          "source": "https://en.wikipedia.org/wiki/Stanford_Cardinal"
+        },
+        {
+          "name": "Oakland Roots SC",
+          "source": "https://en.wikipedia.org/wiki/Oakland_Roots_SC"
+        },
+        {
+          "name": "San Jose Barracuda",
+          "source": "https://en.wikipedia.org/wiki/San_Jose_Barracuda"
+        },
+        {
+          "name": "San Jose State Spartans",
+          "source": "https://en.wikipedia.org/wiki/San_Jose_State_Spartans_football"
+        },
+        {
+          "name": "Saint Mary's Gaels",
+          "source": "https://en.wikipedia.org/wiki/Saint_Mary's_Gaels_men's_basketball"
+        },
+        {
+          "name": "San Jose Giants",
+          "source": "https://en.wikipedia.org/wiki/San_Jose_Giants"
+        },
+        {
+          "name": "Bay Area Panthers",
+          "source": "https://en.wikipedia.org/wiki/Bay_Area_Panthers"
+        },
+        {
+          "name": "Oakland Soul SC",
+          "source": "https://en.wikipedia.org/wiki/Oakland_Soul_SC"
+        },
+        {
+          "name": "Santa Clara Broncos",
+          "source": "https://en.wikipedia.org/wiki/Santa_Clara_Broncos"
+        },
+        {
+          "name": "San Francisco Dons",
+          "source": "https://en.wikipedia.org/wiki/San_Francisco_Dons"
+        },
+        {
+          "name": "San Francisco Unicorns",
+          "source": "https://en.wikipedia.org/wiki/San_Francisco_Unicorns"
+        },
+        {
+          "name": "The Town FC",
+          "source": "https://en.wikipedia.org/wiki/San_Jose_Earthquakes_II"
+        },
+        {
+          "name": "Bay Area Derby",
+          "source": "https://en.wikipedia.org/wiki/Bay_Area_Derby"
+        },
+        {
+          "name": "San Francisco Seals",
+          "source": "https://en.wikipedia.org/wiki/San_Francisco_Seals_(PCL)"
+        },
+        {
+          "name": "Oakland Oaks",
+          "source": "https://en.wikipedia.org/wiki/Oakland_Oaks_(ABA)"
+        },
+        {
+          "name": "San Jose SaberCats",
+          "source": "https://en.wikipedia.org/wiki/San_Jose_SaberCats"
+        },
+        {
+          "name": "San Francisco State Gators",
+          "source": "https://en.wikipedia.org/wiki/San_Francisco_State_Gators"
+        },
+        {
+          "name": "Cal State East Bay Pioneers",
+          "source": "https://en.wikipedia.org/wiki/Cal_State_East_Bay_Pioneers"
+        },
+        {
+          "name": "Oakland Spiders",
+          "source": "https://en.wikipedia.org/wiki/Oakland_Spiders"
+        },
+        {
+          "name": "Oakland Invaders",
+          "source": "https://en.wikipedia.org/wiki/Oakland_Invaders"
+        },
+        {
+          "name": "San Francisco Demons",
+          "source": "https://en.wikipedia.org/wiki/San_Francisco_Demons"
+        },
+        {
+          "name": "San Francisco Bay Blackhawks",
+          "source": "https://en.wikipedia.org/wiki/San_Francisco_Bay_Blackhawks"
+        },
+        {
+          "name": "San Jose Lasers",
+          "source": "https://en.wikipedia.org/wiki/San_Jose_Lasers"
+        },
+        {
+          "name": "Sonoma Stompers",
+          "source": "https://en.wikipedia.org/wiki/Sonoma_Stompers"
+        },
+        {
+          "name": "California Golden Seals",
+          "source": "https://en.wikipedia.org/wiki/California_Golden_Seals"
+        },
+        {
+          "name": "Stephen Curry",
+          "source": "https://en.wikipedia.org/wiki/Stephen_Curry"
+        },
+        {
+          "name": "Klay Thompson",
+          "source": "https://en.wikipedia.org/wiki/Klay_Thompson"
+        },
+        {
+          "name": "Draymond Green",
+          "source": "https://en.wikipedia.org/wiki/Draymond_Green"
+        },
+        {
+          "name": "Kevin Durant",
+          "source": "https://en.wikipedia.org/wiki/Kevin_Durant"
+        },
+        {
+          "name": "Andre Iguodala",
+          "source": "https://en.wikipedia.org/wiki/Andre_Iguodala"
+        },
+        {
+          "name": "Jimmy Butler",
+          "source": "https://en.wikipedia.org/wiki/Jimmy_Butler"
+        },
+        {
+          "name": "Jonathan Kuminga",
+          "source": "https://en.wikipedia.org/wiki/Jonathan_Kuminga"
+        },
+        {
+          "name": "Andrew Wiggins",
+          "source": "https://en.wikipedia.org/wiki/Andrew_Wiggins"
+        },
+        {
+          "name": "Wilt Chamberlain",
+          "source": "https://en.wikipedia.org/wiki/Wilt_Chamberlain"
+        },
+        {
+          "name": "Rick Barry",
+          "source": "https://en.wikipedia.org/wiki/Rick_Barry"
+        },
+        {
+          "name": "Chris Mullin",
+          "source": "https://en.wikipedia.org/wiki/Chris_Mullin"
+        },
+        {
+          "name": "Tim Hardaway",
+          "source": "https://en.wikipedia.org/wiki/Tim_Hardaway"
+        },
+        {
+          "name": "Mitch Richmond",
+          "source": "https://en.wikipedia.org/wiki/Mitch_Richmond"
+        },
+        {
+          "name": "Nate Thurmond",
+          "source": "https://en.wikipedia.org/wiki/Nate_Thurmond"
+        },
+        {
+          "name": "Al Attles",
+          "source": "https://en.wikipedia.org/wiki/Al_Attles"
+        },
+        {
+          "name": "Baron Davis",
+          "source": "https://en.wikipedia.org/wiki/Baron_Davis"
+        },
+        {
+          "name": "Monta Ellis",
+          "source": "https://en.wikipedia.org/wiki/Monta_Ellis"
+        },
+        {
+          "name": "Jerry Rice",
+          "source": "https://en.wikipedia.org/wiki/Jerry_Rice"
+        },
+        {
+          "name": "Joe Montana",
+          "source": "https://en.wikipedia.org/wiki/Joe_Montana"
+        },
+        {
+          "name": "Steve Young",
+          "source": "https://en.wikipedia.org/wiki/Steve_Young"
+        },
+        {
+          "name": "Brock Purdy",
+          "source": "https://en.wikipedia.org/wiki/Brock_Purdy"
+        },
+        {
+          "name": "Christian McCaffrey",
+          "source": "https://en.wikipedia.org/wiki/Christian_McCaffrey"
+        },
+        {
+          "name": "George Kittle",
+          "source": "https://en.wikipedia.org/wiki/George_Kittle"
+        },
+        {
+          "name": "Nick Bosa",
+          "source": "https://en.wikipedia.org/wiki/Nick_Bosa"
+        },
+        {
+          "name": "Deebo Samuel",
+          "source": "https://en.wikipedia.org/wiki/Deebo_Samuel"
+        },
+        {
+          "name": "Fred Warner",
+          "source": "https://en.wikipedia.org/wiki/Fred_Warner_(American_football)"
+        },
+        {
+          "name": "Trent Williams",
+          "source": "https://en.wikipedia.org/wiki/Trent_Williams"
+        },
+        {
+          "name": "Ronnie Lott",
+          "source": "https://en.wikipedia.org/wiki/Ronnie_Lott"
+        },
+        {
+          "name": "Patrick Willis",
+          "source": "https://en.wikipedia.org/wiki/Patrick_Willis"
+        },
+        {
+          "name": "Frank Gore",
+          "source": "https://en.wikipedia.org/wiki/Frank_Gore"
+        },
+        {
+          "name": "Colin Kaepernick",
+          "source": "https://en.wikipedia.org/wiki/Colin_Kaepernick"
+        },
+        {
+          "name": "Terrell Owens",
+          "source": "https://en.wikipedia.org/wiki/Terrell_Owens"
+        },
+        {
+          "name": "Dwight Clark",
+          "source": "https://en.wikipedia.org/wiki/Dwight_Clark"
+        },
+        {
+          "name": "Roger Craig",
+          "source": "https://en.wikipedia.org/wiki/Roger_Craig_(American_football)"
+        },
+        {
+          "name": "Charles Haley",
+          "source": "https://en.wikipedia.org/wiki/Charles_Haley"
+        },
+        {
+          "name": "Brandon Aiyuk",
+          "source": "https://en.wikipedia.org/wiki/Brandon_Aiyuk"
+        },
+        {
+          "name": "Willie Mays",
+          "source": "https://en.wikipedia.org/wiki/Willie_Mays"
+        },
+        {
+          "name": "Barry Bonds",
+          "source": "https://en.wikipedia.org/wiki/Barry_Bonds"
+        },
+        {
+          "name": "Buster Posey",
+          "source": "https://en.wikipedia.org/wiki/Buster_Posey"
+        },
+        {
+          "name": "Tim Lincecum",
+          "source": "https://en.wikipedia.org/wiki/Tim_Lincecum"
+        },
+        {
+          "name": "Madison Bumgarner",
+          "source": "https://en.wikipedia.org/wiki/Madison_Bumgarner"
+        },
+        {
+          "name": "Willie McCovey",
+          "source": "https://en.wikipedia.org/wiki/Willie_McCovey"
+        },
+        {
+          "name": "Juan Marichal",
+          "source": "https://en.wikipedia.org/wiki/Juan_Marichal"
+        },
+        {
+          "name": "Will Clark",
+          "source": "https://en.wikipedia.org/wiki/Will_Clark"
+        },
+        {
+          "name": "Matt Cain",
+          "source": "https://en.wikipedia.org/wiki/Matt_Cain"
+        },
+        {
+          "name": "Pablo Sandoval",
+          "source": "https://en.wikipedia.org/wiki/Pablo_Sandoval"
+        },
+        {
+          "name": "Hunter Pence",
+          "source": "https://en.wikipedia.org/wiki/Hunter_Pence"
+        },
+        {
+          "name": "Brandon Crawford",
+          "source": "https://en.wikipedia.org/wiki/Brandon_Crawford"
+        },
+        {
+          "name": "Logan Webb",
+          "source": "https://en.wikipedia.org/wiki/Logan_Webb"
+        },
+        {
+          "name": "Jeff Kent",
+          "source": "https://en.wikipedia.org/wiki/Jeff_Kent"
+        },
+        {
+          "name": "Orlando Cepeda",
+          "source": "https://en.wikipedia.org/wiki/Orlando_Cepeda"
+        },
+        {
+          "name": "Gaylord Perry",
+          "source": "https://en.wikipedia.org/wiki/Gaylord_Perry"
+        },
+        {
+          "name": "Rickey Henderson",
+          "source": "https://en.wikipedia.org/wiki/Rickey_Henderson"
+        },
+        {
+          "name": "Mark McGwire",
+          "source": "https://en.wikipedia.org/wiki/Mark_McGwire"
+        },
+        {
+          "name": "Jose Canseco",
+          "source": "https://en.wikipedia.org/wiki/Jose_Canseco"
+        },
+        {
+          "name": "Reggie Jackson",
+          "source": "https://en.wikipedia.org/wiki/Reggie_Jackson"
+        },
+        {
+          "name": "Dennis Eckersley",
+          "source": "https://en.wikipedia.org/wiki/Dennis_Eckersley"
+        },
+        {
+          "name": "Catfish Hunter",
+          "source": "https://en.wikipedia.org/wiki/Catfish_Hunter"
+        },
+        {
+          "name": "Barry Zito",
+          "source": "https://en.wikipedia.org/wiki/Barry_Zito"
+        },
+        {
+          "name": "Jason Giambi",
+          "source": "https://en.wikipedia.org/wiki/Jason_Giambi"
+        },
+        {
+          "name": "Miguel Tejada",
+          "source": "https://en.wikipedia.org/wiki/Miguel_Tejada"
+        },
+        {
+          "name": "Dave Stewart",
+          "source": "https://en.wikipedia.org/wiki/Dave_Stewart_(baseball)"
+        },
+        {
+          "name": "Matt Chapman",
+          "source": "https://en.wikipedia.org/wiki/Matt_Chapman"
+        },
+        {
+          "name": "Vida Blue",
+          "source": "https://en.wikipedia.org/wiki/Vida_Blue"
+        },
+        {
+          "name": "Patrick Marleau",
+          "source": "https://en.wikipedia.org/wiki/Patrick_Marleau"
+        },
+        {
+          "name": "Joe Thornton",
+          "source": "https://en.wikipedia.org/wiki/Joe_Thornton"
+        },
+        {
+          "name": "Logan Couture",
+          "source": "https://en.wikipedia.org/wiki/Logan_Couture"
+        },
+        {
+          "name": "Brent Burns",
+          "source": "https://en.wikipedia.org/wiki/Brent_Burns"
+        },
+        {
+          "name": "Evgeni Nabokov",
+          "source": "https://en.wikipedia.org/wiki/Evgeni_Nabokov"
+        },
+        {
+          "name": "Macklin Celebrini",
+          "source": "https://en.wikipedia.org/wiki/Macklin_Celebrini"
+        },
+        {
+          "name": "Erik Karlsson",
+          "source": "https://en.wikipedia.org/wiki/Erik_Karlsson"
+        },
+        {
+          "name": "Owen Nolan",
+          "source": "https://en.wikipedia.org/wiki/Owen_Nolan"
+        },
+        {
+          "name": "Landon Donovan",
+          "source": "https://en.wikipedia.org/wiki/Landon_Donovan"
+        },
+        {
+          "name": "Chris Wondolowski",
+          "source": "https://en.wikipedia.org/wiki/Chris_Wondolowski"
+        },
+        {
+          "name": "Kayla Thornton",
+          "source": "https://en.wikipedia.org/wiki/Kayla_Thornton"
+        },
+        {
+          "name": "Tiffany Hayes",
+          "source": "https://en.wikipedia.org/wiki/Tiffany_Hayes"
+        },
+        {
+          "name": "Veronica Burton",
+          "source": "https://en.wikipedia.org/wiki/Veronica_Burton"
+        },
+        {
+          "name": "Kate Martin",
+          "source": "https://en.wikipedia.org/wiki/Kate_Martin"
+        },
+        {
+          "name": "Tom Brady",
+          "source": "https://en.wikipedia.org/wiki/Tom_Brady"
+        },
+        {
+          "name": "Bill Russell",
+          "source": "https://en.wikipedia.org/wiki/Bill_Russell"
+        },
+        {
+          "name": "Joe DiMaggio",
+          "source": "https://en.wikipedia.org/wiki/Joe_DiMaggio"
+        },
+        {
+          "name": "Jason Kidd",
+          "source": "https://en.wikipedia.org/wiki/Jason_Kidd"
+        },
+        {
+          "name": "Gary Payton",
+          "source": "https://en.wikipedia.org/wiki/Gary_Payton"
+        },
+        {
+          "name": "Damian Lillard",
+          "source": "https://en.wikipedia.org/wiki/Damian_Lillard"
+        },
+        {
+          "name": "Marshawn Lynch",
+          "source": "https://en.wikipedia.org/wiki/Marshawn_Lynch"
+        },
+        {
+          "name": "Kristi Yamaguchi",
+          "source": "https://en.wikipedia.org/wiki/Kristi_Yamaguchi"
+        },
+        {
+          "name": "Brandi Chastain",
+          "source": "https://en.wikipedia.org/wiki/Brandi_Chastain"
+        },
+        {
+          "name": "Peggy Fleming",
+          "source": "https://en.wikipedia.org/wiki/Peggy_Fleming"
+        },
+        {
+          "name": "Brian Boitano",
+          "source": "https://en.wikipedia.org/wiki/Brian_Boitano"
+        },
+        {
+          "name": "Frank Robinson",
+          "source": "https://en.wikipedia.org/wiki/Frank_Robinson"
+        },
+        {
+          "name": "Joe Morgan",
+          "source": "https://en.wikipedia.org/wiki/Joe_Morgan"
+        },
+        {
+          "name": "Paul Pierce",
+          "source": "https://en.wikipedia.org/wiki/Paul_Pierce"
+        },
+        {
+          "name": "Aaron Gordon",
+          "source": "https://en.wikipedia.org/wiki/Aaron_Gordon"
+        },
+        {
+          "name": "Kerri Walsh Jennings",
+          "source": "https://en.wikipedia.org/wiki/Kerri_Walsh_Jennings"
+        },
+        {
+          "name": "Natalie Coughlin",
+          "source": "https://en.wikipedia.org/wiki/Natalie_Coughlin"
+        },
+        {
+          "name": "Jeremy Lin",
+          "source": "https://en.wikipedia.org/wiki/Jeremy_Lin"
+        },
+        {
+          "name": "Juan Toscano-Anderson",
+          "source": "https://en.wikipedia.org/wiki/Juan_Toscano-Anderson"
+        },
+        {
+          "name": "Dan Fouts",
+          "source": "https://en.wikipedia.org/wiki/Dan_Fouts"
+        },
+        {
+          "name": "Marcus Allen",
+          "source": "https://en.wikipedia.org/wiki/Marcus_Allen"
+        },
+        {
+          "name": "Tim Brown",
+          "source": "https://en.wikipedia.org/wiki/Tim_Brown_(American_football)"
+        },
+        {
+          "name": "Ken Stabler",
+          "source": "https://en.wikipedia.org/wiki/Ken_Stabler"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 1
+  },
+  "corePool": 60,
+  "exclude": []
+}

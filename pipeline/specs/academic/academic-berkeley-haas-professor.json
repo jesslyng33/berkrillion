@@ -1,0 +1,573 @@
+{
+  "prompt": "academic-berkeley-haas-professor",
+  "category": "academic",
+  "description": "Faculty listed in the official Haas School of Business faculty directory (haas.berkeley.edu/faculty-type/: professor, associate, assistant, lecturer, emeritus). Name lines are matched per line and navigation/footer phrases are excluded. Ranked by Berkeley-corpus mentions (undergrad instructors are best known to students) and English Wikipedia pageviews (famous names such as Janet Yellen). Famous or student-known names the directory omits are added by list.",
+  "sources": [
+    {
+      "type": "page",
+      "url": "https://haas.berkeley.edu/faculty-type/professor/",
+      "itemPattern": "^([A-Z][A-Za-z'\u2019.-]+(?: [A-Z][A-Za-z'\u2019.-]*){1,3})$"
+    },
+    {
+      "type": "page",
+      "url": "https://haas.berkeley.edu/faculty-type/professor/page/2/",
+      "itemPattern": "^([A-Z][A-Za-z'\u2019.-]+(?: [A-Z][A-Za-z'\u2019.-]*){1,3})$"
+    },
+    {
+      "type": "page",
+      "url": "https://haas.berkeley.edu/faculty-type/professor/page/3/",
+      "itemPattern": "^([A-Z][A-Za-z'\u2019.-]+(?: [A-Z][A-Za-z'\u2019.-]*){1,3})$"
+    },
+    {
+      "type": "page",
+      "url": "https://haas.berkeley.edu/faculty-type/professor/page/4/",
+      "itemPattern": "^([A-Z][A-Za-z'\u2019.-]+(?: [A-Z][A-Za-z'\u2019.-]*){1,3})$"
+    },
+    {
+      "type": "page",
+      "url": "https://haas.berkeley.edu/faculty-type/professor/page/5/",
+      "itemPattern": "^([A-Z][A-Za-z'\u2019.-]+(?: [A-Z][A-Za-z'\u2019.-]*){1,3})$"
+    },
+    {
+      "type": "page",
+      "url": "https://haas.berkeley.edu/faculty-type/associate-professor/",
+      "itemPattern": "^([A-Z][A-Za-z'\u2019.-]+(?: [A-Z][A-Za-z'\u2019.-]*){1,3})$"
+    },
+    {
+      "type": "page",
+      "url": "https://haas.berkeley.edu/faculty-type/associate-professor/page/2/",
+      "itemPattern": "^([A-Z][A-Za-z'\u2019.-]+(?: [A-Z][A-Za-z'\u2019.-]*){1,3})$"
+    },
+    {
+      "type": "page",
+      "url": "https://haas.berkeley.edu/faculty-type/associate-professor/page/3/",
+      "itemPattern": "^([A-Z][A-Za-z'\u2019.-]+(?: [A-Z][A-Za-z'\u2019.-]*){1,3})$"
+    },
+    {
+      "type": "page",
+      "url": "https://haas.berkeley.edu/faculty-type/assistant-professor/",
+      "itemPattern": "^([A-Z][A-Za-z'\u2019.-]+(?: [A-Z][A-Za-z'\u2019.-]*){1,3})$"
+    },
+    {
+      "type": "page",
+      "url": "https://haas.berkeley.edu/faculty-type/assistant-professor/page/2/",
+      "itemPattern": "^([A-Z][A-Za-z'\u2019.-]+(?: [A-Z][A-Za-z'\u2019.-]*){1,3})$"
+    },
+    {
+      "type": "page",
+      "url": "https://haas.berkeley.edu/faculty-type/assistant-professor/page/3/",
+      "itemPattern": "^([A-Z][A-Za-z'\u2019.-]+(?: [A-Z][A-Za-z'\u2019.-]*){1,3})$"
+    },
+    {
+      "type": "page",
+      "url": "https://haas.berkeley.edu/faculty-type/lecturer/",
+      "itemPattern": "^([A-Z][A-Za-z'\u2019.-]+(?: [A-Z][A-Za-z'\u2019.-]*){1,3})$"
+    },
+    {
+      "type": "page",
+      "url": "https://haas.berkeley.edu/faculty-type/lecturer/page/2/",
+      "itemPattern": "^([A-Z][A-Za-z'\u2019.-]+(?: [A-Z][A-Za-z'\u2019.-]*){1,3})$"
+    },
+    {
+      "type": "page",
+      "url": "https://haas.berkeley.edu/faculty-type/professor-emeritus/",
+      "itemPattern": "^([A-Z][A-Za-z'\u2019.-]+(?: [A-Z][A-Za-z'\u2019.-]*){1,3})$"
+    },
+    {
+      "type": "page",
+      "url": "https://haas.berkeley.edu/faculty-type/professor-emeritus/page/2/",
+      "itemPattern": "^([A-Z][A-Za-z'\u2019.-]+(?: [A-Z][A-Za-z'\u2019.-]*){1,3})$"
+    },
+    {
+      "type": "page",
+      "url": "https://haas.berkeley.edu/faculty-type/professor-emeritus/page/3/",
+      "itemPattern": "^([A-Z][A-Za-z'\u2019.-]+(?: [A-Z][A-Za-z'\u2019.-]*){1,3})$"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Janet Yellen",
+          "source": "https://haas.berkeley.edu/faculty/janet-yellen/",
+          "aliases": [
+            "Janet L. Yellen"
+          ],
+          "wikipedia": "Janet Yellen"
+        },
+        {
+          "name": "Laura Tyson",
+          "source": "https://haas.berkeley.edu/faculty/laura-tyson/",
+          "aliases": [
+            "Laura D. Tyson"
+          ],
+          "wikipedia": "Laura Tyson"
+        },
+        {
+          "name": "Ulrike Malmendier",
+          "source": "https://haas.berkeley.edu/faculty/ulrike-malmendier/",
+          "wikipedia": "Ulrike Malmendier"
+        },
+        {
+          "name": "Terrance Odean",
+          "source": "https://haas.berkeley.edu/faculty/terrance-odean/",
+          "wikipedia": "Terrance Odean"
+        },
+        {
+          "name": "David Teece",
+          "source": "https://haas.berkeley.edu/faculty/david-teece/",
+          "aliases": [
+            "David J. Teece"
+          ],
+          "wikipedia": "David Teece"
+        },
+        {
+          "name": "Severin Borenstein",
+          "source": "https://haas.berkeley.edu/faculty/severin-borenstein/",
+          "wikipedia": "Severin Borenstein"
+        },
+        {
+          "name": "Enrico Moretti",
+          "source": "https://haas.berkeley.edu/faculty/enrico-moretti/",
+          "wikipedia": "Enrico Moretti"
+        },
+        {
+          "name": "Pierre-Olivier Gourinchas",
+          "source": "https://haas.berkeley.edu/faculty/pierre-olivier-gourinchas/",
+          "wikipedia": "Pierre-Olivier Gourinchas"
+        },
+        {
+          "name": "Ann Harrison",
+          "source": "https://haas.berkeley.edu/faculty/ann-harrison/",
+          "aliases": [
+            "Ann E. Harrison"
+          ],
+          "wikipedia": "Ann Harrison"
+        },
+        {
+          "name": "Carl Shapiro",
+          "source": "https://haas.berkeley.edu/faculty/carl-shapiro/",
+          "wikipedia": "Carl Shapiro"
+        },
+        {
+          "name": "David Aaker",
+          "source": "https://haas.berkeley.edu/faculty/david-aaker/",
+          "aliases": [
+            "David A. Aaker"
+          ],
+          "wikipedia": "David Aaker"
+        },
+        {
+          "name": "Barry Staw",
+          "source": "https://haas.berkeley.edu/faculty/barry-staw/",
+          "aliases": [
+            "Barry M. Staw"
+          ],
+          "wikipedia": "Barry Staw"
+        },
+        {
+          "name": "Richard Lyons",
+          "source": "https://haas.berkeley.edu/faculty/richard-lyons/",
+          "aliases": [
+            "Richard K. Lyons"
+          ],
+          "wikipedia": "Richard Lyons (economist)"
+        },
+        {
+          "name": "Meredith Fowlie",
+          "source": "https://haas.berkeley.edu/faculty/meredith-fowlie/",
+          "wikipedia": "Meredith Fowlie"
+        },
+        {
+          "name": "Maximilian Auffhammer",
+          "source": "https://haas.berkeley.edu/faculty/maximilian-auffhammer/",
+          "wikipedia": "Maximilian Auffhammer"
+        },
+        {
+          "name": "Ross Levine",
+          "source": "https://haas.berkeley.edu/faculty/ross-levine/",
+          "wikipedia": "Ross Levine"
+        },
+        {
+          "name": "Hayne Leland",
+          "source": "https://haas.berkeley.edu/faculty/hayne-leland/",
+          "aliases": [
+            "Hayne E. Leland"
+          ],
+          "wikipedia": "Hayne Leland"
+        },
+        {
+          "name": "Dana Carney",
+          "source": "https://haas.berkeley.edu/faculty/dana-carney/",
+          "aliases": [
+            "Dana R. Carney"
+          ],
+          "wikipedia": "Dana Carney"
+        },
+        {
+          "name": "Andrew Rose",
+          "source": "https://haas.berkeley.edu/faculty/andrew-rose/",
+          "aliases": [
+            "Andrew K. Rose"
+          ],
+          "wikipedia": "Andrew Rose"
+        },
+        {
+          "name": "Stefano DellaVigna",
+          "source": "https://haas.berkeley.edu/faculty/stefano-dellavigna/",
+          "wikipedia": "Stefano DellaVigna"
+        },
+        {
+          "name": "David Mowery",
+          "source": "https://haas.berkeley.edu/faculty/david-mowery/",
+          "aliases": [
+            "David C. Mowery"
+          ],
+          "wikipedia": "David Mowery"
+        },
+        {
+          "name": "Rashi Glazer",
+          "source": "https://haas.berkeley.edu/faculty/rashi-glazer/",
+          "aliases": [
+            "Rashi H. Glazer"
+          ],
+          "wikipedia": "Rashi Glazer"
+        },
+        {
+          "name": "Paul Gertler",
+          "source": "https://haas.berkeley.edu/faculty/paul-gertler/",
+          "aliases": [
+            "Paul J. Gertler"
+          ],
+          "wikipedia": "Paul Gertler"
+        },
+        {
+          "name": "Nancy Wallace",
+          "source": "https://haas.berkeley.edu/faculty/nancy-wallace/",
+          "aliases": [
+            "Nancy E. Wallace"
+          ],
+          "wikipedia": "Nancy Wallace"
+        },
+        {
+          "name": "Leif Nelson",
+          "source": "https://haas.berkeley.edu/faculty/leif-nelson/",
+          "wikipedia": "Leif Nelson"
+        },
+        {
+          "name": "Frederic Kerrest",
+          "source": "https://haas.berkeley.edu/faculty/frederic-kerrest/",
+          "wikipedia": "Frederic Kerrest"
+        },
+        {
+          "name": "Henry Chesbrough",
+          "source": "https://haas.berkeley.edu/faculty/henry-chesbrough/",
+          "wikipedia": "Henry Chesbrough"
+        },
+        {
+          "name": "Jennifer Chatman",
+          "source": "https://haas.berkeley.edu/faculty/jennifer-chatman/",
+          "wikipedia": "Jennifer Chatman"
+        },
+        {
+          "name": "Toby Stuart",
+          "source": "https://haas.berkeley.edu/faculty/toby-stuart/",
+          "aliases": [
+            "Toby E. Stuart"
+          ],
+          "wikipedia": "Toby Stuart"
+        },
+        {
+          "name": "Steve Tadelis",
+          "source": "https://haas.berkeley.edu/faculty/steve-tadelis/",
+          "wikipedia": "Steve Tadelis"
+        },
+        {
+          "name": "Christine Parlour",
+          "source": "https://haas.berkeley.edu/faculty/christine-parlour/",
+          "wikipedia": "Christine A. Parlour"
+        },
+        {
+          "name": "Lucas Davis",
+          "source": "https://haas.berkeley.edu/faculty/lucas-davis/",
+          "aliases": [
+            "Lucas W. Davis"
+          ],
+          "wikipedia": "Lucas Davis (economist)"
+        },
+        {
+          "name": "Kenneth Rosen",
+          "source": "https://haas.berkeley.edu/faculty/kenneth-rosen/",
+          "wikipedia": "Kenneth T. Rosen"
+        },
+        {
+          "name": "Reed Walker",
+          "source": "https://haas.berkeley.edu/faculty/reed-walker/",
+          "wikipedia": "Reed Walker"
+        },
+        {
+          "name": "Benjamin Hermalin",
+          "aliases": [
+            "Benjamin E. Hermalin"
+          ],
+          "source": "https://haas.berkeley.edu/faculty/benjamin-hermalin/"
+        },
+        {
+          "name": "Candace Yano",
+          "aliases": [
+            "Candace A. Yano"
+          ],
+          "source": "https://haas.berkeley.edu/faculty/candace-yano/"
+        },
+        {
+          "name": "Christine Rosen",
+          "aliases": [
+            "Christine M. Rosen"
+          ],
+          "source": "https://haas.berkeley.edu/faculty/christine-rosen/"
+        },
+        {
+          "name": "Clayton Critcher",
+          "aliases": [
+            "Clayton R. Critcher"
+          ],
+          "source": "https://haas.berkeley.edu/faculty/clayton-critcher/"
+        },
+        {
+          "name": "David Pyle",
+          "aliases": [
+            "David H. Pyle"
+          ],
+          "source": "https://haas.berkeley.edu/faculty/david-pyle/"
+        },
+        {
+          "name": "David Levine",
+          "aliases": [
+            "David I. Levine"
+          ],
+          "source": "https://haas.berkeley.edu/faculty/david-levine/"
+        },
+        {
+          "name": "David Vogel",
+          "aliases": [
+            "David J. Vogel"
+          ],
+          "source": "https://haas.berkeley.edu/faculty/david-vogel/"
+        },
+        {
+          "name": "Don Moore",
+          "aliases": [
+            "Don A. Moore"
+          ],
+          "source": "https://haas.berkeley.edu/faculty/don-moore/"
+        },
+        {
+          "name": "Edwin Epstein",
+          "aliases": [
+            "Edwin M. Epstein"
+          ],
+          "source": "https://haas.berkeley.edu/faculty/edwin-epstein/"
+        },
+        {
+          "name": "Erica Bailey",
+          "aliases": [
+            "Erica R. Bailey"
+          ],
+          "source": "https://haas.berkeley.edu/faculty/erica-bailey/"
+        },
+        {
+          "name": "James Lincoln",
+          "aliases": [
+            "James R. Lincoln"
+          ],
+          "source": "https://haas.berkeley.edu/faculty/james-lincoln/"
+        },
+        {
+          "name": "Jonathan Leonard",
+          "aliases": [
+            "Jonathan S. Leonard"
+          ],
+          "source": "https://haas.berkeley.edu/faculty/jonathan-leonard/"
+        },
+        {
+          "name": "Karlene Roberts",
+          "aliases": [
+            "Karlene H. Roberts"
+          ],
+          "source": "https://haas.berkeley.edu/faculty/karlene-roberts/"
+        },
+        {
+          "name": "Pablo Spiller",
+          "aliases": [
+            "Pablo T. Spiller"
+          ],
+          "source": "https://haas.berkeley.edu/faculty/pablo-spiller/"
+        },
+        {
+          "name": "Panos Patatoukas",
+          "aliases": [
+            "Panos N. Patatoukas"
+          ],
+          "source": "https://haas.berkeley.edu/faculty/panos-patatoukas/"
+        },
+        {
+          "name": "Richard Stanton",
+          "aliases": [
+            "Richard H. Stanton"
+          ],
+          "source": "https://haas.berkeley.edu/faculty/richard-stanton/"
+        },
+        {
+          "name": "Robert Cole",
+          "aliases": [
+            "Robert E. Cole"
+          ],
+          "source": "https://haas.berkeley.edu/faculty/robert-cole/"
+        },
+        {
+          "name": "Robert Harris",
+          "aliases": [
+            "Robert G. Harris"
+          ],
+          "source": "https://haas.berkeley.edu/faculty/robert-harris/"
+        },
+        {
+          "name": "Robert Edelstein",
+          "aliases": [
+            "Robert H. Edelstein"
+          ],
+          "source": "https://haas.berkeley.edu/faculty/robert-edelstein/"
+        },
+        {
+          "name": "Terry Marsh",
+          "aliases": [
+            "Terry A. Marsh"
+          ],
+          "source": "https://haas.berkeley.edu/faculty/terry-marsh/"
+        },
+        {
+          "name": "Trond Petersen",
+          "aliases": [
+            "Trond K. Petersen"
+          ],
+          "source": "https://haas.berkeley.edu/faculty/trond-petersen/"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 0.7,
+    "pageviews": 0.3
+  },
+  "corePool": 50,
+  "exclude": [
+    "About Haas",
+    "About Our Faculty",
+    "Academic Groups",
+    "Academic Programs",
+    "Admissions",
+    "All Programs",
+    "Alumni Directory",
+    "Alumni Events Calendar",
+    "Alumni Network",
+    "Andrew K. Rose",
+    "Ann E. Harrison",
+    "Assistant Professor",
+    "Associate Professor",
+    "BCPA Accounting Summer Program",
+    "Barry M. Staw",
+    "Benjamin E. Hermalin",
+    "Berkeley Haas",
+    "Business Library",
+    "California Management Review",
+    "Candace A. Yano",
+    "Case Studies",
+    "Certificate Programs",
+    "Christine M. Rosen",
+    "Clayton R. Critcher",
+    "Compare MBA Programs",
+    "Contact Haas",
+    "Contact Us",
+    "Dana R. Carney",
+    "David A. Aaker",
+    "David C. Mowery",
+    "David H. Pyle",
+    "David I. Levine",
+    "David J. Teece",
+    "David J. Vogel",
+    "Don A. Moore",
+    "Edwin M. Epstein",
+    "Emergency Information",
+    "Erica R. Bailey",
+    "Events",
+    "Executive Education",
+    "Facebook",
+    "Faculty Directory",
+    "Faculty Experts",
+    "Faculty Recruitment",
+    "Faculty Research",
+    "For Alumni",
+    "For Companies",
+    "For Current Students",
+    "For Faculty",
+    "For MBA Alumni",
+    "For Recruiters",
+    "For Staff",
+    "For Visitors",
+    "Full-time MBA",
+    "Give to Haas",
+    "Global Management Program",
+    "Haas Leadership Society",
+    "Haas School",
+    "Hass School",
+    "Hayne E. Leland",
+    "Hire Haas",
+    "Instagram",
+    "Internal Sites",
+    "James R. Lincoln",
+    "Janet L. Yellen",
+    "Jonathan S. Leonard",
+    "Karlene H. Roberts",
+    "Laura D. Tyson",
+    "Lifelong Learning",
+    "LinkedIn",
+    "Lucas W. Davis",
+    "Magazine",
+    "Master Programs",
+    "Media Contacts",
+    "Nancy E. Wallace",
+    "News",
+    "Newsroom",
+    "Next",
+    "Nobel Laureates",
+    "Other Graduate",
+    "Our Culture",
+    "Our Leadership",
+    "Pablo T. Spiller",
+    "Panos N. Patatoukas",
+    "Paul J. Gertler",
+    "Privacy Policy",
+    "Professional Faculty",
+    "Professional Resources",
+    "Professor Emeritus",
+    "Rashi H. Glazer",
+    "Research",
+    "Research Labs",
+    "Resources",
+    "Richard H. Stanton",
+    "Richard K. Lyons",
+    "Robert E. Cole",
+    "Robert G. Harris",
+    "Robert H. Edelstein",
+    "Skip Navigation",
+    "Teaching Awards",
+    "Terry A. Marsh",
+    "The Haas Difference",
+    "Toby E. Stuart",
+    "Toggle Menu",
+    "Toggle Search",
+    "Trond K. Petersen",
+    "UC Berkeley Directory",
+    "Undergraduate Program",
+    "Youtube"
+  ]
+}

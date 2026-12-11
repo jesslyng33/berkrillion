@@ -1,0 +1,42 @@
+{
+  "prompt": "greek-person-in-a-berkeley-business-frat",
+  "category": "greek",
+  "description": "Members and officers of Berkeley business fraternities. Names (and listed roles) only, from each organization's OWN public website, read with Firecrawl (site map → roster pages → JSON extraction of name and role). No emails, photos, handles, LinkedIn, majors, years or third-party sites. Tiered by role: president → Schooler, other officers → Rare, members → Deep Cut.",
+  "sources": [
+    {
+      "type": "roster",
+      "org": "Alpha Kappa Psi",
+      "site": "https://www.berkeleyakpsi.com/"
+    },
+    {
+      "type": "roster",
+      "org": "Phi Beta Lambda",
+      "site": "https://pbl.berkeley.edu/"
+    },
+    {
+      "type": "roster",
+      "org": "Beta Alpha Psi",
+      "site": "https://www.berkeleybap.org/"
+    },
+    {
+      "type": "roster",
+      "org": "Alpha Epsilon Zeta",
+      "site": "https://www.aezberkeley.org/"
+    },
+    {
+      "type": "roster",
+      "org": "Pi Sigma Epsilon",
+      "site": "https://www.berkeleypse.com/"
+    },
+    {
+      "type": "roster",
+      "org": "Phi Gamma Nu",
+      "site": "https://pgnberkeley.wordpress.com/"
+    }
+  ],
+  "signals": {
+    "mentions": 1.0
+  },
+  "corePool": 30,
+  "roleTiers": true
+}

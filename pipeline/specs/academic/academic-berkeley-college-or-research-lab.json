@@ -1,0 +1,245 @@
+{
+  "prompt": "academic-berkeley-college-or-research-lab",
+  "category": "academic",
+  "description": "Merged so the prompt has 50+ answers: academic-berkeley-college, academic-berkeley-research-lab.",
+  "sources": [
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "College of Letters and Science",
+          "source": "https://www.berkeley.edu/academics/schools-colleges/"
+        },
+        {
+          "name": "College of Engineering",
+          "source": "https://www.berkeley.edu/academics/schools-colleges/"
+        },
+        {
+          "name": "Haas School of Business",
+          "source": "https://www.berkeley.edu/academics/schools-colleges/"
+        },
+        {
+          "name": "College of Computing, Data Science, and Society",
+          "source": "https://www.berkeley.edu/academics/schools-colleges/"
+        },
+        {
+          "name": "College of Chemistry",
+          "source": "https://www.berkeley.edu/academics/schools-colleges/"
+        },
+        {
+          "name": "Berkeley Law",
+          "source": "https://www.berkeley.edu/academics/schools-colleges/"
+        },
+        {
+          "name": "College of Environmental Design",
+          "source": "https://www.berkeley.edu/academics/schools-colleges/"
+        },
+        {
+          "name": "Rausser College of Natural Resources",
+          "source": "https://www.berkeley.edu/academics/schools-colleges/"
+        },
+        {
+          "name": "School of Public Health",
+          "source": "https://www.berkeley.edu/academics/schools-colleges/"
+        },
+        {
+          "name": "Goldman School of Public Policy",
+          "source": "https://www.berkeley.edu/academics/schools-colleges/"
+        },
+        {
+          "name": "Graduate School of Journalism",
+          "source": "https://www.berkeley.edu/academics/schools-colleges/"
+        },
+        {
+          "name": "School of Information",
+          "source": "https://www.berkeley.edu/academics/schools-colleges/"
+        },
+        {
+          "name": "Berkeley School of Education",
+          "source": "https://www.berkeley.edu/academics/schools-colleges/"
+        },
+        {
+          "name": "School of Social Welfare",
+          "source": "https://www.berkeley.edu/academics/schools-colleges/"
+        },
+        {
+          "name": "Herbert Wertheim School of Optometry & Vision Science",
+          "source": "https://www.berkeley.edu/academics/schools-colleges/"
+        },
+        {
+          "name": "Berkeley City College",
+          "source": "https://www.berkeleycitycollege.edu/"
+        },
+        {
+          "name": "Lawrence Berkeley National Laboratory",
+          "source": "https://www.lbl.gov/"
+        },
+        {
+          "name": "Berkeley Artificial Intelligence Research (BAIR)",
+          "source": "https://bair.berkeley.edu/"
+        },
+        {
+          "name": "Space Sciences Laboratory",
+          "source": "https://www.ssl.berkeley.edu/"
+        },
+        {
+          "name": "Simons Institute for the Theory of Computing",
+          "source": "https://simons.berkeley.edu/"
+        },
+        {
+          "name": "RISELab",
+          "source": "https://rise.cs.berkeley.edu/"
+        },
+        {
+          "name": "Sky Computing Lab",
+          "source": "https://sky.cs.berkeley.edu/"
+        },
+        {
+          "name": "Innovative Genomics Institute",
+          "source": "https://innovativegenomics.org/"
+        },
+        {
+          "name": "SLMath (formerly MSRI)",
+          "source": "https://www.slmath.org/"
+        },
+        {
+          "name": "Advanced Light Source",
+          "source": "https://als.lbl.gov/"
+        },
+        {
+          "name": "Berkeley Seismological Laboratory",
+          "source": "https://seismo.berkeley.edu/"
+        },
+        {
+          "name": "Berkeley SETI Research Center",
+          "source": "https://seti.berkeley.edu/"
+        },
+        {
+          "name": "AMPLab",
+          "source": "https://amplab.cs.berkeley.edu/"
+        },
+        {
+          "name": "CITRIS",
+          "source": "https://citris-uc.org/"
+        },
+        {
+          "name": "Berkeley Institute for Data Science",
+          "source": "https://bids.berkeley.edu/"
+        },
+        {
+          "name": "Center for Human-Compatible AI",
+          "source": "https://humancompatible.ai/"
+        },
+        {
+          "name": "International Computer Science Institute",
+          "source": "https://www.icsi.berkeley.edu/"
+        },
+        {
+          "name": "NERSC",
+          "source": "https://www.nersc.gov/"
+        },
+        {
+          "name": "Joint Genome Institute",
+          "source": "https://jgi.doe.gov/"
+        },
+        {
+          "name": "Molecular Foundry",
+          "source": "https://foundry.lbl.gov/"
+        },
+        {
+          "name": "Museum of Vertebrate Zoology",
+          "source": "https://mvz.berkeley.edu/"
+        },
+        {
+          "name": "University of California Museum of Paleontology",
+          "source": "https://ucmp.berkeley.edu/"
+        },
+        {
+          "name": "QB3 (California Institute for Quantitative Biosciences)",
+          "source": "https://qb3.berkeley.edu/"
+        },
+        {
+          "name": "Helen Wills Neuroscience Institute",
+          "source": "https://neuroscience.berkeley.edu/"
+        },
+        {
+          "name": "Joint BioEnergy Institute",
+          "source": "https://www.jbei.org/"
+        },
+        {
+          "name": "Energy Biosciences Institute",
+          "source": "https://ebi.berkeley.edu/"
+        },
+        {
+          "name": "Radio Astronomy Laboratory",
+          "source": "https://ral.berkeley.edu/"
+        },
+        {
+          "name": "Berkeley Wireless Research Center",
+          "source": "https://bwrc.eecs.berkeley.edu/"
+        },
+        {
+          "name": "Pacific Earthquake Engineering Research Center",
+          "source": "https://peer.berkeley.edu/"
+        },
+        {
+          "name": "88-Inch Cyclotron",
+          "source": "https://cyclotron.lbl.gov/"
+        },
+        {
+          "name": "Berkeley Lab Laser Accelerator (BELLA)",
+          "source": "https://bella.lbl.gov/"
+        },
+        {
+          "name": "University and Jepson Herbaria",
+          "source": "https://ucjeps.berkeley.edu/"
+        },
+        {
+          "name": "Essig Museum of Entomology",
+          "source": "https://essig.berkeley.edu/"
+        },
+        {
+          "name": "Center for Effective Global Action",
+          "source": "https://cega.berkeley.edu/"
+        },
+        {
+          "name": "D-Lab",
+          "source": "https://dlab.berkeley.edu/"
+        },
+        {
+          "name": "Othering & Belonging Institute",
+          "source": "https://belonging.berkeley.edu/"
+        },
+        {
+          "name": "Center for Long-Term Cybersecurity",
+          "source": "https://cltc.berkeley.edu/"
+        },
+        {
+          "name": "Sagehen Creek Field Station",
+          "source": "https://sagehen.ucnrs.org/"
+        },
+        {
+          "name": "Hat Creek Radio Observatory",
+          "source": "https://www.seti.org/ata"
+        },
+        {
+          "name": "Lawrence Hall of Science",
+          "source": "https://www.lawrencehallofscience.org/"
+        },
+        {
+          "name": "Berkeley SkyDeck",
+          "source": "https://skydeck.berkeley.edu/"
+        },
+        {
+          "name": "Richard B. Gump South Pacific Research Station",
+          "source": "https://www.moorea.berkeley.edu/"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 1
+  },
+  "corePool": 60,
+  "exclude": []
+}

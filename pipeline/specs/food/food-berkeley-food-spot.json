@@ -1,0 +1,98 @@
+{
+  "prompt": "food-berkeley-food-spot",
+  "category": "food",
+  "description": "Every named place to eat in the City of Berkeley (OSM relation 2833528): restaurants, fast food, cafes, ice cream, food courts, bakeries, delis, pastry, confectionery, coffee and tea shops, plus Cal Dining locations. Ranked mostly by how often students and local press mention them; OSM richness is a minor signal and Wikipedia pageviews are deliberately not used so national chains do not dominate. `exclude` drops places OSM tags as food that are not eating spots.",
+  "sources": [
+    {
+      "type": "overpass",
+      "areaRelation": 2833528,
+      "selectors": [
+        "[\"amenity\"~\"^(restaurant|fast_food|cafe|ice_cream|food_court)$\"]",
+        "[\"shop\"~\"^(bakery|deli|pastry|confectionery|coffee|tea)$\"]"
+      ]
+    },
+    {
+      "type": "page",
+      "url": "https://dining.berkeley.edu/locations/",
+      "raw": true,
+      "itemPattern": "<li>\\d+\\. <a href=\"/locations/dining-commons/[^\"]+\">([^<]+)</a>"
+    },
+    {
+      "type": "page",
+      "url": "https://dining.berkeley.edu/locations/",
+      "raw": true,
+      "itemPattern": "<li>\\d+\\. <a href=\"/locations/convenience-stores/[^\"]+\">([^<]+)</a>"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Crossroads",
+          "source": "https://dining.berkeley.edu/locations/dining-commons/crossroads/"
+        },
+        {
+          "name": "Cafe 3",
+          "source": "https://dining.berkeley.edu/locations/dining-commons/cafe-3/"
+        },
+        {
+          "name": "Foothill",
+          "source": "https://dining.berkeley.edu/locations/dining-commons/foothill/"
+        },
+        {
+          "name": "Clark Kerr",
+          "source": "https://dining.berkeley.edu/locations/dining-commons/clark-kerr/"
+        },
+        {
+          "name": "Pizzeria 1868",
+          "source": "https://dining.berkeley.edu/locations/convenience-stores/den/pizzeria-1868/"
+        },
+        {
+          "name": "Gateway Café",
+          "source": "https://dining.berkeley.edu/locations/"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "pins": true,
+      "items": [
+        {
+          "name": "Itani Sushi",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Signal Coffee",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Red Bay Coffee",
+          "tier": "Schooler"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 0.7,
+    "osm": 0.3
+  },
+  "corePool": 80,
+  "exclude": [
+    "Cream",
+    "The Station",
+    "Troy",
+    "Vault Cafe",
+    "The Noodle",
+    "Eggys",
+    "Qualcomm Cafe",
+    "Local X Design",
+    "Binge Coffee House",
+    "Blue Willow Teaspot",
+    "Teance",
+    "Teance Fine Teas",
+    "Far Leaves Tea",
+    "Raxakoul Coffee & Cheese",
+    "Penelope's Coffee and Tea",
+    "Revival Kitchen",
+    "Brown's"
+  ]
+}

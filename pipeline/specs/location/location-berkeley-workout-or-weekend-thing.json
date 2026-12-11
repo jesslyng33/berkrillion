@@ -1,0 +1,309 @@
+{
+  "prompt": "location-berkeley-workout-or-weekend-thing",
+  "category": "location",
+  "description": "Merged so the prompt has 50+ answers: location-place-to-work-out-in-berkeley, location-thing-to-do-in-berkeley-on-a-weekend.",
+  "sources": [
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Recreational Sports Facility",
+          "source": "https://recwell.berkeley.edu/facilities/"
+        },
+        {
+          "name": "Memorial Stadium Fitness Center",
+          "source": "https://recwell.berkeley.edu/facilities/"
+        },
+        {
+          "name": "The Big C",
+          "source": "https://www.openstreetmap.org/search?query=Big%20C%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "Berkeley Ironworks",
+          "source": "https://www.openstreetmap.org/search?query=Berkeley%20Ironworks%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "Memorial Stadium stairs",
+          "source": "https://calbears.com/facilities/california-memorial-stadium/1"
+        },
+        {
+          "name": "Indian Rock",
+          "source": "https://www.openstreetmap.org/search?query=Indian%20Rock%20Park%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "Hearst Gymnasium",
+          "source": "https://recwell.berkeley.edu/facilities/"
+        },
+        {
+          "name": "Spieker Pool",
+          "source": "https://recwell.berkeley.edu/facilities/"
+        },
+        {
+          "name": "Golden Bear Recreation Center",
+          "source": "https://recwell.berkeley.edu/facilities/"
+        },
+        {
+          "name": "Strawberry Canyon Recreation Area",
+          "source": "https://recwell.berkeley.edu/facilities/"
+        },
+        {
+          "name": "Fire Trails",
+          "source": "https://www.openstreetmap.org/search?query=Strawberry%20Canyon%20Fire%20Trail%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "Edwards Stadium",
+          "source": "https://recwell.berkeley.edu/facilities/"
+        },
+        {
+          "name": "Tilden Regional Park",
+          "source": "https://www.ebparks.org/parks/tilden"
+        },
+        {
+          "name": "Grizzly Peak",
+          "source": "https://www.openstreetmap.org/search?query=Grizzly%20Peak%20Boulevard%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "Berkeley YMCA",
+          "source": "https://www.openstreetmap.org/search?query=Berkeley%20YMCA%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "Equinox",
+          "source": "https://www.openstreetmap.org/search?query=Equinox%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "Orangetheory Fitness",
+          "source": "https://www.openstreetmap.org/search?query=Orangetheory%20Fitness%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "CorePower Yoga",
+          "source": "https://www.openstreetmap.org/search?query=CorePower%20Yoga%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "Benchmark Climbing",
+          "source": "https://www.openstreetmap.org/search?query=Benchmark%20Climbing%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "Mosaic Boulders",
+          "source": "https://www.openstreetmap.org/search?query=Mosaic%20Boulders%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "The Oaks Climbing",
+          "source": "https://www.openstreetmap.org/search?query=The%20Oaks%20Climbing%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "RecWell Fitness Studio",
+          "source": "https://recwell.berkeley.edu/facilities/"
+        },
+        {
+          "name": "Anchor House Fitness Center",
+          "source": "https://recwell.berkeley.edu/facilities/"
+        },
+        {
+          "name": "UC Aquatic Center",
+          "source": "https://recwell.berkeley.edu/facilities/"
+        },
+        {
+          "name": "Cal Tennis Courts",
+          "source": "https://recwell.berkeley.edu/facilities/"
+        },
+        {
+          "name": "Berkeley Marina",
+          "source": "https://www.openstreetmap.org/search?query=Berkeley%20Marina%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "CycleBar",
+          "source": "https://www.openstreetmap.org/search?query=CycleBar%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "Pure Barre",
+          "source": "https://www.openstreetmap.org/search?query=Pure%20Barre%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "The Bar Method",
+          "source": "https://www.openstreetmap.org/search?query=The%20Bar%20Method%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "King Pool",
+          "source": "https://www.openstreetmap.org/search?query=King%20Pool%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "West Campus Pool",
+          "source": "https://www.openstreetmap.org/search?query=West%20Campus%20Pool%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "Berkeley Barbell Club",
+          "source": "https://www.openstreetmap.org/search?query=Berkeley%20Barbell%20Club%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "Funky Door Yoga",
+          "source": "https://www.openstreetmap.org/search?query=Funky%20Door%20Yoga%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "Anytime Fitness",
+          "source": "https://www.openstreetmap.org/search?query=Anytime%20Fitness%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "Lake Anza",
+          "source": "https://www.ebparks.org/parks/tilden/lake-anza"
+        },
+        {
+          "name": "Claremont Canyon",
+          "source": "https://www.ebparks.org/parks/claremont"
+        },
+        {
+          "name": "Berkeley Lawn Bowling Club",
+          "source": "https://www.openstreetmap.org/search?query=Berkeley%20Lawn%20Bowling%20Club%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "Hike the Big C",
+          "source": "https://www.openstreetmap.org/search?query=Big%20C%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "Cal football game",
+          "source": "https://calbears.com/sports/football"
+        },
+        {
+          "name": "Telegraph Avenue",
+          "source": "https://www.openstreetmap.org/search?query=Telegraph%20Avenue%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "Study at the library",
+          "source": "https://www.lib.berkeley.edu/hours"
+        },
+        {
+          "name": "Cheese Board pizza",
+          "source": "https://www.openstreetmap.org/search?query=Cheese%20Board%20Collective%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "Berkeley Bowl run",
+          "source": "https://www.openstreetmap.org/search?query=Berkeley%20Bowl%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "Lawrence Hall of Science",
+          "source": "https://lawrencehallofscience.org/"
+        },
+        {
+          "name": "BAMPFA",
+          "source": "https://bampfa.org/"
+        },
+        {
+          "name": "Berkeley Farmers' Market",
+          "source": "https://ecologycenter.org/fm/"
+        },
+        {
+          "name": "Fourth Street",
+          "source": "https://www.fourthstreet.com/"
+        },
+        {
+          "name": "Berkeley Rose Garden",
+          "source": "https://www.openstreetmap.org/search?query=Berkeley%20Rose%20Garden%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "UC Botanical Garden",
+          "source": "https://botanicalgarden.berkeley.edu/"
+        },
+        {
+          "name": "Greek Theatre concert",
+          "source": "https://thegreekberkeley.com/"
+        },
+        {
+          "name": "Cesar Chavez Park",
+          "source": "https://www.openstreetmap.org/search?query=Cesar%20Chavez%20Park%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "Cal basketball game",
+          "source": "https://calbears.com/sports/mens-basketball"
+        },
+        {
+          "name": "Solano Avenue",
+          "source": "https://www.solanoavenueassn.org/"
+        },
+        {
+          "name": "Berkeley Repertory Theatre",
+          "source": "https://www.berkeleyrep.org/"
+        },
+        {
+          "name": "Tilden Little Farm",
+          "source": "https://www.ebparks.org/parks/tilden/little-farm"
+        },
+        {
+          "name": "Tilden Steam Trains",
+          "source": "https://www.redwoodvalleyrailway.com/"
+        },
+        {
+          "name": "Tilden Merry-Go-Round",
+          "source": "https://www.ebparks.org/parks/tilden"
+        },
+        {
+          "name": "Berkeley Flea Market",
+          "source": "https://www.openstreetmap.org/search?query=Berkeley%20Flea%20Market%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "Phoebe A. Hearst Museum of Anthropology",
+          "source": "https://hearstmuseum.berkeley.edu/"
+        },
+        {
+          "name": "Freight & Salvage",
+          "source": "https://thefreight.org/"
+        },
+        {
+          "name": "The UC Theatre",
+          "source": "https://www.theuctheatre.org/"
+        },
+        {
+          "name": "Adventure Playground",
+          "source": "https://berkeleyca.gov/community-recreation/parks-recreation/adventure-playground"
+        },
+        {
+          "name": "Codornices Park slide",
+          "source": "https://www.openstreetmap.org/search?query=Codornices%20Park%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "Cal Sailing Club",
+          "source": "https://www.cal-sailing.org/"
+        },
+        {
+          "name": "924 Gilman show",
+          "source": "https://www.924gilman.org/"
+        },
+        {
+          "name": "Aquatic Park",
+          "source": "https://www.openstreetmap.org/search?query=Aquatic%20Park%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "Regional Parks Botanic Garden",
+          "source": "https://www.ebparks.org/parks/tilden/botanic-garden"
+        },
+        {
+          "name": "Shorebird Park Nature Center",
+          "source": "https://berkeleyca.gov/community-recreation/parks-recreation/shorebird-park-nature-center"
+        },
+        {
+          "name": "Essig Museum of Entomology",
+          "source": "https://essig.berkeley.edu/"
+        },
+        {
+          "name": "Berkeley Path Wanderers stairs",
+          "source": "https://www.berkeleypaths.org/"
+        },
+        {
+          "name": "Takara Sake tasting room",
+          "source": "https://www.openstreetmap.org/search?query=Takara%20Sake%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "Cragmont Rock",
+          "source": "https://www.openstreetmap.org/search?query=Cragmont%20Rock%20Park%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "Sunday carillon concert",
+          "source": "https://music.berkeley.edu/carillon/"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 1
+  },
+  "corePool": 60,
+  "exclude": []
+}

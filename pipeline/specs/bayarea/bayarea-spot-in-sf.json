@@ -1,0 +1,543 @@
+{
+ "prompt": "bayarea-spot-in-sf",
+ "category": "bayarea",
+ "description": "Tourist and local landmarks in San Francisco: every article in Wikipedia's 'Tourist attractions in San Francisco' category, plus named OpenStreetMap attractions, museums, viewpoints, large parks, artworks and historic sites inside the city of San Francisco (OSM relation 111968). Ranked by Berkeley-corpus mentions, Wikipedia pageviews and OSM detail.",
+ "sources": [
+  {
+   "type": "wikipedia-category",
+   "category": "Tourist attractions in San Francisco"
+  },
+  {
+   "type": "wikidata",
+   "query": "SELECT ?item ?itemLabel ?article ?alias WHERE {\n  VALUES ?type { wd:Q570116 wd:Q33506 wd:Q22698 wd:Q12280 wd:Q4989906 wd:Q1076486 wd:Q811979 wd:Q2416723 wd:Q39715 wd:Q1060829 wd:Q2065736 wd:Q16970 wd:Q15911738 wd:Q1370598 wd:Q179700 wd:Q2087181 wd:Q24354 wd:Q2977 wd:Q483110 wd:Q41253 wd:Q4421 wd:Q31855 }\n  ?item wdt:P131+ wd:Q62 .\n  ?item wdt:P31/wdt:P279* ?type .\n  ?item wikibase:sitelinks ?sl . FILTER(?sl >= 8)\n  ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> .\n  OPTIONAL { ?item skos:altLabel ?alias . FILTER(LANG(?alias) = \"en\") }\n  SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". }\n}\n"
+  },
+  {
+   "type": "overpass",
+   "areaRelation": 111968,
+   "selectors": [
+    "[\"tourism\"~\"attraction|museum|aquarium|viewpoint\"][\"name\"][\"wikidata\"]",
+    "[\"tourism\"~\"attraction|museum|aquarium|viewpoint\"][\"name\"][\"wikipedia\"]",
+    "[\"leisure\"=\"park\"][\"name\"][\"wikipedia\"]",
+    "[\"historic\"][\"name\"][\"wikipedia\"]"
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "name": "Golden Gate Bridge",
+     "aliases": [
+      "ggb",
+      "the golden gate"
+     ],
+     "wikipedia": "Golden Gate Bridge",
+     "source": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge"
+    },
+    {
+     "name": "Golden Gate Park",
+     "aliases": [
+      "ggp"
+     ],
+     "wikipedia": "Golden Gate Park",
+     "source": "https://en.wikipedia.org/wiki/Golden_Gate_Park"
+    },
+    {
+     "name": "Fisherman's Wharf",
+     "aliases": [
+      "fishermans wharf",
+      "the wharf"
+     ],
+     "wikipedia": "Fisherman's Wharf, San Francisco",
+     "source": "https://en.wikipedia.org/wiki/Fisherman%27s_Wharf,_San_Francisco"
+    },
+    {
+     "name": "Pier 39",
+     "aliases": [
+      "pier39"
+     ],
+     "wikipedia": "Pier 39",
+     "source": "https://en.wikipedia.org/wiki/Pier_39"
+    },
+    {
+     "name": "Alcatraz",
+     "aliases": [
+      "alcatraz island"
+     ],
+     "source": "https://www.nps.gov/alca/",
+     "wikipedia": "Alcatraz Island"
+    },
+    {
+     "name": "Lombard Street",
+     "aliases": [
+      "lombard",
+      "crookedest street",
+      "lombard st"
+     ],
+     "wikipedia": "Lombard Street",
+     "source": "https://en.wikipedia.org/wiki/Lombard_Street"
+    },
+    {
+     "name": "Union Square",
+     "wikipedia": "Union Square, San Francisco",
+     "source": "https://en.wikipedia.org/wiki/Union_Square,_San_Francisco"
+    },
+    {
+     "name": "Ferry Building",
+     "aliases": [
+      "ferry building marketplace"
+     ],
+     "wikipedia": "San Francisco Ferry Building",
+     "source": "https://en.wikipedia.org/wiki/San_Francisco_Ferry_Building"
+    },
+    {
+     "name": "Painted Ladies",
+     "aliases": [
+      "alamo square",
+      "alamo square park",
+      "full house houses"
+     ],
+     "wikipedia": "Painted ladies",
+     "source": "https://en.wikipedia.org/wiki/Painted_ladies"
+    },
+    {
+     "name": "Coit Tower",
+     "wikipedia": "Coit Tower",
+     "source": "https://en.wikipedia.org/wiki/Coit_Tower"
+    },
+    {
+     "name": "Dolores Park",
+     "aliases": [
+      "mission dolores park",
+      "dolo"
+     ],
+     "wikipedia": "Mission Dolores Park",
+     "source": "https://en.wikipedia.org/wiki/Mission_Dolores_Park"
+    },
+    {
+     "name": "Twin Peaks",
+     "wikipedia": "Twin Peaks (San Francisco)",
+     "source": "https://en.wikipedia.org/wiki/Twin_Peaks_(San_Francisco)"
+    },
+    {
+     "name": "Sutro Baths",
+     "aliases": [
+      "sutro bath ruins"
+     ],
+     "wikipedia": "Sutro Baths",
+     "source": "https://en.wikipedia.org/wiki/Sutro_Baths"
+    },
+    {
+     "name": "Salesforce Park",
+     "aliases": [
+      "salesforce transit center park",
+      "transbay park"
+     ],
+     "source": "https://en.wikipedia.org/wiki/San_Francisco"
+    },
+    {
+     "name": "Palace of Fine Arts",
+     "wikipedia": "Palace of Fine Arts",
+     "source": "https://en.wikipedia.org/wiki/Palace_of_Fine_Arts"
+    },
+    {
+     "name": "Ghirardelli Square",
+     "aliases": [
+      "ghirardelli"
+     ],
+     "wikipedia": "Ghirardelli Square",
+     "source": "https://en.wikipedia.org/wiki/Ghirardelli_Square"
+    },
+    {
+     "name": "Oracle Park",
+     "aliases": [
+      "att park",
+      "at&t park",
+      "giants stadium"
+     ],
+     "wikipedia": "Oracle Park",
+     "source": "https://en.wikipedia.org/wiki/Oracle_Park"
+    },
+    {
+     "name": "Chase Center",
+     "aliases": [
+      "warriors arena"
+     ],
+     "wikipedia": "Chase Center",
+     "source": "https://en.wikipedia.org/wiki/Chase_Center"
+    },
+    {
+     "name": "Crissy Field",
+     "wikipedia": "Crissy Field",
+     "source": "https://en.wikipedia.org/wiki/Crissy_Field"
+    },
+    {
+     "name": "Baker Beach",
+     "wikipedia": "Baker Beach",
+     "source": "https://en.wikipedia.org/wiki/Baker_Beach"
+    },
+    {
+     "name": "Ocean Beach",
+     "wikipedia": "Ocean Beach, San Francisco",
+     "source": "https://en.wikipedia.org/wiki/Ocean_Beach,_San_Francisco"
+    },
+    {
+     "name": "The Presidio",
+     "wikipedia": "Presidio of San Francisco",
+     "source": "https://en.wikipedia.org/wiki/Presidio_of_San_Francisco"
+    },
+    {
+     "name": "de Young Museum",
+     "aliases": [
+      "de young",
+      "deyoung"
+     ],
+     "wikipedia": "de Young Museum",
+     "source": "https://en.wikipedia.org/wiki/de_Young_Museum"
+    },
+    {
+     "name": "SFMOMA",
+     "aliases": [
+      "san francisco museum of modern art",
+      "moma"
+     ],
+     "wikipedia": "San Francisco Museum of Modern Art",
+     "source": "https://en.wikipedia.org/wiki/San_Francisco_Museum_of_Modern_Art"
+    },
+    {
+     "name": "California Academy of Sciences",
+     "aliases": [
+      "cal academy",
+      "academy of sciences"
+     ],
+     "wikipedia": "California Academy of Sciences",
+     "source": "https://en.wikipedia.org/wiki/California_Academy_of_Sciences"
+    },
+    {
+     "name": "Exploratorium",
+     "wikipedia": "Exploratorium",
+     "source": "https://en.wikipedia.org/wiki/Exploratorium"
+    },
+    {
+     "name": "Haight Street",
+     "aliases": [
+      "haight",
+      "haight and ashbury"
+     ],
+     "wikipedia": "Haight-Ashbury",
+     "source": "https://en.wikipedia.org/wiki/Haight-Ashbury"
+    },
+    {
+     "name": "Japan Center",
+     "aliases": [
+      "japantown mall",
+      "japan center malls",
+      "peace pagoda"
+     ],
+     "wikipedia": "Japan Center (San Francisco)",
+     "source": "https://en.wikipedia.org/wiki/Japan_Center_(San_Francisco)"
+    },
+    {
+     "name": "City Hall",
+     "aliases": [
+      "sf city hall"
+     ],
+     "wikipedia": "San Francisco City Hall",
+     "source": "https://en.wikipedia.org/wiki/San_Francisco_City_Hall"
+    },
+    {
+     "name": "Lands End",
+     "aliases": [
+      "land's end"
+     ],
+     "wikipedia": "Lands End (San Francisco)",
+     "source": "https://en.wikipedia.org/wiki/Lands_End_(San_Francisco)"
+    },
+    {
+     "name": "Transamerica Pyramid",
+     "aliases": [
+      "transamerica building"
+     ],
+     "wikipedia": "Transamerica Pyramid",
+     "source": "https://en.wikipedia.org/wiki/Transamerica_Pyramid"
+    },
+    {
+     "name": "Salesforce Tower",
+     "wikipedia": "Salesforce Tower",
+     "source": "https://en.wikipedia.org/wiki/Salesforce_Tower"
+    },
+    {
+     "name": "Japanese Tea Garden",
+     "wikipedia": "Japanese Tea Garden (San Francisco)",
+     "source": "https://en.wikipedia.org/wiki/Japanese_Tea_Garden_(San_Francisco)"
+    },
+    {
+     "name": "Castro Theatre",
+     "aliases": [
+      "castro theater"
+     ],
+     "wikipedia": "Castro Theatre",
+     "source": "https://en.wikipedia.org/wiki/Castro_Theatre"
+    },
+    {
+     "name": "Legion of Honor",
+     "aliases": [
+      "california palace of the legion of honor"
+     ],
+     "wikipedia": "California Palace of the Legion of Honor",
+     "source": "https://en.wikipedia.org/wiki/California_Palace_of_the_Legion_of_Honor"
+    },
+    {
+     "name": "Mus\u00e9e M\u00e9canique",
+     "source": "https://www.atlasobscura.com/places/musee-mecanique-san-francisco"
+    },
+    {
+     "name": "Fort Point",
+     "wikipedia": "Fort Point, San Francisco",
+     "source": "https://en.wikipedia.org/wiki/Fort_Point,_San_Francisco"
+    },
+    {
+     "name": "Grace Cathedral",
+     "wikipedia": "Grace Cathedral, San Francisco",
+     "source": "https://en.wikipedia.org/wiki/Grace_Cathedral,_San_Francisco"
+    },
+    {
+     "name": "Yerba Buena Gardens",
+     "aliases": [
+      "ybg"
+     ],
+     "wikipedia": "Yerba Buena Gardens",
+     "source": "https://en.wikipedia.org/wiki/Yerba_Buena_Gardens"
+    },
+    {
+     "name": "Conservatory of Flowers",
+     "wikipedia": "Conservatory of Flowers",
+     "source": "https://en.wikipedia.org/wiki/Conservatory_of_Flowers"
+    },
+    {
+     "name": "Stow Lake",
+     "wikipedia": "Stow Lake",
+     "source": "https://en.wikipedia.org/wiki/Stow_Lake"
+    },
+    {
+     "name": "Mission Dolores",
+     "aliases": [
+      "mission san francisco de asis",
+      "mission dolores basilica"
+     ],
+     "wikipedia": "Mission San Francisco de As\u00eds",
+     "source": "https://en.wikipedia.org/wiki/Mission_San_Francisco_de_As%C3%ADs"
+    },
+    {
+     "name": "Lyon Street Steps",
+     "aliases": [
+      "lyon steps"
+     ],
+     "source": "https://www.atlasobscura.com/places/lyon-street-steps"
+    },
+    {
+     "name": "Filbert Street Steps",
+     "aliases": [
+      "filbert steps"
+     ],
+     "wikipedia": "Filbert Street",
+     "source": "https://en.wikipedia.org/wiki/Filbert_Street"
+    },
+    {
+     "name": "Clarion Alley",
+     "source": "https://www.atlasobscura.com/places/clarion-alley"
+    },
+    {
+     "name": "Balmy Alley",
+     "source": "https://www.atlasobscura.com/places/balmy-alley-murals"
+    },
+    {
+     "name": "The Fillmore",
+     "aliases": [
+      "fillmore auditorium"
+     ],
+     "wikipedia": "The Fillmore",
+     "source": "https://en.wikipedia.org/wiki/The_Fillmore"
+    },
+    {
+     "name": "Asian Art Museum",
+     "wikipedia": "Asian Art Museum (San Francisco)",
+     "source": "https://en.wikipedia.org/wiki/Asian_Art_Museum_(San_Francisco)"
+    },
+    {
+     "name": "Bernal Heights Park",
+     "aliases": [
+      "bernal hill"
+     ],
+     "source": "https://en.wikipedia.org/wiki/San_Francisco"
+    },
+    {
+     "name": "Great Highway",
+     "aliases": [
+      "upper great highway",
+      "sunset dunes"
+     ],
+     "wikipedia": "Great Highway",
+     "source": "https://en.wikipedia.org/wiki/Great_Highway"
+    },
+    {
+     "name": "Sutro Tower",
+     "wikipedia": "Sutro Tower",
+     "source": "https://en.wikipedia.org/wiki/Sutro_Tower"
+    },
+    {
+     "name": "16th Avenue Tiled Steps",
+     "aliases": [
+      "16th ave steps",
+      "moraga steps",
+      "tiled steps"
+     ],
+     "source": "https://www.atlasobscura.com/places/16th-avenue-tiled-steps"
+    },
+    {
+     "name": "Hidden Garden Steps",
+     "source": "https://www.atlasobscura.com/places/hidden-garden-steps"
+    },
+    {
+     "name": "Giant Camera",
+     "aliases": [
+      "camera obscura",
+      "giant camera obscura"
+     ],
+     "wikipedia": "Camera Obscura (San Francisco)",
+     "source": "https://en.wikipedia.org/wiki/Camera_Obscura_(San_Francisco)"
+    },
+    {
+     "name": "Tank Hill",
+     "source": "https://en.wikipedia.org/wiki/San_Francisco"
+    },
+    {
+     "name": "Corona Heights Park",
+     "aliases": [
+      "corona heights"
+     ],
+     "wikipedia": "Corona Heights, San Francisco",
+     "source": "https://en.wikipedia.org/wiki/Corona_Heights,_San_Francisco"
+    },
+    {
+     "name": "Glen Canyon Park",
+     "aliases": [
+      "glen canyon"
+     ],
+     "wikipedia": "Glen Canyon Park",
+     "source": "https://en.wikipedia.org/wiki/Glen_Canyon_Park"
+    },
+    {
+     "name": "McLaren Park",
+     "aliases": [
+      "john mclaren park"
+     ],
+     "wikipedia": "McLaren Park",
+     "source": "https://en.wikipedia.org/wiki/McLaren_Park"
+    },
+    {
+     "name": "Sutro Heights Park",
+     "aliases": [
+      "sutro heights"
+     ],
+     "wikipedia": "Sutro Heights Park",
+     "source": "https://en.wikipedia.org/wiki/Sutro_Heights_Park"
+    },
+    {
+     "name": "Heron's Head Park",
+     "aliases": [
+      "herons head"
+     ],
+     "wikipedia": "Heron's Head Park",
+     "source": "https://en.wikipedia.org/wiki/Heron%27s_Head_Park"
+    },
+    {
+     "name": "Vulcan Street Steps",
+     "aliases": [
+      "vulcan steps"
+     ],
+     "source": "https://www.atlasobscura.com/places/vulcan-street-steps"
+    },
+    {
+     "name": "Wave Organ",
+     "wikipedia": "Wave Organ",
+     "source": "https://en.wikipedia.org/wiki/Wave_Organ"
+    },
+    {
+     "name": "Seward Street Slides",
+     "aliases": [
+      "seward slides",
+      "seward mini park",
+      "seward street slide"
+     ],
+     "source": "https://www.atlasobscura.com/places/seward-street-slides"
+    }
+   ]
+  }
+ ],
+ "signals": {
+  "mentions": 0.4,
+  "pageviews": 0.4,
+  "osm": 0.2
+ },
+ "corePool": 70,
+ "exclude": [
+  "California State Route 1",
+  "Interstate 280",
+  "El Camino Real",
+  "Mohandas K. Gandhi",
+  "McKesson Plaza",
+  "Walk of Game",
+  "Hunters Point Naval Shipyard",
+  "San Francisco Federal Building",
+  "Cow Palace",
+  "Candlestick Park",
+  "Kezar Stadium",
+  "Presidio of San Francisco",
+  "E Embarcadero",
+  "F Market & Wharves",
+  "555 California Street",
+  "181 Fremont Street",
+  "101 California Street",
+  "345 California Center",
+  "Four Embarcadero Center",
+  "One Rincon Hill",
+  "44 Montgomery",
+  "One Montgomery Tower",
+  "333 Bush Street",
+  "50 Fremont Center",
+  "Hyatt Regency San Francisco",
+  "Kwak",
+  "San Francisco Historic Trolley Festival",
+  "Street Artists Program of San Francisco",
+  "Torpedo Wharf",
+  "San Francisco Columbarium & Funeral Home",
+  "Fairmont San Francisco",
+  "Dining Hall",
+  "Santa Rosa",
+  "Skyline",
+  "Alma",
+  "Ohioan",
+  "King Philip",
+  "Benjamin Franklin",
+  "Observation Deck",
+  "Welcome Center",
+  "Family Farm",
+  "Field Station",
+  "Prairie Dog",
+  "Cityc",
+  "Pioneer Park",
+  "Larsen Park",
+  "Baker Beach (Clothing-Optional Area)",
+  "Rose Garden",
+  "Round House Caf\u00e9",
+  "Anglers Lodge",
+  "6 inch M1903 gun",
+  "Sun Yat-sen's statue",
+  "Yerba Buena Center for the Arts Gallery",
+  "Pier 24 Photography",
+  "Golden Gate Fortune Cookie Company",
+  "Pink Triangle Memorial",
+  "Octagon House",
+  "Farallon Islands State Game Refuge"
+ ]
+}

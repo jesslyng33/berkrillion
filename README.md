@@ -16,11 +16,10 @@ Open http://localhost:3000. No API keys are needed.
 - **Archive**: replay any past date (unranked).
 - **Bear Trap**: 2–8 players on one keyboard, a shrinking fuse, three lives each.
 
-## Optional LLM arbiter
+## Answers
 
-Answers are validated against the local dataset (`src/data/`). To also accept real
-answers that are not in it yet, copy `.env.example` to `.env.local` and set `ANTHROPIC_API_KEY` or
-`OPENAI_API_KEY`. Without a key the game is fully local.
+Answers are judged only against the local answer bank (`src/data/`): an exact name or alias counts, a typo gets a
+"Did you mean?", anything else is a miss. There is no AI judge.
 
 ## Notes
 
@@ -46,17 +45,30 @@ The category order is `DAILY_CATEGORY_ORDER` in `src/lib/daily/schedule.ts`.
 
 ```bash
 npm run prompts:status    # what goes out on which day, and what's waiting for answers
-npm run prompts:archive   # move every day up to today from upcoming/ to used/ (also runs before `npm run dev`)
+npm run prompts:archive   # move every day up to today from upcoming/ to used/ — run by hand only once the app is public
 ```
 
 Archiving never changes what any day shows; it refuses to write if it would. Run it before you
 reorder `upcoming.json`, so past days are pinned first.
 
+## Answer aliases
+
+Every answer lists the other ways players type it (`"aliases"` in its JSON line): nicknames (`pike`),
+acronyms (`vlsb`), short names (`berkeley consulting`), last names. When you add answers, add the
+aliases a rule can't know, then run:
+
+```bash
+npm run aliases          # add rule-based aliases (src/lib/aliases.ts) to every answer file
+npm run aliases:check    # list what's missing; `npm test` fails while anything is
+```
+
+See `CLAUDE.md` for the full rules.
+
 ## Layout
 
 ```
 src/
-  app/                 Next.js page and API routes (api/scores, api/validate)
+  app/                 Next.js page and API routes (api/scores)
   components/
     game/              the climb: GameArena, RevealOverlay, ClimbHud, ElevationRail, ResultsReceipt
     home/              HomeScreen, ArchiveModal
@@ -68,9 +80,10 @@ src/
     daily/             calendar.ts (Pacific dates), schedule.ts (which prompts each day)
     game/              resolver, judge, suggest, ranked (+ tests)
     leaderboard/       client.ts (browser) and server.ts (Supabase)
+    aliases.ts         alias rules
     random.ts, sound.ts
   store/               zustand game store
-scripts/               prompts.ts (status/archive), build-sources.mjs
+scripts/               prompts.ts (status/archive), aliases.ts, build-sources.mjs, lib/ (data file I/O)
 research/
   answers/             research notes per round (round1, round2, round3)
   sources/             where answers come from + link checks (`npm run sources`)

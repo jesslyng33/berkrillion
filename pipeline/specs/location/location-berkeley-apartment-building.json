@@ -1,0 +1,235 @@
+{
+  "prompt": "location-berkeley-apartment-building",
+  "category": "location",
+  "description": "Named Berkeley apartment buildings: OpenStreetMap building=apartments with a name tag (unnamed/address-only entries dropped by the pipeline), plus University housing apartment communities (housing.berkeley.edu compare-housing-options), Berkeley Student Cooperative apartments, and well-known private student complexes carried over from the existing pool. Ranked by Berkeley-corpus mentions plus OSM richness.",
+  "sources": [
+    {
+      "type": "overpass",
+      "areaRelation": 2833528,
+      "selectors": [
+        "[\"building\"=\"apartments\"][\"name\"]",
+        "[\"building\"=\"residential\"][\"name\"][\"residential\"=\"apartments\"]"
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "The Standard at Berkeley",
+          "source": "https://landmarkproperties.com/property/the-standard-at-berkeley",
+          "aliases": [
+            "the standard",
+            "standard"
+          ]
+        },
+        {
+          "name": "Panoramic Berkeley",
+          "source": "https://housing.berkeley.edu/apartments/",
+          "aliases": [
+            "panoramic",
+            "the panoramic",
+            "the nexus"
+          ]
+        },
+        {
+          "name": "Helen Diller Anchor House",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "anchor house",
+            "diller anchor house"
+          ]
+        },
+        {
+          "name": "Rochdale Apartments",
+          "source": "https://bsc.coop/housing/our-houses-apartments",
+          "aliases": [
+            "rochdale"
+          ]
+        },
+        {
+          "name": "Telegraph Commons",
+          "source": "https://www.apartments.com/telegraph-commons-berkeley-ca/5kqhz2q"
+        },
+        {
+          "name": "Garden Village",
+          "source": "https://och.berkeley.edu/housing/property/garden-village/h0tjf50",
+          "aliases": [
+            "found study southside"
+          ]
+        },
+        {
+          "name": "Varsity Berkeley",
+          "source": "https://och.berkeley.edu/housing/property/found-study-downtown-berkeley/6ll6y2t",
+          "aliases": [
+            "varsity",
+            "found study downtown"
+          ]
+        },
+        {
+          "name": "Channing-Bowditch Apartments",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "channing bowditch",
+            "channing"
+          ]
+        },
+        {
+          "name": "Martinez Commons Apartments",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "martinez commons",
+            "maximino martinez commons"
+          ]
+        },
+        {
+          "name": "Wada Apartments",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "wada"
+          ]
+        },
+        {
+          "name": "Enclave Apartments",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "enclave"
+          ]
+        },
+        {
+          "name": "Ida L. Jackson House",
+          "source": "https://gradfamilyliving.berkeley.edu/graduate-communities/ida-l-jackson-house/",
+          "aliases": [
+            "ida jackson",
+            "jackson house"
+          ]
+        },
+        {
+          "name": "Manville Apartments",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "manville"
+          ]
+        },
+        {
+          "name": "Clark Kerr Apartments",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "ck apartments"
+          ]
+        },
+        {
+          "name": "Fenwick Weavers' Village",
+          "source": "https://bsc.coop/housing/our-houses-apartments",
+          "aliases": [
+            "fenwick"
+          ]
+        },
+        {
+          "name": "Aquatic @ U",
+          "source": "https://www.zillow.com/apartments/berkeley-ca/aquatic-@-u/9NVKhf/",
+          "aliases": [
+            "aquatic",
+            "aquatic at u"
+          ]
+        },
+        {
+          "name": "Berkeley Central",
+          "source": "https://www.apartments.com/berkeley-ca/"
+        },
+        {
+          "name": "Fourth and U",
+          "source": "https://www.apartments.com/berkeley-ca/",
+          "aliases": [
+            "4th and u"
+          ]
+        },
+        {
+          "name": "The Dwight",
+          "source": "https://www.greystar.com/properties/berkeley-ca/the-dwight/floorplans"
+        },
+        {
+          "name": "xučyun ruwway",
+          "source": "https://housing.berkeley.edu/explore-housing-options/apartments/xucyun-ruwway-apartments/",
+          "aliases": [
+            "xucyun",
+            "xucyun ruwway"
+          ]
+        },
+        {
+          "name": "Acton Courtyard",
+          "source": "https://www.apartments.com/acton-courtyard-berkeley-ca/z88ywfx/",
+          "aliases": [
+            "acton"
+          ]
+        },
+        {
+          "name": "Parker Apartments",
+          "source": "https://www.apartmentlist.com/ca/berkeley/parker--2",
+          "aliases": [
+            "parker",
+            "parker cal"
+          ]
+        },
+        {
+          "name": "Aquatic Fourth Street",
+          "source": "https://www.zillow.com/apartments/berkeley-ca/aquatic-fourth-street/CjhJDS",
+          "aliases": [
+            "aquatic fourth"
+          ]
+        },
+        {
+          "name": "Northside Apartments",
+          "source": "https://bsc.coop/housing/our-houses-apartments",
+          "aliases": [
+            "northside"
+          ]
+        },
+        {
+          "name": "Intersection Apartments",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "intersection"
+          ]
+        },
+        {
+          "name": "New Sequoia Apartments",
+          "source": "https://en.wikipedia.org/wiki/University_of_California,_Berkeley_student_housing",
+          "aliases": [
+            "sequoia",
+            "new sequoia"
+          ]
+        },
+        {
+          "name": "University Village",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "uvillage",
+            "u village"
+          ]
+        },
+        {
+          "name": "Heumann House",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/"
+        },
+        {
+          "name": "The Durant",
+          "source": "https://www.apartments.com/the-durant-berkeley-ca/"
+        },
+        {
+          "name": "Gaia Building",
+          "source": "https://en.wikipedia.org/wiki/Gaia_Building",
+          "aliases": [
+            "gaia"
+          ],
+          "wikipedia": "Gaia Building"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 0.75,
+    "osm": 0.25
+  },
+  "corePool": 30,
+  "exclude": []
+}

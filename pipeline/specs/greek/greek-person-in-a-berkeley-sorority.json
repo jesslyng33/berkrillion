@@ -1,0 +1,97 @@
+{
+  "prompt": "greek-person-in-a-berkeley-sorority",
+  "category": "greek",
+  "description": "Members and officers of Berkeley sororities. Names (and listed roles) only, from each organization's OWN public website, read with Firecrawl (site map → roster pages → JSON extraction of name and role). No emails, photos, handles, LinkedIn, majors, years or third-party sites. Tiered by role: president → Schooler, other officers → Rare, members → Deep Cut.",
+  "sources": [
+    {
+      "type": "roster",
+      "org": "Kappa Kappa Gamma",
+      "site": "https://berkeley.kappa.org/"
+    },
+    {
+      "type": "roster",
+      "org": "Kappa Alpha Theta",
+      "site": "https://ucberkeley.kappaalphatheta.org/"
+    },
+    {
+      "type": "roster",
+      "org": "Pi Beta Phi",
+      "site": "https://berkeley.pibetaphi.org/"
+    },
+    {
+      "type": "roster",
+      "org": "Delta Gamma",
+      "site": "https://www.berkeleydeltagamma.org/"
+    },
+    {
+      "type": "roster",
+      "org": "Alpha Phi",
+      "site": "https://www.berkeleyalphaphi.com/"
+    },
+    {
+      "type": "roster",
+      "org": "Delta Delta Delta",
+      "site": "https://berkeley.tridelta.org/"
+    },
+    {
+      "type": "roster",
+      "org": "Chi Omega",
+      "site": "https://berkeley.chiomega.com/"
+    },
+    {
+      "type": "roster",
+      "org": "Alpha Chi Omega",
+      "site": "https://www.axoberkeley.com/"
+    },
+    {
+      "type": "roster",
+      "org": "Gamma Phi Beta",
+      "site": "https://calgammaphi.org/"
+    },
+    {
+      "type": "roster",
+      "org": "Alpha Delta Pi",
+      "site": "https://adpiucb.com/"
+    },
+    {
+      "type": "roster",
+      "org": "Sigma Kappa",
+      "site": "http://berkeley.sigmakappa.org/"
+    },
+    {
+      "type": "roster",
+      "org": "Sigma Psi Zeta",
+      "site": "https://syz.berkeley.edu/"
+    },
+    {
+      "type": "roster",
+      "org": "Phi Sigma Rho",
+      "site": "https://berkeley.phisigmarho.org/"
+    },
+    {
+      "type": "roster",
+      "org": "Delta Sigma Theta",
+      "site": "https://www.caldeltasigma.com/"
+    },
+    {
+      "type": "roster",
+      "org": "Sigma Omicron Pi",
+      "site": "https://sopi.studentorg.berkeley.edu/"
+    },
+    {
+      "type": "roster",
+      "org": "Kappa Gamma Delta",
+      "site": "https://www.calkgd.com/"
+    },
+    {
+      "type": "roster",
+      "org": "Alpha Delta Chi",
+      "site": "https://www.adxbeta.com/"
+    }
+  ],
+  "signals": {
+    "mentions": 1.0
+  },
+  "corePool": 30,
+  "roleTiers": true
+}

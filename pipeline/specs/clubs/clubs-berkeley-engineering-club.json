@@ -1,0 +1,412 @@
+{
+  "prompt": "clubs-berkeley-engineering-club",
+  "category": "clubs",
+  "description": "UC Berkeley engineering student clubs and teams from the College of Engineering's public Teams and Organizations page (academic and professional, competition teams, design/make/hack, honor societies, project teams, outreach, ASUC service orgs, graduate orgs). Club names only, never members. Ranked by Berkeley-corpus mentions. Curated pool: the build only adds new answers and keeps the curated tiers (retier: false).",
+  "sources": [
+    {
+      "type": "page",
+      "url": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/",
+      "raw": true,
+      "itemPattern": "<li><a href=\"[^\"]+\">([^<]{4,90})</a>"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=1",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=2",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=3",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=4",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=5",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=6",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=7",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=8",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=9",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=10",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=11",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=12",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=13",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=14",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=15",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=16",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=17",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=18",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=19",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=20",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=21",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=22",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=23",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=24",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=25",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=26",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=27",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=28",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=29",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=30",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=31",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=32",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=33",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=34",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=35",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=36",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=37",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=38",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=39",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=40",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=41",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=42",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=43",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=44",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=45",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=46",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=47",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:engineer|robotic|rocket|solar|formula|IEEE|ASME|AIChE|\\bSWE\\b|\\bSHPE\\b|\\bNSBE\\b|\\bSASE\\b|\\bAIAA\\b|\\bASCE\\b|\\bSAE\\b|electric vehicle|motorsport|space|satellite|\\bBEARS\\b|\\bTBP\\b|Tau Beta Pi|Eta Kappa Nu|Chi Epsilon|build|aerospace|drone|\\bMEMS\\b))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:engineering)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Berkeley Formula Racing (Formula SAE)",
+          "aliases": [
+            "fsae",
+            "formula sae",
+            "berkeley formula racing",
+            "cal fsae"
+          ],
+          "source": "https://fsae.studentorg.berkeley.edu/about"
+        },
+        {
+          "name": "Engineers Without Borders",
+          "aliases": [
+            "ewb",
+            "ewb berkeley",
+            "engineers without borders at berkeley"
+          ],
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/",
+          "wikipedia": "Engineers Without Borders (United States)"
+        },
+        {
+          "name": "American Society of Mechanical Engineers",
+          "aliases": [
+            "asme berkeley",
+            "asme at berkeley"
+          ],
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/",
+          "wikipedia": "American Society of Mechanical Engineers"
+        },
+        {
+          "name": "AIAA Design/Build/Fly",
+          "aliases": [
+            "design build fly",
+            "aiaa dbf",
+            "berkeley dbf"
+          ],
+          "source": "https://berkeleydbf.wordpress.com/"
+        },
+        {
+          "name": "Association of Women in EE&CS",
+          "aliases": [
+            "awe berkeley",
+            "association of women in eecs"
+          ],
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Bioprinting@Berkeley",
+          "aliases": [
+            "bioprinting at berkeley"
+          ],
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "AREMA at Berkeley",
+          "aliases": [
+            "arema berkeley",
+            "american railway engineering and maintenance-of-way association at berkeley"
+          ],
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Biofuels Technology Club",
+          "aliases": [
+            "biofuels club"
+          ],
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        },
+        {
+          "name": "Sustainable Housing at California",
+          "aliases": [
+            "sustainable housing at cal"
+          ],
+          "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/"
+        }
+      ]
+    },
+    {
+      "type": "sitemap",
+      "url": "https://berkeleygoggles.org/sitemap.xml",
+      "urlPattern": "^https://berkeleygoggles\\.org/clubs/",
+      "namePattern": "<title>([^<]+)</title>",
+      "stripFromName": " — UC Berkeley Club \\| Berkeley Goggles$",
+      "aliasesPattern": "\\\\\"tags\\\\\":(\\[[^\\]]*\\])",
+      "filterPattern": "\\\\\"filters\\\\\":(\\[[^\\]]*\\])",
+      "include": [
+        "Engineering"
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 1
+  },
+  "corePool": 40,
+  "exclude": [
+    "Air Bears - Skydiving Club at Berkeley",
+    "American Railway Engineering and Maintenance-of-Way Association at Berkeley",
+    "Aro/Ace Space at Berkeley",
+    "BUILD Literacy Program",
+    "Bears for Birds - Audubon at Berkeley",
+    "Bears for Israel",
+    "Black Engineering and Science Students Association",
+    "Blueprint, Technology for Nonprofits",
+    "Engineers Without Borders at Berkeley",
+    "Financial Engineering Students Association",
+    "Formula SAE (Society of Automotive Engineers)",
+    "Institute of Transportation Engineers at UC Berkeley",
+    "Keebs at Berkeley",
+    "PhotoCubs",
+    "Product Space",
+    "Queers in Computer Science and Engineering",
+    "Rocket League at Berkeley",
+    "Women in Computer Science and Electrical Engineering"
+  ],
+  "retier": false
+}

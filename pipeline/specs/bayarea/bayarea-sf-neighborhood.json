@@ -1,0 +1,632 @@
+{
+  "prompt": "bayarea-sf-neighborhood",
+  "category": "bayarea",
+  "description": "San Francisco neighborhoods, curated against Wikipedia's 'List of neighborhoods in San Francisco' and 'Neighborhoods in San Francisco' category (the category was not used as a live source because its article titles carry a ', San Francisco' suffix that the pipeline cannot map to common names; OSM Overpass was unreachable at write time). Ranked by Berkeley-corpus mentions and Wikipedia pageviews.",
+  "sources": [
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "The Mission",
+          "aliases": [
+            "mission district",
+            "the mission district"
+          ],
+          "wikipedia": "Mission District, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "The Castro",
+          "aliases": [
+            "castro district"
+          ],
+          "wikipedia": "Castro District, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Haight-Ashbury",
+          "aliases": [
+            "the haight",
+            "haight"
+          ],
+          "wikipedia": "Haight-Ashbury",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Chinatown",
+          "aliases": [
+            "china town"
+          ],
+          "wikipedia": "Chinatown, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "North Beach",
+          "wikipedia": "North Beach, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "South of Market",
+          "aliases": [
+            "soma"
+          ],
+          "wikipedia": "South of Market, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "The Marina",
+          "aliases": [
+            "marina district"
+          ],
+          "wikipedia": "Marina District, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Fisherman's Wharf",
+          "aliases": [
+            "fishermans wharf"
+          ],
+          "wikipedia": "Fisherman's Wharf, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Union Square",
+          "wikipedia": "Union Square, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "The Tenderloin",
+          "aliases": [
+            "the tl",
+            "tl"
+          ],
+          "wikipedia": "Tenderloin, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Treasure Island",
+          "aliases": [
+            "ti"
+          ],
+          "wikipedia": "Treasure Island, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Nob Hill",
+          "wikipedia": "Nob Hill, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Russian Hill",
+          "wikipedia": "Russian Hill, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Pacific Heights",
+          "aliases": [
+            "pac heights"
+          ],
+          "wikipedia": "Pacific Heights, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Hayes Valley",
+          "wikipedia": "Hayes Valley, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Japantown",
+          "aliases": [
+            "j-town",
+            "nihonmachi"
+          ],
+          "wikipedia": "Japantown, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Financial District",
+          "aliases": [
+            "fidi",
+            "fi di"
+          ],
+          "wikipedia": "Financial District, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Noe Valley",
+          "wikipedia": "Noe Valley, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "The Richmond",
+          "aliases": [
+            "richmond district",
+            "inner richmond",
+            "outer richmond",
+            "the avenues"
+          ],
+          "wikipedia": "Richmond District, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "The Sunset",
+          "aliases": [
+            "sunset district",
+            "outer sunset",
+            "inner sunset"
+          ],
+          "wikipedia": "Sunset District, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Dogpatch",
+          "wikipedia": "Dogpatch, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Potrero Hill",
+          "aliases": [
+            "potrero"
+          ],
+          "wikipedia": "Potrero Hill",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Bernal Heights",
+          "aliases": [
+            "bernal"
+          ],
+          "wikipedia": "Bernal Heights, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Cole Valley",
+          "wikipedia": "Cole Valley, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Mission Bay",
+          "wikipedia": "Mission Bay, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "The Embarcadero",
+          "wikipedia": "The Embarcadero (San Francisco)",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Lower Haight",
+          "wikipedia": "Lower Haight, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Cow Hollow",
+          "wikipedia": "Cow Hollow, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "The Presidio",
+          "wikipedia": "Presidio of San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Twin Peaks",
+          "wikipedia": "Twin Peaks (San Francisco)",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Western Addition",
+          "aliases": [
+            "the fillmore",
+            "fillmore",
+            "fillmore district"
+          ],
+          "wikipedia": "Western Addition, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Telegraph Hill",
+          "wikipedia": "Telegraph Hill, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Duboce Triangle",
+          "wikipedia": "Duboce Triangle, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Bayview",
+          "aliases": [
+            "bayview-hunters point",
+            "bvhp"
+          ],
+          "wikipedia": "Bayview, San Francisco, California",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Hunters Point",
+          "aliases": [
+            "hunter's point"
+          ],
+          "wikipedia": "Hunters Point, San Francisco, California",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Excelsior",
+          "wikipedia": "Excelsior District, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Glen Park",
+          "wikipedia": "Glen Park, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "West Portal",
+          "wikipedia": "West Portal, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Sea Cliff",
+          "aliases": [
+            "seacliff"
+          ],
+          "wikipedia": "Sea Cliff, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Presidio Heights",
+          "wikipedia": "Presidio Heights, San Francisco, California",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Laurel Heights",
+          "aliases": [
+            "laurel village"
+          ],
+          "wikipedia": "Laurel Heights, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Alamo Square",
+          "wikipedia": "Alamo Square, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "NoPa",
+          "aliases": [
+            "north of the panhandle",
+            "north panhandle"
+          ],
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Lower Pacific Heights",
+          "aliases": [
+            "lower pac heights"
+          ],
+          "wikipedia": "Lower Pacific Heights, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Visitacion Valley",
+          "aliases": [
+            "vis valley"
+          ],
+          "wikipedia": "Visitacion Valley, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Diamond Heights",
+          "wikipedia": "Diamond Heights, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Rincon Hill",
+          "wikipedia": "Rincon Hill, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "South Beach",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Civic Center",
+          "wikipedia": "Civic Center, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Jackson Square",
+          "wikipedia": "Jackson Square, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Mid-Market",
+          "wikipedia": "Mid-Market, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Polk Gulch",
+          "aliases": [
+            "polk street",
+            "lower polk"
+          ],
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Eureka Valley",
+          "wikipedia": "Eureka Valley, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Portola",
+          "wikipedia": "Portola, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Parkside",
+          "wikipedia": "Parkside, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Forest Hill",
+          "wikipedia": "Forest Hill, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Ingleside",
+          "wikipedia": "Ingleside, San Francisco, California",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Oceanview",
+          "aliases": [
+            "ocean view"
+          ],
+          "wikipedia": "Oceanview, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Crocker-Amazon",
+          "wikipedia": "Crocker-Amazon, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Miraloma Park",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Saint Francis Wood",
+          "aliases": [
+            "st francis wood",
+            "st. francis wood"
+          ],
+          "wikipedia": "St. Francis Wood, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Cathedral Hill",
+          "wikipedia": "Cathedral Hill, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Anza Vista",
+          "wikipedia": "Anza Vista, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Lone Mountain",
+          "wikipedia": "Lone Mountain",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Corona Heights",
+          "wikipedia": "Corona Heights, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Golden Gate Heights",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Silver Terrace",
+          "wikipedia": "Silver Terrace, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Parkmerced",
+          "aliases": [
+            "park merced"
+          ],
+          "wikipedia": "Parkmerced, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Sunnyside",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Dolores Heights",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Clarendon Heights",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "India Basin",
+          "wikipedia": "India Basin, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Little Hollywood",
+          "wikipedia": "Little Hollywood, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Inner Sunset",
+          "aliases": [
+            "inner sunset district"
+          ],
+          "wikipedia": "Inner Sunset",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Outer Sunset",
+          "wikipedia": "Outer Sunset, San Francisco, California",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Inner Richmond",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Outer Richmond",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Outer Mission",
+          "wikipedia": "Outer Mission, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Fillmore",
+          "aliases": [
+            "the fillmore",
+            "fillmore district"
+          ],
+          "wikipedia": "Fillmore District, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Mount Davidson",
+          "aliases": [
+            "mt davidson"
+          ],
+          "wikipedia": "Mount Davidson",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Yerba Buena Island",
+          "aliases": [
+            "yerba buena"
+          ],
+          "wikipedia": "Yerba Buena Island",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "South Park",
+          "wikipedia": "South Park, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Manilatown",
+          "wikipedia": "Manilatown, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Mission Dolores",
+          "wikipedia": "Mission Dolores, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Ingleside Terraces",
+          "wikipedia": "Ingleside Terraces, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Westwood Park",
+          "wikipedia": "Westwood Park, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Balboa Terrace",
+          "wikipedia": "Balboa Terrace, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Merced Manor",
+          "wikipedia": "Merced Manor, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Forest Knolls",
+          "wikipedia": "Forest Knolls, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Lakeshore",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Sunnydale",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Lake Merced",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Mission Terrace",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Bayview-Hunters Point",
+          "aliases": [
+            "bayview hunters point"
+          ],
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Transgender District",
+          "aliases": [
+            "tenderloin trans district"
+          ],
+          "wikipedia": "The Transgender District",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Upper Fillmore",
+          "wikipedia": "Upper Fillmore",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Presidio Terrace",
+          "wikipedia": "Presidio Terrace",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Westwood Highlands",
+          "wikipedia": "Westwood Highlands, San Francisco",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Ashbury Heights",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Midtown Terrace",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Sherwood Forest",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Monterey Heights",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        },
+        {
+          "name": "Lakeside",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_San_Francisco"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 0.5,
+    "pageviews": 0.5
+  },
+  "corePool": 45,
+  "exclude": []
+}

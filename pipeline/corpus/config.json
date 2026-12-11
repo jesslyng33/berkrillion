@@ -1,0 +1,6 @@
+{
+  "_about": "Berkeley text corpus for the `mentions` signal. Only article/post text and a date are stored (never usernames), under pipeline/.cache/corpus/. Raise the limits to grow the corpus; reruns only fetch what's new.",
+  "dailycal": { "maxArticles": 2500 },
+  "berkeleyside": { "maxArticles": 2500 },
+  "reddit": { "subreddit": "berkeley", "since": "2024-09-01", "maxPosts": 40000, "maxComments": 80000 }
+}

@@ -1,0 +1,100 @@
+{
+  "prompt": "people-cal-basketball-player",
+  "category": "people",
+  "description": "Everyone Wikidata lists as a member of California Golden Bears men's basketball (Q5020508) or women's basketball (Q5020513). Ranked by English Wikipedia pageviews and Berkeley-corpus mentions.",
+  "sources": [
+    {
+      "type": "wikidata",
+      "query": "SELECT ?item ?itemLabel ?article ?alias WHERE { VALUES ?team { wd:Q5020508 wd:Q5020513 } ?item wdt:P54 ?team . OPTIONAL { ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . } OPTIONAL { ?item skos:altLabel ?alias . FILTER(LANG(?alias) = \"en\") } SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Jason Kidd",
+          "wikipedia": "Jason_Kidd",
+          "source": "https://en.wikipedia.org/wiki/Jason_Kidd"
+        },
+        {
+          "name": "Jaylen Brown",
+          "wikipedia": "Jaylen_Brown",
+          "source": "https://en.wikipedia.org/wiki/Jaylen_Brown"
+        },
+        {
+          "name": "Talia Caldwell",
+          "wikipedia": "Talia_Caldwell",
+          "source": "https://en.wikipedia.org/wiki/Talia_Caldwell"
+        },
+        {
+          "name": "Michelle Onyiah",
+          "wikipedia": "Michelle_Onyiah",
+          "source": "https://en.wikipedia.org/wiki/Michelle_Onyiah"
+        },
+        {
+          "name": "Francisco Elson",
+          "wikipedia": "Francisco_Elson",
+          "source": "https://en.wikipedia.org/wiki/Francisco_Elson"
+        },
+        {
+          "name": "Colleen Galloway",
+          "wikipedia": "Colleen_Galloway",
+          "source": "https://en.wikipedia.org/wiki/Colleen_Galloway"
+        },
+        {
+          "name": "Kianna Smith",
+          "wikipedia": "Kianna_Smith",
+          "source": "https://en.wikipedia.org/wiki/Kianna_Smith"
+        },
+        {
+          "name": "Lulu Twidale",
+          "wikipedia": "Lulu_Twidale",
+          "source": "https://en.wikipedia.org/wiki/Lulu_Twidale"
+        },
+        {
+          "name": "Bob Herwig",
+          "wikipedia": "Bob_Herwig",
+          "source": "https://en.wikipedia.org/wiki/Bob_Herwig"
+        },
+        {
+          "name": "George Dixon",
+          "wikipedia": "George_Dixon",
+          "source": "https://en.wikipedia.org/wiki/George_Dixon"
+        },
+        {
+          "name": "Vern Corbin",
+          "wikipedia": "Vern_Corbin",
+          "source": "https://en.wikipedia.org/wiki/Vern_Corbin"
+        },
+        {
+          "name": "Trisha Stafford-Odom",
+          "wikipedia": "Trisha_Stafford-Odom",
+          "source": "https://en.wikipedia.org/wiki/Trisha_Stafford-Odom"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "pageviews": 0.55,
+    "sitelinks": 0.3,
+    "mentions": 0.15
+  },
+  "corePool": 50,
+  "retier": true,
+  "relevance": [
+    "University of California, Berkeley",
+    "California Golden Bears",
+    "California Golden Bears football",
+    "California Golden Bears men's basketball",
+    "California Golden Bears women's basketball",
+    "Haas School of Business",
+    "UC Berkeley School of Law",
+    "UC Berkeley College of Engineering",
+    "Berkeley, California"
+  ],
+  "mentionContext": [
+    "basketball",
+    "nba",
+    "wnba"
+  ],
+  "demoteUnseen": true
+}

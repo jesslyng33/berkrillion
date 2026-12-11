@@ -1,0 +1,571 @@
+{
+  "prompt": "clubs-berkeley-business-club",
+  "category": "clubs",
+  "description": "Business-oriented UC Berkeley student clubs: the Haas-sponsored student organizations (HSOs) listed on Haas's undergraduate Student Government & Organizations page, plus well-known campus business, finance, consulting, marketing and entrepreneurship clubs the Haas page omits, each sourced to a public page. Club names only, never members. Ranked by Berkeley-corpus mentions. Curated pool (sources mostly confirm the existing list): the build only adds new answers and keeps the curated tiers (retier: false). Business fraternities (AKPsi, PBL, BAP, AEZ, Phi Gamma Nu) count as business clubs (owner, 2026-12-10).",
+  "sources": [
+    {
+      "type": "page",
+      "url": "https://haas.berkeley.edu/undergrad/student-experience/student-government-organizations/",
+      "itemPattern": "^(180 Degrees Consulting|Berkeley Women in Business|Core Consulting Group|Diversity and Inclusion in Real Estate|Entrepreneurs at Berkeley|Haas Undergrad Black Business Association|ImagiCal|Latin Business Student Association|Middle Eastern Business Association|Muslims of Haas|Partnership for Pre-Professional Pilipinxs|Pride Business Association|Roots Consulting|The Berkeley Forum)$"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=1",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=2",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=3",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=4",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=5",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=6",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=7",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=8",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=9",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=10",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=11",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=12",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=13",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=14",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=15",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=16",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=17",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=18",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=19",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=20",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=21",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=22",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=23",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=24",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=25",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=26",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=27",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=28",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=29",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=30",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=31",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=32",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=33",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=34",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=35",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=36",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=37",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=38",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=39",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=40",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=41",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=42",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=43",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=44",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=45",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=46",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=47",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:business|financ|invest|marketing|entrepreneur|trading|real estate|accounting|\\bhaas\\b|commerce|consult|venture|startup|economics|\\bfintech|private equity|asset management))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:business|finance|investment|marketing|entrepreneur|real estate|accounting|trading)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Berkeley Consulting",
+          "source": "https://bc.studentorg.berkeley.edu/",
+          "aliases": [
+            "bc",
+            "berkeley consulting group"
+          ],
+          "website": "https://bc.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "The Berkeley Group",
+          "source": "https://theberkeleygroup.org/",
+          "aliases": [
+            "tbg"
+          ],
+          "website": "https://theberkeleygroup.org/"
+        },
+        {
+          "name": "Alpha Kappa Psi",
+          "source": "https://poetsandquantsforundergrads.com/students/educational-professional-social-influences-of-a-business-frat/",
+          "aliases": [
+            "akpsi",
+            "akp",
+            "alpha kappa psi berkeley"
+          ]
+        },
+        {
+          "name": "Traders at Berkeley",
+          "source": "https://traders.studentorg.berkeley.edu/",
+          "aliases": [
+            "tab",
+            "traders"
+          ],
+          "website": "https://traders.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Haas Business School Association",
+          "source": "https://haas.berkeley.edu/undergrad/student-experience/student-government-organizations/",
+          "aliases": [
+            "hbsa"
+          ],
+          "website": "https://www.berkeleyhbsa.org/"
+        },
+        {
+          "name": "Valley Consulting Group",
+          "source": "https://vcg.studentorg.berkeley.edu/",
+          "aliases": [
+            "vcg",
+            "valley consulting"
+          ],
+          "website": "https://vcg.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Berkeley Investment Group",
+          "source": "https://peace.studentorg.berkeley.edu/2016/02/01/berkeley-investment-group/",
+          "aliases": [
+            "big"
+          ]
+        },
+        {
+          "name": "Undergraduate Marketing Association",
+          "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-undergraduate-marketing-association/",
+          "aliases": [
+            "uma",
+            "undergrad marketing association"
+          ],
+          "website": "https://www.umaberkeley.com/"
+        },
+        {
+          "name": "Berkeley Business Society",
+          "source": "https://peace.studentorg.berkeley.edu/?p=679",
+          "aliases": [
+            "bbs"
+          ],
+          "website": "https://www.berkeleybusinesssociety.com"
+        },
+        {
+          "name": "Phi Beta Lambda",
+          "source": "https://pbl.studentorg.berkeley.edu/committees",
+          "aliases": [
+            "pbl"
+          ],
+          "website": "https://pbl.studentorg.berkeley.edu"
+        },
+        {
+          "name": "Business Careers in Entertainment Club",
+          "source": "https://haas.berkeley.edu/undergrad/student-experience/student-government-organizations/",
+          "aliases": [
+            "bcec",
+            "berkeley careers in entertainment club"
+          ],
+          "website": "https://www.calbcec.com/"
+        },
+        {
+          "name": "Women on Wall Street at Berkeley",
+          "source": "https://haas.berkeley.edu/undergrad/community/blog/posts/inclusivity-is-in-women-on-wall-street-at-berkeley-redefines-excellence/",
+          "aliases": [
+            "wow",
+            "women on wall street"
+          ]
+        },
+        {
+          "name": "Net Impact Berkeley",
+          "source": "https://umbrex.com/resources/directory-of-consulting-clubs/net-impact-berkeley/",
+          "aliases": [
+            "nib",
+            "net impact"
+          ],
+          "website": "https://nib.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Voyager Consulting",
+          "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-voyager-consulting/",
+          "aliases": [
+            "voyager"
+          ],
+          "website": "https://www.voyagerconsulting.org/"
+        },
+        {
+          "name": "TAMID Group",
+          "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-tamid-group/",
+          "aliases": [
+            "tamid"
+          ],
+          "website": "https://www.ucbtamid.com/"
+        },
+        {
+          "name": "Free Ventures",
+          "source": "https://begin.berkeley.edu/resources/free-ventures",
+          "website": "https://www.freeventures.org/"
+        },
+        {
+          "name": "Berkeley Entrepreneurs Association",
+          "source": "https://bea.berkeley.edu/about/",
+          "aliases": [
+            "bea"
+          ]
+        },
+        {
+          "name": "Haas Consulting Club",
+          "source": "https://umbrex.com/resources/directory-of-consulting-clubs/uc-berkeley-haas-consulting-club/",
+          "aliases": [
+            "hcc"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "pins": true,
+      "items": [
+        {
+          "name": "Delta Consulting",
+          "tier": "Deep Cut"
+        },
+        {
+          "name": "Capital Investments at Berkeley",
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "id": "business-frats",
+      "items": [
+        {
+          "name": "Alpha Kappa Psi",
+          "aliases": [
+            "akpsi",
+            "ak psi",
+            "akψ",
+            "alpha kappa psi berkeley",
+            "cal akpsi",
+            "akp",
+            "akpsi berkeley"
+          ],
+          "source": "https://www.facebook.com/ucberkeleyakpsi/",
+          "tier": "Plankton"
+        },
+        {
+          "name": "Beta Alpha Psi",
+          "aliases": [
+            "bap",
+            "beta alpha psi berkeley",
+            "berkeley bap"
+          ],
+          "source": "https://www.berkeleybap.org/",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Alpha Epsilon Zeta",
+          "aliases": [
+            "aez",
+            "alpha epsilon zeta berkeley"
+          ],
+          "source": "https://www.aezberkeley.org"
+        },
+        {
+          "name": "Phi Beta Lambda",
+          "aliases": [
+            "berkeley pbl",
+            "fbla",
+            "future business leaders of america",
+            "pbl",
+            "phi beta lambda berkeley"
+          ],
+          "source": "https://pbl.berkeley.edu"
+        },
+        {
+          "name": "Phi Gamma Nu",
+          "aliases": [
+            "pgn",
+            "pgnu",
+            "phi gamma nu berkeley"
+          ],
+          "source": "https://callink.berkeley.edu/organization/phigammanu"
+        }
+      ]
+    },
+    {
+      "type": "sitemap",
+      "url": "https://berkeleygoggles.org/sitemap.xml",
+      "urlPattern": "^https://berkeleygoggles\\.org/clubs/",
+      "namePattern": "<title>([^<]+)</title>",
+      "stripFromName": " — UC Berkeley Club \\| Berkeley Goggles$",
+      "aliasesPattern": "\\\\\"tags\\\\\":(\\[[^\\]]*\\])",
+      "filterPattern": "\\\\\"filters\\\\\":(\\[[^\\]]*\\])",
+      "include": [
+        "Finance",
+        "Professional Fraternities",
+        "Haas Student Orgs (HBSA)",
+        "Business",
+        "Professional",
+        "Sales",
+        "Consulting"
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 1
+  },
+  "corePool": 35,
+  "exclude": [
+    "180 Degrees Consulting at Berkeley",
+    "ABA",
+    "Behavioral Economics Association at Berkeley",
+    "Berkeley Careers in Entertainment Club",
+    "Berkeley Environmental Economics and Policy Students",
+    "Chris Kindness Club",
+    "Consult Your Community (CYC) at Berkeley",
+    "Delta Kappa Alpha",
+    "Entrepreneurs @ Berkeley",
+    "Food, Equity, Entrepreneurship, & Development",
+    "Future Business Leaders of America-Phi Beta Lambda, Inc.",
+    "Global Research and Consulting Group at Berkeley",
+    "Graduate Economics Association",
+    "Graduate Students in Agricultural Economics",
+    "Haas Christian Fellowship",
+    "Haas Undergraduate Black Business Association",
+    "Hack the Bay",
+    "IDEA Factory",
+    "Latinx Business Student Association",
+    "Next Generation Consulting at Berkeley",
+    "Phalanx: Pre-Medical Consulting",
+    "Pokemon Club at Berkeley",
+    "Startup Law Initiative",
+    "The Beauty Hub at Berkeley",
+    "Undergraduate Economics Association",
+    "Undergraduate Women in Economics at Berkeley",
+    "Underrepresented Minorities in Economics",
+    "Venture Strategy Solutions Consulting",
+    "Vertical Takeoff or Landing at Berkeley",
+    "YEP @ Berkeley"
+  ],
+  "retier": false
+}

@@ -1,0 +1,21 @@
+{
+  "prompt": "location-berkeley-store",
+  "category": "location",
+  "description": "Every named retail shop OpenStreetMap has in the City of Berkeley (relation 2833528): books, records, clothing, bikes, outdoor, gifts, pharmacies and more. Food shops have their own prompts. Existing curated answers keep their tiers.",
+  "sources": [
+    {
+      "type": "overpass",
+      "areaRelation": 2833528,
+      "selectors": [
+        "[\"shop\"~\"^(clothes|books|gift|music|bicycle|department_store|variety_store|mall|outdoor|sports|electronics|stationery|second_hand|shoes|jewelry|toys|hardware|doityourself|art|craft|furniture|cosmetics|beauty|optician|mobile_phone|computer|garden_centre|pet|video_games|games|hobby|houseware|interior_decoration|charity|boutique|fabric|frame|kitchen|records|anime|comics|tobacco|florist|newsagent|pharmacy|chemist|bag|camera|copyshop|photo|tea|wine|herbalist|erotic|musical_instrument|paint|party|perfumery|trade)$\"][\"name\"]",
+        "[\"shop\"=\"mall\"][\"name\"]"
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 0.7,
+    "osm": 0.3
+  },
+  "corePool": 60,
+  "exclude": []
+}

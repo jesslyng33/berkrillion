@@ -1,0 +1,142 @@
+{
+  "prompt": "people-berkeley-cal-athlete",
+  "category": "people",
+  "description": "Athletes Wikidata lists as members of any California Golden Bears team (football, basketball, baseball, soccer, golf, tennis, water polo, etc.), plus UC Berkeley alumni with athlete occupations (swimmer, rower, track athlete, etc.). Public figures with English Wikipedia articles only. Ranked by pageviews and Berkeley-corpus mentions.",
+  "sources": [
+    {
+      "type": "wikidata",
+      "query": "SELECT DISTINCT ?item ?itemLabel ?article ?alias WHERE { { VALUES ?team { wd:Q2918860 wd:Q3650742 wd:Q5020507 wd:Q5020508 wd:Q5020510 wd:Q5020511 wd:Q5020512 wd:Q5020513 wd:Q19863791 wd:Q57339633 wd:Q107876954 wd:Q107878307 wd:Q107878914 wd:Q107879257 wd:Q107880294 wd:Q107881641 wd:Q107881995 wd:Q107882253 wd:Q107882264 wd:Q131605610 wd:Q137994548 } ?item wdt:P54 ?team . } UNION { ?item wdt:P69 wd:Q168756 . ?item wdt:P106 ?occ . VALUES ?occ { wd:Q2066131 wd:Q3665646 wd:Q937857 wd:Q10871364 wd:Q10843402 wd:Q11513337 wd:Q19204627 wd:Q3382533 wd:Q3665646 wd:Q10833314 wd:Q13141064 wd:Q11338576 wd:Q12840545 wd:Q13382576 wd:Q12299841 } } ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . OPTIONAL { ?item skos:altLabel ?alias . FILTER(LANG(?alias) = \"en\") } SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Jason Kidd",
+          "source": "https://en.wikipedia.org/wiki/Jason_Kidd"
+        },
+        {
+          "name": "Jaylen Brown",
+          "source": "https://en.wikipedia.org/wiki/Jaylen_Brown"
+        },
+        {
+          "name": "Abbey Weitzeil",
+          "source": "https://en.wikipedia.org/wiki/Abbey_Weitzeil"
+        },
+        {
+          "name": "Mykolas Alekna",
+          "source": "https://en.wikipedia.org/wiki/Mykolas_Alekna"
+        },
+        {
+          "name": "Lily Zhang",
+          "source": "https://en.wikipedia.org/wiki/Lily_Zhang"
+        },
+        {
+          "name": "Byeong Hun An",
+          "source": "https://en.wikipedia.org/wiki/Byeong_Hun_An"
+        },
+        {
+          "name": "Ashtyn Davis",
+          "source": "https://en.wikipedia.org/wiki/Ashtyn_Davis"
+        },
+        {
+          "name": "Jonny Moseley",
+          "source": "https://en.wikipedia.org/wiki/Jonny_Moseley"
+        },
+        {
+          "name": "Leamon King",
+          "source": "https://en.wikipedia.org/wiki/Leamon_King"
+        },
+        {
+          "name": "Don Bowden",
+          "source": "https://en.wikipedia.org/wiki/Don_Bowden"
+        },
+        {
+          "name": "Bengt Baron",
+          "source": "https://en.wikipedia.org/wiki/Bengt_Baron"
+        },
+        {
+          "name": "Erin Cafaro",
+          "source": "https://en.wikipedia.org/wiki/Erin_Cafaro"
+        },
+        {
+          "name": "Bob Herwig",
+          "source": "https://en.wikipedia.org/wiki/Bob_Herwig"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "pageviews": 0.55,
+    "sitelinks": 0.3,
+    "mentions": 0.15
+  },
+  "corePool": 70,
+  "exclude": [
+    "Tosh Lupoi",
+    "Herman Edwards",
+    "Dennis Gates",
+    "Cuonzo Martin",
+    "Jerod Haase",
+    "John Ralston",
+    "Larry Stefanki",
+    "Ron English",
+    "Rod Gilmore",
+    "Vincent Rivera",
+    "John Tuggle",
+    "John Garamendi",
+    "Tom Bates",
+    "Farhan Zaidi",
+    "Larry Baer",
+    "Yoky Matsuoka",
+    "Marian Diamond",
+    "Paul E. Jacobs",
+    "Bruce Fein",
+    "Sam Singer",
+    "Jack Mackenroth",
+    "Mike White",
+    "Charles Johnson",
+    "Michael Stewart",
+    "Michael Russell",
+    "Daniel Scott",
+    "Eric Stevens",
+    "CHENG Camille Lily Mei",
+    "Jonathan Brady"
+  ],
+  "retier": true,
+  "relevance": [
+    "University of California, Berkeley",
+    "California Golden Bears",
+    "California Golden Bears football",
+    "California Golden Bears men's basketball",
+    "California Golden Bears women's basketball",
+    "Haas School of Business",
+    "UC Berkeley School of Law",
+    "UC Berkeley College of Engineering",
+    "Berkeley, California"
+  ],
+  "mentionContext": [
+    "athlete",
+    "olympic",
+    "olympics",
+    "football",
+    "basketball",
+    "baseball",
+    "swimming",
+    "swimmer",
+    "golf",
+    "soccer",
+    "rugby",
+    "track",
+    "volleyball",
+    "polo",
+    "tennis",
+    "rowing",
+    "softball",
+    "nba",
+    "nfl",
+    "mlb",
+    "wnba",
+    "gymnastics"
+  ],
+  "demoteUnseen": true
+}

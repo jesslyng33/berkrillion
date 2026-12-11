@@ -1,0 +1,34 @@
+{
+  "prompt": "academic-berkeley-decal",
+  "category": "academic",
+  "description": "Every DeCal (student-taught course) on the official berkeleydecal.com approved-courses API for Fall 2026 and Spring 2026 (the only semesters the API serves). Ranked by Berkeley-corpus mentions.",
+  "sources": [
+    {
+      "type": "json",
+      "url": "https://berkeleydecal.com/api/approvedCourses?semester=Fall%202026",
+      "itemsPath": "courses",
+      "nameField": "title"
+    },
+    {
+      "type": "json",
+      "url": "https://berkeleydecal.com/api/approvedCourses?semester=Spring%202026",
+      "itemsPath": "courses",
+      "nameField": "title"
+    },
+    {
+      "type": "list",
+      "pins": true,
+      "items": [
+        {
+          "name": "Transit!",
+          "tier": "Deep Cut"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 1
+  },
+  "corePool": 50,
+  "retier": false
+}

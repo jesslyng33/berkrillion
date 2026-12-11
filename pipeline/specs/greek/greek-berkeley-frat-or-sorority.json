@@ -1,0 +1,484 @@
+{
+  "prompt": "greek-berkeley-frat-or-sorority",
+  "category": "greek",
+  "description": "Merged so the prompt has 50+ answers: greek-berkeley-frat, greek-berkeley-sorority.",
+  "sources": [
+    {
+      "type": "page",
+      "url": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/",
+      "itemPattern": "^(?:\\*\\*)?([^\\n*]+?)\\n(?!—|&#8212;)[^\\n]+\\nFraternity$"
+    },
+    {
+      "type": "page",
+      "url": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/",
+      "itemPattern": "^(?:\\*\\*)?([^\\n*]+?)(?: Fraternity,? Inc\\.?)?\\n(?:—|&#8212;)\\n(?:Fraternity)$"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Sigma Chi",
+          "aliases": [
+            "sig chi",
+            "sigma chi berkeley",
+            "sc"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Kappa Sigma",
+          "aliases": [
+            "kappa sig",
+            "ksig",
+            "k sig",
+            "ks"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Pi Kappa Alpha",
+          "aliases": [
+            "pike",
+            "pka",
+            "pi kapp alpha"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Phi Delta Theta",
+          "aliases": [
+            "phi delt",
+            "phi delta",
+            "pdt"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Sigma Alpha Epsilon",
+          "aliases": [
+            "sae",
+            "sig alph",
+            "sigma alpha epsilon berkeley"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Phi Gamma Delta",
+          "aliases": [
+            "fiji",
+            "phi gam",
+            "phigam",
+            "pgd"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Beta Theta Pi",
+          "aliases": [
+            "beta",
+            "beta theta",
+            "btp",
+            "betas"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Sigma Nu",
+          "aliases": [
+            "sig nu",
+            "sigma nu berkeley",
+            "sn"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Alpha Kappa Psi",
+          "aliases": [
+            "akpsi",
+            "ak psi",
+            "akψ",
+            "alpha kappa psi berkeley",
+            "akp"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Theta Tau",
+          "aliases": [
+            "theta tau berkeley",
+            "tt"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Alpha Chi Sigma",
+          "aliases": [
+            "axs",
+            "alpha chi sig",
+            "alchemists",
+            "acs"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Zeta Psi",
+          "aliases": [
+            "zete",
+            "zeta psi berkeley",
+            "zp"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Delta Kappa Epsilon",
+          "aliases": [
+            "dke",
+            "deke"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Theta Delta Chi",
+          "aliases": [
+            "theta delt",
+            "tdx",
+            "theta delta chi berkeley",
+            "tdc"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Chi Phi",
+          "aliases": [
+            "chi phi berkeley"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Alpha Delta Phi",
+          "aliases": [
+            "a d phi",
+            "adphi",
+            "alpha delt",
+            "alpha delta phi berkeley",
+            "adp"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Sigma Phi Epsilon",
+          "aliases": [
+            "sig ep",
+            "sigep",
+            "spe"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Alpha Epsilon Pi",
+          "aliases": [
+            "aepi",
+            "a e pi",
+            "aeπ",
+            "aep"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Tau Kappa Epsilon",
+          "aliases": [
+            "teke",
+            "tke"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Theta Chi",
+          "aliases": [
+            "theta chi berkeley",
+            "tc"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Delta Upsilon",
+          "aliases": [
+            "du",
+            "delta u"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Phi Kappa Psi",
+          "aliases": [
+            "phi psi",
+            "phi kappa psi berkeley"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Chi Psi",
+          "aliases": [
+            "chi psi berkeley"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Lambda Phi Epsilon",
+          "aliases": [
+            "lambdas",
+            "lfe",
+            "lambda phi",
+            "lpe"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Alpha Tau Omega",
+          "aliases": [
+            "ato",
+            "alpha tau"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Delta Chi",
+          "aliases": [
+            "d chi",
+            "delta chi berkeley",
+            "dc"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Sigma Pi",
+          "aliases": [
+            "sigma pi berkeley",
+            "sp"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Kappa Alpha Order",
+          "aliases": [
+            "ka",
+            "kappa alpha",
+            "k a order"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Phi Kappa Sigma",
+          "aliases": [
+            "skulls",
+            "phi kap sig",
+            "phi kappa sig",
+            "pks"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Phi Kappa Tau",
+          "aliases": [
+            "phi tau",
+            "phi kappa tau berkeley",
+            "pkt"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Pi Kappa Phi",
+          "aliases": [
+            "pi kapp",
+            "pkp",
+            "pikes"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Theta Xi",
+          "aliases": [
+            "theta xi berkeley",
+            "tx"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Zeta Beta Tau",
+          "aliases": [
+            "zbt"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Alpha Sigma Phi",
+          "aliases": [
+            "alpha sig",
+            "alpha sigma phi berkeley",
+            "asp"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Delta Sigma Phi",
+          "aliases": [
+            "delta sig",
+            "dsp social",
+            "delta sigma phi hilgard",
+            "dsp",
+            "delt sig"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Pi Lambda Phi",
+          "aliases": [
+            "pi lam",
+            "pi lamb",
+            "plp"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Kappa Delta Rho",
+          "aliases": [
+            "kdr"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Alpha Phi Alpha",
+          "aliases": [
+            "alphas",
+            "alpha phi alpha fraternity inc",
+            "apa",
+            "a phi a"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Kappa Alpha Psi",
+          "aliases": [
+            "kappas",
+            "nupes",
+            "kappa alpha psi fraternity inc",
+            "kap"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Alpha Gamma Omega",
+          "aliases": [
+            "ago",
+            "alpha gamma omega berkeley"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Acacia",
+          "aliases": [
+            "acacia fraternity",
+            "acacia berkeley"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Sigma Phi Society",
+          "aliases": [
+            "sigma phi",
+            "sig phi"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Omega Psi Phi",
+          "aliases": [
+            "ques",
+            "omega psi phi fraternity inc",
+            "opp"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Phi Beta Sigma",
+          "aliases": [
+            "sigmas",
+            "phi beta sigma fraternity inc",
+            "pbs"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Alpha Epsilon Omega",
+          "aliases": [
+            "aeo"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Gamma Zeta Alpha",
+          "aliases": [
+            "gza",
+            "gammas"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Lambda Theta Phi",
+          "aliases": [
+            "lambda theta phi latin fraternity",
+            "ltp"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Lambda Upsilon Lambda",
+          "aliases": [
+            "lul",
+            "la unidad latina"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Sigma Epsilon Omega",
+          "aliases": [
+            "seo"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        },
+        {
+          "name": "Pi Alpha Phi",
+          "aliases": [
+            "pi alpha phi berkeley",
+            "pap",
+            "pi a phi"
+          ],
+          "source": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/"
+        }
+      ]
+    },
+    {
+      "type": "page",
+      "url": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/",
+      "itemPattern": "^(?:\\*\\*)?([^\\n*]+?)(?: Sorority,? Inc\\.?)?\\n[^\\n]+\\nSorority$"
+    },
+    {
+      "type": "page",
+      "url": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/",
+      "itemPattern": "^(Alpha Delta Pi|Alpha Phi|Chi Omega|Delta Delta Delta)$"
+    }
+  ],
+  "signals": {
+    "mentions": 1
+  },
+  "corePool": 60,
+  "exclude": [
+    "Alpha Delta Pi",
+    "Alpha Phi",
+    "Chi Omega",
+    "Delta Delta Delta",
+    "Delta Sigma",
+    "Phi Gamma Delta (Fiji)",
+    "Pi Alpha Phi"
+  ]
+}

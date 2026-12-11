@@ -1,6 +1,11 @@
 node_modules
 .next
-.env.local
+# Secrets: every env file except the committed template
+.env
+.env.*
+!.env.example
 next-env.d.ts
 *.tsbuildinfo
 .gstack/
+pipeline/.cache/
+pipeline/reports/

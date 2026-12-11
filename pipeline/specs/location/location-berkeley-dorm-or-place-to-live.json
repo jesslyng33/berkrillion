@@ -1,0 +1,743 @@
+{
+  "prompt": "location-berkeley-dorm-or-place-to-live",
+  "category": "location",
+  "description": "Merged so the prompt has 50+ answers: location-berkeley-dorm, location-place-to-live-in-berkeley.",
+  "sources": [
+    {
+      "type": "overpass",
+      "areaRelation": 2833528,
+      "selectors": [
+        "[\"building\"=\"dormitory\"]"
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Unit 1",
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/units-1-2-and-3-residence-halls/",
+          "aliases": [
+            "unit one",
+            "u1"
+          ]
+        },
+        {
+          "name": "Unit 2",
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/units-1-2-and-3-residence-halls/",
+          "aliases": [
+            "unit two",
+            "u2"
+          ]
+        },
+        {
+          "name": "Unit 3",
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/units-1-2-and-3-residence-halls/",
+          "aliases": [
+            "unit three",
+            "u3"
+          ]
+        },
+        {
+          "name": "Clark Kerr Campus",
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/",
+          "aliases": [
+            "clark kerr",
+            "ck",
+            "ckc",
+            "clark kerr residence hall"
+          ]
+        },
+        {
+          "name": "Foothill",
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/",
+          "aliases": [
+            "foothill residence hall",
+            "foothill dorms"
+          ]
+        },
+        {
+          "name": "David Blackwell Hall",
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/",
+          "aliases": [
+            "blackwell",
+            "blackwell hall",
+            "dbh",
+            "blackwell residence hall"
+          ]
+        },
+        {
+          "name": "Stern Hall",
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/",
+          "aliases": [
+            "stern",
+            "stern residence hall"
+          ]
+        },
+        {
+          "name": "Martinez Commons",
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/",
+          "aliases": [
+            "martinez",
+            "maximino martinez commons",
+            "martinez commons residence hall"
+          ]
+        },
+        {
+          "name": "Helen Diller Anchor House",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "anchor house",
+            "anchor",
+            "diller"
+          ]
+        },
+        {
+          "name": "Beverly Cleary Hall",
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/units-1-2-and-3-residence-halls/",
+          "aliases": [
+            "cleary",
+            "beverly cleary"
+          ]
+        },
+        {
+          "name": "Towle Hall",
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/units-1-2-and-3-residence-halls/",
+          "aliases": [
+            "towle"
+          ]
+        },
+        {
+          "name": "Ida Sproul Hall",
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/units-1-2-and-3-residence-halls/",
+          "aliases": [
+            "ida sproul",
+            "sproul hall"
+          ]
+        },
+        {
+          "name": "Spens-Black Hall",
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/units-1-2-and-3-residence-halls/",
+          "aliases": [
+            "spens black"
+          ]
+        },
+        {
+          "name": "Norton Hall",
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/units-1-2-and-3-residence-halls/",
+          "aliases": [
+            "norton"
+          ]
+        },
+        {
+          "name": "Priestley Hall",
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/units-1-2-and-3-residence-halls/",
+          "aliases": [
+            "priestley"
+          ]
+        },
+        {
+          "name": "Cheney Hall",
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/units-1-2-and-3-residence-halls/",
+          "aliases": [
+            "cheney"
+          ]
+        },
+        {
+          "name": "Christian Hall",
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/units-1-2-and-3-residence-halls/",
+          "aliases": [
+            "christian"
+          ]
+        },
+        {
+          "name": "Freeborn Hall",
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/units-1-2-and-3-residence-halls/",
+          "aliases": [
+            "freeborn"
+          ]
+        },
+        {
+          "name": "Putnam Hall",
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/units-1-2-and-3-residence-halls/",
+          "aliases": [
+            "putnam"
+          ]
+        },
+        {
+          "name": "Slottman Hall",
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/units-1-2-and-3-residence-halls/",
+          "aliases": [
+            "slottman"
+          ]
+        },
+        {
+          "name": "Deutsch Hall",
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/units-1-2-and-3-residence-halls/",
+          "aliases": [
+            "deutsch"
+          ]
+        },
+        {
+          "name": "Cunningham Hall",
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/units-1-2-and-3-residence-halls/",
+          "aliases": [
+            "cunningham"
+          ]
+        },
+        {
+          "name": "Davidson Hall",
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/units-1-2-and-3-residence-halls/",
+          "aliases": [
+            "davidson"
+          ]
+        },
+        {
+          "name": "Ehrman Hall",
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/units-1-2-and-3-residence-halls/",
+          "aliases": [
+            "ehrman"
+          ]
+        },
+        {
+          "name": "Griffiths Hall",
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/units-1-2-and-3-residence-halls/",
+          "aliases": [
+            "griffiths"
+          ]
+        },
+        {
+          "name": "Wada Apartments",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "wada"
+          ]
+        },
+        {
+          "name": "Channing-Bowditch Apartments",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "channing bowditch",
+            "channing"
+          ]
+        },
+        {
+          "name": "Manville Apartments",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "manville"
+          ]
+        },
+        {
+          "name": "Enclave Apartments",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "enclave"
+          ]
+        },
+        {
+          "name": "Ida L. Jackson House",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "ida jackson house",
+            "ida jackson"
+          ]
+        },
+        {
+          "name": "University Village",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "uv",
+            "university village albany"
+          ]
+        },
+        {
+          "name": "xučyun ruwway",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "xucyun ruwway",
+            "xuchyun ruwway"
+          ]
+        },
+        {
+          "name": "Intersection Apartments",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "intersection"
+          ]
+        },
+        {
+          "name": "Panoramic Berkeley Apartments",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "panoramic",
+            "panoramic berkeley"
+          ]
+        },
+        {
+          "name": "Heumann House",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "heumann house apartments"
+          ]
+        },
+        {
+          "name": "Clark Kerr Apartments",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/"
+        },
+        {
+          "name": "Hillside (Foothill)",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "hillside"
+          ]
+        },
+        {
+          "name": "La Loma (Foothill)",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "la loma"
+          ]
+        },
+        {
+          "name": "Bowles Hall",
+          "source": "https://en.wikipedia.org/wiki/Bowles_Hall",
+          "aliases": [
+            "bowles",
+            "the castle"
+          ],
+          "wikipedia": "Bowles Hall"
+        },
+        {
+          "name": "International House",
+          "source": "https://en.wikipedia.org/wiki/International_House,_Berkeley",
+          "aliases": [
+            "i-house",
+            "ihouse",
+            "i house"
+          ],
+          "wikipedia": "International House, Berkeley"
+        }
+      ]
+    },
+    {
+      "type": "overpass",
+      "areaRelation": 2833528,
+      "selectors": [
+        "[\"building\"=\"dormitory\"]"
+      ]
+    },
+    {
+      "type": "overpass",
+      "areaRelation": 2833528,
+      "selectors": [
+        "[\"building\"=\"apartments\"][\"name\"]",
+        "[\"building\"=\"residential\"][\"name\"][\"residential\"=\"apartments\"]"
+      ]
+    },
+    {
+      "type": "overpass",
+      "areaRelation": 2833528,
+      "selectors": [
+        "[\"place\"~\"^(neighbourhood|suburb|quarter)$\"][\"name\"]"
+      ]
+    },
+    {
+      "type": "page",
+      "url": "https://bsc.coop/housing/our-houses-apartments",
+      "raw": true,
+      "itemPattern": "<a href=\"/housing/our-houses-apartments/[^\"]+\"[^>]*>([^<]+)</a>"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Unit 1",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "unit one",
+            "u1"
+          ]
+        },
+        {
+          "name": "Unit 2",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "unit two",
+            "u2"
+          ]
+        },
+        {
+          "name": "Unit 3",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "unit three",
+            "u3"
+          ]
+        },
+        {
+          "name": "Clark Kerr Campus",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "clark kerr",
+            "ck",
+            "ckc"
+          ],
+          "wikipedia": "Clark Kerr Campus"
+        },
+        {
+          "name": "Foothill",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "foothill residence hall",
+            "foothill dorms"
+          ]
+        },
+        {
+          "name": "David Blackwell Hall",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "blackwell",
+            "blackwell hall",
+            "dbh"
+          ]
+        },
+        {
+          "name": "Martinez Commons",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "martinez",
+            "maximino martinez commons"
+          ]
+        },
+        {
+          "name": "Helen Diller Anchor House",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "anchor house",
+            "anchor",
+            "diller"
+          ]
+        },
+        {
+          "name": "Stern Hall",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "stern"
+          ]
+        },
+        {
+          "name": "International House",
+          "source": "https://en.wikipedia.org/wiki/International_House,_Berkeley",
+          "aliases": [
+            "i-house",
+            "ihouse",
+            "i house"
+          ],
+          "wikipedia": "International House, Berkeley"
+        },
+        {
+          "name": "Bowles Hall",
+          "source": "https://en.wikipedia.org/wiki/Bowles_Hall",
+          "aliases": [
+            "bowles",
+            "the castle"
+          ],
+          "wikipedia": "Bowles Hall"
+        },
+        {
+          "name": "Berkeley Student Cooperative",
+          "source": "https://bsc.coop/housing/our-houses-apartments",
+          "aliases": [
+            "bsc",
+            "co-op",
+            "coop",
+            "the co-ops",
+            "usca"
+          ]
+        },
+        {
+          "name": "The Standard at Berkeley",
+          "source": "https://landmarkproperties.com/property/the-standard-at-berkeley",
+          "aliases": [
+            "the standard",
+            "standard"
+          ]
+        },
+        {
+          "name": "Panoramic Berkeley",
+          "source": "https://housing.berkeley.edu/apartments/",
+          "aliases": [
+            "panoramic",
+            "the panoramic",
+            "the nexus"
+          ]
+        },
+        {
+          "name": "Telegraph Commons",
+          "source": "https://www.apartments.com/telegraph-commons-berkeley-ca/5kqhz2q"
+        },
+        {
+          "name": "Channing-Bowditch Apartments",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "channing bowditch",
+            "channing"
+          ]
+        },
+        {
+          "name": "Ida Sproul Hall",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "ida sproul",
+            "sproul hall"
+          ]
+        },
+        {
+          "name": "Garden Village",
+          "source": "https://och.berkeley.edu/housing/property/garden-village/h0tjf50"
+        },
+        {
+          "name": "Varsity Berkeley",
+          "source": "https://och.berkeley.edu/housing/property/found-study-downtown-berkeley/6ll6y2t",
+          "aliases": [
+            "varsity"
+          ]
+        },
+        {
+          "name": "Wada Apartments",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "wada"
+          ]
+        },
+        {
+          "name": "xučyun ruwway",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "xucyun ruwway"
+          ]
+        },
+        {
+          "name": "Ida L. Jackson House",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "ida jackson house",
+            "ida jackson"
+          ]
+        },
+        {
+          "name": "Manville Apartments",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "manville"
+          ]
+        },
+        {
+          "name": "Enclave Apartments",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "enclave"
+          ]
+        },
+        {
+          "name": "University Village",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "uv",
+            "u village"
+          ]
+        },
+        {
+          "name": "Intersection Apartments",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+          "aliases": [
+            "intersection"
+          ]
+        },
+        {
+          "name": "Heumann House",
+          "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/"
+        },
+        {
+          "name": "Greek house",
+          "source": "https://lead.berkeley.edu/greek-life/",
+          "aliases": [
+            "frat house",
+            "sorority house",
+            "greek row",
+            "frat row"
+          ]
+        },
+        {
+          "name": "Liveaboard at the Berkeley Marina",
+          "source": "https://berkeleyca.gov/construction-development/land-use-development/marina-liveaboards",
+          "aliases": [
+            "liveaboard",
+            "boat at the marina"
+          ]
+        },
+        {
+          "name": "Southside",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley",
+          "aliases": [
+            "south side",
+            "south of campus"
+          ]
+        },
+        {
+          "name": "Northside",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley",
+          "aliases": [
+            "north side",
+            "north of campus"
+          ]
+        },
+        {
+          "name": "Downtown Berkeley",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley",
+          "aliases": [
+            "downtown"
+          ]
+        },
+        {
+          "name": "Elmwood",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley",
+          "aliases": [
+            "elmwood district"
+          ]
+        },
+        {
+          "name": "North Berkeley",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "South Berkeley",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "West Berkeley",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "Berkeley Hills",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley",
+          "aliases": [
+            "the hills"
+          ]
+        },
+        {
+          "name": "Panoramic Hill",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "Holy Hill",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley",
+          "aliases": [
+            "the holy hill"
+          ]
+        },
+        {
+          "name": "Thousand Oaks",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "Claremont",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley",
+          "aliases": [
+            "claremont district"
+          ]
+        },
+        {
+          "name": "Westbrae",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "Gourmet Ghetto",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley",
+          "aliases": [
+            "north shattuck"
+          ]
+        },
+        {
+          "name": "Berkeley Marina",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "pins": true,
+      "items": [
+        {
+          "name": "Gourmet Ghetto",
+          "tier": "Schooler"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 0.7,
+    "osm": 0.15,
+    "pageviews": 0.15
+  },
+  "corePool": 60,
+  "exclude": [
+    "4th & U",
+    "Acheson Commons Walnut Building",
+    "African American Theme House",
+    "Alpha Chi Omega",
+    "Alpha Phi",
+    "Anderson Hall",
+    "Andres Castro Arms",
+    "Benton Hall",
+    "Berkeley Way Apartments",
+    "Capuchin Franciscans",
+    "Casa Zimbabwe",
+    "Chi Omega Sorority",
+    "Cloyne Court",
+    "Davis House",
+    "Euclid Hall",
+    "Evans Manor",
+    "Foothill Hillside 4",
+    "Foothill Hillside 5",
+    "Foothill Hillside 6 - 8",
+    "Foothill Hillside 9",
+    "Foothill La Loma 1",
+    "Foothill La Loma 2",
+    "Foothill La Loma 3",
+    "Free House",
+    "Hal and Audrey Norton House",
+    "Hillegass Parker House Main House",
+    "Hoyt Hall",
+    "Ida Louise Jackson Graduate House",
+    "Identity Logan Park - Phase Two",
+    "Kidd Hall",
+    "Kingman Hall",
+    "La Loma Park",
+    "Lothlorien North House",
+    "Lothlorien South House",
+    "Maudelle Miller Shirek Community Building",
+    "Maximo Martinez Commons",
+    "Oscar Wilde House",
+    "Panormic",
+    "Parsons Hall",
+    "Person of Color Theme House (Castro)",
+    "Poet's place",
+    "Read More",
+    "Ridge House",
+    "Rochdale Village Building B",
+    "Rochdale Village Building C",
+    "Rochdale Village Building D",
+    "Rochdale Village Building E",
+    "Rumi Apartments",
+    "San Pablo Park",
+    "Sherman Hall",
+    "South House",
+    "Stebbins Hall",
+    "Tellefsen Hall",
+    "The Convent",
+    "Theta Xi Fraternity",
+    "Thousand Oaks Masonic Temple",
+    "Wolf House"
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "prompt": "clubs-berkeley-club",
+  "category": "clubs",
+  "description": "Every registered UC Berkeley student organization listed on berkeleyclubs.com/explore (1,124 clubs, 24 per page, mirrored from CalLink), rendered through Firecrawl because the site sits behind a JavaScript browser check. Club names only. Existing curated answers keep their tiers; new clubs are tiered by Berkeley-corpus mentions.",
+  "sources": [
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=1",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=2",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=3",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=4",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=5",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=6",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=7",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=8",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=9",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=10",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=11",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=12",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=13",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=14",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=15",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=16",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=17",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=18",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=19",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=20",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=21",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=22",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=23",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=24",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=25",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=26",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=27",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=28",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=29",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=30",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=31",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=32",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=33",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=34",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=35",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=36",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=37",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=38",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=39",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=40",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=41",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=42",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=43",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=44",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=45",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=46",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=47",
+      "itemPattern": "\\*\\*([^*\\n]+?)\\*\\*",
+      "render": true
+    },
+    {
+      "type": "list",
+      "pins": true,
+      "items": [
+        {
+          "name": "The 510",
+          "tier": "Deep Cut"
+        },
+        {
+          "name": "Californians",
+          "tier": "Deep Cut"
+        },
+        {
+          "name": "Coordinate",
+          "tier": "Deep Cut"
+        },
+        {
+          "name": "Outsiders",
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "type": "sitemap",
+      "url": "https://berkeleygoggles.org/sitemap.xml",
+      "urlPattern": "^https://berkeleygoggles\\.org/clubs/",
+      "namePattern": "<title>([^<]+)</title>",
+      "stripFromName": " — UC Berkeley Club \\| Berkeley Goggles$",
+      "aliasesPattern": "\\\\\"tags\\\\\":(\\[[^\\]]*\\])",
+      "filterPattern": "\\\\\"filters\\\\\":(\\[[^\\]]*\\])"
+    }
+  ],
+  "signals": {
+    "mentions": 1
+  },
+  "corePool": 60,
+  "exclude": [
+    "Berkeley Clubs"
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "prompt": "people-famous-berkeley-alum",
+  "category": "people",
+  "description": "Humans Wikidata lists as educated at UC Berkeley (Q168756) with an English Wikipedia article and at least 8 Wikipedia language editions (a notability cutoff). Ranked by pageviews and Berkeley-corpus mentions.",
+  "sources": [
+    {
+      "type": "wikidata",
+      "query": "SELECT ?item ?itemLabel ?article ?alias WHERE { ?item wdt:P69 wd:Q168756 ; wdt:P31 wd:Q5 ; wikibase:sitelinks ?sl . FILTER(?sl >= 8) ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . OPTIONAL { ?item skos:altLabel ?alias . FILTER(LANG(?alias) = \"en\") } SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+    },
+    {
+      "type": "list",
+      "pins": true,
+      "items": [
+        {
+          "name": "Tim Kang",
+          "tier": "Rare",
+          "wikipedia": "Tim Kang"
+        },
+        {
+          "name": "J. Paul Getty",
+          "tier": "Schooler",
+          "wikipedia": "J. Paul Getty"
+        },
+        {
+          "name": "Ashley Judd",
+          "tier": "Schooler",
+          "wikipedia": "Ashley Judd"
+        },
+        {
+          "name": "Yahya Abdul-Mateen II",
+          "tier": "Schooler",
+          "wikipedia": "Yahya Abdul-Mateen II"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Jason Kidd",
+          "wikipedia": "Jason Kidd",
+          "source": "https://en.wikipedia.org/wiki/Jason_Kidd"
+        },
+        {
+          "name": "Jaylen Brown",
+          "wikipedia": "Jaylen Brown",
+          "source": "https://en.wikipedia.org/wiki/Jaylen_Brown"
+        },
+        {
+          "name": "Jared Goff",
+          "wikipedia": "Jared Goff",
+          "source": "https://en.wikipedia.org/wiki/Jared_Goff"
+        },
+        {
+          "name": "Brenda Song",
+          "wikipedia": "Brenda Song",
+          "source": "https://en.wikipedia.org/wiki/Brenda_Song"
+        },
+        {
+          "name": "Sanjay Mehrotra",
+          "wikipedia": "Sanjay Mehrotra",
+          "source": "https://en.wikipedia.org/wiki/Sanjay_Mehrotra"
+        },
+        {
+          "name": "Paul Otellini",
+          "wikipedia": "Paul Otellini",
+          "source": "https://en.wikipedia.org/wiki/Paul_Otellini"
+        },
+        {
+          "name": "Allen Ginsberg",
+          "wikipedia": "Allen Ginsberg",
+          "source": "https://en.wikipedia.org/wiki/Allen_Ginsberg"
+        },
+        {
+          "name": "Phil Lesh",
+          "wikipedia": "Phil Lesh",
+          "source": "https://en.wikipedia.org/wiki/Phil_Lesh"
+        },
+        {
+          "name": "Stewart Copeland",
+          "wikipedia": "Stewart Copeland",
+          "source": "https://en.wikipedia.org/wiki/Stewart_Copeland"
+        },
+        {
+          "name": "Nicolle Wallace",
+          "wikipedia": "Nicolle Wallace",
+          "source": "https://en.wikipedia.org/wiki/Nicolle_Wallace"
+        },
+        {
+          "name": "Pete Wilson",
+          "wikipedia": "Pete Wilson",
+          "source": "https://en.wikipedia.org/wiki/Pete_Wilson"
+        },
+        {
+          "name": "Rebecca Solnit",
+          "wikipedia": "Rebecca Solnit",
+          "source": "https://en.wikipedia.org/wiki/Rebecca_Solnit"
+        },
+        {
+          "name": "John McCone",
+          "wikipedia": "John A. McCone",
+          "source": "https://en.wikipedia.org/wiki/John_A._McCone"
+        },
+        {
+          "name": "Rex Walheim",
+          "wikipedia": "Rex J. Walheim",
+          "source": "https://en.wikipedia.org/wiki/Rex_J._Walheim"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "pins": true,
+      "note": "top-tier review",
+      "items": [
+        {
+          "name": "Steve Wozniak",
+          "tier": "Plankton"
+        },
+        {
+          "name": "Aaron Rodgers",
+          "tier": "Plankton"
+        },
+        {
+          "name": "Marshawn Lynch",
+          "tier": "Plankton"
+        },
+        {
+          "name": "Jason Kidd",
+          "tier": "Plankton"
+        },
+        {
+          "name": "Jaylen Brown",
+          "tier": "Plankton"
+        },
+        {
+          "name": "Gregory Peck",
+          "tier": "Plankton"
+        },
+        {
+          "name": "Chris Pine",
+          "tier": "Plankton"
+        },
+        {
+          "name": "Jared Goff",
+          "tier": "Plankton"
+        },
+        {
+          "name": "Eric Schmidt",
+          "tier": "Plankton"
+        },
+        {
+          "name": "Gordon Moore",
+          "tier": "Plankton"
+        },
+        {
+          "name": "Joan Didion",
+          "tier": "Plankton"
+        },
+        {
+          "name": "Jerry Brown",
+          "tier": "Plankton"
+        },
+        {
+          "name": "Alex Morgan",
+          "tier": "Plankton"
+        },
+        {
+          "name": "Patty Hearst",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Mario Savio",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Julia Morgan",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Alice Waters",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Jim Simons",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Barbara Lee",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Fernando Mendoza",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Robert Greene",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Masayoshi Son",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Philip K. Dick",
+          "tier": "Schooler"
+        },
+        {
+          "name": "John Cho",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Brenda Song",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Natalie Coughlin",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Missy Franklin",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Beverly Cleary",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Daniel Kahneman",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Glenn Seaborg",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Earl Warren",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Scott Adams",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Ken Thompson",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Abbie Hoffman",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Ron Rivera",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Tony Xu",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Andrew Ng",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Robert McNamara",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Allen Ginsberg",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Alex Honnold",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Steven Chu",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Amy Tan",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Ashley Judd",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Yahya Abdul-Mateen II",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Marion Zimmer Bradley",
+          "tier": "Rare"
+        },
+        {
+          "name": "Golden Brooks",
+          "tier": "Rare"
+        },
+        {
+          "name": "Robert Duncan",
+          "tier": "Rare"
+        },
+        {
+          "name": "Forrest Mars",
+          "tier": "Rare"
+        },
+        {
+          "name": "Mona Simpson",
+          "tier": "Rare"
+        },
+        {
+          "name": "Brian Herbert",
+          "tier": "Rare"
+        },
+        {
+          "name": "Linda Sánchez",
+          "tier": "Rare"
+        },
+        {
+          "name": "David X. Cohen",
+          "tier": "Rare"
+        },
+        {
+          "name": "Stephan Jenkins",
+          "tier": "Rare"
+        },
+        {
+          "name": "Terence McKenna",
+          "tier": "Rare"
+        },
+        {
+          "name": "Harold Camping",
+          "tier": "Deep Cut"
+        },
+        {
+          "name": "Donald Woods",
+          "tier": "Deep Cut"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "pageviews": 0.55,
+    "mentions": 0.35,
+    "sitelinks": 0.1
+  },
+  "corePool": 80,
+  "exclude": [
+    "Haakon VIII of Norway",
+    "Madelyn Dunham",
+    "Suchir Balaji",
+    "Brittany Maynard",
+    "Bernhard Caesar Einstein",
+    "Evelyn Einstein",
+    "Kelly Vitz"
+  ],
+  "retier": true,
+  "relevance": [
+    "University of California, Berkeley",
+    "California Golden Bears",
+    "California Golden Bears football",
+    "California Golden Bears men's basketball",
+    "California Golden Bears women's basketball",
+    "Haas School of Business",
+    "UC Berkeley School of Law",
+    "UC Berkeley College of Engineering",
+    "Berkeley, California"
+  ],
+  "demoteUnseen": true
+}

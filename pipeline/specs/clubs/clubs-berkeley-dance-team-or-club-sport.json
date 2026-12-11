@@ -1,0 +1,484 @@
+{
+  "prompt": "clubs-berkeley-dance-team-or-club-sport",
+  "category": "clubs",
+  "description": "Merged so the prompt has 50+ answers: clubs-berkeley-dance-team, clubs-berkeley-club-sport.",
+  "sources": [
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "AFX",
+          "source": "https://www.hercampus.com/school/uc-berkeley/afx-showcase/"
+        },
+        {
+          "name": "Danceworx",
+          "source": "https://visit.berkeley.edu/node/453"
+        },
+        {
+          "name": "Main Stage"
+        },
+        {
+          "name": "Cal Dance Team"
+        },
+        {
+          "name": "Berkeley Dance Project",
+          "source": "https://visit.berkeley.edu/news/dancing-my-blue-gold-heart-out"
+        },
+        {
+          "name": "Cal Ballroom",
+          "source": "https://recwell.berkeley.edu/competitive-programs/sport-clubs/meet-the-teams/"
+        },
+        {
+          "name": "Cal Salsa",
+          "source": "https://ocf.berkeley.edu/~salsa/come-dance/performance-teams"
+        },
+        {
+          "name": "Cal Bhangra"
+        },
+        {
+          "name": "BAMN"
+        },
+        {
+          "name": "Garba / Raas team"
+        },
+        {
+          "name": "K-pop dance team"
+        },
+        {
+          "name": "Ballet Folklórico",
+          "source": "https://visit.berkeley.edu/news/dancing-my-blue-gold-heart-out"
+        },
+        {
+          "name": "Fei Tian Dancers",
+          "source": "https://www.ocf.berkeley.edu/~cdt/"
+        },
+        {
+          "name": "Bearettes",
+          "source": "https://news.berkeley.edu/2019/06/25/bearettes-sf-ethnic-dance-festival/"
+        },
+        {
+          "name": "Ultimate - Men's",
+          "source": "https://recwell.berkeley.edu/essential_grid/ultimate-mens/"
+        },
+        {
+          "name": "Ultimate - Women's (Pie Queens)",
+          "source": "https://recwell.berkeley.edu/essential_grid/ultimate-womens/"
+        },
+        {
+          "name": "Volleyball - Men's",
+          "source": "https://recwell.berkeley.edu/essential_grid/volleyball-mens/"
+        },
+        {
+          "name": "Volleyball - Women's",
+          "source": "https://recwell.berkeley.edu/essential_grid/volleyball-womens/"
+        },
+        {
+          "name": "Soccer - Men's",
+          "source": "https://recwell.berkeley.edu/essential_grid/soccer-mens/"
+        },
+        {
+          "name": "Soccer - Women's",
+          "source": "https://recwell.berkeley.edu/essential_grid/soccer-womens/"
+        },
+        {
+          "name": "Baseball",
+          "source": "https://recwell.berkeley.edu/essential_grid/baseball/"
+        },
+        {
+          "name": "Water Polo - Men's",
+          "source": "https://recwell.berkeley.edu/essential_grid/water-polo-mens/"
+        },
+        {
+          "name": "Ballroom Dancing",
+          "source": "https://recwell.berkeley.edu/essential_grid/ballroom-dancing/"
+        },
+        {
+          "name": "Ski & Snowboard Team",
+          "source": "https://skiteam.studentorg.berkeley.edu"
+        },
+        {
+          "name": "Badminton",
+          "source": "https://recwell.berkeley.edu/essential_grid/badminton/"
+        },
+        {
+          "name": "Table Tennis",
+          "source": "https://recwell.berkeley.edu/essential_grid/table-tennis/"
+        },
+        {
+          "name": "Boxing",
+          "source": "https://recwell.berkeley.edu/essential_grid/boxing/"
+        },
+        {
+          "name": "Ice Hockey",
+          "source": "https://recwell.berkeley.edu/essential_grid/ice-hockey/"
+        },
+        {
+          "name": "Cycling",
+          "source": "https://recwell.berkeley.edu/essential_grid/cycling/"
+        },
+        {
+          "name": "Triathlon",
+          "source": "https://recwell.berkeley.edu/essential_grid/triathlon/"
+        },
+        {
+          "name": "Tennis",
+          "source": "https://recwell.berkeley.edu/essential_grid/tennis/"
+        },
+        {
+          "name": "Lacrosse - Men's",
+          "source": "https://recwell.berkeley.edu/essential_grid/lacrosse-mens/"
+        },
+        {
+          "name": "Fencing",
+          "source": "https://recwell.berkeley.edu/essential_grid/fencing/"
+        },
+        {
+          "name": "Rugby - Women's",
+          "source": "https://recwell.berkeley.edu/essential_grid/rugby-womens/"
+        },
+        {
+          "name": "Lightweight Rowing",
+          "source": "https://recwell.berkeley.edu/essential_grid/lightweight-rowing/"
+        },
+        {
+          "name": "Sailing",
+          "source": "https://recwell.berkeley.edu/essential_grid/sailing-sport-club/"
+        },
+        {
+          "name": "Figure Skating",
+          "source": "https://recwell.berkeley.edu/essential_grid/figure-skating/"
+        },
+        {
+          "name": "Lacrosse - Women's",
+          "source": "https://recwell.berkeley.edu/essential_grid/lacrosse-womens/"
+        },
+        {
+          "name": "Water Polo - Women's",
+          "source": "https://recwell.berkeley.edu/essential_grid/water-polo-womens/"
+        },
+        {
+          "name": "Softball",
+          "source": "https://recwell.berkeley.edu/essential_grid/softball/"
+        },
+        {
+          "name": "Golf",
+          "source": "https://recwell.berkeley.edu/essential_grid/golf/"
+        },
+        {
+          "name": "Squash",
+          "source": "https://recwell.berkeley.edu/essential_grid/squash/"
+        },
+        {
+          "name": "Archery",
+          "source": "https://recwell.berkeley.edu/essential_grid/archery-sport-club/"
+        },
+        {
+          "name": "Equestrian",
+          "source": "https://recwell.berkeley.edu/essential_grid/equestrian/"
+        }
+      ]
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=1",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=2",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=3",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=4",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=5",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=6",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=7",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=8",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=9",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=10",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=11",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=12",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=13",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=14",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=15",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=16",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=17",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=18",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=19",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=20",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=21",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=22",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=23",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=24",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=25",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=26",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=27",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=28",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=29",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=30",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=31",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=32",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=33",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=34",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=35",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=36",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=37",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=38",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=39",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=40",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=41",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=42",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=43",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=44",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=45",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=46",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=47",
+      "render": true,
+      "itemPattern": "\\*\\*([^*\\n]*(?i:Dance|Dancers|Ballet|Hip ?Hop|Bhangra|Garba|Raas|Folkl[oó]rico|K-?pop|Salsa|Ballroom|Step|Tap|Cheer|Choreo|Breakin|Swing|Tango|Bachata|Rugby|Ultimate|Volleyball|Soccer|Lacrosse|Water Polo|Ski|Snowboard|Cycling|Triathlon|Fencing|Climbing|Sailing|Rowing|Crew|Badminton|Tennis|Table Tennis|Taekwondo|Judo|Karate|Kendo|Boxing|Wrestling|Equestrian|Archery|Golf|Swim|Running|Track|Hockey|Baseball|Softball|Basketball|Football|Quidditch|Roundnet|Spikeball|Frisbee|Bowling|Squash|Racquetball|Gymnastics|Skating|Surf|Dragon ?Boat|Martial Arts|Jiu[- ]?Jitsu|Muay Thai|Capoeira|Wushu|Kung Fu|Pickleball|Esports? ?(?:Team)?)[^*\\n]*)\\*\\*"
+    },
+    {
+      "type": "sitemap",
+      "url": "https://berkeleygoggles.org/sitemap.xml",
+      "urlPattern": "^https://berkeleygoggles\\.org/clubs/",
+      "namePattern": "<title>([^<]+)</title>",
+      "stripFromName": " — UC Berkeley Club \\| Berkeley Goggles$",
+      "aliasesPattern": "\\\\\"tags\\\\\":(\\[[^\\]]*\\])",
+      "filterPattern": "\\\\\"filters\\\\\":(\\[[^\\]]*\\])",
+      "include": [
+        "Dance",
+        "Club Sports"
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 1
+  },
+  "corePool": 40,
+  "exclude": [
+    "Berkeley Clubs"
+  ]
+}

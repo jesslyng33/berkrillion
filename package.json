@@ -3,7 +3,6 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "predev": "npm run prompts:archive",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
@@ -11,11 +10,15 @@
     "test": "vitest run",
     "sources": "node scripts/build-sources.mjs",
     "sources:check": "node scripts/build-sources.mjs --check",
+    "data:corpus": "tsx pipeline/corpus/build.ts",
+    "data:build": "tsx pipeline/run.ts",
     "prompts:status": "tsx scripts/prompts.ts status",
-    "prompts:archive": "tsx scripts/prompts.ts archive"
+    "prompts:archive": "tsx scripts/prompts.ts archive",
+    "aliases": "tsx scripts/aliases.ts",
+    "aliases:check": "tsx scripts/aliases.ts --check",
+    "tiers:rebalance": "tsx scripts/rebalance.ts"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.19.0",
     "@fontsource-variable/fraunces": "^5.3.1",
     "@fontsource-variable/jetbrains-mono": "^5.3.1",
     "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
@@ -34,6 +37,7 @@
     "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
+    "exceljs": "^4.4.0",
     "tailwindcss": "^4.3.5",
     "tsx": "^4.23.15",
     "typescript": "^5.9.3",

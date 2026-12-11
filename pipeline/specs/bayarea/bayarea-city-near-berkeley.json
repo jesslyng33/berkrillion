@@ -1,0 +1,175 @@
+{
+  "prompt": "bayarea-city-near-berkeley",
+  "category": "bayarea",
+  "description": "Cities, towns and census-designated places (incorporated or unincorporated) within 30 km of Berkeley, from Wikidata's coordinate-radius search around Berkeley. Existing answers Wikidata misses are carried in the list. Ranked by Wikipedia pageviews and Berkeley-corpus mentions.",
+  "sources": [
+    {
+      "type": "wikidata",
+      "query": "SELECT ?item ?itemLabel ?article ?alias WHERE { VALUES ?type { wd:Q13218357 wd:Q15127012 wd:Q1093829 wd:Q515 wd:Q3957 wd:Q15284 wd:Q1549591 wd:Q484170 wd:Q498162 } SERVICE wikibase:around { ?item wdt:P625 ?loc . bd:serviceParam wikibase:center \"Point(-122.2727 37.8716)\"^^geo:wktLiteral . bd:serviceParam wikibase:radius \"30\" . } ?item wdt:P31 ?type . ?item wdt:P131* wd:Q99 . OPTIONAL { ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . } OPTIONAL { ?item skos:altLabel ?alias . FILTER(LANG(?alias) = \"en\") } SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Oakland",
+          "wikipedia": "Oakland, California",
+          "source": "https://en.wikipedia.org/wiki/Oakland,_California"
+        },
+        {
+          "name": "San Francisco",
+          "wikipedia": "San Francisco",
+          "source": "https://en.wikipedia.org/wiki/San_Francisco"
+        },
+        {
+          "name": "Emeryville",
+          "wikipedia": "Emeryville, California",
+          "source": "https://en.wikipedia.org/wiki/Emeryville,_California"
+        },
+        {
+          "name": "Albany",
+          "wikipedia": "Albany, California",
+          "source": "https://en.wikipedia.org/wiki/Albany,_California"
+        },
+        {
+          "name": "El Cerrito",
+          "wikipedia": "El Cerrito, California",
+          "source": "https://en.wikipedia.org/wiki/El_Cerrito,_California"
+        },
+        {
+          "name": "Richmond",
+          "wikipedia": "Richmond, California",
+          "source": "https://en.wikipedia.org/wiki/Richmond,_California"
+        },
+        {
+          "name": "Alameda",
+          "wikipedia": "Alameda, California",
+          "source": "https://en.wikipedia.org/wiki/Alameda,_California"
+        },
+        {
+          "name": "Orinda",
+          "wikipedia": "Orinda, California",
+          "source": "https://en.wikipedia.org/wiki/Orinda,_California"
+        },
+        {
+          "name": "Walnut Creek",
+          "wikipedia": "Walnut Creek, California",
+          "source": "https://en.wikipedia.org/wiki/Walnut_Creek,_California"
+        },
+        {
+          "name": "Lafayette",
+          "wikipedia": "Lafayette, California",
+          "source": "https://en.wikipedia.org/wiki/Lafayette,_California"
+        },
+        {
+          "name": "San Leandro",
+          "wikipedia": "San Leandro, California",
+          "source": "https://en.wikipedia.org/wiki/San_Leandro,_California"
+        },
+        {
+          "name": "Piedmont",
+          "wikipedia": "Piedmont, California",
+          "source": "https://en.wikipedia.org/wiki/Piedmont,_California"
+        },
+        {
+          "name": "Kensington",
+          "wikipedia": "Kensington, California",
+          "source": "https://en.wikipedia.org/wiki/Kensington,_California"
+        },
+        {
+          "name": "San Pablo",
+          "wikipedia": "San Pablo, California",
+          "source": "https://en.wikipedia.org/wiki/San_Pablo,_California"
+        },
+        {
+          "name": "Pinole",
+          "wikipedia": "Pinole, California",
+          "source": "https://en.wikipedia.org/wiki/Pinole,_California"
+        },
+        {
+          "name": "Moraga",
+          "wikipedia": "Moraga, California",
+          "source": "https://en.wikipedia.org/wiki/Moraga,_California"
+        },
+        {
+          "name": "Hercules",
+          "wikipedia": "Hercules, California",
+          "source": "https://en.wikipedia.org/wiki/Hercules,_California"
+        },
+        {
+          "name": "Hayward",
+          "wikipedia": "Hayward, California",
+          "source": "https://en.wikipedia.org/wiki/Hayward,_California"
+        },
+        {
+          "name": "Daly City",
+          "wikipedia": "Daly City, California",
+          "source": "https://en.wikipedia.org/wiki/Daly_City,_California"
+        },
+        {
+          "name": "El Sobrante",
+          "wikipedia": "El Sobrante, California",
+          "source": "https://en.wikipedia.org/wiki/El_Sobrante,_California"
+        },
+        {
+          "name": "Rodeo",
+          "wikipedia": "Rodeo, California",
+          "source": "https://en.wikipedia.org/wiki/Rodeo,_California"
+        },
+        {
+          "name": "Castro Valley",
+          "wikipedia": "Castro Valley, California",
+          "source": "https://en.wikipedia.org/wiki/Castro_Valley,_California"
+        },
+        {
+          "name": "Pleasant Hill",
+          "wikipedia": "Pleasant Hill, California",
+          "source": "https://en.wikipedia.org/wiki/Pleasant_Hill,_California"
+        },
+        {
+          "name": "Canyon",
+          "wikipedia": "Canyon, California",
+          "source": "https://en.wikipedia.org/wiki/Canyon,_California"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "pins": true,
+      "items": [
+        {
+          "name": "Vallejo",
+          "tier": "Rare"
+        },
+        {
+          "name": "Martinez",
+          "tier": "Rare"
+        },
+        {
+          "name": "San Ramon",
+          "tier": "Rare"
+        },
+        {
+          "name": "Diablo",
+          "tier": "Deep Cut"
+        },
+        {
+          "name": "North Gate",
+          "tier": "Deep Cut"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "pageviews": 0.5,
+    "mentions": 0.5
+  },
+  "corePool": 40,
+  "exclude": [
+    "Berkeley",
+    "Mountain View",
+    "Bayview",
+    "Fairview",
+    "San Miguel",
+    "Alto"
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "prompt": "food-berkeley-bar-or-late-night-spot",
+  "category": "food",
+  "description": "Merged so the prompt has 50+ answers: food-berkeley-late-night-food-spot, food-berkeley-bar.",
+  "sources": [
+    {
+      "type": "overpass",
+      "areaRelation": 2833528,
+      "selectors": [
+        "[\"amenity\"~\"restaurant|fast_food|cafe|bar|pub|ice_cream|food_court\"][\"opening_hours\"~\"(-|, ?)(2[3-4]|0[0-4]):[0-9]{2}|24/7\"]",
+        "[\"shop\"~\"^(bakery|convenience|deli)$\"][\"opening_hours\"~\"24/7\"][\"name\"]"
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Top Dog",
+          "aliases": [
+            "topdog",
+            "top dog berkeley"
+          ],
+          "source": "https://richmondside.org/2026/10/13/top-dog-cere-buenos-aires-world-hoagies-delage-upstairs-open/"
+        },
+        {
+          "name": "King Pin Donuts",
+          "aliases": [
+            "kingpin",
+            "kingpin donuts",
+            "king pin"
+          ],
+          "source": "https://bartable.bart.gov/node/107906"
+        },
+        {
+          "name": "Artichoke Basille's Pizza",
+          "aliases": [
+            "artichoke",
+            "artichoke pizza"
+          ],
+          "source": "https://order.online/store/-991957/"
+        },
+        {
+          "name": "Insomnia Cookies",
+          "aliases": [
+            "insomnia"
+          ],
+          "source": "https://reviews.birdeye.com/insomnia-cookies-173504820026095"
+        },
+        {
+          "name": "Blondie's Pizza",
+          "aliases": [
+            "blondies",
+            "blondies pizza"
+          ],
+          "source": "https://joinpearl.co/restaurants/berkeley/blondie-s-pizza"
+        },
+        {
+          "name": "Tacos Sinaloa",
+          "aliases": [
+            "sinaloa",
+            "taqueria sinaloa"
+          ],
+          "source": "https://www.berkeleyside.org/2026/09/02/where-to-eat-if-you-are-new-to-berkeley"
+        },
+        {
+          "name": "Boba Ninja",
+          "source": "https://www.yelp.com/biz/boba-ninja-berkeley"
+        },
+        {
+          "name": "Campus Burgers",
+          "aliases": [
+            "campus burger"
+          ],
+          "source": "https://www.yelp.com/search?find_desc=Restaurants+Open+Late&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704"
+        },
+        {
+          "name": "Smokehouse",
+          "source": "https://www.kqed.org/arts/13985780/smokehouse-berkeley-late-night-burgers-hot-dogs-shakes"
+        },
+        {
+          "name": "Little Gem Belgian Waffles",
+          "aliases": [
+            "little gem"
+          ],
+          "source": "https://www.tripadvisor.com/Restaurants-g32066-zfd9899-Berkeley_California-Ice_Cream.html"
+        },
+        {
+          "name": "Gypsy's Trattoria Italiana",
+          "aliases": [
+            "gypsys",
+            "gypsy's"
+          ],
+          "source": "https://visitberkeley.com/directory/gypsys-trattoria-italiano"
+        },
+        {
+          "name": "Nation's Giant Hamburgers",
+          "aliases": [
+            "nations"
+          ],
+          "source": "https://www.yelp.com/biz/nations-giant-hamburgers-berkeley"
+        },
+        {
+          "name": "Taco Bell",
+          "source": "https://www.tacobell.com/food/late-night"
+        },
+        {
+          "name": "Jack in the Box",
+          "source": "https://www.jackinthebox.com/"
+        },
+        {
+          "name": "In-N-Out Burger",
+          "aliases": [
+            "in n out",
+            "innout"
+          ],
+          "source": "https://www.in-n-out.com/locations"
+        },
+        {
+          "name": "Shak Mexican Grill",
+          "aliases": [
+            "shak"
+          ],
+          "source": "https://www.yelp.com/search?find_desc=Restaurants+Open+Late&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704"
+        },
+        {
+          "name": "KoStop",
+          "aliases": [
+            "ko stop"
+          ],
+          "source": "https://www.yelp.com/search?find_desc=Restaurants+Open+Late&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704"
+        },
+        {
+          "name": "Victory Point Cafe",
+          "aliases": [
+            "victory point"
+          ],
+          "source": "https://latenightspot.com/berkeley-ca/"
+        },
+        {
+          "name": "Caffe Strada",
+          "aliases": [
+            "strada"
+          ],
+          "source": "https://www.yelp.com/search?find_desc=Late+Night+Coffee+Shops&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Sana’a Cafe",
+          "aliases": [
+            "sanaa cafe",
+            "sanaa"
+          ],
+          "source": "https://www.yelp.com/search?find_desc=Late+Night+Coffee+Shops&find_loc=Berkeley%2C+CA"
+        },
+        {
+          "name": "Qargo Coffee",
+          "aliases": [
+            "qargo"
+          ],
+          "source": "https://www.yelp.com/search?find_desc=Late+Night+Coffee+Shops&find_loc=Berkeley%2C+CA"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 0.7,
+    "osm": 0.3
+  },
+  "corePool": 60,
+  "exclude": [
+    "1728",
+    "7-Eleven",
+    "Acme Bar",
+    "Cali's Sports Bar & Kitchen",
+    "Chez Panisse",
+    "Chipotle",
+    "Fieldwork Brewing Co.",
+    "La Lome Steps Little Free Library",
+    "Little Free Library",
+    "Missouri Lounge",
+    "Spats",
+    "Study Hall Rooftop Lounge",
+    "The Berkeley Boathouse",
+    "The Starry Plough",
+    "Triple Rock Brewery",
+    "Tupper & Reed",
+    "Yeti Sports Bar and Restaurant"
+  ]
+}

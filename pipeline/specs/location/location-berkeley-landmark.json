@@ -1,0 +1,250 @@
+{
+  "prompt": "location-berkeley-landmark",
+  "category": "location",
+  "description": "Berkeley landmarks: every article in Wikipedia's 'Landmarks in Berkeley, California' and 'Berkeley Landmarks in Berkeley, California' categories, plus named OpenStreetMap attractions, viewpoints, artworks, historic sites and towers inside Berkeley. Ranked by Berkeley-corpus mentions, Wikipedia pageviews and OSM detail.",
+  "sources": [
+    {
+      "type": "wikipedia-category",
+      "category": "Landmarks in Berkeley, California"
+    },
+    {
+      "type": "wikipedia-category",
+      "category": "Berkeley Landmarks in Berkeley, California"
+    },
+    {
+      "type": "wikipedia-category",
+      "category": "Buildings and structures in Berkeley, California"
+    },
+    {
+      "type": "wikipedia-category",
+      "category": "Parks in Berkeley, California"
+    },
+    {
+      "type": "page",
+      "url": "https://en.wikipedia.org/wiki/List_of_Berkeley_landmarks",
+      "raw": true,
+      "itemPattern": ">\\d+</td>\\s*<td id=\"[^\"]*\">(?:<a [^>]*>)?([^<]+)"
+    },
+    {
+      "type": "overpass",
+      "areaRelation": 2833528,
+      "selectors": [
+        "[\"tourism\"~\"attraction|viewpoint\"][\"name\"]",
+        "[\"historic\"~\"castle|monument|archaeological_site|building\"][\"name\"][\"name\"!~\"Memorial|Honor|Charter|Contribution|Class|Builders|Supporters|Salute|April|Farms|Sergeant|Cadet|Tercentenary\"]",
+        "[\"man_made\"=\"tower\"][\"name\"]",
+        "[\"leisure\"=\"park\"][\"name\"]"
+      ]
+    },
+    {
+      "type": "list",
+      "pins": true,
+      "items": [
+        {
+          "name": "Aquatic Park",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Berkeley Repertory Theatre",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Berkeley Public Library",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Hearst Greek Theatre",
+          "tier": "Plankton"
+        },
+        {
+          "name": "Berkeley Hills",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Haas Pavilion",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Wurster Hall",
+          "tier": "Rare"
+        },
+        {
+          "name": "Moffitt Library",
+          "tier": "Schooler"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Doe Library",
+          "source": "https://en.wikipedia.org/wiki/Doe_Memorial_Library",
+          "wikipedia": "Doe Memorial Library",
+          "aliases": [
+            "doe",
+            "doe memorial library"
+          ]
+        },
+        {
+          "name": "Moffitt Library",
+          "source": "https://en.wikipedia.org/wiki/Moffitt_Undergraduate_Library",
+          "wikipedia": "Moffitt Undergraduate Library",
+          "aliases": [
+            "moffitt"
+          ]
+        },
+        {
+          "name": "Sproul Hall",
+          "source": "https://en.wikipedia.org/wiki/Sproul_Hall",
+          "wikipedia": "Sproul Hall",
+          "aliases": [
+            "sproul"
+          ]
+        },
+        {
+          "name": "Bancroft Library",
+          "source": "https://en.wikipedia.org/wiki/Bancroft_Library",
+          "wikipedia": "Bancroft Library",
+          "aliases": [
+            "the bancroft"
+          ]
+        },
+        {
+          "name": "Haas Pavilion",
+          "source": "https://en.wikipedia.org/wiki/Haas_Pavilion",
+          "wikipedia": "Haas Pavilion",
+          "aliases": [
+            "haas"
+          ]
+        },
+        {
+          "name": "Zellerbach Hall",
+          "source": "https://en.wikipedia.org/wiki/Zellerbach_Hall",
+          "wikipedia": "Zellerbach Hall",
+          "aliases": [
+            "zellerbach"
+          ]
+        },
+        {
+          "name": "Wurster Hall",
+          "source": "https://en.wikipedia.org/wiki/Wurster_Hall",
+          "wikipedia": "Wurster Hall",
+          "aliases": [
+            "wurster"
+          ]
+        },
+        {
+          "name": "Tightwad Hill",
+          "source": "https://en.wikipedia.org/wiki/Tightwad_Hill",
+          "wikipedia": "Tightwad Hill"
+        },
+        {
+          "name": "Cragmont Rock Park",
+          "source": "https://en.wikipedia.org/wiki/Cragmont_Rock_Park",
+          "wikipedia": "Cragmont Rock Park",
+          "aliases": [
+            "cragmont rock"
+          ]
+        },
+        {
+          "name": "Panoramic Hill",
+          "source": "https://en.wikipedia.org/wiki/Panoramic_Hill",
+          "wikipedia": "Panoramic Hill"
+        },
+        {
+          "name": "Strawberry Canyon",
+          "source": "https://en.wikipedia.org/wiki/Strawberry_Canyon",
+          "wikipedia": "Strawberry Canyon"
+        },
+        {
+          "name": "Berkeley Hills",
+          "source": "https://en.wikipedia.org/wiki/Berkeley_Hills",
+          "wikipedia": "Berkeley Hills",
+          "aliases": [
+            "the berkeley hills"
+          ]
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 0.5,
+    "pageviews": 0.3,
+    "osm": 0.2
+  },
+  "corePool": 50,
+  "exclude": [
+    "Hans Kelsen",
+    "William Byron Rumford",
+    "John Galen Howard",
+    "William Keith",
+    "Charter of the United Nations",
+    "Social Welfare Library Restoration Haviland Hall Reading Room 1986 Supporters",
+    "Builders of Berkeley",
+    "Class Reunion Gifts",
+    "Contribution Of The Citizens Of Berkeley To The Cause Of Education",
+    "Finnish-American Tercentenary",
+    "Farms: In West Berkeley?",
+    "April 2003",
+    "Fraternity House - Day",
+    "KPFB-FM (Berkeley)",
+    "KALX-FM (Berkeley)",
+    "KBLX-AM (Berkeley)",
+    "KFRC-AM (San Francisco)",
+    "The Edwards Track Honor Roll",
+    "Cadet Chester F.M. Buchanan",
+    "Sergeant Jimmie H. Rutledge",
+    "Salute to Richard Register Green City Visionary",
+    "The Bent of The Tau Beta Pi Association - CA Alpha Chapter",
+    "Campus Historical Landmark",
+    "Hillside School",
+    "Cloyne Court",
+    "Anna Head School",
+    "Berkeley Business Center",
+    "Nevo Education Center",
+    "Berkeley High School",
+    "UC Berkeley School of Law",
+    "Berkeley City College",
+    "Pacific School of Religion",
+    "Alta Bates Summit Medical Center",
+    "Ashby station",
+    "North Berkeley station",
+    "Berkeley station",
+    "Downtown Berkeley station",
+    "California School for the Deaf, Fremont",
+    "Emeryville Greenway",
+    "Hillside Elementary School",
+    "List of Berkeley landmarks",
+    "Chez Panisse",
+    "924 Gilman Street",
+    "Ashkenaz",
+    "Shotgun Players",
+    "Aurora Theatre Company",
+    "Keystone",
+    "Spenger's Fresh Fish Grotto",
+    "Rochdale Village",
+    "Graduate Berkeley",
+    "Berkeley Inn",
+    "KFRC-AM (San Francisco)",
+    "Berkeley High School Campus Historic District",
+    "Harold E. Jones Child Study Center",
+    "United States Post Office",
+    "Studio Building",
+    "Bakar BioEnginuity Hub",
+    "Public Amenities (",
+    "Sather Tower and Esplanade",
+    "Sather Gate and Bridge",
+    "Berkeley Municipal Rose Garden",
+    "Berkeley Women's City Club",
+    "First Church of Christ, Scientist (Berkeley, California)",
+    "Spenger’s Fish Grotto",
+    "Doe Memorial Library",
+    "Church of the Good Shepherd, Episcopal",
+    "Mercantile Trust Co.",
+    "S. H. Kress & Co. Building",
+    "Lawrence Berkeley National Laboratory Bevatron Site",
+    "Unit 1 U.C. dormitories",
+    "Unit 2 U.C. dormitories",
+    "Room 307, Gilman Hall"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "prompt": "food-berkeley-pizza-or-dessert-spot",
+  "category": "food",
+  "description": "Merged so the prompt has 50+ answers: food-berkeley-pizza-spot, food-berkeley-dessert-spot.",
+  "sources": [
+    {
+      "type": "overpass",
+      "areaRelation": 2833528,
+      "selectors": [
+        "[\"amenity\"~\"^(restaurant|fast_food|bar|pub|cafe)$\"][\"cuisine\"~\"pizza\"]",
+        "[\"amenity\"~\"^(restaurant|fast_food|cafe|bar|pub)$\"][\"name\"~\"Pizza|Pizzeria|Pizzer|Pie|Slice|Sliver\",i]",
+        "[\"shop\"~\"^(deli|bakery)$\"][\"name\"~\"Pizza|Pizzeria\",i]"
+      ]
+    },
+    {
+      "type": "overpass",
+      "areaRelation": 2833528,
+      "selectors": [
+        "[\"amenity\"=\"ice_cream\"]",
+        "[\"shop\"~\"^(confectionery|pastry|chocolate|bakery|ice_cream|frozen_yogurt|cake|candy)$\"]",
+        "[\"amenity\"~\"^(cafe|restaurant|fast_food)$\"][\"cuisine\"~\"dessert|ice_cream|frozen_yogurt|crepe|donut|doughnut|waffle|cake|pastry|bakery|gelato|churro|cookie|chocolate|mochi|pancake\"]",
+        "[\"amenity\"~\"^(cafe|restaurant|fast_food|ice_cream)$\"][\"name\"~\"Ice Cream|Gelato|Frozen Yogurt|Froyo|Donut|Doughnut|Crepe|Bakery|Dessert|Creamery|Chocolate|Cookie|Cake|Sweet|Waffle|Mochi|Churro|Pastry|Patisserie|Yogurt|Custard|Scoop|Treat\",i]"
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 0.65,
+    "osm": 0.35,
+    "pageviews": 0.15
+  },
+  "corePool": 60,
+  "exclude": [
+    "Crepevine",
+    "Masterpiece Coffee",
+    "Revival Kitchen",
+    "Sweet Basil",
+    "Sweetgreen",
+    "Sweetheart Cafe"
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "prompt": "academic-free-thing-discount-or-deal",
+  "category": "academic",
+  "description": "Merged so the prompt has 50+ answers: academic-free-thing-berkeley-students-get, academic-berkeley-student-discount, food-berkeley-food-deal.",
+  "sources": [
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "RSF / Recreational Sports Facility membership",
+          "source": "https://recwell.berkeley.edu/memberships"
+        },
+        {
+          "name": "BayPass (free transit on Clipper)",
+          "source": "https://pt.berkeley.edu/baypass"
+        },
+        {
+          "name": "Adobe Creative Cloud",
+          "source": "https://software.berkeley.edu/adobe"
+        },
+        {
+          "name": "Microsoft 365 / Office",
+          "source": "https://software.berkeley.edu/software-catalog"
+        },
+        {
+          "name": "Counseling at Tang (CAPS)",
+          "source": "https://uhs.berkeley.edu/counseling"
+        },
+        {
+          "name": "Basic Needs Food Pantry",
+          "source": "https://basicneeds.berkeley.edu/pantry"
+        },
+        {
+          "name": "BAMPFA admission",
+          "source": "https://bampfa.org/visit"
+        },
+        {
+          "name": "UC Botanical Garden admission",
+          "source": "https://botanicalgarden.berkeley.edu/visit"
+        },
+        {
+          "name": "Google Workspace (bConnected)",
+          "source": "https://bconnected.berkeley.edu/"
+        },
+        {
+          "name": "Zoom",
+          "source": "https://bconnected.berkeley.edu/"
+        },
+        {
+          "name": "Transit Royale",
+          "source": "https://pt.berkeley.edu/baypass"
+        },
+        {
+          "name": "MATLAB",
+          "source": "https://software.berkeley.edu/software-catalog"
+        },
+        {
+          "name": "Night Safety Shuttle",
+          "source": "https://pt.berkeley.edu/"
+        },
+        {
+          "name": "Student Learning Center tutoring",
+          "source": "https://slc.berkeley.edu/"
+        },
+        {
+          "name": "OCF printing & computing",
+          "source": "https://www.ocf.berkeley.edu/"
+        },
+        {
+          "name": "Free-admission Cal sports",
+          "source": "https://calbears.com/sports/2018/5/23/tickets-student-tickets.aspx"
+        },
+        {
+          "name": "Bear Transit shuttle",
+          "source": "https://pt.berkeley.edu/public-transportation/bear-transit"
+        },
+        {
+          "name": "The Loop golf cart",
+          "source": "https://pt.berkeley.edu/"
+        },
+        {
+          "name": "Mathematica",
+          "source": "https://software.berkeley.edu/software-catalog"
+        },
+        {
+          "name": "Tableau",
+          "source": "https://software.berkeley.edu/software-catalog"
+        },
+        {
+          "name": "Stata",
+          "source": "https://software.berkeley.edu/software-catalog"
+        },
+        {
+          "name": "SPSS",
+          "source": "https://software.berkeley.edu/software-catalog"
+        },
+        {
+          "name": "Autodesk (AutoCAD, Fusion)",
+          "source": "https://software.berkeley.edu/software-catalog"
+        },
+        {
+          "name": "Esri ArcGIS",
+          "source": "https://software.berkeley.edu/software-catalog"
+        },
+        {
+          "name": "bSecure VPN",
+          "source": "https://software.berkeley.edu/software-catalog"
+        },
+        {
+          "name": "ChemDraw",
+          "source": "https://software.berkeley.edu/software-catalog"
+        },
+        {
+          "name": "JMP",
+          "source": "https://software.berkeley.edu/software-catalog"
+        },
+        {
+          "name": "SAS",
+          "source": "https://software.berkeley.edu/software-catalog"
+        },
+        {
+          "name": "LabVIEW",
+          "source": "https://software.berkeley.edu/software-catalog"
+        },
+        {
+          "name": "LastPass Premium",
+          "source": "https://software.berkeley.edu/software-catalog"
+        },
+        {
+          "name": "Bay Wheels membership for EOP students",
+          "source": "https://pt.berkeley.edu/active-transport/baywheels-berkeley"
+        },
+        {
+          "name": "A Berkeley email address",
+          "source": "https://bconnected.berkeley.edu/"
+        },
+        {
+          "name": "Eduroam Wi-Fi",
+          "source": "https://technology.berkeley.edu/"
+        },
+        {
+          "name": "TextMate",
+          "source": "https://software.berkeley.edu/software-catalog"
+        },
+        {
+          "name": "Cal Performances student tickets",
+          "source": "https://calperformances.org/tickets/discounts/"
+        },
+        {
+          "name": "Spotify Premium Student",
+          "source": "https://www.spotify.com/us/student/"
+        },
+        {
+          "name": "Amazon Prime Student",
+          "source": "https://www.amazon.com/amazonprime?planOptimizationId=WLPStudentMonthlyEligiblePlans"
+        },
+        {
+          "name": "Cal football/basketball student tickets",
+          "source": "https://calbears.com/sports/2018/5/23/tickets-student-tickets.aspx"
+        },
+        {
+          "name": "Apple Education Pricing",
+          "source": "https://www.apple.com/us-edu/store"
+        },
+        {
+          "name": "Bay Wheels student membership",
+          "source": "https://pt.berkeley.edu/active-transport/baywheels-berkeley"
+        },
+        {
+          "name": "Cal Performances Student Rush",
+          "source": "https://calperformances.org/tickets/ucb-students/"
+        },
+        {
+          "name": "Cal Performances Flex Pass",
+          "source": "https://calperformances.org/tickets/ucb-students/"
+        },
+        {
+          "name": "Hulu (Spotify Student bundle)",
+          "source": "https://www.spotify.com/us/student/"
+        },
+        {
+          "name": "YouTube Premium Student",
+          "source": "https://www.youtube.com/premium/student"
+        },
+        {
+          "name": "GitHub Student Developer Pack",
+          "source": "https://education.github.com/pack"
+        },
+        {
+          "name": "Notion Education plan",
+          "source": "https://www.notion.com/product/notion-for-education"
+        },
+        {
+          "name": "Lawrence Hall of Science",
+          "source": "https://www.lawrencehallofscience.org/"
+        },
+        {
+          "name": "Berkeley Rep student rush / under-30 tickets",
+          "source": "https://www.berkeleyrep.org/"
+        },
+        {
+          "name": "SF Symphony student tickets",
+          "source": "https://www.sfsymphony.org/"
+        },
+        {
+          "name": "Dining hall meal swipe",
+          "source": "https://dining.berkeley.edu/"
+        },
+        {
+          "name": "CalFresh",
+          "source": "https://basicneeds.berkeley.edu/calfresh"
+        },
+        {
+          "name": "Sliver lunch deal",
+          "source": "https://www.sliverpizzeria.com/lunch-deals"
+        },
+        {
+          "name": "Cal Dining 10% off with flex dollars",
+          "source": "https://dining.berkeley.edu/"
+        },
+        {
+          "name": "Triple Rock Chow & Brau special",
+          "source": "https://triplerock.com/"
+        },
+        {
+          "name": "Tupper & Reed happy hour",
+          "source": "https://www.tupperandreed.com/"
+        },
+        {
+          "name": "Beta Lounge happy hour",
+          "source": "https://betalounge.net"
+        },
+        {
+          "name": "Berkeley Food Pantry",
+          "source": "https://www.berkeleyfoodpantry.org/"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 1
+  },
+  "corePool": 60,
+  "exclude": []
+}

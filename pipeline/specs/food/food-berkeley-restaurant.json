@@ -1,0 +1,123 @@
+{
+  "prompt": "food-berkeley-restaurant",
+  "category": "food",
+  "description": "Named restaurants and sit-down or notable fast-food places OpenStreetMap has inside the City of Berkeley (relation 2833528). Ranked mostly by Berkeley-corpus mentions; only the recognizable ~70 rise above Deep Cut. Also the Visit Berkeley 'Dine' directory (7 pages), to catch restaurants OSM lacks; bakeries, ice cream, coffee, catering, bars and duplicates of existing answers are excluded.",
+  "sources": [
+    {
+      "type": "overpass",
+      "areaRelation": 2833528,
+      "selectors": [
+        "[\"amenity\"=\"restaurant\"]",
+        "[\"amenity\"=\"fast_food\"][\"cuisine\"~\"pizza|burger|hot_dog|mexican|chicken|noodle|sandwich\"]"
+      ]
+    },
+    {
+      "type": "page",
+      "url": "https://www.visitberkeley.com/food-drinks/restaurants/",
+      "raw": true,
+      "itemPattern": "<h4 class=\"card__title\">\\s*<a [^>]*>([^<]+)</a>"
+    },
+    {
+      "type": "page",
+      "url": "https://www.visitberkeley.com/food-drinks/restaurants/?page=2",
+      "raw": true,
+      "itemPattern": "<h4 class=\"card__title\">\\s*<a [^>]*>([^<]+)</a>"
+    },
+    {
+      "type": "page",
+      "url": "https://www.visitberkeley.com/food-drinks/restaurants/?page=3",
+      "raw": true,
+      "itemPattern": "<h4 class=\"card__title\">\\s*<a [^>]*>([^<]+)</a>"
+    },
+    {
+      "type": "page",
+      "url": "https://www.visitberkeley.com/food-drinks/restaurants/?page=4",
+      "raw": true,
+      "itemPattern": "<h4 class=\"card__title\">\\s*<a [^>]*>([^<]+)</a>"
+    },
+    {
+      "type": "page",
+      "url": "https://www.visitberkeley.com/food-drinks/restaurants/?page=5",
+      "raw": true,
+      "itemPattern": "<h4 class=\"card__title\">\\s*<a [^>]*>([^<]+)</a>"
+    },
+    {
+      "type": "page",
+      "url": "https://www.visitberkeley.com/food-drinks/restaurants/?page=6",
+      "raw": true,
+      "itemPattern": "<h4 class=\"card__title\">\\s*<a [^>]*>([^<]+)</a>"
+    },
+    {
+      "type": "page",
+      "url": "https://www.visitberkeley.com/food-drinks/restaurants/?page=7",
+      "raw": true,
+      "itemPattern": "<h4 class=\"card__title\">\\s*<a [^>]*>([^<]+)</a>"
+    }
+  ],
+  "signals": {
+    "mentions": 0.7,
+    "osm": 0.27,
+    "pageviews": 0.03
+  },
+  "corePool": 70,
+  "exclude": [
+    "ACT Catering",
+    "Alley Kitchens",
+    "Almare Gelato Italiano",
+    "Baker & Commons",
+    "Batter Bakery",
+    "Belmo Cafe",
+    "Binge Coffee House",
+    "Brazil Cafe",
+    "Cafenated Coffee Co. (College Avenue)",
+    "Chez Panisse Restaurant & Cafe",
+    "Cornerstone",
+    "Cream",
+    "Cult Crackers",
+    "Cupcakin' Bake Shop",
+    "Evergreen Cafe",
+    "Faculty Club at UC Berkeley",
+    "Game On Berkeley",
+    "Garden Variety",
+    "Gather Kitchen, Bar & Events",
+    "Hana Japan Steak & Seafood",
+    "Hui Lau Shan",
+    "Jazzcaffe",
+    "King Pin Donut",
+    "Kopi Bar & Bakery",
+    "Kuboba Spot",
+    "La Marcha Tapas Bar",
+    "La Mission Mexican Grill",
+    "Lavender Bakery & Cafe",
+    "Market Hall Foods on Fourth",
+    "Masse's Pastries",
+    "Myungrang Berkeley",
+    "PRAAW",
+    "Passione Emporio",
+    "Passione Gelato",
+    "Peet's Coffee & Tea",
+    "Potliqour",
+    "Praaw Thai",
+    "Revival Bar + Kitchen",
+    "Sconehenge Bakery & Cafe",
+    "Study Hall Rooftop Lounge",
+    "Summer Kitchen and Bake Shop",
+    "Sweet Basil Thai",
+    "Sweetheart Cafe",
+    "Tara's Organic Ice Cream",
+    "The Grazing Company",
+    "The Noodle",
+    "The Station",
+    "The Table Catering",
+    "Third Culture Bakery",
+    "Top Dog Downtown",
+    "Troy",
+    "Uji Time Dessert",
+    "V & A Cafe",
+    "Vault Cafe",
+    "Victory Point Cafe",
+    "Yogurt Park",
+    "Zing! Cafe",
+    "iScream - Solano Ave"
+  ]
+}

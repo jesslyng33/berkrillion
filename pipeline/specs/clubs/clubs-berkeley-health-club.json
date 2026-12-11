@@ -1,0 +1,719 @@
+{
+  "prompt": "clubs-berkeley-health-club",
+  "category": "clubs",
+  "description": "UC Berkeley health and pre-health student organizations (pre-med, pre-dental, pre-pharmacy, pre-nursing, global/public health, student-run clinics, pre-health fraternities). Sources: the MCB advising Student Clubs page (public, berkeley.edu), the UC Global Health Institute's UC Berkeley organizations list, and the public Premed at Berkeley club list, each item sourced by URL. Club names only, never members. Small curated pool, so retier is false: the build only adds new answers and keeps existing curated tiers.",
+  "sources": [
+    {
+      "type": "page",
+      "url": "https://mcb.berkeley.edu/undergrad/advising/advising-office/clubs",
+      "itemPattern": "^(Pre-Dental Society)$"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=1",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=2",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=3",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=4",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=5",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=6",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=7",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=8",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=9",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=10",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=11",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=12",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=13",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=14",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=15",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=16",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=17",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=18",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=19",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=20",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=21",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=22",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=23",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=24",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=25",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=26",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=27",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=28",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=29",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=30",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=31",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=32",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=33",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=34",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=35",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=36",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=37",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=38",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=39",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=40",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=41",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=42",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=43",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=44",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=45",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=46",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleyclubs.com/explore?page=47",
+      "itemPattern": "\\*\\*((?=[^*\\n]*(?i:health|medic|\\bmed\\b|pre-med|premed|nursing|dental|pharm|\\bEMS\\b|clinic|\\bpre-health|surgery|patient|wellness|\\bpre-?(?:dent|vet|opt|pa)\\b|physician|biomedical|global health|epidemi))[^*\\n]+?|[^*\\n]+?(?=\\*\\*[^\\]]*?(?i:pre-?health|pre-?med|medical school|healthcare|health care|public health|mental health|nursing|dental|pharmac|physician)))\\*\\*",
+      "render": true
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Pre-Health Society",
+          "source": "https://callink.berkeley.edu/organization/phs",
+          "aliases": [
+            "phs",
+            "cal pre-health society"
+          ]
+        },
+        {
+          "name": "Phi Chi Pre-Health Fraternity",
+          "source": "https://phichi.berkeley.edu/",
+          "aliases": [
+            "phi chi",
+            "berkeley phi chi"
+          ],
+          "website": "https://phichi.berkeley.edu/"
+        },
+        {
+          "name": "Phi Delta Epsilon",
+          "source": "https://phichi.berkeley.edu/",
+          "aliases": [
+            "pde",
+            "phi delta epsilon pre-medical fraternity"
+          ]
+        },
+        {
+          "name": "Kappa Gamma Delta",
+          "source": "https://phichi.berkeley.edu/",
+          "aliases": [
+            "kgd"
+          ]
+        },
+        {
+          "name": "Sigma Mu Delta",
+          "source": "https://phichi.berkeley.edu/",
+          "aliases": [
+            "smd"
+          ]
+        },
+        {
+          "name": "Delta Epsilon Mu",
+          "source": "https://phichi.berkeley.edu/",
+          "aliases": [
+            "dem"
+          ]
+        },
+        {
+          "name": "Peer Health Exchange",
+          "source": "https://premedatberkeley.wixsite.com/home/clubsorganizations",
+          "aliases": [
+            "phe",
+            "peer health exchange berkeley"
+          ]
+        },
+        {
+          "name": "Asian American Health Society",
+          "source": "https://premedatberkeley.wixsite.com/home/clubsorganizations",
+          "aliases": [
+            "aahs"
+          ]
+        },
+        {
+          "name": "Black Students in Health Association",
+          "source": "https://callink.berkeley.edu/organization/bsha",
+          "aliases": [
+            "bsha",
+            "black students in health"
+          ]
+        },
+        {
+          "name": "Comunidad for Health Equity",
+          "source": "https://premedatberkeley.wixsite.com/home/clubsorganizations",
+          "aliases": [
+            "che",
+            "chicanos latinos in health education",
+            "comunidad for health equity berkeley"
+          ]
+        },
+        {
+          "name": "Latino Pre-Medical Student Association",
+          "source": "https://premedatberkeley.wixsite.com/home/clubsorganizations",
+          "aliases": [
+            "lpmsa"
+          ]
+        },
+        {
+          "name": "Colleges Against Cancer",
+          "source": "https://premedatberkeley.wixsite.com/home/clubsorganizations",
+          "aliases": [
+            "cac berkeley"
+          ]
+        },
+        {
+          "name": "Project Vision",
+          "source": "https://premedatberkeley.wixsite.com/home/clubsorganizations"
+        },
+        {
+          "name": "Volunteer Health Interpreters Organization",
+          "source": "https://premedatberkeley.wixsite.com/home/clubsorganizations",
+          "aliases": [
+            "vhio"
+          ]
+        },
+        {
+          "name": "Students for Integrative Medicine",
+          "source": "https://premedatberkeley.wixsite.com/home/clubsorganizations",
+          "aliases": [
+            "sim"
+          ]
+        },
+        {
+          "name": "Student Dietetic Association",
+          "source": "https://premedatberkeley.wixsite.com/home/clubsorganizations",
+          "aliases": [
+            "sda"
+          ]
+        },
+        {
+          "name": "Engineering World Health",
+          "source": "https://premedatberkeley.wixsite.com/home/clubsorganizations",
+          "aliases": [
+            "ewh"
+          ]
+        },
+        {
+          "name": "Premed Perspective",
+          "source": "https://premedatberkeley.wixsite.com/home/clubsorganizations",
+          "aliases": [
+            "pmp",
+            "premed perspective berkeley"
+          ]
+        },
+        {
+          "name": "Camp Kesem",
+          "source": "https://premedatberkeley.wixsite.com/home/clubsorganizations",
+          "aliases": [
+            "camp kesem berkeley"
+          ]
+        },
+        {
+          "name": "Project Shifa",
+          "source": "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf",
+          "aliases": [
+            "shifa"
+          ],
+          "website": "https://www.projectshifa.org/"
+        },
+        {
+          "name": "Berkeley Alliance for Global Health",
+          "source": "https://premedatberkeley.wixsite.com/home/clubsorganizations"
+        },
+        {
+          "name": "Universities Allied for Essential Medicines",
+          "source": "https://premedatberkeley.wixsite.com/home/clubsorganizations",
+          "aliases": [
+            "uaem"
+          ]
+        },
+        {
+          "name": "Health and Medical Apprenticeship Program",
+          "source": "https://premedatberkeley.wixsite.com/home/clubsorganizations",
+          "aliases": [
+            "hmap"
+          ]
+        },
+        {
+          "name": "Foundation for International Medical Relief of Children",
+          "source": "https://premedatberkeley.wixsite.com/home/clubsorganizations",
+          "aliases": [
+            "firc",
+            "firmc"
+          ]
+        },
+        {
+          "name": "Active Minds",
+          "source": "https://premedatberkeley.wixsite.com/home/clubsorganizations",
+          "aliases": [
+            "active minds berkeley"
+          ]
+        },
+        {
+          "name": "Cal Undergraduate Public Health Coalition",
+          "source": "https://premedatberkeley.wixsite.com/home/clubsorganizations",
+          "aliases": [
+            "cuphc",
+            "public health coalition"
+          ],
+          "website": "https://linktr.ee/caluphc"
+        },
+        {
+          "name": "Global Public Health Brigades",
+          "source": "https://premedatberkeley.wixsite.com/home/clubsorganizations",
+          "aliases": [
+            "public health brigades",
+            "gphb"
+          ],
+          "website": "https://callink.berkeley.edu/organization/globalhealthbrigadesatberk"
+        },
+        {
+          "name": "Pre-Nursing Society at Cal",
+          "source": "https://premedatberkeley.wixsite.com/home/clubsorganizations",
+          "aliases": [
+            "pre-nursing society"
+          ],
+          "website": "http://berkeleypns.weebly.com"
+        },
+        {
+          "name": "Cal Pre-Vet Club",
+          "source": "https://premedatberkeley.wixsite.com/home/clubsorganizations",
+          "aliases": [
+            "pre-vet club"
+          ],
+          "website": "https://sites.google.com/view/calpvc/home"
+        },
+        {
+          "name": "Foresight Pre-Optometry Club",
+          "source": "https://premedatberkeley.wixsite.com/home/clubsorganizations",
+          "aliases": [
+            "foresight"
+          ],
+          "website": "https://foresight.studentorg.berkeley.edu"
+        },
+        {
+          "name": "American Medical Student Association",
+          "source": "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf",
+          "aliases": [
+            "amsa"
+          ],
+          "website": "https://linktr.ee/berkeleyamsa"
+        },
+        {
+          "name": "Suitcase Clinic",
+          "source": "https://star.berkeley.edu/resources/suitcase-clinic",
+          "aliases": [
+            "suitcase",
+            "berkeley suitcase clinic"
+          ],
+          "website": "https://www.suitcaseclinic.org/"
+        },
+        {
+          "name": "MEDLIFE",
+          "source": "https://www.ocf.berkeley.edu/~medlife/club",
+          "aliases": [
+            "medlife berkeley",
+            "ucb medlife"
+          ],
+          "website": "https://medlife.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Global Medical Brigades",
+          "source": "https://gmb.studentorg.berkeley.edu/",
+          "aliases": [
+            "gmb",
+            "medical brigades"
+          ],
+          "website": "https://gmb.studentorg.berkeley.edu"
+        },
+        {
+          "name": "Berkeley Medical Reserve Corps",
+          "source": "https://oem.berkeley.edu/bmrc",
+          "aliases": [
+            "bmrc",
+            "medical reserve corps"
+          ],
+          "website": "https://oem.berkeley.edu/bmrc"
+        },
+        {
+          "name": "PILLS",
+          "source": "https://www.ocf.berkeley.edu/~pills",
+          "aliases": [
+            "pre-pharmacy informational learning and leadership society"
+          ],
+          "website": "https://www.ocf.berkeley.edu/~pills"
+        },
+        {
+          "name": "American Medical Women's Association",
+          "source": "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf",
+          "aliases": [
+            "amwa"
+          ],
+          "website": "https://www.amwaberkeley.org"
+        },
+        {
+          "name": "Pilipino Association for Health Careers",
+          "source": "https://life.berkeley.edu/pilipino-association-for-health-careers",
+          "aliases": [
+            "pahc"
+          ],
+          "website": "https://linktr.ee/ucbpahc"
+        },
+        {
+          "name": "Project RISHI",
+          "source": "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf",
+          "aliases": [
+            "rishi",
+            "project rishi berkeley"
+          ],
+          "website": "https://ucbprojectrishi.org"
+        },
+        {
+          "name": "GlobeMed",
+          "source": "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf",
+          "aliases": [
+            "globemed berkeley"
+          ],
+          "website": "https://callink.berkeley.edu/organization/globemed"
+        },
+        {
+          "name": "Student Health Advisory Committee",
+          "source": "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf",
+          "aliases": [
+            "shac"
+          ],
+          "website": "https://uhs.berkeley.edu/shac"
+        },
+        {
+          "name": "Asian Community Health",
+          "source": "https://ach.studentorg.berkeley.edu/",
+          "aliases": [
+            "ach"
+          ],
+          "website": "https://ach.studentorg.berkeley.edu"
+        },
+        {
+          "name": "Partners In Health Engage Berkeley",
+          "source": "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf",
+          "aliases": [
+            "pih engage",
+            "pihe"
+          ],
+          "website": "https://callink.berkeley.edu/organization/pih-engage-berkeley"
+        },
+        {
+          "name": "Berkeley Medical Journal",
+          "source": "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf",
+          "aliases": [
+            "bmj"
+          ],
+          "website": "https://callink.berkeley.edu/organization/berkeleymedicaljournal"
+        },
+        {
+          "name": "Students vs Pandemics",
+          "source": "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf",
+          "aliases": [
+            "svp"
+          ],
+          "website": "https://www.studentsvspandemics.com/berkeley-chapter"
+        },
+        {
+          "name": "Black Advocates for Equity in Health",
+          "source": "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf",
+          "website": "https://callink.berkeley.edu/organization/blackadvocatesforequityinhealth"
+        },
+        {
+          "name": "Minorities in Health Conference",
+          "source": "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf",
+          "aliases": [
+            "mihc"
+          ],
+          "website": "https://callink.berkeley.edu/organization/minoritiesinhealthconference"
+        },
+        {
+          "name": "United for Health",
+          "source": "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf",
+          "website": "https://callink.berkeley.edu/organization/unitedforhealthberkeley"
+        },
+        {
+          "name": "Global Health Brigades",
+          "source": "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf",
+          "website": "https://callink.berkeley.edu/organization/globalhealthbrigadesatberk"
+        },
+        {
+          "name": "The Period Project",
+          "source": "https://ucghi.universityofcalifornia.edu/pdf/uc-berkeley-organizations.pdf",
+          "website": "https://callink.berkeley.edu/organization/theperiodprojectatberkeley"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "pins": true,
+      "items": [
+        {
+          "name": "Coordinate",
+          "tier": "Deep Cut"
+        }
+      ]
+    },
+    {
+      "type": "sitemap",
+      "url": "https://berkeleygoggles.org/sitemap.xml",
+      "urlPattern": "^https://berkeleygoggles\\.org/clubs/",
+      "namePattern": "<title>([^<]+)</title>",
+      "stripFromName": " — UC Berkeley Club \\| Berkeley Goggles$",
+      "aliasesPattern": "\\\\\"tags\\\\\":(\\[[^\\]]*\\])",
+      "filterPattern": "\\\\\"filters\\\\\":(\\[[^\\]]*\\])",
+      "include": [
+        "Pre-Health",
+        "Health/Wellness"
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 1
+  },
+  "corePool": 30,
+  "retier": false,
+  "exclude": [
+    "American Medical Students Association: UCB Premed Chapter",
+    "American Medical Women's Association at Berkeley",
+    "Biomedical Engineering Society",
+    "California Asylum Representation Clinic",
+    "Issues: Berkeley Medical Journal",
+    "La Raza Workers' and Tenants' Rights Clinic",
+    "Partners In Health Engage at Berkeley",
+    "Plant Futures at Berkeley",
+    "PreDental Society",
+    "Project RISHI, The Berkeley Chapter",
+    "Public Health Law at Berkeley",
+    "Students vs Pandemics at Berkeley",
+    "Toxicology Student Association of Berkeley",
+    "United For Health at Berkeley"
+  ]
+}

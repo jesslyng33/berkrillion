@@ -1,0 +1,297 @@
+{
+  "prompt": "bayarea-spot-in-oakland",
+  "category": "bayarea",
+  "description": "Landmarks and attractions in Oakland: every article in Wikipedia's 'Tourist attractions in Oakland, California' category, plus named OpenStreetMap attractions, museums, viewpoints, theatres, arts centres, parks with Wikipedia articles and historic sites inside the city of Oakland (OSM relation 2833530). Ranked by Berkeley-corpus mentions, Wikipedia pageviews and OSM detail.",
+  "sources": [
+    {
+      "type": "wikipedia-category",
+      "category": "Tourist attractions in Oakland, California"
+    },
+    {
+      "type": "overpass",
+      "areaRelation": 2833530,
+      "selectors": [
+        "[\"tourism\"~\"attraction|museum|viewpoint|zoo|aquarium\"][\"name\"]",
+        "[\"amenity\"~\"theatre|arts_centre\"][\"name\"]",
+        "[\"leisure\"=\"park\"][\"name\"][\"wikipedia\"]",
+        "[\"historic\"][\"name\"][\"wikipedia\"]"
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Lake Merritt",
+          "wikipedia": "Lake_Merritt",
+          "source": "https://en.wikipedia.org/wiki/Lake_Merritt",
+          "aliases": [
+            "the lake",
+            "lake merrit"
+          ]
+        },
+        {
+          "name": "Grand Lake Theatre",
+          "wikipedia": "Grand_Lake_Theatre",
+          "source": "https://en.wikipedia.org/wiki/Grand_Lake_Theatre",
+          "aliases": [
+            "grand lake theater",
+            "grand lake"
+          ]
+        },
+        {
+          "name": "Redwood Regional Park",
+          "wikipedia": "Redwood_Regional_Park",
+          "source": "https://en.wikipedia.org/wiki/Redwood_Regional_Park"
+        },
+        {
+          "name": "Joaquin Miller Park",
+          "wikipedia": "Joaquin_Miller_Park",
+          "source": "https://en.wikipedia.org/wiki/Joaquin_Miller_Park"
+        },
+        {
+          "name": "Lake Temescal",
+          "wikipedia": "Lake_Temescal",
+          "source": "https://en.wikipedia.org/wiki/Lake_Temescal",
+          "aliases": [
+            "temescal lake"
+          ]
+        },
+        {
+          "name": "Oakland Chinatown",
+          "wikipedia": "Chinatown,_Oakland",
+          "source": "https://en.wikipedia.org/wiki/Chinatown,_Oakland",
+          "aliases": [
+            "chinatown"
+          ]
+        },
+        {
+          "name": "Oakland California Temple",
+          "wikipedia": "Oakland_California_Temple",
+          "source": "https://en.wikipedia.org/wiki/Oakland_California_Temple",
+          "aliases": [
+            "oakland temple"
+          ]
+        },
+        {
+          "name": "Cathedral of Christ the Light",
+          "wikipedia": "Cathedral_of_Christ_the_Light",
+          "source": "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Light"
+        },
+        {
+          "name": "Tribune Tower",
+          "wikipedia": "Tribune_Tower_(Oakland,_California)",
+          "source": "https://en.wikipedia.org/wiki/Tribune_Tower_(Oakland,_California)"
+        },
+        {
+          "name": "Mosswood Park",
+          "wikipedia": "Mosswood_Park",
+          "source": "https://en.wikipedia.org/wiki/Mosswood_Park"
+        },
+        {
+          "name": "Port of Oakland",
+          "wikipedia": "Port_of_Oakland",
+          "source": "https://en.wikipedia.org/wiki/Port_of_Oakland"
+        },
+        {
+          "name": "Sibley Volcanic Regional Preserve",
+          "wikipedia": "Robert_Sibley_Volcanic_Regional_Preserve",
+          "source": "https://en.wikipedia.org/wiki/Robert_Sibley_Volcanic_Regional_Preserve",
+          "aliases": [
+            "sibley"
+          ]
+        },
+        {
+          "name": "Middle Harbor Shoreline Park",
+          "wikipedia": "Middle_Harbor_Shoreline_Park",
+          "source": "https://en.wikipedia.org/wiki/Middle_Harbor_Shoreline_Park"
+        },
+        {
+          "name": "Oakland Rose Garden",
+          "wikipedia": "Morcom_Rose_Garden",
+          "source": "https://en.wikipedia.org/wiki/Morcom_Rose_Garden"
+        },
+        {
+          "name": "Temescal Alleys",
+          "wikipedia": "Temescal,_Oakland",
+          "source": "https://en.wikipedia.org/wiki/Temescal,_Oakland",
+          "aliases": [
+            "temescal alley",
+            "alley 49"
+          ]
+        },
+        {
+          "name": "Piedmont Avenue",
+          "wikipedia": "Piedmont_Avenue",
+          "source": "https://en.wikipedia.org/wiki/Piedmont_Avenue"
+        },
+        {
+          "name": "Oakland Coliseum",
+          "wikipedia": "Oakland_Coliseum",
+          "source": "https://en.wikipedia.org/wiki/Oakland_Coliseum",
+          "aliases": [
+            "coliseum",
+            "the coliseum"
+          ]
+        },
+        {
+          "name": "Oakland Arena",
+          "wikipedia": "Oakland_Arena",
+          "source": "https://en.wikipedia.org/wiki/Oakland_Arena",
+          "aliases": [
+            "oracle arena"
+          ]
+        },
+        {
+          "name": "Fox Theater",
+          "wikipedia": "Fox_Oakland_Theatre",
+          "source": "https://en.wikipedia.org/wiki/Fox_Oakland_Theatre",
+          "aliases": [
+            "fox oakland",
+            "the fox",
+            "fox theatre"
+          ]
+        },
+        {
+          "name": "Paramount Theatre",
+          "wikipedia": "Paramount_Theatre_(Oakland,_California)",
+          "source": "https://en.wikipedia.org/wiki/Paramount_Theatre_(Oakland,_California)",
+          "aliases": [
+            "the paramount",
+            "paramount theater"
+          ]
+        },
+        {
+          "name": "Heinold's First and Last Chance Saloon",
+          "wikipedia": "Heinold%27s_First_and_Last_Chance_Saloon",
+          "source": "https://en.wikipedia.org/wiki/Heinold%27s_First_and_Last_Chance_Saloon"
+        },
+        {
+          "name": "Oakland Zoo",
+          "wikipedia": "Oakland_Zoo",
+          "source": "https://en.wikipedia.org/wiki/Oakland_Zoo"
+        },
+        {
+          "name": "Children's Fairyland",
+          "wikipedia": "Children%27s_Fairyland",
+          "source": "https://en.wikipedia.org/wiki/Children%27s_Fairyland",
+          "aliases": [
+            "fairyland"
+          ]
+        },
+        {
+          "name": "Lakeside Park",
+          "wikipedia": "Lakeside_Park_(Oakland,_California)",
+          "source": "https://en.wikipedia.org/wiki/Lakeside_Park_(Oakland,_California)"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "pins": true,
+      "items": [
+        {
+          "name": "Chapel of the Chimes",
+          "tier": "Rare"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 0.4,
+    "pageviews": 0.4,
+    "osm": 0.2
+  },
+  "corePool": 50,
+  "exclude": [
+    "Tiger",
+    "Eagle",
+    "Lion",
+    "Rabbits",
+    "Elephant",
+    "Jaguar",
+    "Mountain Lion",
+    "Bison",
+    "Black Bear",
+    "Otters",
+    "Flamingo",
+    "Grizzly Bear",
+    "Zebra",
+    "Chimpanzee",
+    "Emu",
+    "Gibbon",
+    "California Condor",
+    "Gray Wolf",
+    "Alligators",
+    "Aviary",
+    "Bat Exhibit",
+    "Bird's House",
+    "Blue and Gold Macaw",
+    "Camel",
+    "Coatimumdi",
+    "Cotton Topped Tamarin",
+    "Giraffes, Common Eland, Egyptian Goose",
+    "Guinea Hog",
+    "Hamadryas Baboons",
+    "Hyena",
+    "Lemurs",
+    "Muntjac",
+    "Pot Belly Pig",
+    "Rainforest Aviary",
+    "Siamang",
+    "Sika Deer",
+    "Slender-Tailed Meerkat",
+    "Squirrel Monkeys",
+    "Sun Bear",
+    "Tiger Trek",
+    "Velvet Monkey",
+    "Wallaroo",
+    "Warthogs",
+    "Alligators viewpoint",
+    "Camel's viewpoint",
+    "Lion's viewpoint",
+    "Otters viewpoint",
+    "Mary Had a Little Lamb",
+    "Noah's Ark",
+    "Old West Junction",
+    "Outback Express Adventure Train",
+    "The Merry Miller Pond",
+    "The Crooked Man's House",
+    "Wishing Well",
+    "Ching Lung the Happy Dragon",
+    "Fairy Music Farm",
+    "Hey, Diddle Diddle",
+    "Little Miss Muffet",
+    "Oswald the Bubble Elf",
+    "Peter Rabbit's Village",
+    "Pinocchio's Castle",
+    "Play Island",
+    "Rapunzel's Castle",
+    "Storybook Puppet Theater",
+    "The Alice in Wonderland Tunnel",
+    "The Three Little Pigs",
+    "Three Billy Goats Gruff",
+    "Tree Swing",
+    "Willie the Whale",
+    "Gondola Servizio",
+    "Lookout Point",
+    "Red Baron",
+    "San Francisco Air Tours",
+    "Friday Nights @ OMCA with Off the Grid",
+    "Mountain View Cemetery Docent Tours",
+    "Chabot Space & Science Center Amphitheater",
+    "The Chapel of Peace",
+    "Dunsmuir House and Gardens",
+    "The Emerald City Stage",
+    "Peralta Hacienda Historical",
+    "Lawrence Hall of Science",
+    "The Rock",
+    "Greek Theatre",
+    "The Forum",
+    "Henry J. Kaiser Center Arena",
+    "Mills College Art Museum",
+    "Ordinaire",
+    "Wyldflowr Arts",
+    "Mighty Mighty Studio",
+    "St Louise Studios"
+  ]
+}

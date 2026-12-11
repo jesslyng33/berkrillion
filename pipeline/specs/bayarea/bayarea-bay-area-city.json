@@ -1,0 +1,118 @@
+{
+  "prompt": "bayarea-bay-area-city",
+  "category": "bayarea",
+  "description": "Incorporated cities and towns Wikidata places (P131, transitively) inside the nine Bay Area counties: Alameda, Contra Costa, Marin, Napa, San Francisco, San Mateo, Santa Clara, Solano, Sonoma. Ranked by English Wikipedia pageviews and Berkeley-corpus mentions.",
+  "sources": [
+    {
+      "type": "wikidata",
+      "query": "SELECT ?item ?itemLabel ?article ?alias WHERE { VALUES ?county { wd:Q107146 wd:Q108058 wd:Q108117 wd:Q108137 wd:Q13188841 wd:Q108101 wd:Q110739 wd:Q108083 wd:Q108067 } VALUES ?type { wd:Q13218357 wd:Q15127012 wd:Q1093829 wd:Q515 wd:Q3957 wd:Q15284 wd:Q1549591 wd:Q484170 } ?item wdt:P31 ?type . { ?item wdt:P131 ?county } UNION { ?item wdt:P131/wdt:P131 ?county } OPTIONAL { ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . } OPTIONAL { ?item skos:altLabel ?alias . FILTER(LANG(?alias) = \"en\") } SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "San Francisco",
+          "wikipedia": "San Francisco",
+          "source": "https://en.wikipedia.org/wiki/San_Francisco"
+        },
+        {
+          "name": "Los Gatos",
+          "wikipedia": "Los Gatos, California",
+          "source": "https://en.wikipedia.org/wiki/Los_Gatos,_California"
+        },
+        {
+          "name": "Danville",
+          "wikipedia": "Danville, California",
+          "source": "https://en.wikipedia.org/wiki/Danville,_California"
+        },
+        {
+          "name": "Campbell",
+          "wikipedia": "Campbell, California",
+          "source": "https://en.wikipedia.org/wiki/Campbell,_California"
+        },
+        {
+          "name": "Tiburon",
+          "wikipedia": "Tiburon, California",
+          "source": "https://en.wikipedia.org/wiki/Tiburon,_California"
+        },
+        {
+          "name": "Moraga",
+          "wikipedia": "Moraga, California",
+          "source": "https://en.wikipedia.org/wiki/Moraga,_California"
+        },
+        {
+          "name": "Corte Madera",
+          "wikipedia": "Corte Madera, California",
+          "source": "https://en.wikipedia.org/wiki/Corte_Madera,_California"
+        },
+        {
+          "name": "Fairfax",
+          "wikipedia": "Fairfax, California",
+          "source": "https://en.wikipedia.org/wiki/Fairfax,_California"
+        },
+        {
+          "name": "San Anselmo",
+          "wikipedia": "San Anselmo, California",
+          "source": "https://en.wikipedia.org/wiki/San_Anselmo,_California"
+        },
+        {
+          "name": "Ross",
+          "wikipedia": "Ross, California",
+          "source": "https://en.wikipedia.org/wiki/Ross,_California"
+        },
+        {
+          "name": "Yountville",
+          "wikipedia": "Yountville, California",
+          "source": "https://en.wikipedia.org/wiki/Yountville,_California"
+        },
+        {
+          "name": "Hillsborough",
+          "wikipedia": "Hillsborough, California",
+          "source": "https://en.wikipedia.org/wiki/Hillsborough,_California"
+        },
+        {
+          "name": "Portola Valley",
+          "wikipedia": "Portola Valley, California",
+          "source": "https://en.wikipedia.org/wiki/Portola_Valley,_California"
+        },
+        {
+          "name": "Woodside",
+          "wikipedia": "Woodside, California",
+          "source": "https://en.wikipedia.org/wiki/Woodside,_California"
+        },
+        {
+          "name": "Los Altos Hills",
+          "wikipedia": "Los Altos Hills, California",
+          "source": "https://en.wikipedia.org/wiki/Los_Altos_Hills,_California"
+        },
+        {
+          "name": "Colma",
+          "wikipedia": "Colma, California",
+          "source": "https://en.wikipedia.org/wiki/Colma,_California"
+        },
+        {
+          "name": "Atherton",
+          "wikipedia": "Atherton, California",
+          "source": "https://en.wikipedia.org/wiki/Atherton,_California"
+        },
+        {
+          "name": "Windsor",
+          "wikipedia": "Windsor, California",
+          "source": "https://en.wikipedia.org/wiki/Windsor,_California"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "pageviews": 0.6,
+    "mentions": 0.4
+  },
+  "corePool": 50,
+  "exclude": [
+    "Redwood Shores",
+    "Mayfield",
+    "Alviso",
+    "Willow Glen",
+    "East San Jose"
+  ]
+}

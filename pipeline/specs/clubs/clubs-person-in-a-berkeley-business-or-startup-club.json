@@ -1,0 +1,198 @@
+{
+  "prompt": "clubs-person-in-a-berkeley-business-or-startup-club",
+  "category": "clubs",
+  "description": "Names (and listed roles) only, from each club's OWN public website, read with Firecrawl (site map → roster pages → JSON extraction of name and role, each name verified on the page). No emails, photos, handles, LinkedIn, majors, years or third-party sites. Club websites come from the berkeleygoggles.org directory. Officers are tiered by role; members by signals (Deep Cut).",
+  "sources": [
+    {
+      "type": "roster",
+      "org": "Association of Chinese Entrepreneurs at Berkeley",
+      "site": "https://ace.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "African Entrepreneurs at Berkeley",
+      "site": "https://aeberkeley.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "BBI (Bio-Business Initiative)",
+      "site": "https://www.berkeleybbi.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "BCEC (Business Careers in Entertainment Club)",
+      "site": "https://www.calbcec.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Finance Club at Berkeley (BFC) [Formerly Sales and Trading Club at Berkeley]",
+      "site": "https://www.berkeleyfinanceclub.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Berkeley Investment Group",
+      "site": "https://www.berkeleyinvestment.group/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Blackskies Investments",
+      "site": "http://blackskies.me/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Venture Capital at Berkeley",
+      "site": "http://berkeleyvc.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "CFC (Chinese Finance Club)",
+      "site": "https://www.berkeley-cfc.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Chinese Alumni International Association at Berkeley (BCAIA)",
+      "site": "https://www.calbcaia.org/home",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "CIB (Capital Investments at Berkeley)",
+      "site": "https://www.cibberkeley.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Diversity and Inclusion in Real Estate",
+      "site": "https://www.daireonline.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "EthiCal Apparel",
+      "site": "https://www.ethicalapparel.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "FeelGood",
+      "site": "https://www.feelgood.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Free Ventures",
+      "site": "https://www.freeventures.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Haas Finance Club",
+      "site": "https://www.haasfinanceclub.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Haas Healthcare Association",
+      "site": "https://www.healthcareathaas.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Eta Omega Chi",
+      "site": "https://calhox.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Korean Business Society",
+      "site": "https://www.kboberkeley.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "NewSpace at Berkeley",
+      "site": "https://www.newspaceatberkeley.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Partnership for Pre-Professional Pilipinxs",
+      "site": "https://p4marketingpr.wixsite.com/ucbp4",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Pride Business Association",
+      "site": "https://www.pbaberkeley.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "PSE (Pi Sigma Epsilon)",
+      "site": "http://www.berkeleypse.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Scholars of Finance",
+      "site": "https://scholarsoffinance.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "The Beauty Hub at Berkeley",
+      "site": "https://berkeleybeautyhub.wixsite.com/thebeautyhub",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "The Berkeley Forum",
+      "site": "http://www.berkeleyforum.org/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Traders at Berkeley",
+      "site": "https://traders.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Undergraduate Private Equity Club at Berkeley",
+      "site": "https://www.berkeleyupec.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "UREC (Undergraduate Real Estate Club)",
+      "site": "https://www.urecberkeley.com/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "UWEB (Undergraduate Women in Economics at Berkeley)",
+      "site": "https://uweb.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    },
+    {
+      "type": "roster",
+      "org": "Volunteer Income Tax Assistance Program",
+      "site": "https://vita.studentorg.berkeley.edu/",
+      "fromDirectory": true
+    }
+  ],
+  "signals": {
+    "mentions": 1.0
+  },
+  "corePool": 30,
+  "roleTiers": true
+}

@@ -1,0 +1,35 @@
+{
+  "prompt": "people-cal-football-player",
+  "category": "people",
+  "description": "Everyone Wikidata lists as a member of California Golden Bears football (Q3650742). Ranked by English Wikipedia pageviews and Berkeley-corpus mentions.",
+  "sources": [
+    {
+      "type": "wikidata",
+      "query": "SELECT ?item ?itemLabel ?article ?alias WHERE { ?item wdt:P54 wd:Q3650742 . OPTIONAL { ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . } OPTIONAL { ?item skos:altLabel ?alias . FILTER(LANG(?alias) = \"en\") } SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+    }
+  ],
+  "signals": {
+    "pageviews": 0.55,
+    "sitelinks": 0.3,
+    "mentions": 0.15
+  },
+  "corePool": 60,
+  "retier": true,
+  "relevance": [
+    "University of California, Berkeley",
+    "California Golden Bears",
+    "California Golden Bears football",
+    "California Golden Bears men's basketball",
+    "California Golden Bears women's basketball",
+    "Haas School of Business",
+    "UC Berkeley School of Law",
+    "UC Berkeley College of Engineering",
+    "Berkeley, California"
+  ],
+  "mentionContext": [
+    "football",
+    "nfl",
+    "quarterback"
+  ],
+  "demoteUnseen": true
+}

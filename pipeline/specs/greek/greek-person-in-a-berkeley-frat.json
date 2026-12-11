@@ -1,0 +1,173 @@
+{
+  "prompt": "greek-person-in-a-berkeley-frat",
+  "category": "greek",
+  "description": "Named people that a Berkeley fraternity chapter publishes on its OWN official public chapter website (officer / executive board / active-member pages), never third-party sites. Chapters covered: Sigma Phi Epsilon (ucberkeley.sigep.org officers), Sigma Alpha Epsilon Cal Beta (saecalbeta.org leaders), Phi Chi pre-health fraternity (phichi.studentorg.berkeley.edu actives + officers), Beta Alpha Psi (berkeleybap.org brothers), Alpha Chi Sigma Sigma chapter (axs.studentorg.berkeley.edu executive committee), Delta Phi Epsilon Epsilon chapter (dpe.studentorg.berkeley.edu leadership, rendered). Names only: no emails, photos, handles, majors or hometowns are stored. Chapters with no public roster page are skipped. Firecrawl roster pass: each chapter's own site (map → roster pages → name and role only, verified on the page), tiered by role.",
+  "sources": [
+    {
+      "type": "page",
+      "url": "https://ucberkeley.sigep.org/meet-our-chapter/chapter-officers",
+      "itemPattern": "^(?:Chapter President|Vice President of (?:Programming|Learning Community|Finance|Member Development|Recruitment|Communications)|Chaplain) ([A-Z][A-Za-z.'’-]+(?: [A-Z][A-Za-z.'’-]+)+)$"
+    },
+    {
+      "type": "page",
+      "url": "https://www.saecalbeta.org/meet-our-leaders",
+      "itemPattern": "^Eminent [A-Za-z ]+: (?:: )?([A-Z][A-Za-z.'’-]+(?: [A-Z][A-Za-z.'’-]+)+)$"
+    },
+    {
+      "type": "page",
+      "url": "https://phichi.studentorg.berkeley.edu/actives",
+      "itemPattern": "^((?!Berkeley Phi Chi|Active Body)(?![A-Za-z ]+ Class$)[A-Z][A-Za-z.'’-]+(?: [A-Z][A-Za-z.'’-]+)+)$"
+    },
+    {
+      "type": "page",
+      "url": "https://phichi.studentorg.berkeley.edu/officers",
+      "itemPattern": "^((?!Berkeley Phi Chi|Executive Board)(?![A-Za-z ]+ Class$)[A-Z][A-Za-z.'’-]+(?: [A-Z][A-Za-z.'’-]+)+)(?: \\([^)]*\\))?$"
+    },
+    {
+      "type": "page",
+      "url": "https://berkeleybap.org/brothers",
+      "itemPattern": "<strong>(?!Our Brothers|Campus Activities)([A-Z][A-Za-z.'’-]+(?: [A-Z][A-Za-z.'’-]+)+)</strong>",
+      "raw": true
+    },
+    {
+      "type": "page",
+      "url": "https://axs.studentorg.berkeley.edu/excomm.html",
+      "itemPattern": "^([A-Z][A-Za-z.'’-]+(?: [A-Z][A-Za-z.'’-]+)+)!?\\nEmail$"
+    },
+    {
+      "type": "page",
+      "url": "https://dpe.studentorg.berkeley.edu/leadership.html",
+      "itemPattern": "!\\[([^\\]]+?) - [^\\]]+\\]\\(",
+      "render": true
+    },
+    {
+      "type": "roster",
+      "org": "Kappa Sigma",
+      "site": "https://calkappasigma.org/"
+    },
+    {
+      "type": "roster",
+      "org": "Pi Kappa Alpha",
+      "site": "https://alphasigmapike.org/"
+    },
+    {
+      "type": "roster",
+      "org": "Phi Delta Theta",
+      "site": "https://calphidelts.org/"
+    },
+    {
+      "type": "roster",
+      "org": "Beta Theta Pi",
+      "site": "https://berkeley.beta.org/"
+    },
+    {
+      "type": "roster",
+      "org": "Theta Chi",
+      "site": "https://calthetachi.org/"
+    },
+    {
+      "type": "roster",
+      "org": "Chi Phi",
+      "site": "https://calchiphi.org/"
+    },
+    {
+      "type": "roster",
+      "org": "Tau Kappa Epsilon",
+      "site": "http://www.caltke.com/"
+    },
+    {
+      "type": "roster",
+      "org": "Delta Upsilon",
+      "site": "https://ducalifornia.org/"
+    },
+    {
+      "type": "roster",
+      "org": "Phi Kappa Psi",
+      "site": "https://cal.phikappapsi.com/"
+    },
+    {
+      "type": "roster",
+      "org": "Alpha Tau Omega",
+      "site": "https://atoberkeley.weebly.com/"
+    },
+    {
+      "type": "roster",
+      "org": "Phi Kappa Tau",
+      "site": "https://berkeley.phikappatau.org/"
+    },
+    {
+      "type": "roster",
+      "org": "Alpha Sigma Phi",
+      "site": "https://www.ocf.berkeley.edu/~alphasig/"
+    },
+    {
+      "type": "roster",
+      "org": "Delta Sigma Phi",
+      "site": "https://deltasigmaphihilgard.wordpress.com/"
+    },
+    {
+      "type": "roster",
+      "org": "Pi Lambda Phi",
+      "site": "https://berkeley.pilambdaphi.org/"
+    },
+    {
+      "type": "roster",
+      "org": "Kappa Delta Rho",
+      "site": "https://www.calkdr.com/"
+    },
+    {
+      "type": "roster",
+      "org": "Acacia",
+      "site": "http://calacacia.com/"
+    },
+    {
+      "type": "roster",
+      "org": "Theta Tau",
+      "site": "https://calthetatau.com/"
+    },
+    {
+      "type": "roster",
+      "org": "Alpha Chi Sigma",
+      "site": "https://axs.studentorg.berkeley.edu/"
+    },
+    {
+      "type": "roster",
+      "org": "Kappa Alpha Psi",
+      "site": "https://kapsi-gammaalpha.org/"
+    },
+    {
+      "type": "roster",
+      "org": "Sigma Phi Epsilon",
+      "site": "https://ucberkeley.sigep.org/"
+    },
+    {
+      "type": "roster",
+      "org": "Delta Kappa Epsilon",
+      "site": "https://thetazeta-dke.com/"
+    },
+    {
+      "type": "roster",
+      "org": "Phi Gamma Delta",
+      "site": "https://www.calfiji.org/"
+    },
+    {
+      "type": "roster",
+      "org": "Sigma Alpha Epsilon",
+      "site": "https://www.saecalbeta.org/"
+    },
+    {
+      "type": "roster",
+      "org": "Gamma Zeta Alpha",
+      "site": "https://gammas.org/chapter/berkeley/"
+    }
+  ],
+  "signals": {
+    "mentions": 1.0
+  },
+  "corePool": 20,
+  "retier": false,
+  "exclude": [
+    "Sebastain Ng"
+  ],
+  "roleTiers": true
+}

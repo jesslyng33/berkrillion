@@ -1,0 +1,103 @@
+{
+  "prompt": "bayarea-bart-stop-or-line",
+  "category": "bayarea",
+  "sources": [
+    {
+      "type": "bart-stations"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Yellow Line",
+          "source": "https://api.bart.gov/api/route.aspx?cmd=routes&key=MW9S-E7SL-26DU-VV8V&json=y",
+          "aliases": [
+            "yellow",
+            "antioch-sfo",
+            "antioch sfo",
+            "antioch-sfo/millbrae",
+            "antioch line",
+            "pittsburg/bay point-sfo",
+            "ebart"
+          ],
+          "tier": "Plankton"
+        },
+        {
+          "name": "Red Line",
+          "source": "https://api.bart.gov/api/route.aspx?cmd=routes&key=MW9S-E7SL-26DU-VV8V&json=y",
+          "aliases": [
+            "red",
+            "richmond-millbrae",
+            "richmond-sfo",
+            "richmond-millbrae/sfo",
+            "richmond millbrae sfo"
+          ],
+          "tier": "Plankton"
+        },
+        {
+          "name": "Orange Line",
+          "source": "https://api.bart.gov/api/route.aspx?cmd=routes&key=MW9S-E7SL-26DU-VV8V&json=y",
+          "aliases": [
+            "orange",
+            "richmond-berryessa",
+            "richmond-berryessa/north san jose",
+            "richmond berryessa",
+            "richmond-fremont",
+            "richmond-warm springs"
+          ],
+          "tier": "Plankton"
+        },
+        {
+          "name": "Blue Line",
+          "source": "https://api.bart.gov/api/route.aspx?cmd=routes&key=MW9S-E7SL-26DU-VV8V&json=y",
+          "aliases": [
+            "blue",
+            "dublin/pleasanton-daly city",
+            "dublin pleasanton daly city",
+            "dublin-daly city"
+          ],
+          "tier": "Schooler"
+        },
+        {
+          "name": "Green Line",
+          "source": "https://api.bart.gov/api/route.aspx?cmd=routes&key=MW9S-E7SL-26DU-VV8V&json=y",
+          "aliases": [
+            "green",
+            "berryessa-daly city",
+            "berryessa/north san jose-daly city",
+            "berryessa daly city",
+            "warm springs-daly city",
+            "fremont-daly city"
+          ],
+          "tier": "Schooler"
+        },
+        {
+          "name": "Beige Line",
+          "source": "https://api.bart.gov/api/route.aspx?cmd=routes&key=MW9S-E7SL-26DU-VV8V&json=y",
+          "aliases": [
+            "beige",
+            "grey line",
+            "gray line",
+            "gray",
+            "grey",
+            "silver line",
+            "coliseum-oakland airport",
+            "coliseum-oak",
+            "oakland airport connector",
+            "oak airport connector",
+            "oac"
+          ],
+          "tier": "Rare"
+        }
+      ]
+    }
+  ],
+  "exclude": [],
+  "description": "All BART stations (official API, ranked by BART's own monthly exits) plus the BART lines (pinned at their curated tiers).",
+  "signals": {
+    "ridership": 0.75,
+    "mentions": 0.25
+  },
+  "corePool": 50,
+  "retier": true
+}

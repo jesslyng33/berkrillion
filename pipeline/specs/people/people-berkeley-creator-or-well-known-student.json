@@ -1,0 +1,177 @@
+{
+  "prompt": "people-berkeley-creator-or-well-known-student",
+  "category": "people",
+  "description": "Berkeley-educated YouTubers, streamers, podcasters and influencers from Wikidata, plus students everyone at Berkeley knows (star athletes, campus figures). People only: no publications or clubs.",
+  "sources": [
+    {
+      "type": "wikidata",
+      "query": "SELECT DISTINCT ?item ?itemLabel ?article ?alias WHERE { ?item wdt:P69/wdt:P361* wd:Q168756 ; wdt:P31 wd:Q5 ; wdt:P106 ?occ . VALUES ?occ { wd:Q17125263 wd:Q57414145 wd:Q15077007 wd:Q2906862 wd:Q94791573 } OPTIONAL { ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . } OPTIONAL { ?item skos:altLabel ?alias . FILTER(LANG(?alias) = \"en\") } SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "DougDoug",
+          "source": "https://en.wikipedia.org/wiki/DougDoug",
+          "aliases": [
+            "doug doug",
+            "doug wreden",
+            "douglas wreden"
+          ],
+          "wikipedia": "DougDoug"
+        },
+        {
+          "name": "Andrew Huberman",
+          "source": "https://en.wikipedia.org/wiki/Andrew_Huberman",
+          "aliases": [
+            "huberman",
+            "huberman lab"
+          ],
+          "wikipedia": "Andrew Huberman"
+        },
+        {
+          "name": "Hannah Hart",
+          "source": "https://en.wikipedia.org/wiki/Hannah_Hart",
+          "aliases": [
+            "harto",
+            "my drunk kitchen"
+          ],
+          "wikipedia": "Hannah Hart"
+        },
+        {
+          "name": "Robert Reich",
+          "source": "https://en.wikipedia.org/wiki/Robert_Reich",
+          "aliases": [
+            "reich",
+            "inequality media"
+          ],
+          "wikipedia": "Robert Reich"
+        },
+        {
+          "name": "Samin Nosrat",
+          "source": "https://en.wikipedia.org/wiki/Samin_Nosrat",
+          "aliases": [
+            "salt fat acid heat",
+            "samin"
+          ],
+          "wikipedia": "Samin Nosrat"
+        },
+        {
+          "name": "ZDoggMD",
+          "source": "https://en.wikipedia.org/wiki/ZDoggMD",
+          "aliases": [
+            "zdogg",
+            "zubin damania"
+          ],
+          "wikipedia": "ZDoggMD"
+        },
+        {
+          "name": "Aimee La Joie",
+          "source": "https://en.wikipedia.org/wiki/Aimee_La_Joie",
+          "aliases": [
+            "aimee lajoie"
+          ],
+          "wikipedia": "Aimee La Joie"
+        },
+        {
+          "name": "Angelica Song",
+          "source": "https://www.collegemagazine.com/?p=118649"
+        },
+        {
+          "name": "Alex Honnold",
+          "wikipedia": "Alex_Honnold",
+          "source": "https://en.wikipedia.org/wiki/Alex_Honnold"
+        },
+        {
+          "name": "Mario Savio",
+          "wikipedia": "Mario_Savio",
+          "source": "https://en.wikipedia.org/wiki/Mario_Savio"
+        },
+        {
+          "name": "Patty Hearst",
+          "wikipedia": "Patty_Hearst",
+          "source": "https://en.wikipedia.org/wiki/Patty_Hearst"
+        },
+        {
+          "name": "Jaylen Brown",
+          "wikipedia": "Jaylen_Brown",
+          "source": "https://en.wikipedia.org/wiki/Jaylen_Brown"
+        },
+        {
+          "name": "Jaylon Tyson",
+          "wikipedia": "Jaylon_Tyson",
+          "source": "https://en.wikipedia.org/wiki/Jaylon_Tyson"
+        },
+        {
+          "name": "Fernando Mendoza",
+          "wikipedia": "Fernando_Mendoza",
+          "source": "https://en.wikipedia.org/wiki/Fernando_Mendoza"
+        },
+        {
+          "name": "Jaydn Ott",
+          "wikipedia": "Jaydn_Ott",
+          "source": "https://en.wikipedia.org/wiki/Jaydn_Ott"
+        },
+        {
+          "name": "Andrej Stojaković",
+          "wikipedia": "Andrej_Stojaković",
+          "source": "https://en.wikipedia.org/wiki/Andrej_Stojaković"
+        },
+        {
+          "name": "Justin Pippen",
+          "wikipedia": "Justin_Pippen",
+          "source": "https://en.wikipedia.org/wiki/Justin_Pippen"
+        },
+        {
+          "name": "Jack Alexy",
+          "wikipedia": "Jack_Alexy",
+          "source": "https://en.wikipedia.org/wiki/Jack_Alexy"
+        },
+        {
+          "name": "Rigel Robinson",
+          "wikipedia": "Rigel_Robinson",
+          "source": "https://en.wikipedia.org/wiki/Rigel_Robinson"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "pins": true,
+      "note": "top-tier review",
+      "items": [
+        {
+          "name": "Peter Schiff",
+          "tier": "Schooler"
+        },
+        {
+          "name": "DougDoug",
+          "tier": "Plankton"
+        },
+        {
+          "name": "Andrew Huberman",
+          "tier": "Plankton"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "pageviews": 0.55,
+    "sitelinks": 0.25,
+    "mentions": 0.2
+  },
+  "corePool": 60,
+  "exclude": [],
+  "relevance": [
+    "University of California, Berkeley",
+    "California Golden Bears",
+    "California Golden Bears football",
+    "California Golden Bears men's basketball",
+    "California Golden Bears women's basketball",
+    "Haas School of Business",
+    "UC Berkeley School of Law",
+    "UC Berkeley College of Engineering",
+    "Berkeley, California"
+  ],
+  "retier": true,
+  "demoteUnseen": true
+}

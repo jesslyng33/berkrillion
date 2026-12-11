@@ -1,0 +1,487 @@
+{
+  "prompt": "clubs-person-in-berkeley-consulting-diversatech-or-voyager",
+  "category": "clubs",
+  "description": "Members of Berkeley Consulting, DiversaTech and Voyager Consulting, as each club shows them in the member gallery embedded on its OWN public members page. Read in a browser (gstack /browse: scroll the gallery, collect each card's name and role; nothing else is kept: no emails, majors, LinkedIn). The galleries draw cards lazily, which is why plain fetches and Firecrawl only saw two or three names. Tiered by role. Refreshing needs the browser pass again (see pipeline/README.md).",
+  "sources": [
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Ashish Goswami",
+          "tier": "Rare",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Yassine Waziry",
+          "tier": "Rare",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Corinne Simons",
+          "tier": "Schooler",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Avani Kulshreshtha",
+          "tier": "Schooler",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Niah Goudar",
+          "tier": "Plankton",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Alan Wei",
+          "tier": "Rare",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Arnav Shah",
+          "tier": "Deep Cut",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Nikita Mullangi",
+          "tier": "Deep Cut",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Dasha Zerboni",
+          "tier": "Schooler",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Cameron Malloy",
+          "tier": "Deep Cut",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Avani Bansal",
+          "tier": "Deep Cut",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Frank Lichtman",
+          "tier": "Deep Cut",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Aleena Zhong",
+          "tier": "Deep Cut",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Anay Malhotra",
+          "tier": "Deep Cut",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Vaishu Enduri",
+          "tier": "Schooler",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Nathan Shi",
+          "tier": "Deep Cut",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Kate Liu",
+          "tier": "Deep Cut",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Yifan Wang",
+          "tier": "Schooler",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Daniel Choi",
+          "tier": "Schooler",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Everest Schipper",
+          "tier": "Schooler",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Chloe Wong",
+          "tier": "Schooler",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Vanessa Lin",
+          "tier": "Rare",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Pierce Bergstein",
+          "tier": "Schooler",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Pooja Agarwal",
+          "tier": "Schooler",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Victoria Ruan",
+          "tier": "Schooler",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Nevine Ghazi",
+          "tier": "Rare",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Joshua Martoma",
+          "tier": "Rare",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Yesh Rao",
+          "tier": "Rare",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Cheryl Wang",
+          "tier": "Rare",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Michael Shen",
+          "tier": "Rare",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Ishraq Hossain",
+          "tier": "Rare",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Leo Guo",
+          "tier": "Rare",
+          "source": "https://bc.studentorg.berkeley.edu/members.html"
+        },
+        {
+          "name": "Laura Cai Wu",
+          "tier": "Deep Cut",
+          "source": "https://www.diversatech.org/ourteam"
+        },
+        {
+          "name": "Maia Lee",
+          "tier": "Deep Cut",
+          "source": "https://www.diversatech.org/ourteam"
+        },
+        {
+          "name": "Amulya Manoj",
+          "tier": "Deep Cut",
+          "source": "https://www.diversatech.org/ourteam"
+        },
+        {
+          "name": "Cole Yap",
+          "tier": "Deep Cut",
+          "source": "https://www.diversatech.org/ourteam"
+        },
+        {
+          "name": "Nico Colado",
+          "tier": "Deep Cut",
+          "source": "https://www.diversatech.org/ourteam"
+        },
+        {
+          "name": "Abby Lee",
+          "tier": "Deep Cut",
+          "source": "https://www.diversatech.org/ourteam"
+        },
+        {
+          "name": "Jesslyn Gunadi",
+          "tier": "Deep Cut",
+          "source": "https://www.diversatech.org/ourteam"
+        },
+        {
+          "name": "Annie Johng",
+          "tier": "Deep Cut",
+          "source": "https://www.diversatech.org/ourteam"
+        },
+        {
+          "name": "Karen Lai",
+          "tier": "Deep Cut",
+          "source": "https://www.diversatech.org/ourteam"
+        },
+        {
+          "name": "Tyler Sales",
+          "tier": "Deep Cut",
+          "source": "https://www.diversatech.org/ourteam"
+        },
+        {
+          "name": "Rianna Zhu",
+          "tier": "Deep Cut",
+          "source": "https://www.diversatech.org/ourteam"
+        },
+        {
+          "name": "Emma Shen",
+          "tier": "Deep Cut",
+          "source": "https://www.diversatech.org/ourteam"
+        },
+        {
+          "name": "Satvik Sandru",
+          "tier": "Deep Cut",
+          "source": "https://www.diversatech.org/ourteam"
+        },
+        {
+          "name": "Esther Chung",
+          "tier": "Deep Cut",
+          "source": "https://www.diversatech.org/ourteam"
+        },
+        {
+          "name": "Vincent Tran",
+          "tier": "Deep Cut",
+          "source": "https://www.diversatech.org/ourteam"
+        },
+        {
+          "name": "Rianna Marquez",
+          "tier": "Deep Cut",
+          "source": "https://www.diversatech.org/ourteam"
+        },
+        {
+          "name": "Ian Hartana",
+          "tier": "Deep Cut",
+          "source": "https://www.diversatech.org/ourteam"
+        },
+        {
+          "name": "Kshitij Teotia",
+          "tier": "Deep Cut",
+          "source": "https://www.diversatech.org/ourteam"
+        },
+        {
+          "name": "Claire Lu",
+          "tier": "Deep Cut",
+          "source": "https://www.diversatech.org/ourteam"
+        },
+        {
+          "name": "Bella Wilson",
+          "tier": "Deep Cut",
+          "source": "https://www.diversatech.org/ourteam"
+        },
+        {
+          "name": "Nataly Lopez",
+          "tier": "Deep Cut",
+          "source": "https://www.diversatech.org/ourteam"
+        },
+        {
+          "name": "Valentina Pineda",
+          "tier": "Deep Cut",
+          "source": "https://www.diversatech.org/ourteam"
+        },
+        {
+          "name": "William Wang",
+          "tier": "Deep Cut",
+          "source": "https://www.diversatech.org/ourteam"
+        },
+        {
+          "name": "Chloe Choi",
+          "tier": "Deep Cut",
+          "source": "https://www.diversatech.org/ourteam"
+        },
+        {
+          "name": "Eric Liu",
+          "tier": "Deep Cut",
+          "source": "https://www.diversatech.org/ourteam"
+        },
+        {
+          "name": "Ella Mosquera",
+          "tier": "Deep Cut",
+          "source": "https://www.diversatech.org/ourteam"
+        },
+        {
+          "name": "Bilva Vedamurthy",
+          "tier": "Deep Cut",
+          "source": "https://www.diversatech.org/ourteam"
+        },
+        {
+          "name": "Adora Do",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Evie Barclay",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Anjali Dixit",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Julia Duan",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Gearoid Walsh",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Leonardo Soffiatti",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Katie Chang",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Michelle Geng",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Mekila James",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Sarah Goody",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Aakash Suresh",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Preethi Rayaprolu",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Torin Nayak",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Emily Mo",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Aathma Muruganathan",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Alicia Ma",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Arjun Bangalore",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Katie Chin",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Leonardo Polese",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Gurnoor Patti",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Jay Parikh",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Ryan Azuma",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Maureen Kang",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Naga Vikram",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Rodrigo Marconell",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Anya Iyer",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Cyriana Lara",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Andrew Chung",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Sadie Gracon",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Michelle Kim",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Jamison Wu",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Jay Ananth",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Leo Xu",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Uee Jung",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        },
+        {
+          "name": "Young Min",
+          "tier": "Deep Cut",
+          "source": "https://www.voyagerconsulting.org/members"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 1
+  },
+  "corePool": 30,
+  "roleTiers": true
+}

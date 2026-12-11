@@ -8,18 +8,12 @@
  */
 import fs from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
 import { LAUNCH_DATE, addDays, dayNumber, pacificDateKey } from "../src/lib/daily/calendar";
 import { planDay, scheduleInputFrom, type ScheduleInput } from "../src/lib/daily/schedule";
 import type { PlayedDay, Question, UsedQuestion } from "../src/data/schema";
+import { BUCKETS, CATEGORIES, DATA, formatAnswerFile, formatList, readJson, type AnswerFile, type Bucket } from "./lib/dataFiles";
 
-const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const DATA = path.join(ROOT, "src/data");
-const CATEGORIES = ["academic", "bayarea", "clubs", "food", "greek", "location", "people"] as const;
 const LOOKAHEAD_DAYS = 60;
-
-type Bucket = "upcoming" | "used";
-type AnswerFile = Record<string, unknown[]>;
 
 interface BankFiles {
   upcoming: Question[];
@@ -28,24 +22,9 @@ interface BankFiles {
   answers: Record<Bucket, Record<string, AnswerFile>>;
 }
 
-const readJson = <T>(rel: string): T => JSON.parse(fs.readFileSync(path.join(DATA, rel), "utf8")) as T;
-
-/** One item per line, matching how the data files are written by hand. */
-const formatList = (items: readonly unknown[]): string =>
-  items.length ? `[\n${items.map((x) => `  ${JSON.stringify(x)}`).join(",\n")}\n]\n` : "[]\n";
-
-function formatAnswerFile(obj: AnswerFile): string {
-  const entries = Object.entries(obj);
-  if (!entries.length) return "{}\n";
-  const body = entries.map(([id, arr]) =>
-    arr.length ? `  ${JSON.stringify(id)}: [\n${arr.map((a) => `    ${JSON.stringify(a)}`).join(",\n")}\n  ]` : `  ${JSON.stringify(id)}: []`,
-  );
-  return `{\n${body.join(",\n")}\n}\n`;
-}
-
 function load(): BankFiles {
   const answers = { upcoming: {}, used: {} } as BankFiles["answers"];
-  for (const bucket of ["upcoming", "used"] as const) {
+  for (const bucket of BUCKETS) {
     for (const c of CATEGORIES) answers[bucket][c] = readJson<AnswerFile>(`answers/${bucket}/${c}.json`);
   }
   return {
@@ -61,7 +40,7 @@ function save(bank: BankFiles): void {
   write("prompts/upcoming.json", formatList(bank.upcoming));
   write("prompts/used.json", formatList(bank.used));
   write("prompts/days.json", formatList(bank.days));
-  for (const bucket of ["upcoming", "used"] as const) {
+  for (const bucket of BUCKETS) {
     for (const c of CATEGORIES) write(`answers/${bucket}/${c}.json`, formatAnswerFile(bank.answers[bucket][c]));
   }
 }

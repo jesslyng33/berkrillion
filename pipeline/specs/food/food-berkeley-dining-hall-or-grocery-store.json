@@ -1,0 +1,83 @@
+{
+  "prompt": "food-berkeley-dining-hall-or-grocery-store",
+  "category": "food",
+  "description": "Merged so the prompt has 50+ answers: food-berkeley-dining-hall, food-berkeley-grocery-store.",
+  "sources": [
+    {
+      "type": "page",
+      "url": "https://dining.berkeley.edu/locations/",
+      "raw": true,
+      "itemPattern": "<li>\\d+\\. <a href=\"/locations/dining-commons/[^\"]+\">([^<]+)</a>"
+    },
+    {
+      "type": "page",
+      "url": "https://dining.berkeley.edu/locations/",
+      "raw": true,
+      "itemPattern": "<li>\\d+\\. <a href=\"/locations/convenience-stores/[^\"]+\">([^<]+)</a>"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Crossroads",
+          "source": "https://dining.berkeley.edu/locations/dining-commons/crossroads/"
+        },
+        {
+          "name": "Cafe 3",
+          "source": "https://dining.berkeley.edu/locations/dining-commons/cafe-3/"
+        },
+        {
+          "name": "Foothill",
+          "source": "https://dining.berkeley.edu/locations/dining-commons/foothill/"
+        },
+        {
+          "name": "Clark Kerr",
+          "source": "https://dining.berkeley.edu/locations/dining-commons/clark-kerr/"
+        },
+        {
+          "name": "Pizzeria 1868",
+          "source": "https://dining.berkeley.edu/locations/convenience-stores/den/pizzeria-1868/"
+        },
+        {
+          "name": "The Golden Bear Cafe",
+          "source": "https://dining.berkeley.edu/locations/"
+        },
+        {
+          "name": "The Eateries at Student Union",
+          "source": "https://dining.berkeley.edu/locations/"
+        },
+        {
+          "name": "Brown's",
+          "source": "https://dining.berkeley.edu/locations/"
+        },
+        {
+          "name": "Gateway Café",
+          "source": "https://dining.berkeley.edu/locations/"
+        },
+        {
+          "name": "Local x Design",
+          "source": "https://dining.berkeley.edu/locations/"
+        },
+        {
+          "name": "Qualcomm Café",
+          "source": "https://dining.berkeley.edu/locations/"
+        }
+      ]
+    },
+    {
+      "type": "overpass",
+      "id": "osm-grocery",
+      "areaRelation": 2833528,
+      "selectors": [
+        "[\"shop\"~\"^(supermarket|greengrocer|health_food|deli|butcher|seafood|convenience|grocery|organic)$\"][\"name\"]",
+        "[\"amenity\"=\"marketplace\"][\"name\"]"
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 0.7,
+    "osm": 0.3
+  },
+  "corePool": 40,
+  "exclude": []
+}

@@ -1,0 +1,883 @@
+{
+  "prompt": "academic-berkeley-major",
+  "category": "academic",
+  "description": "Every undergraduate major in the official UC Berkeley Undergraduate Catalog (undergraduate.catalog.berkeley.edu/programs, JS catalog, Bachelor of Arts / Bachelor of Science / joint and business-combined majors; minors and dual degrees with Sciences Po / HKU excluded), cross-checked against the 2024-25 Academic Guide archive (filter_6 = Majors). The catalog is JavaScript-paginated (12 pages), so it is transcribed here with catalog names normalized to the guide's wording, plus student aliases. Ranked by Berkeley-corpus mentions; existing curated tiers kept.",
+  "sources": [
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Aerospace Engineering",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "aero",
+            "aerospace",
+            "aeroe"
+          ]
+        },
+        {
+          "name": "Aerospace Engineering and Business Administration",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "aero haas",
+            "mebe aero"
+          ]
+        },
+        {
+          "name": "African American Studies",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "aas",
+            "black studies",
+            "african american"
+          ]
+        },
+        {
+          "name": "American Studies",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs"
+        },
+        {
+          "name": "Analytics",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "business analytics",
+            "data analytics"
+          ],
+          "tier": "Rare"
+        },
+        {
+          "name": "Ancient Greek and Roman Studies",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "classics",
+            "classical civilizations",
+            "agrs"
+          ]
+        },
+        {
+          "name": "Anthropology",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "anthro"
+          ]
+        },
+        {
+          "name": "Applied Mathematics",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "applied math",
+            "amath"
+          ]
+        },
+        {
+          "name": "Architecture",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "arch"
+          ]
+        },
+        {
+          "name": "Art Practice",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "art",
+            "studio art"
+          ]
+        },
+        {
+          "name": "Asian American and Asian Diaspora Studies",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "asian american studies",
+            "aaads",
+            "asian american"
+          ]
+        },
+        {
+          "name": "Astrophysics",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "astro"
+          ]
+        },
+        {
+          "name": "Bioengineering",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "bioe",
+            "bio e",
+            "bioeng"
+          ]
+        },
+        {
+          "name": "Bioengineering and Business Administration",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "bioe haas",
+            "bioe and business"
+          ]
+        },
+        {
+          "name": "Bioengineering/Materials Science and Engineering Joint Major",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs"
+        },
+        {
+          "name": "Business Administration",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "business",
+            "haas",
+            "ugba",
+            "business admin",
+            "bus admin",
+            "ba"
+          ]
+        },
+        {
+          "name": "Celtic Studies",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "celtic"
+          ]
+        },
+        {
+          "name": "Chemical Biology",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "chem bio",
+            "chembio"
+          ]
+        },
+        {
+          "name": "Chemical Engineering",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "chem e",
+            "cheme",
+            "chemical eng",
+            "chembe"
+          ]
+        },
+        {
+          "name": "Chemical Engineering/ Materials Science and Engineering Joint Major",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs"
+        },
+        {
+          "name": "Chemical Engineering/ Nuclear Engineering Joint Major",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs"
+        },
+        {
+          "name": "Chemistry",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "chem"
+          ]
+        },
+        {
+          "name": "Chicanx Latinx Studies",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "chicano studies",
+            "latinx studies",
+            "chicanx studies",
+            "cls"
+          ]
+        },
+        {
+          "name": "Chinese Language",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "chinese",
+            "chinese language and culture"
+          ]
+        },
+        {
+          "name": "Civil Engineering",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "civil",
+            "cee",
+            "civ e",
+            "cive"
+          ]
+        },
+        {
+          "name": "Civil Engineering and Business Administration",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "civil haas",
+            "cee haas"
+          ]
+        },
+        {
+          "name": "Cognitive Science",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "cogsci",
+            "cog sci"
+          ]
+        },
+        {
+          "name": "Comparative Literature",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "comp lit",
+            "complit"
+          ]
+        },
+        {
+          "name": "Computer Science",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "cs",
+            "compsci",
+            "comp sci",
+            "l&s cs",
+            "cs major"
+          ]
+        },
+        {
+          "name": "Conservation and Resource Studies",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "crs"
+          ]
+        },
+        {
+          "name": "Dance and Performance Studies",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "dance",
+            "dps"
+          ]
+        },
+        {
+          "name": "Data Science",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "data sci",
+            "ds",
+            "data science major"
+          ]
+        },
+        {
+          "name": "Dutch Studies",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "dutch"
+          ]
+        },
+        {
+          "name": "Earth and Planetary Science",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "eps",
+            "earth planetary science",
+            "earth & planetary science"
+          ]
+        },
+        {
+          "name": "East Asian Humanities",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "eah"
+          ]
+        },
+        {
+          "name": "East Asian Religion, Thought, and Culture",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "earc",
+            "east asian religion"
+          ]
+        },
+        {
+          "name": "Economics",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "econ"
+          ]
+        },
+        {
+          "name": "Ecosystem Management and Forestry",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "forestry",
+            "emf"
+          ]
+        },
+        {
+          "name": "Education",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "educational sciences",
+            "edsci"
+          ],
+          "tier": "Rare"
+        },
+        {
+          "name": "Electrical Engineering and Computer Science/Materials Science and Engineering",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs"
+        },
+        {
+          "name": "Electrical Engineering and Computer Science/Nuclear Engineering",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "eecs nuclear",
+            "eecs/ne"
+          ]
+        },
+        {
+          "name": "Electrical Engineering & Computer Sciences",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "eecs",
+            "ee",
+            "electrical engineering and computer sciences",
+            "electrical engineering and computer science",
+            "cs/ee",
+            "ee cs"
+          ]
+        },
+        {
+          "name": "Electrical Engineering and Computer Sciences and Business Administration",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "eecs haas",
+            "eecs and business",
+            "eecs & business administration"
+          ]
+        },
+        {
+          "name": "Electrical and Computer Engineering",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "ece",
+            "electrical engineering",
+            "computer engineering"
+          ],
+          "tier": "Rare"
+        },
+        {
+          "name": "Energy Engineering",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "energy eng",
+            "energy"
+          ]
+        },
+        {
+          "name": "Engineering Mathematics and Statistics",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "ems",
+            "engineering math and statistics"
+          ]
+        },
+        {
+          "name": "Engineering Physics",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "eng phys",
+            "engphys"
+          ]
+        },
+        {
+          "name": "English",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs"
+        },
+        {
+          "name": "Environmental Economics and Policy",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "eep",
+            "environmental econ",
+            "envecon",
+            "enviro econ"
+          ]
+        },
+        {
+          "name": "Environmental Engineering",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "enve",
+            "environmental eng"
+          ]
+        },
+        {
+          "name": "Environmental Engineering Science",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "ees",
+            "enviro engineering science",
+            "environmental engineering science"
+          ]
+        },
+        {
+          "name": "Environmental Sciences",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "env sci",
+            "environmental science",
+            "es"
+          ]
+        },
+        {
+          "name": "Ethnic Studies",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs"
+        },
+        {
+          "name": "Film & Media",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "film",
+            "film studies",
+            "film and media"
+          ]
+        },
+        {
+          "name": "French",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs"
+        },
+        {
+          "name": "Gender and Women's Studies",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "gws",
+            "gender and womens studies",
+            "gender studies",
+            "womens studies"
+          ]
+        },
+        {
+          "name": "Genetics and Plant Biology",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "gpb",
+            "genetics and plant bio"
+          ]
+        },
+        {
+          "name": "Geography",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "tier": "Rare"
+        },
+        {
+          "name": "German",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs"
+        },
+        {
+          "name": "Global Studies",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "global"
+          ]
+        },
+        {
+          "name": "Greek",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "tier": "Deep Cut"
+        },
+        {
+          "name": "Greek and Latin",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "greek & latin"
+          ]
+        },
+        {
+          "name": "History",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs"
+        },
+        {
+          "name": "Art History",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "history of art",
+            "arth"
+          ]
+        },
+        {
+          "name": "Industrial Engineering & Operations Research",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "ieor",
+            "industrial engineering",
+            "ie&or",
+            "industrial engineering and operations research"
+          ]
+        },
+        {
+          "name": "Industrial Engineering and Operations Research and Business",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "ieor haas",
+            "ieor and business"
+          ]
+        },
+        {
+          "name": "Integrative Biology",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "ib",
+            "integ bio",
+            "integrative bio"
+          ]
+        },
+        {
+          "name": "Interdisciplinary Studies",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "isf",
+            "interdisciplinary studies field",
+            "interdisciplinary",
+            "ids"
+          ]
+        },
+        {
+          "name": "Italian Studies",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "italian"
+          ]
+        },
+        {
+          "name": "Japanese Language",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "japanese",
+            "japanese language and culture"
+          ]
+        },
+        {
+          "name": "Korean Language",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "korean",
+            "korean language and culture"
+          ],
+          "tier": "Deep Cut"
+        },
+        {
+          "name": "Landscape Architecture",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "la",
+            "landscape arch",
+            "landarch"
+          ]
+        },
+        {
+          "name": "Latin",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "tier": "Deep Cut"
+        },
+        {
+          "name": "Legal Studies",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "legal"
+          ]
+        },
+        {
+          "name": "Life Science, Business, and Entrepreneurship",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "lsbe",
+            "life science business entrepreneurship"
+          ]
+        },
+        {
+          "name": "Linguistics",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "ling"
+          ]
+        },
+        {
+          "name": "Materials Science & Engineering",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "mse",
+            "matsci",
+            "materials science",
+            "mat sci",
+            "materials science and engineering"
+          ]
+        },
+        {
+          "name": "Materials Science and Engineering and Business Administration",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "mse haas",
+            "matsci haas"
+          ]
+        },
+        {
+          "name": "Materials Science and Engineering/Mechanical Engineering",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs"
+        },
+        {
+          "name": "Materials Science and Engineering/Nuclear Engineering",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs"
+        },
+        {
+          "name": "Mathematics",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "math"
+          ]
+        },
+        {
+          "name": "Mechanical Engineering",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "meche",
+            "mech e",
+            "me",
+            "mechanical eng"
+          ]
+        },
+        {
+          "name": "Mechanical Engineering and Business Administration",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "me haas",
+            "mebe",
+            "mechanical engineering and business"
+          ]
+        },
+        {
+          "name": "Mechanical Engineering/Nuclear Engineering",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs"
+        },
+        {
+          "name": "Media Studies",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "media"
+          ]
+        },
+        {
+          "name": "Microbial Biology",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "microbio",
+            "micro bio"
+          ]
+        },
+        {
+          "name": "Middle Eastern Languages & Cultures",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "near eastern studies",
+            "melc",
+            "middle eastern studies",
+            "middle eastern languages and cultures"
+          ]
+        },
+        {
+          "name": "Molecular Environmental Biology",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "meb"
+          ]
+        },
+        {
+          "name": "Molecular and Cell Biology",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "mcb",
+            "molecular cell biology",
+            "molecular & cell biology"
+          ]
+        },
+        {
+          "name": "Music",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs"
+        },
+        {
+          "name": "Native American Studies",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "nas",
+            "native american"
+          ]
+        },
+        {
+          "name": "Neuroscience",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "neuro"
+          ]
+        },
+        {
+          "name": "Nuclear Engineering",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "nuke",
+            "nuc e",
+            "nuclear",
+            "ne"
+          ]
+        },
+        {
+          "name": "Nutritional Sciences",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "nutritional & metabolic biology",
+            "nutrition and metabolic biology",
+            "nutrisci",
+            "nutritional science",
+            "nutrition"
+          ]
+        },
+        {
+          "name": "Philosophy",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "philo",
+            "phil"
+          ]
+        },
+        {
+          "name": "Physics",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs"
+        },
+        {
+          "name": "Political Economy",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "pol econ",
+            "poliecon",
+            "pe"
+          ]
+        },
+        {
+          "name": "Political Science",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "poli sci",
+            "polisci",
+            "polysci",
+            "pol sci"
+          ]
+        },
+        {
+          "name": "Psychology",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "psych"
+          ]
+        },
+        {
+          "name": "Public Health",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "pub health",
+            "ph"
+          ]
+        },
+        {
+          "name": "Rhetoric",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "rhet"
+          ]
+        },
+        {
+          "name": "Scandinavian",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "scandinavian studies"
+          ]
+        },
+        {
+          "name": "Slavic Languages and Literatures",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "slavic",
+            "slavic studies"
+          ]
+        },
+        {
+          "name": "Social Welfare",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "social work",
+            "socwel"
+          ]
+        },
+        {
+          "name": "Society and Environment",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "soc & env",
+            "society & environment",
+            "s&e"
+          ]
+        },
+        {
+          "name": "Sociology",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "soc"
+          ]
+        },
+        {
+          "name": "South and Southeast Asian Studies",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "sseas",
+            "south asian studies"
+          ]
+        },
+        {
+          "name": "Spanish and Portuguese",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "spanish",
+            "portuguese"
+          ]
+        },
+        {
+          "name": "Statistics",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "stats",
+            "stat"
+          ]
+        },
+        {
+          "name": "Sustainable Environmental Design",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "sed"
+          ]
+        },
+        {
+          "name": "Theater and Performance Studies",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "tdps",
+            "theater",
+            "theatre",
+            "tps",
+            "theater & performance studies"
+          ]
+        },
+        {
+          "name": "Urban Studies",
+          "source": "https://undergraduate.catalog.berkeley.edu/programs",
+          "aliases": [
+            "urbanstudies"
+          ]
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 1.0
+  },
+  "corePool": 60
+}

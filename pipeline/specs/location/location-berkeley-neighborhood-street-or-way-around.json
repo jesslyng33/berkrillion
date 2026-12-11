@@ -1,0 +1,359 @@
+{
+  "prompt": "location-berkeley-neighborhood-street-or-way-around",
+  "category": "location",
+  "description": "Merged so the prompt has 50+ answers: location-berkeley-neighborhood, location-berkeley-street-to-live-on, location-way-to-get-around-berkeley.",
+  "sources": [
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Southside",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "Northside",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "Downtown Berkeley",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "North Berkeley",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "Elmwood",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "Gourmet Ghetto",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "Fourth Street",
+          "source": "https://www.fourthstreet.com/"
+        },
+        {
+          "name": "West Berkeley",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "South Berkeley",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "Berkeley Hills",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "Claremont",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "Berkeley Marina",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "Solano Avenue",
+          "source": "https://www.solanoavenueassn.org/"
+        },
+        {
+          "name": "Thousand Oaks",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "Panoramic Hill",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "Holy Hill",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "Westbrae",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "Northbrae",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "Central Berkeley",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "Lorin District",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "LeConte",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "La Loma Park",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "Cragmont",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "Poets Corner",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "Harmon Tract",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "San Pablo Park",
+          "source": "https://www.openstreetmap.org/search?query=San%20Pablo%20Park%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "Southampton",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "Halcyon",
+          "source": "https://www.openstreetmap.org/search?query=Halcyon%20Commons%2C%20Berkeley%2C%20California"
+        },
+        {
+          "name": "Ocean View",
+          "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+        },
+        {
+          "name": "Telegraph Avenue"
+        },
+        {
+          "name": "Bancroft Way"
+        },
+        {
+          "name": "Shattuck Avenue"
+        },
+        {
+          "name": "Durant Avenue"
+        },
+        {
+          "name": "Hearst Avenue"
+        },
+        {
+          "name": "University Avenue"
+        },
+        {
+          "name": "Channing Way"
+        },
+        {
+          "name": "Haste Street"
+        },
+        {
+          "name": "Dwight Way"
+        },
+        {
+          "name": "College Avenue"
+        },
+        {
+          "name": "Euclid Avenue"
+        },
+        {
+          "name": "Oxford Street"
+        },
+        {
+          "name": "Piedmont Avenue"
+        },
+        {
+          "name": "Center Street"
+        },
+        {
+          "name": "Gayley Road"
+        },
+        {
+          "name": "Bowditch Street"
+        },
+        {
+          "name": "Ellsworth Street"
+        },
+        {
+          "name": "Dana Street"
+        },
+        {
+          "name": "Fulton Street"
+        },
+        {
+          "name": "Le Roy Avenue"
+        },
+        {
+          "name": "Ridge Road"
+        },
+        {
+          "name": "La Loma Avenue"
+        },
+        {
+          "name": "Walking",
+          "source": "https://pt.berkeley.edu/transit"
+        },
+        {
+          "name": "BART",
+          "source": "https://www.bart.gov/stations/dbrk"
+        },
+        {
+          "name": "AC Transit",
+          "source": "https://pt.berkeley.edu/actransit"
+        },
+        {
+          "name": "Bike",
+          "source": "https://pt.berkeley.edu/transit"
+        },
+        {
+          "name": "Bear Transit",
+          "source": "https://pt.berkeley.edu/public-transportation/bear-transit"
+        },
+        {
+          "name": "Uber",
+          "source": "https://www.uber.com/global/en/cities/san-francisco/"
+        },
+        {
+          "name": "Lime scooter",
+          "source": "https://berkeleyca.gov/search?search=scooter"
+        },
+        {
+          "name": "Skateboard",
+          "source": "https://pt.berkeley.edu/transit"
+        },
+        {
+          "name": "Onewheel",
+          "source": "https://pt.berkeley.edu/transit"
+        },
+        {
+          "name": "Lyft",
+          "source": "https://www.lyft.com/rider/cities/san-francisco-ca"
+        },
+        {
+          "name": "Bay Wheels",
+          "source": "https://pt.berkeley.edu/active-transport/baywheels-berkeley"
+        },
+        {
+          "name": "Veo scooter",
+          "source": "https://berkeleyca.gov/search?search=scooter"
+        },
+        {
+          "name": "51B bus",
+          "source": "https://pt.berkeley.edu/ac-transit-route-info"
+        },
+        {
+          "name": "Car",
+          "source": "https://pt.berkeley.edu/transit"
+        },
+        {
+          "name": "E-bike",
+          "source": "https://pt.berkeley.edu/transit"
+        },
+        {
+          "name": "Night Safety Shuttle",
+          "source": "https://pt.berkeley.edu/public-transportation/bear-transit"
+        },
+        {
+          "name": "6 bus",
+          "source": "https://pt.berkeley.edu/ac-transit-route-info"
+        },
+        {
+          "name": "52 bus",
+          "source": "https://pt.berkeley.edu/ac-transit-route-info"
+        },
+        {
+          "name": "BayPass",
+          "source": "https://pt.berkeley.edu/transit"
+        },
+        {
+          "name": "Safewalk",
+          "source": "https://pt.berkeley.edu/night-safety"
+        },
+        {
+          "name": "Bear Transit Hill line",
+          "source": "https://pt.berkeley.edu/public-transportation/bear-transit"
+        },
+        {
+          "name": "Bear Transit Perimeter line",
+          "source": "https://pt.berkeley.edu/public-transportation/bear-transit"
+        },
+        {
+          "name": "Bear Transit Central Campus line",
+          "source": "https://pt.berkeley.edu/public-transportation/bear-transit"
+        },
+        {
+          "name": "F bus",
+          "source": "https://pt.berkeley.edu/ac-transit-route-info"
+        },
+        {
+          "name": "18 bus",
+          "source": "https://pt.berkeley.edu/ac-transit-route-info"
+        },
+        {
+          "name": "36 bus",
+          "source": "https://pt.berkeley.edu/ac-transit-route-info"
+        },
+        {
+          "name": "27 bus",
+          "source": "https://pt.berkeley.edu/ac-transit-route-info"
+        },
+        {
+          "name": "88 bus",
+          "source": "https://pt.berkeley.edu/ac-transit-route-info"
+        },
+        {
+          "name": "Running",
+          "source": "https://pt.berkeley.edu/transit"
+        },
+        {
+          "name": "Zipcar",
+          "source": "https://www.zipcar.com/universities/uc-berkeley"
+        },
+        {
+          "name": "22 bus",
+          "source": "https://pt.berkeley.edu/ac-transit-route-info"
+        },
+        {
+          "name": "65 bus",
+          "source": "https://pt.berkeley.edu/ac-transit-route-info"
+        },
+        {
+          "name": "67 bus",
+          "source": "https://pt.berkeley.edu/ac-transit-route-info"
+        },
+        {
+          "name": "7 bus",
+          "source": "https://pt.berkeley.edu/ac-transit-route-info"
+        },
+        {
+          "name": "800 bus",
+          "source": "https://pt.berkeley.edu/ac-transit-route-info"
+        },
+        {
+          "name": "851 bus",
+          "source": "https://pt.berkeley.edu/ac-transit-route-info"
+        },
+        {
+          "name": "Door-to-Door night service",
+          "source": "https://pt.berkeley.edu/public-transportation/bear-transit"
+        },
+        {
+          "name": "Amtrak",
+          "source": "https://www.amtrak.com/stations/bky"
+        },
+        {
+          "name": "Rollerblades",
+          "source": "https://pt.berkeley.edu/transit"
+        },
+        {
+          "name": "The Loop golf cart",
+          "source": "https://dac.berkeley.edu/wayfinding/loop-golf-cart"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 1
+  },
+  "corePool": 60,
+  "exclude": []
+}

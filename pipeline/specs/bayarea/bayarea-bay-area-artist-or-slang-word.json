@@ -1,0 +1,433 @@
+{
+  "prompt": "bayarea-bay-area-artist-or-slang-word",
+  "category": "bayarea",
+  "description": "Merged so the prompt has 50+ answers: bayarea-bay-area-artist, bayarea-bay-area-slang-word.",
+  "sources": [
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Tupac Shakur",
+          "source": "https://en.wikipedia.org/wiki/Tupac_Shakur"
+        },
+        {
+          "name": "MC Hammer",
+          "source": "https://en.wikipedia.org/wiki/MC_Hammer"
+        },
+        {
+          "name": "Too Short",
+          "source": "https://en.wikipedia.org/wiki/Too_Short"
+        },
+        {
+          "name": "E-40",
+          "source": "https://en.wikipedia.org/wiki/E-40"
+        },
+        {
+          "name": "Mac Dre",
+          "source": "https://en.wikipedia.org/wiki/Mac_Dre"
+        },
+        {
+          "name": "Kehlani",
+          "source": "https://en.wikipedia.org/wiki/Kehlani"
+        },
+        {
+          "name": "G-Eazy",
+          "source": "https://en.wikipedia.org/wiki/G-Eazy"
+        },
+        {
+          "name": "Saweetie",
+          "source": "https://en.wikipedia.org/wiki/Saweetie"
+        },
+        {
+          "name": "Kamaiyah",
+          "source": "https://en.wikipedia.org/wiki/Kamaiyah"
+        },
+        {
+          "name": "Sheila E.",
+          "source": "https://en.wikipedia.org/wiki/Sheila_E."
+        },
+        {
+          "name": "Zendaya",
+          "source": "https://en.wikipedia.org/wiki/Zendaya"
+        },
+        {
+          "name": "Kreayshawn",
+          "source": "https://en.wikipedia.org/wiki/Kreayshawn"
+        },
+        {
+          "name": "Lil B",
+          "source": "https://en.wikipedia.org/wiki/Lil_B"
+        },
+        {
+          "name": "LaRussell",
+          "source": "https://en.wikipedia.org/wiki/LaRussell"
+        },
+        {
+          "name": "Larry June",
+          "source": "https://en.wikipedia.org/wiki/Larry_June"
+        },
+        {
+          "name": "Mistah F.A.B.",
+          "source": "https://en.wikipedia.org/wiki/Mistah_F.A.B."
+        },
+        {
+          "name": "Keak da Sneak",
+          "source": "https://en.wikipedia.org/wiki/Keak_da_Sneak"
+        },
+        {
+          "name": "IamSu!",
+          "source": "https://en.wikipedia.org/wiki/Iamsu!"
+        },
+        {
+          "name": "P-Lo",
+          "source": "https://en.wikipedia.org/wiki/P-Lo"
+        },
+        {
+          "name": "Rexx Life Raj",
+          "source": "https://en.wikipedia.org/wiki/Rexx_Life_Raj"
+        },
+        {
+          "name": "Del the Funky Homosapien",
+          "source": "https://en.wikipedia.org/wiki/Del_the_Funky_Homosapien"
+        },
+        {
+          "name": "Digital Underground",
+          "source": "https://en.wikipedia.org/wiki/Digital_Underground"
+        },
+        {
+          "name": "Raphael Saadiq",
+          "source": "https://en.wikipedia.org/wiki/Raphael_Saadiq"
+        },
+        {
+          "name": "En Vogue",
+          "source": "https://en.wikipedia.org/wiki/En_Vogue"
+        },
+        {
+          "name": "Tower of Power",
+          "source": "https://en.wikipedia.org/wiki/Tower_of_Power"
+        },
+        {
+          "name": "Sly and the Family Stone",
+          "source": "https://en.wikipedia.org/wiki/Sly_and_the_Family_Stone"
+        },
+        {
+          "name": "Santana",
+          "source": "https://en.wikipedia.org/wiki/Carlos_Santana"
+        },
+        {
+          "name": "Grateful Dead",
+          "source": "https://en.wikipedia.org/wiki/Grateful_Dead"
+        },
+        {
+          "name": "Jefferson Airplane",
+          "source": "https://en.wikipedia.org/wiki/Jefferson_Airplane"
+        },
+        {
+          "name": "Janis Joplin",
+          "source": "https://en.wikipedia.org/wiki/Janis_Joplin"
+        },
+        {
+          "name": "Creedence Clearwater Revival",
+          "source": "https://en.wikipedia.org/wiki/Creedence_Clearwater_Revival"
+        },
+        {
+          "name": "Journey",
+          "source": "https://en.wikipedia.org/wiki/Journey_(band)"
+        },
+        {
+          "name": "Huey Lewis",
+          "source": "https://en.wikipedia.org/wiki/Huey_Lewis"
+        },
+        {
+          "name": "Metallica",
+          "source": "https://en.wikipedia.org/wiki/Metallica"
+        },
+        {
+          "name": "Green Day",
+          "source": "https://en.wikipedia.org/wiki/Green_Day"
+        },
+        {
+          "name": "Counting Crows",
+          "source": "https://en.wikipedia.org/wiki/Counting_Crows"
+        },
+        {
+          "name": "Third Eye Blind",
+          "source": "https://en.wikipedia.org/wiki/Third_Eye_Blind"
+        },
+        {
+          "name": "Primus",
+          "source": "https://en.wikipedia.org/wiki/Primus_(band)"
+        },
+        {
+          "name": "Dead Kennedys",
+          "source": "https://en.wikipedia.org/wiki/Dead_Kennedys"
+        },
+        {
+          "name": "Rancid",
+          "source": "https://en.wikipedia.org/wiki/Rancid_(band)"
+        },
+        {
+          "name": "Faith No More",
+          "source": "https://en.wikipedia.org/wiki/Faith_No_More"
+        },
+        {
+          "name": "Joe Satriani",
+          "source": "https://en.wikipedia.org/wiki/Joe_Satriani"
+        },
+        {
+          "name": "Vince Guaraldi",
+          "source": "https://en.wikipedia.org/wiki/Vince_Guaraldi"
+        },
+        {
+          "name": "Dave Brubeck",
+          "source": "https://en.wikipedia.org/wiki/Dave_Brubeck"
+        },
+        {
+          "name": "Ansel Adams",
+          "source": "https://en.wikipedia.org/wiki/Ansel_Adams"
+        },
+        {
+          "name": "Dorothea Lange",
+          "source": "https://en.wikipedia.org/wiki/Dorothea_Lange"
+        },
+        {
+          "name": "Imogen Cunningham",
+          "source": "https://en.wikipedia.org/wiki/Imogen_Cunningham"
+        },
+        {
+          "name": "Richard Diebenkorn",
+          "source": "https://en.wikipedia.org/wiki/Richard_Diebenkorn"
+        },
+        {
+          "name": "Ruth Asawa",
+          "source": "https://en.wikipedia.org/wiki/Ruth_Asawa"
+        },
+        {
+          "name": "Richard Serra",
+          "source": "https://en.wikipedia.org/wiki/Richard_Serra"
+        },
+        {
+          "name": "Robert Arneson",
+          "source": "https://en.wikipedia.org/wiki/Robert_Arneson"
+        },
+        {
+          "name": "Barry McGee",
+          "source": "https://en.wikipedia.org/wiki/Barry_McGee"
+        },
+        {
+          "name": "Margaret Kilgallen",
+          "source": "https://en.wikipedia.org/wiki/Margaret_Kilgallen"
+        },
+        {
+          "name": "Robert Crumb",
+          "source": "https://en.wikipedia.org/wiki/Robert_Crumb"
+        },
+        {
+          "name": "Charles M. Schulz",
+          "source": "https://en.wikipedia.org/wiki/Charles_M._Schulz"
+        },
+        {
+          "name": "Hung Liu",
+          "source": "https://en.wikipedia.org/wiki/Hung_Liu"
+        },
+        {
+          "name": "Jay DeFeo",
+          "source": "https://en.wikipedia.org/wiki/Jay_DeFeo"
+        },
+        {
+          "name": "Joan Brown",
+          "source": "https://en.wikipedia.org/wiki/Joan_Brown"
+        },
+        {
+          "name": "David Park",
+          "source": "https://en.wikipedia.org/wiki/David_Park_(painter)"
+        },
+        {
+          "name": "Elmer Bischoff",
+          "source": "https://en.wikipedia.org/wiki/Elmer_Bischoff"
+        },
+        {
+          "name": "Chiura Obata",
+          "source": "https://en.wikipedia.org/wiki/Chiura_Obata"
+        },
+        {
+          "name": "Mildred Howard",
+          "source": "https://en.wikipedia.org/wiki/Mildred_Howard"
+        },
+        {
+          "name": "Diego Rivera",
+          "source": "https://en.wikipedia.org/wiki/Diego_Rivera"
+        },
+        {
+          "name": "Jerry Garcia",
+          "source": "https://en.wikipedia.org/wiki/Jerry_Garcia"
+        },
+        {
+          "name": "Sly Stone",
+          "source": "https://en.wikipedia.org/wiki/Sly_Stone"
+        },
+        {
+          "name": "Billie Joe Armstrong",
+          "source": "https://en.wikipedia.org/wiki/Billie_Joe_Armstrong"
+        },
+        {
+          "name": "John Fogerty",
+          "source": "https://en.wikipedia.org/wiki/John_Fogerty"
+        },
+        {
+          "name": "Kirk Hammett",
+          "source": "https://en.wikipedia.org/wiki/Kirk_Hammett"
+        },
+        {
+          "name": "Shock G",
+          "source": "https://en.wikipedia.org/wiki/Shock_G"
+        },
+        {
+          "name": "Andre Nickatina",
+          "source": "https://en.wikipedia.org/wiki/Andre_Nickatina"
+        },
+        {
+          "name": "Thee Oh Sees",
+          "source": "https://en.wikipedia.org/wiki/Osees"
+        },
+        {
+          "name": "hella",
+          "source": "https://en.wikipedia.org/wiki/Hella"
+        },
+        {
+          "name": "hyphy",
+          "source": "https://en.wikipedia.org/wiki/Hyphy"
+        },
+        {
+          "name": "the Yay",
+          "source": "https://en.wikipedia.org/wiki/Hyphy"
+        },
+        {
+          "name": "the Town",
+          "source": "https://www.california.com/sf-slang-bay-area-phrases-ll-have-you-talking-talk"
+        },
+        {
+          "name": "hecka",
+          "source": "https://en.wikipedia.org/wiki/Hella"
+        },
+        {
+          "name": "Frisco",
+          "source": "https://www.kqed.org/arts/13908052/food-doesnt-slap"
+        },
+        {
+          "name": "Karl the Fog",
+          "source": "https://en.wikipedia.org/wiki/Fog_in_San_Francisco"
+        },
+        {
+          "name": "yadadamean",
+          "source": "https://www.california.com/sf-slang-bay-area-phrases-ll-have-you-talking-talk"
+        },
+        {
+          "name": "slaps",
+          "source": "https://www.kqed.org/arts/13908052/food-doesnt-slap"
+        },
+        {
+          "name": "ghost ride the whip",
+          "source": "https://en.wikipedia.org/wiki/Hyphy"
+        },
+        {
+          "name": "go dumb",
+          "source": "https://en.wikipedia.org/wiki/Hyphy"
+        },
+        {
+          "name": "thizz",
+          "source": "https://en.wikipedia.org/wiki/Hyphy"
+        },
+        {
+          "name": "the City",
+          "source": "https://www.california.com/sf-slang-bay-area-phrases-ll-have-you-talking-talk"
+        },
+        {
+          "name": "yee",
+          "source": "https://www.california.com/sf-slang-bay-area-phrases-ll-have-you-talking-talk"
+        },
+        {
+          "name": "sideshow",
+          "source": "https://en.wikipedia.org/wiki/Sideshow_(automotive)"
+        },
+        {
+          "name": "scraper bike",
+          "source": "https://en.wikipedia.org/wiki/Scraper_bike"
+        },
+        {
+          "name": "stunna shades",
+          "source": "https://en.wikipedia.org/wiki/Hyphy"
+        },
+        {
+          "name": "bootsie",
+          "source": "https://www.kqed.org/arts/13908052/food-doesnt-slap"
+        },
+        {
+          "name": "415",
+          "source": "https://www.california.com/sf-slang-bay-area-phrases-ll-have-you-talking-talk"
+        },
+        {
+          "name": "bammer",
+          "source": "https://en.wiktionary.org/wiki/bammer"
+        },
+        {
+          "name": "on one",
+          "source": "https://www.california.com/sf-slang-bay-area-phrases-ll-have-you-talking-talk"
+        },
+        {
+          "name": "cutty",
+          "source": "https://www.california.com/sf-slang-bay-area-phrases-ll-have-you-talking-talk"
+        },
+        {
+          "name": "good looks",
+          "source": "https://www.california.com/sf-slang-bay-area-phrases-ll-have-you-talking-talk"
+        },
+        {
+          "name": "turf dancing",
+          "source": "https://en.wikipedia.org/wiki/Turfing"
+        },
+        {
+          "name": "moded",
+          "source": "https://goldenstatswarrior.substack.com/p/bay-area-slang-redux"
+        },
+        {
+          "name": "raw",
+          "source": "https://www.california.com/sf-slang-bay-area-phrases-ll-have-you-talking-talk"
+        },
+        {
+          "name": "juiced",
+          "source": "https://www.california.com/sf-slang-bay-area-phrases-ll-have-you-talking-talk"
+        },
+        {
+          "name": "bipper",
+          "source": "https://www.kqed.org/arts/13908052/food-doesnt-slap"
+        },
+        {
+          "name": "joog",
+          "source": "https://www.california.com/sf-slang-bay-area-phrases-ll-have-you-talking-talk"
+        },
+        {
+          "name": "for the F",
+          "source": "https://www.california.com/sf-slang-bay-area-phrases-ll-have-you-talking-talk"
+        },
+        {
+          "name": "giggin",
+          "source": "https://goldenstatswarrior.substack.com/p/bay-area-slang-redux"
+        },
+        {
+          "name": "to the kneck",
+          "source": "https://goldenstatswarrior.substack.com/p/bay-area-slang-redux"
+        },
+        {
+          "name": "cattin",
+          "source": "https://goldenstatswarrior.substack.com/p/bay-area-slang-redux"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 1
+  },
+  "corePool": 60,
+  "exclude": []
+}

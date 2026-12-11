@@ -1,0 +1,38 @@
+{
+  "prompt": "people-cal-olympian",
+  "category": "people",
+  "description": "Olympians (Wikidata participant-in an Olympic Games edition) who were members of any California Golden Bears team or educated at UC Berkeley. Ranked by English Wikipedia pageviews and Berkeley-corpus mentions.",
+  "sources": [
+    {
+      "type": "wikidata",
+      "query": "SELECT DISTINCT ?item ?itemLabel ?article ?alias WHERE { { ?item wdt:P54 ?team . ?team rdfs:label ?tl . FILTER(LANG(?tl)=\"en\" && STRSTARTS(?tl, \"California Golden Bears\")) } UNION { ?item wdt:P69 wd:Q168756 . } ?item wdt:P1344 ?g . ?g wdt:P31 wd:Q18536594 . OPTIONAL { ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . } OPTIONAL { ?item skos:altLabel ?alias . FILTER(LANG(?alias) = \"en\") } SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+    }
+  ],
+  "signals": {
+    "pageviews": 0.55,
+    "sitelinks": 0.3,
+    "mentions": 0.15
+  },
+  "corePool": 60,
+  "retier": true,
+  "relevance": [
+    "University of California, Berkeley",
+    "California Golden Bears",
+    "California Golden Bears football",
+    "California Golden Bears men's basketball",
+    "California Golden Bears women's basketball",
+    "Haas School of Business",
+    "UC Berkeley School of Law",
+    "UC Berkeley College of Engineering",
+    "Berkeley, California"
+  ],
+  "mentionContext": [
+    "olympic",
+    "olympics",
+    "olympian",
+    "medal",
+    "swimming",
+    "swimmer"
+  ],
+  "demoteUnseen": true
+}

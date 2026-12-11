@@ -1,0 +1,449 @@
+{
+  "prompt": "bayarea-bay-area-day-trip",
+  "category": "bayarea",
+  "description": "Hand-curated day-trip destinations within about 4 hours of Berkeley (coast, wine country, redwoods, mountains, theme parks, college towns), each linked to its Wikipedia article. Wikipedia's tourist-attraction category was tried and dropped as too noisy (hotels, golf courses, lists). Ranked by Berkeley-corpus mentions and English Wikipedia pageviews.",
+  "sources": [
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Santa Cruz",
+          "wikipedia": "Santa Cruz, California",
+          "source": "https://en.wikipedia.org/wiki/Santa_Cruz,_California",
+          "aliases": [
+            "santa cruz beach boardwalk trip"
+          ]
+        },
+        {
+          "name": "Half Moon Bay",
+          "wikipedia": "Half Moon Bay, California",
+          "source": "https://en.wikipedia.org/wiki/Half_Moon_Bay,_California",
+          "aliases": [
+            "hmb"
+          ]
+        },
+        {
+          "name": "Napa Valley",
+          "wikipedia": "Napa Valley AVA",
+          "source": "https://en.wikipedia.org/wiki/Napa_Valley_AVA",
+          "aliases": [
+            "napa",
+            "napa wine country"
+          ]
+        },
+        {
+          "name": "Sonoma",
+          "wikipedia": "Sonoma, California",
+          "source": "https://en.wikipedia.org/wiki/Sonoma,_California",
+          "aliases": [
+            "sonoma valley"
+          ]
+        },
+        {
+          "name": "Muir Woods",
+          "wikipedia": "Muir Woods National Monument",
+          "source": "https://en.wikipedia.org/wiki/Muir_Woods_National_Monument",
+          "aliases": [
+            "muir woods national monument"
+          ]
+        },
+        {
+          "name": "Point Reyes",
+          "wikipedia": "Point Reyes National Seashore",
+          "source": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore",
+          "aliases": [
+            "point reyes national seashore",
+            "pt reyes"
+          ]
+        },
+        {
+          "name": "Lake Tahoe",
+          "wikipedia": "Lake Tahoe",
+          "source": "https://en.wikipedia.org/wiki/Lake_Tahoe",
+          "aliases": [
+            "tahoe",
+            "south lake tahoe",
+            "north lake tahoe"
+          ]
+        },
+        {
+          "name": "Yosemite",
+          "wikipedia": "Yosemite National Park",
+          "source": "https://en.wikipedia.org/wiki/Yosemite_National_Park",
+          "aliases": [
+            "yosemite national park",
+            "yosemite valley"
+          ]
+        },
+        {
+          "name": "Monterey",
+          "wikipedia": "Monterey, California",
+          "source": "https://en.wikipedia.org/wiki/Monterey,_California",
+          "aliases": [
+            "monterey bay"
+          ]
+        },
+        {
+          "name": "Carmel-by-the-Sea",
+          "wikipedia": "Carmel-by-the-Sea, California",
+          "source": "https://en.wikipedia.org/wiki/Carmel-by-the-Sea,_California",
+          "aliases": [
+            "carmel"
+          ]
+        },
+        {
+          "name": "Big Sur",
+          "wikipedia": "Big Sur",
+          "source": "https://en.wikipedia.org/wiki/Big_Sur"
+        },
+        {
+          "name": "Sausalito",
+          "wikipedia": "Sausalito, California",
+          "source": "https://en.wikipedia.org/wiki/Sausalito,_California"
+        },
+        {
+          "name": "Mount Tamalpais",
+          "wikipedia": "Mount Tamalpais",
+          "source": "https://en.wikipedia.org/wiki/Mount_Tamalpais",
+          "aliases": [
+            "mt tam"
+          ]
+        },
+        {
+          "name": "Stinson Beach",
+          "wikipedia": "Stinson Beach, California",
+          "source": "https://en.wikipedia.org/wiki/Stinson_Beach,_California"
+        },
+        {
+          "name": "Monterey Bay Aquarium",
+          "wikipedia": "Monterey Bay Aquarium",
+          "source": "https://en.wikipedia.org/wiki/Monterey_Bay_Aquarium"
+        },
+        {
+          "name": "Santa Cruz Beach Boardwalk",
+          "wikipedia": "Santa Cruz Beach Boardwalk",
+          "source": "https://en.wikipedia.org/wiki/Santa_Cruz_Beach_Boardwalk",
+          "aliases": [
+            "boardwalk"
+          ]
+        },
+        {
+          "name": "Angel Island",
+          "wikipedia": "Angel Island (California)",
+          "source": "https://en.wikipedia.org/wiki/Angel_Island_(California)",
+          "aliases": [
+            "angel island state park"
+          ]
+        },
+        {
+          "name": "Alcatraz",
+          "wikipedia": "Alcatraz Island",
+          "source": "https://en.wikipedia.org/wiki/Alcatraz_Island",
+          "aliases": [
+            "alcatraz island"
+          ]
+        },
+        {
+          "name": "Mount Diablo",
+          "wikipedia": "Mount Diablo",
+          "source": "https://en.wikipedia.org/wiki/Mount_Diablo"
+        },
+        {
+          "name": "Pinnacles National Park",
+          "wikipedia": "Pinnacles National Park",
+          "source": "https://en.wikipedia.org/wiki/Pinnacles_National_Park",
+          "aliases": [
+            "pinnacles"
+          ]
+        },
+        {
+          "name": "Tiburon",
+          "wikipedia": "Tiburon, California",
+          "source": "https://en.wikipedia.org/wiki/Tiburon,_California"
+        },
+        {
+          "name": "Healdsburg",
+          "wikipedia": "Healdsburg, California",
+          "source": "https://en.wikipedia.org/wiki/Healdsburg,_California"
+        },
+        {
+          "name": "Calistoga",
+          "wikipedia": "Calistoga, California",
+          "source": "https://en.wikipedia.org/wiki/Calistoga,_California"
+        },
+        {
+          "name": "Bodega Bay",
+          "wikipedia": "Bodega Bay, California",
+          "source": "https://en.wikipedia.org/wiki/Bodega_Bay,_California"
+        },
+        {
+          "name": "17-Mile Drive",
+          "wikipedia": "17-Mile Drive",
+          "source": "https://en.wikipedia.org/wiki/17-Mile_Drive",
+          "aliases": [
+            "17 mile drive"
+          ]
+        },
+        {
+          "name": "Point Lobos",
+          "wikipedia": "Point Lobos",
+          "source": "https://en.wikipedia.org/wiki/Point_Lobos",
+          "aliases": [
+            "point lobos state natural reserve"
+          ]
+        },
+        {
+          "name": "Capitola",
+          "wikipedia": "Capitola, California",
+          "source": "https://en.wikipedia.org/wiki/Capitola,_California"
+        },
+        {
+          "name": "Pacifica",
+          "wikipedia": "Pacifica, California",
+          "source": "https://en.wikipedia.org/wiki/Pacifica,_California"
+        },
+        {
+          "name": "Mendocino",
+          "wikipedia": "Mendocino, California",
+          "source": "https://en.wikipedia.org/wiki/Mendocino,_California"
+        },
+        {
+          "name": "Sacramento",
+          "wikipedia": "Sacramento, California",
+          "source": "https://en.wikipedia.org/wiki/Sacramento,_California"
+        },
+        {
+          "name": "Davis",
+          "wikipedia": "Davis, California",
+          "source": "https://en.wikipedia.org/wiki/Davis,_California"
+        },
+        {
+          "name": "California's Great America",
+          "wikipedia": "California's Great America",
+          "source": "https://en.wikipedia.org/wiki/California's_Great_America",
+          "aliases": [
+            "great america"
+          ]
+        },
+        {
+          "name": "Six Flags Discovery Kingdom",
+          "wikipedia": "Six Flags Discovery Kingdom",
+          "source": "https://en.wikipedia.org/wiki/Six_Flags_Discovery_Kingdom"
+        },
+        {
+          "name": "Filoli",
+          "wikipedia": "Filoli",
+          "source": "https://en.wikipedia.org/wiki/Filoli"
+        },
+        {
+          "name": "Russian River",
+          "wikipedia": "Russian River (California)",
+          "source": "https://en.wikipedia.org/wiki/Russian_River_(California)"
+        },
+        {
+          "name": "Big Basin Redwoods",
+          "wikipedia": "Big Basin Redwoods State Park",
+          "source": "https://en.wikipedia.org/wiki/Big_Basin_Redwoods_State_Park",
+          "aliases": [
+            "big basin"
+          ]
+        },
+        {
+          "name": "Año Nuevo State Park",
+          "wikipedia": "Año Nuevo State Park",
+          "source": "https://en.wikipedia.org/wiki/Año_Nuevo_State_Park",
+          "aliases": [
+            "ano nuevo"
+          ]
+        },
+        {
+          "name": "Henry Cowell Redwoods",
+          "wikipedia": "Henry Cowell Redwoods State Park",
+          "source": "https://en.wikipedia.org/wiki/Henry_Cowell_Redwoods_State_Park"
+        },
+        {
+          "name": "Pigeon Point Lighthouse",
+          "wikipedia": "Pigeon Point Lighthouse",
+          "source": "https://en.wikipedia.org/wiki/Pigeon_Point_Lighthouse"
+        },
+        {
+          "name": "Marin Headlands",
+          "wikipedia": "Marin Headlands",
+          "source": "https://en.wikipedia.org/wiki/Marin_Headlands"
+        },
+        {
+          "name": "Petaluma",
+          "wikipedia": "Petaluma, California",
+          "source": "https://en.wikipedia.org/wiki/Petaluma,_California"
+        },
+        {
+          "name": "Pescadero",
+          "wikipedia": "Pescadero, California",
+          "source": "https://en.wikipedia.org/wiki/Pescadero,_California"
+        },
+        {
+          "name": "Bolinas",
+          "wikipedia": "Bolinas, California",
+          "source": "https://en.wikipedia.org/wiki/Bolinas,_California"
+        },
+        {
+          "name": "Glen Ellen",
+          "wikipedia": "Glen Ellen, California",
+          "source": "https://en.wikipedia.org/wiki/Glen_Ellen,_California"
+        },
+        {
+          "name": "Gilroy",
+          "wikipedia": "Gilroy, California",
+          "source": "https://en.wikipedia.org/wiki/Gilroy,_California"
+        },
+        {
+          "name": "Tomales Bay",
+          "wikipedia": "Tomales Bay",
+          "source": "https://en.wikipedia.org/wiki/Tomales_Bay"
+        },
+        {
+          "name": "Armstrong Redwoods",
+          "wikipedia": "Armstrong Redwoods State Natural Reserve",
+          "source": "https://en.wikipedia.org/wiki/Armstrong_Redwoods_State_Natural_Reserve"
+        },
+        {
+          "name": "Jack London State Historic Park",
+          "wikipedia": "Jack London State Historic Park",
+          "source": "https://en.wikipedia.org/wiki/Jack_London_State_Historic_Park"
+        },
+        {
+          "name": "Point Reyes Lighthouse",
+          "wikipedia": "Point Reyes Lighthouse",
+          "source": "https://en.wikipedia.org/wiki/Point_Reyes_Lighthouse"
+        },
+        {
+          "name": "Livermore wine country",
+          "wikipedia": "Livermore Valley AVA",
+          "source": "https://en.wikipedia.org/wiki/Livermore_Valley_AVA",
+          "aliases": [
+            "livermore"
+          ]
+        },
+        {
+          "name": "Sutter Creek",
+          "wikipedia": "Sutter Creek, California",
+          "source": "https://en.wikipedia.org/wiki/Sutter_Creek,_California"
+        },
+        {
+          "name": "Jenner",
+          "wikipedia": "Jenner, California",
+          "source": "https://en.wikipedia.org/wiki/Jenner,_California"
+        },
+        {
+          "name": "Hollister",
+          "wikipedia": "Hollister, California",
+          "source": "https://en.wikipedia.org/wiki/Hollister,_California"
+        },
+        {
+          "name": "Lodi",
+          "wikipedia": "Lodi, California",
+          "source": "https://en.wikipedia.org/wiki/Lodi,_California"
+        },
+        {
+          "name": "Sea Ranch",
+          "wikipedia": "Sea Ranch, California",
+          "source": "https://en.wikipedia.org/wiki/Sea_Ranch,_California"
+        },
+        {
+          "name": "Santa Cruz Mountains",
+          "wikipedia": "Santa Cruz Mountains",
+          "source": "https://en.wikipedia.org/wiki/Santa_Cruz_Mountains"
+        },
+        {
+          "name": "Muir Beach",
+          "wikipedia": "Muir Beach, California",
+          "source": "https://en.wikipedia.org/wiki/Muir_Beach,_California"
+        },
+        {
+          "name": "Dillon Beach",
+          "wikipedia": "Dillon Beach, California",
+          "source": "https://en.wikipedia.org/wiki/Dillon_Beach,_California"
+        },
+        {
+          "name": "Fort Bragg",
+          "wikipedia": "Fort Bragg, California",
+          "source": "https://en.wikipedia.org/wiki/Fort_Bragg,_California"
+        },
+        {
+          "name": "Carmel Valley",
+          "wikipedia": "Carmel Valley Village, California",
+          "source": "https://en.wikipedia.org/wiki/Carmel_Valley_Village,_California"
+        },
+        {
+          "name": "Pebble Beach",
+          "wikipedia": "Pebble Beach, California",
+          "source": "https://en.wikipedia.org/wiki/Pebble_Beach,_California"
+        },
+        {
+          "name": "Pacific Grove",
+          "wikipedia": "Pacific Grove, California",
+          "source": "https://en.wikipedia.org/wiki/Pacific_Grove,_California"
+        },
+        {
+          "name": "Cannery Row",
+          "wikipedia": "Cannery Row",
+          "source": "https://en.wikipedia.org/wiki/Cannery_Row"
+        },
+        {
+          "name": "Santa Rosa",
+          "wikipedia": "Santa Rosa, California",
+          "source": "https://en.wikipedia.org/wiki/Santa_Rosa,_California"
+        },
+        {
+          "name": "Yountville",
+          "wikipedia": "Yountville, California",
+          "source": "https://en.wikipedia.org/wiki/Yountville,_California"
+        },
+        {
+          "name": "St. Helena",
+          "wikipedia": "St. Helena, California",
+          "source": "https://en.wikipedia.org/wiki/St._Helena,_California"
+        },
+        {
+          "name": "Sequoia National Park",
+          "wikipedia": "Sequoia National Park",
+          "source": "https://en.wikipedia.org/wiki/Sequoia_National_Park"
+        },
+        {
+          "name": "Mount Shasta",
+          "wikipedia": "Mount Shasta",
+          "source": "https://en.wikipedia.org/wiki/Mount_Shasta"
+        },
+        {
+          "name": "Truckee",
+          "wikipedia": "Truckee, California",
+          "source": "https://en.wikipedia.org/wiki/Truckee,_California"
+        },
+        {
+          "name": "Bear Valley",
+          "wikipedia": "Bear Valley, Alpine County, California",
+          "source": "https://en.wikipedia.org/wiki/Bear_Valley,_Alpine_County,_California"
+        },
+        {
+          "name": "Gold Country",
+          "wikipedia": "Mother Lode",
+          "source": "https://en.wikipedia.org/wiki/Mother_Lode"
+        },
+        {
+          "name": "Locke",
+          "wikipedia": "Locke, California",
+          "source": "https://en.wikipedia.org/wiki/Locke,_California"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 0.4,
+    "pageviews": 0.6
+  },
+  "corePool": 45,
+  "exclude": [
+    "Santa Rosa"
+  ],
+  "retier": false
+}

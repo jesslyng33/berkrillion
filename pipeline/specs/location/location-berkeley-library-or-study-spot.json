@@ -1,0 +1,648 @@
+{
+  "prompt": "location-berkeley-library-or-study-spot",
+  "category": "location",
+  "description": "Merged so the prompt has 50+ answers: location-berkeley-library, location-berkeley-study-spot.",
+  "sources": [
+    {
+      "type": "page",
+      "url": "https://www.lib.berkeley.edu/hours",
+      "raw": true,
+      "itemPattern": "<option value=\"[1-9]\\d+\">([^<]+)</option>"
+    },
+    {
+      "type": "overpass",
+      "areaRelation": 2833528,
+      "selectors": [
+        "[\"amenity\"=\"library\"]"
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Berkeley Public Library",
+          "aliases": [
+            "berkeley public library central",
+            "bpl",
+            "central library",
+            "public library",
+            "central branch"
+          ],
+          "source": "https://www.berkeleypubliclibrary.org/locations"
+        },
+        {
+          "name": "North Branch Library",
+          "aliases": [
+            "bpl north",
+            "north branch",
+            "berkeley public library north branch"
+          ],
+          "source": "https://www.berkeleypubliclibrary.org/locations"
+        },
+        {
+          "name": "West Branch Library",
+          "aliases": [
+            "bpl west",
+            "west branch",
+            "berkeley public library west branch"
+          ],
+          "source": "https://www.berkeleypubliclibrary.org/locations"
+        },
+        {
+          "name": "Claremont Branch Library",
+          "aliases": [
+            "bpl claremont",
+            "claremont branch",
+            "claremont library",
+            "berkeley public library claremont"
+          ],
+          "source": "https://www.berkeleypubliclibrary.org/locations"
+        },
+        {
+          "name": "Tarea Hall Pittman South Branch Library",
+          "aliases": [
+            "tarea hall pittman",
+            "tarea hall pittman library",
+            "tarea hall pittman branch",
+            "pittman library",
+            "south branch library tarea hall pittman",
+            "south branch",
+            "south branch library",
+            "bpl south",
+            "berkeley public library south branch",
+            "berkeley public library tarea hall pittman south branch"
+          ],
+          "source": "https://www.berkeleypubliclibrary.org/locations"
+        },
+        {
+          "name": "Doe Library",
+          "aliases": [
+            "doe",
+            "doe memorial library",
+            "north reading room",
+            "heyns reading room"
+          ],
+          "source": "https://www.lib.berkeley.edu/hours",
+          "wikipedia": "Doe Library"
+        },
+        {
+          "name": "Moffitt Library",
+          "aliases": [
+            "moffitt",
+            "moffit",
+            "moff",
+            "moffitt undergraduate library"
+          ],
+          "source": "https://www.lib.berkeley.edu/hours",
+          "wikipedia": "Moffitt Undergraduate Library"
+        },
+        {
+          "name": "Main (Gardner) Stacks",
+          "aliases": [
+            "main stacks",
+            "gardner stacks",
+            "gardner main stacks",
+            "the stacks",
+            "stacks"
+          ],
+          "source": "https://www.lib.berkeley.edu/hours"
+        },
+        {
+          "name": "Bancroft Library",
+          "aliases": [
+            "bancroft",
+            "the bancroft"
+          ],
+          "source": "https://www.lib.berkeley.edu/hours",
+          "wikipedia": "Bancroft Library"
+        },
+        {
+          "name": "Kresge Engineering & Mathematical Sciences Library",
+          "aliases": [
+            "kresge",
+            "engineering library",
+            "kresge engineering library",
+            "engineering and mathematical sciences library",
+            "math library",
+            "mathematics statistics library",
+            "math stats library",
+            "statistics library"
+          ],
+          "note": "reopened June 2025 in Grimes Engineering Center; absorbed the Mathematics Statistics Library (old names accepted as aliases)",
+          "source": "https://www.lib.berkeley.edu/about/news/engineering-reopens"
+        },
+        {
+          "name": "C. V. Starr East Asian Library",
+          "aliases": [
+            "east asian library",
+            "starr library",
+            "eal",
+            "starr east asian library",
+            "cv starr"
+          ],
+          "source": "https://www.lib.berkeley.edu/hours"
+        },
+        {
+          "name": "Jean Gray Hargrove Music Library",
+          "aliases": [
+            "music library",
+            "hargrove",
+            "hargrove music library",
+            "jean gray hargrove"
+          ],
+          "source": "https://www.lib.berkeley.edu/hours"
+        },
+        {
+          "name": "BAMPFA Library & Film Study Center",
+          "aliases": [
+            "bampfa library",
+            "pacific film archive library",
+            "berkeley art museum library",
+            "film study center",
+            "bampfa film library",
+            "berkeley art museum and pacific film archive"
+          ],
+          "source": "https://www.lib.berkeley.edu/hours"
+        },
+        {
+          "name": "Northern Regional Library Facility",
+          "aliases": [
+            "nrlf",
+            "systemwide library facility north",
+            "systemwide library facility-north",
+            "slf north",
+            "the richmond book warehouse"
+          ],
+          "source": "https://www.lib.berkeley.edu/hours"
+        },
+        {
+          "name": "Graduate Theological Union Library",
+          "aliases": [
+            "gtu library",
+            "flora lamson hewlett library",
+            "hewlett library"
+          ],
+          "source": "https://www.lib.berkeley.edu/hours"
+        },
+        {
+          "name": "Lawrence Berkeley National Laboratory Library",
+          "aliases": [
+            "lbnl library",
+            "berkeley lab library",
+            "lawrence berkeley lab library"
+          ],
+          "source": "https://www.lib.berkeley.edu/hours"
+        },
+        {
+          "name": "Chemistry, Astronomy & Physics Library",
+          "aliases": [
+            "cap library",
+            "chemistry library",
+            "chem library",
+            "chemistry and chemical engineering library",
+            "physics library",
+            "physics-astronomy library",
+            "physics astronomy library",
+            "astronomy library"
+          ],
+          "note": "Physics-Astronomy Library merged into the Chemistry library (Hildebrand) at end of 2024; renamed",
+          "source": "https://www.lib.berkeley.edu/hours"
+        },
+        {
+          "name": "Bioscience, Natural Resources & Public Health Library",
+          "aliases": [
+            "bioscience library",
+            "biosci library",
+            "bios library",
+            "marian koshland bioscience library",
+            "vlsb library",
+            "public health library",
+            "optometry library",
+            "optometry and health sciences library"
+          ],
+          "note": "absorbed Public Health (2018) and Optometry (2022) libraries; old names accepted",
+          "source": "https://www.lib.berkeley.edu/hours"
+        },
+        {
+          "name": "Berkeley Law Library",
+          "aliases": [
+            "law library",
+            "boalt library",
+            "boalt hall library"
+          ],
+          "source": "https://www.lib.berkeley.edu/hours"
+        },
+        {
+          "name": "Business Library",
+          "aliases": [
+            "haas library",
+            "long business library",
+            "thomas j long business library"
+          ],
+          "source": "https://www.lib.berkeley.edu/hours"
+        },
+        {
+          "name": "Morrison Library",
+          "aliases": [
+            "morrison",
+            "morrison reading room"
+          ],
+          "source": "https://www.lib.berkeley.edu/hours"
+        },
+        {
+          "name": "Institute of Governmental Studies Library",
+          "aliases": [
+            "igs library",
+            "igs"
+          ],
+          "source": "https://www.lib.berkeley.edu/hours"
+        }
+      ]
+    },
+    {
+      "type": "overpass",
+      "areaRelation": 2833528,
+      "selectors": [
+        "[\"amenity\"=\"library\"]",
+        "[\"amenity\"=\"cafe\"][\"internet_access\"~\"wlan|wifi|yes\"]"
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "Moffitt Library",
+          "aliases": [
+            "moffitt",
+            "moffit",
+            "moff",
+            "moffitt 4th floor",
+            "moffitt 5th floor",
+            "moffitt undergraduate library"
+          ],
+          "source": "https://www.lib.berkeley.edu/visit/libraries",
+          "wikipedia": "Moffitt Undergraduate Library"
+        },
+        {
+          "name": "Main (Gardner) Stacks",
+          "aliases": [
+            "main stacks",
+            "gardner stacks",
+            "the stacks"
+          ],
+          "source": "https://www.lib.berkeley.edu/visit/libraries"
+        },
+        {
+          "name": "Doe Library",
+          "aliases": [
+            "doe",
+            "north reading room",
+            "heyns reading room",
+            "doe north reading room",
+            "doe memorial library"
+          ],
+          "source": "https://www.lib.berkeley.edu/visit/libraries",
+          "wikipedia": "Doe Library"
+        },
+        {
+          "name": "Caffè Strada",
+          "aliases": [
+            "strada",
+            "cafe strada"
+          ],
+          "source": "https://visit.berkeley.edu/node/603"
+        },
+        {
+          "name": "Memorial Glade",
+          "aliases": [
+            "the glade",
+            "glade"
+          ],
+          "source": "https://visit.berkeley.edu/news/study-spot-suggestions-campus"
+        },
+        {
+          "name": "Berkeley Public Library",
+          "aliases": [
+            "berkeley public library central",
+            "bpl",
+            "central library",
+            "public library",
+            "central branch berkeley public library"
+          ],
+          "source": "https://www.berkeleypubliclibrary.org/"
+        },
+        {
+          "name": "Free Speech Movement Café",
+          "aliases": [
+            "fsm cafe",
+            "fsm",
+            "free speech cafe"
+          ],
+          "source": "https://www.lib.berkeley.edu/about/news/fsm-cafe"
+        },
+        {
+          "name": "MLK Jr. Student Union",
+          "aliases": [
+            "mlk",
+            "mlk student union",
+            "student union",
+            "martin luther king jr student union",
+            "ladle and leaf",
+            "goldie's"
+          ],
+          "source": "https://visit.berkeley.edu/news/study-spot-suggestions-campus"
+        },
+        {
+          "name": "Kresge Engineering & Mathematical Sciences Library",
+          "aliases": [
+            "kresge",
+            "engineering library",
+            "grimes engineering center",
+            "grimes"
+          ],
+          "source": "https://www.lib.berkeley.edu/visit/libraries"
+        },
+        {
+          "name": "C. V. Starr East Asian Library",
+          "aliases": [
+            "east asian library",
+            "starr library",
+            "eal"
+          ],
+          "source": "https://www.lib.berkeley.edu/visit/libraries"
+        },
+        {
+          "name": "Yali's Café",
+          "aliases": [
+            "yalis",
+            "yali's",
+            "yali's qualcomm cafe",
+            "qualcomm cafe",
+            "yali's stanley"
+          ],
+          "source": "https://life.berkeley.edu/cal-campus-cafe-list"
+        },
+        {
+          "name": "Haas School of Business / Chou Hall",
+          "aliases": [
+            "haas",
+            "chou hall",
+            "cafe think",
+            "haas school"
+          ],
+          "source": "https://life.berkeley.edu/cal-campus-cafe-list"
+        },
+        {
+          "name": "Asha Tea House",
+          "aliases": [
+            "asha",
+            "asha tea"
+          ],
+          "source": "https://spoonuniversity.com/school/uc-berkeley/9-berkeley-cafes-for-studying/"
+        },
+        {
+          "name": "Peet's Coffee",
+          "aliases": [
+            "peets",
+            "peet's"
+          ],
+          "source": "https://visit.berkeley.edu/node/603"
+        },
+        {
+          "name": "Morrison Library",
+          "aliases": [
+            "morrison"
+          ],
+          "source": "https://www.lib.berkeley.edu/visit/libraries"
+        },
+        {
+          "name": "Jean Gray Hargrove Music Library",
+          "aliases": [
+            "music library",
+            "hargrove music library"
+          ],
+          "source": "https://www.lib.berkeley.edu/visit/libraries"
+        },
+        {
+          "name": "Chemistry, Astronomy & Physics Library",
+          "aliases": [
+            "chem library",
+            "physics library",
+            "chemistry library",
+            "astronomy library"
+          ],
+          "source": "https://www.lib.berkeley.edu/visit/libraries"
+        },
+        {
+          "name": "Stanley Hall",
+          "aliases": [
+            "stanley"
+          ],
+          "source": "https://visit.berkeley.edu/news/study-spot-suggestions-campus"
+        },
+        {
+          "name": "Dwinelle Hall",
+          "aliases": [
+            "dwinelle"
+          ],
+          "source": "https://visit.berkeley.edu/news/study-spot-suggestions-campus"
+        },
+        {
+          "name": "Sutardja Dai Hall",
+          "aliases": [
+            "sdh",
+            "sutardja dai",
+            "citris"
+          ],
+          "source": "https://visit.berkeley.edu/news/study-spot-suggestions-campus"
+        },
+        {
+          "name": "Golden Bear Café",
+          "aliases": [
+            "golden bear cafe",
+            "gbc"
+          ],
+          "source": "https://visit.berkeley.edu/news/study-spot-suggestions-campus"
+        },
+        {
+          "name": "Bioscience Library (VLSB)",
+          "aliases": [
+            "bioscience library",
+            "vlsb",
+            "valley life sciences building",
+            "vlsb library",
+            "marian koshland bioscience & natural resources library",
+            "koshland bioscience library"
+          ],
+          "source": "https://www.lib.berkeley.edu/visit/libraries"
+        },
+        {
+          "name": "Wurster Hall / Environmental Design Library",
+          "aliases": [
+            "wurster",
+            "environmental design library",
+            "wurster library",
+            "ed library"
+          ],
+          "source": "https://www.lib.berkeley.edu/visit/libraries"
+        },
+        {
+          "name": "Bancroft Library Reading Room",
+          "aliases": [
+            "bancroft library",
+            "the bancroft"
+          ],
+          "source": "https://www.lib.berkeley.edu/visit/libraries",
+          "wikipedia": "Bancroft Library"
+        },
+        {
+          "name": "Eshleman Hall",
+          "aliases": [
+            "eshleman"
+          ],
+          "source": "https://visit.berkeley.edu/news/study-spot-suggestions-campus"
+        },
+        {
+          "name": "Women's Faculty Club Garden",
+          "aliases": [
+            "faculty club",
+            "faculty glade"
+          ],
+          "source": "https://visit.berkeley.edu/news/study-spot-suggestions-campus"
+        },
+        {
+          "name": "Latimer Hall Courtyard",
+          "aliases": [
+            "latimer"
+          ],
+          "source": "https://visit.berkeley.edu/news/study-spot-suggestions-campus"
+        },
+        {
+          "name": "Institute of Transportation Studies Library",
+          "aliases": [
+            "its library"
+          ],
+          "source": "https://www.lib.berkeley.edu/visit/libraries"
+        },
+        {
+          "name": "Social Research Library",
+          "source": "https://www.lib.berkeley.edu/visit/libraries"
+        },
+        {
+          "name": "Ethnic Studies Library",
+          "aliases": [
+            "ethnic studies"
+          ],
+          "source": "https://www.lib.berkeley.edu/visit/libraries"
+        },
+        {
+          "name": "Ishi Court",
+          "source": "https://visit.berkeley.edu/news/study-spot-suggestions-campus"
+        },
+        {
+          "name": "Anthropology Library",
+          "source": "https://www.lib.berkeley.edu/visit/libraries"
+        },
+        {
+          "name": "Earth Sciences and Map Library",
+          "aliases": [
+            "earth sciences library",
+            "mcone",
+            "mclaughlin hall"
+          ],
+          "source": "https://www.lib.berkeley.edu/visit/libraries"
+        },
+        {
+          "name": "Law Library",
+          "aliases": [
+            "law library",
+            "boalt library",
+            "law school library",
+            "berkeley law library"
+          ],
+          "source": "https://www.lib.berkeley.edu/visit/libraries"
+        },
+        {
+          "name": "Haviland Hall",
+          "aliases": [
+            "haviland"
+          ],
+          "source": "https://visit.berkeley.edu/news/study-spot-suggestions-campus"
+        },
+        {
+          "name": "Hearst Memorial Mining Building",
+          "aliases": [
+            "hearst mining"
+          ],
+          "source": "https://visit.berkeley.edu/news/study-spot-suggestions-campus"
+        },
+        {
+          "name": "Soda Hall",
+          "aliases": [
+            "soda",
+            "soda hall lounge"
+          ],
+          "source": "https://visit.berkeley.edu/news/study-spot-suggestions-campus"
+        },
+        {
+          "name": "Cory Hall",
+          "aliases": [
+            "cory"
+          ],
+          "source": "https://visit.berkeley.edu/news/study-spot-suggestions-campus"
+        },
+        {
+          "name": "Eucalyptus Grove",
+          "aliases": [
+            "the grove"
+          ],
+          "source": "https://visit.berkeley.edu/news/study-spot-suggestions-campus"
+        },
+        {
+          "name": "Faculty Glade",
+          "source": "https://visit.berkeley.edu/news/study-spot-suggestions-campus"
+        },
+        {
+          "name": "Botanical Garden",
+          "aliases": [
+            "uc botanical garden"
+          ],
+          "source": "https://visit.berkeley.edu/news/study-spot-suggestions-campus"
+        },
+        {
+          "name": "Think Tank",
+          "source": "https://visit.berkeley.edu/news/study-spot-suggestions-campus"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 0.7,
+    "osm": 0.2,
+    "pageviews": 0.1
+  },
+  "corePool": 60,
+  "exclude": [
+    "All locations",
+    "Anthropology Reading Room",
+    "Berkeley Art Museum and Pacific Film Archive Film Library",
+    "Berkeley High School Library",
+    "Berkeley Public Library - Tarea Hall Pittman South Branch",
+    "Cafe Buenos Aires",
+    "Central Branch Berkeley Public Library",
+    "Claremont Branch Berkeley Public Library",
+    "Doe Memorial Library",
+    "Graduate Services (study only)",
+    "Graduate Theological Union Hewlett Library",
+    "Heroic Italian",
+    "Interlibrary Loan",
+    "Little Free Library",
+    "Marian Koshland Bioscience & Natural Resources Library",
+    "Moffitt Undergraduate Library",
+    "Privileges Desk",
+    "South Branch Library",
+    "South/Southeast Asia Library (study only)",
+    "Vanne Bistro",
+    "West Branch Berkeley Public Library"
+  ]
+}

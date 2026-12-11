@@ -1,0 +1,553 @@
+{
+  "prompt": "academic-berkeley-cs-professor",
+  "category": "academic",
+  "description": "Every person on the official Berkeley EECS CS faculty list (current professors, teaching professors, lecturers, emeriti), parsed from www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html. Ranked mainly by Berkeley-corpus mentions (students know whoever teaches the big lower-division classes: 61A, 61B, 61C, 70, 170, 188), with English Wikipedia pageviews as a second signal for the famous ones.",
+  "sources": [
+    {
+      "type": "page",
+      "url": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html",
+      "itemPattern": "^(?![^\\n]* [A-Z]\\. )([A-Z][^\\n\\d,@:;()]{3,40})\\n(?:Below The Line |Acting |Visiting |Adjunct |Distinguished |Associate |Assistant |Teaching |Continuing |Senior |Research |Emeritus |Chancellor)?(?:Professor|Lecturer|Teaching|Continuing|Emerit|Adjunct|Visiting|Research|Specialist|Instructor|Chair|Dean|Vice)"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "name": "David Patterson",
+          "aliases": [
+            "patterson",
+            "dave patterson",
+            "david a patterson"
+          ],
+          "wikipedia": "David Patterson (computer scientist)",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Stuart Russell",
+          "aliases": [
+            "russell",
+            "stuart j russell"
+          ],
+          "wikipedia": "Stuart J. Russell",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Richard Karp",
+          "aliases": [
+            "karp",
+            "richard m karp"
+          ],
+          "wikipedia": "Richard M. Karp",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Joseph Hellerstein",
+          "aliases": [
+            "hellerstein",
+            "joe hellerstein",
+            "joseph m hellerstein"
+          ],
+          "wikipedia": "Joseph M. Hellerstein",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Paul Hilfinger",
+          "aliases": [
+            "hilfinger",
+            "paul n hilfinger"
+          ],
+          "wikipedia": "Paul Hilfinger",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Sanjit Seshia",
+          "aliases": [
+            "seshia",
+            "sanjit a seshia"
+          ],
+          "wikipedia": "Sanjit A. Seshia",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "John Kubiatowicz",
+          "aliases": [
+            "kubi",
+            "kubiatowicz",
+            "john d kubiatowicz"
+          ],
+          "wikipedia": "John Kubiatowicz",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Randy Katz",
+          "aliases": [
+            "katz",
+            "randy h katz"
+          ],
+          "wikipedia": "Randy Katz",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "John Canny",
+          "aliases": [
+            "canny",
+            "john f canny"
+          ],
+          "wikipedia": "John Canny",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "David Culler",
+          "aliases": [
+            "culler",
+            "david e culler"
+          ],
+          "wikipedia": "David Culler",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Richard Fateman",
+          "aliases": [
+            "fateman",
+            "richard j fateman"
+          ],
+          "wikipedia": "Richard J. Fateman",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Susan Graham",
+          "aliases": [
+            "susan l graham"
+          ],
+          "wikipedia": "Susan L. Graham",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "William Kahan",
+          "aliases": [
+            "kahan",
+            "william m kahan"
+          ],
+          "wikipedia": "William Kahan",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Katherine Yelick",
+          "aliases": [
+            "yelick",
+            "kathy yelick",
+            "katherine a yelick"
+          ],
+          "wikipedia": "Katherine Yelick",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Brian Barsky",
+          "aliases": [
+            "barsky",
+            "brian a barsky"
+          ],
+          "wikipedia": "Brian A. Barsky",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Edward Lee",
+          "aliases": [
+            "edward a lee"
+          ],
+          "wikipedia": "Edward A. Lee",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Anthony Joseph",
+          "aliases": [
+            "anthony d joseph"
+          ],
+          "wikipedia": "Anthony D. Joseph",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Carlo Séquin",
+          "aliases": [
+            "sequin",
+            "carlo h sequin"
+          ],
+          "wikipedia": "Carlo H. Séquin",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Yun Song",
+          "aliases": [
+            "yun s song"
+          ],
+          "wikipedia": "Yun S. Song",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Jerome Feldman",
+          "aliases": [
+            "jerome a feldman"
+          ],
+          "wikipedia": "Jerome Feldman",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Shafi Goldwasser",
+          "aliases": [
+            "goldwasser"
+          ],
+          "wikipedia": "Shafi Goldwasser",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Manuel Blum",
+          "aliases": [
+            "blum"
+          ],
+          "wikipedia": "Manuel Blum",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Alexei Efros",
+          "aliases": [
+            "efros"
+          ],
+          "wikipedia": "Alexei Efros",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Michael Jordan",
+          "aliases": [
+            "mike jordan",
+            "jordan"
+          ],
+          "wikipedia": "Michael I. Jordan",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Pieter Abbeel",
+          "aliases": [
+            "abbeel"
+          ],
+          "wikipedia": "Pieter Abbeel",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Jitendra Malik",
+          "aliases": [
+            "malik"
+          ],
+          "wikipedia": "Jitendra Malik",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Dawn Song",
+          "aliases": [
+            "song"
+          ],
+          "wikipedia": "Dawn Song",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Ion Stoica",
+          "aliases": [
+            "stoica"
+          ],
+          "wikipedia": "Ion Stoica",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Sergey Levine",
+          "aliases": [
+            "levine"
+          ],
+          "wikipedia": "Sergey Levine",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Christos Papadimitriou",
+          "aliases": [
+            "papadimitriou"
+          ],
+          "wikipedia": "Christos Papadimitriou",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Umesh Vazirani",
+          "aliases": [
+            "vazirani"
+          ],
+          "wikipedia": "Umesh Vazirani",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Anca Dragan",
+          "aliases": [
+            "dragan"
+          ],
+          "wikipedia": "Anca Dragan",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Matei Zaharia",
+          "aliases": [
+            "zaharia"
+          ],
+          "wikipedia": "Matei Zaharia",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Michael Stonebraker",
+          "aliases": [
+            "stonebraker"
+          ],
+          "wikipedia": "Michael Stonebraker",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Eric Brewer",
+          "aliases": [
+            "brewer"
+          ],
+          "wikipedia": "Eric Brewer (scientist)",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Scott Shenker",
+          "aliases": [
+            "shenker"
+          ],
+          "wikipedia": "Scott Shenker",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Ken Goldberg",
+          "aliases": [
+            "goldberg"
+          ],
+          "wikipedia": "Ken Goldberg",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Trevor Darrell",
+          "aliases": [
+            "darrell"
+          ],
+          "wikipedia": "Trevor Darrell",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Dan Klein",
+          "aliases": [
+            "klein"
+          ],
+          "wikipedia": "Dan Klein",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Marti Hearst",
+          "aliases": [
+            "hearst"
+          ],
+          "wikipedia": "Marti Hearst",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Jonathan Shewchuk",
+          "aliases": [
+            "shewchuk"
+          ],
+          "wikipedia": "Jonathan Shewchuk",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Ren Ng",
+          "aliases": [
+            "ng"
+          ],
+          "wikipedia": "Ren Ng",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Jelani Nelson",
+          "aliases": [
+            "nelson"
+          ],
+          "wikipedia": "Jelani Nelson",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "David Wagner",
+          "aliases": [
+            "wagner"
+          ],
+          "wikipedia": "David A. Wagner",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Krste Asanović",
+          "aliases": [
+            "krste",
+            "asanovic"
+          ],
+          "wikipedia": "Krste Asanović",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Ruzena Bajcsy",
+          "aliases": [
+            "bajcsy"
+          ],
+          "wikipedia": "Ruzena Bajcsy",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Peter Bartlett",
+          "aliases": [
+            "bartlett"
+          ],
+          "wikipedia": "Peter L. Bartlett",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Bernd Sturmfels",
+          "aliases": [
+            "sturmfels"
+          ],
+          "wikipedia": "Bernd Sturmfels",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Jennifer Chayes",
+          "aliases": [
+            "chayes"
+          ],
+          "wikipedia": "Jennifer Tour Chayes",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Alistair Sinclair",
+          "aliases": [
+            "sinclair"
+          ],
+          "wikipedia": "Alistair Sinclair",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Vern Paxson",
+          "aliases": [
+            "paxson"
+          ],
+          "wikipedia": "Vern Paxson",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Benjamin Recht",
+          "aliases": [
+            "recht",
+            "ben recht"
+          ],
+          "wikipedia": "Benjamin Recht",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Claire Tomlin",
+          "aliases": [
+            "tomlin"
+          ],
+          "wikipedia": "Claire Tomlin",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Kurt Keutzer",
+          "aliases": [
+            "keutzer"
+          ],
+          "wikipedia": "Kurt Keutzer",
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Josh Hug",
+          "aliases": [
+            "joshua hug",
+            "professor hug",
+            "prof hug",
+            "josh hug 61b"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Lisa Yan",
+          "aliases": [
+            "professor yan",
+            "prof lisa yan"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "John DeNero",
+          "aliases": [
+            "denero",
+            "professor denero"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Dan Garcia",
+          "aliases": [
+            "professor garcia",
+            "prof garcia"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Peyrin Kao",
+          "aliases": [
+            "peyrin",
+            "professor kao"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Satish Rao",
+          "aliases": [
+            "professor rao",
+            "prof rao"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Narges Norouzi",
+          "aliases": [
+            "norouzi"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        },
+        {
+          "name": "Brian Harvey",
+          "aliases": [
+            "prof harvey"
+          ],
+          "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 0.88,
+    "pageviews": 0.12
+  },
+  "corePool": 45,
+  "exclude": [
+    "Diversity",
+    "By appointment",
+    "For Faculty/Staff",
+    "Ph.D. Dissertations",
+    "Expand Submenu",
+    "Industry-Oriented Programs",
+    "Broadening Participation in EECS",
+    "See Homepage",
+    "See Homepage www.paulos.net",
+    "View Courses"
+  ],
+  "retier": false
+}
