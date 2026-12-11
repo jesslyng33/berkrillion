@@ -37,6 +37,38 @@ interface Miss {
   typed: string;
   suggestion: Entity | null;
 }
+
+/** Whether the server has an AI judge for unlisted answers. Asked once per page load. */
+let judgeOnline: Promise<boolean> | null = null;
+const judgeAvailable = () =>
+  (judgeOnline ??= fetch("/api/validate", { cache: "no-store" })
+    .then((r) => r.json())
+    .then((d: { available?: boolean }) => Boolean(d.available))
+    .catch(() => false));
+
+interface JudgeRuling {
+  valid: boolean;
+  name: string;
+  pts: number;
+  note: string;
+}
+
+/** Ask the AI judge about a guess the answer bank missed. null = no ruling (offline, slow, error). */
+async function askJudge(promptId: string, answer: string): Promise<JudgeRuling | null> {
+  if (!(await judgeAvailable())) return null;
+  try {
+    const res = await fetch("/api/validate", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ promptId, answer }),
+      signal: AbortSignal.timeout(40_000), // a web search can take a while; the clock is paused
+    });
+    const data = (await res.json()) as { ruling?: JudgeRuling | null };
+    return data.ruling ?? null;
+  } catch {
+    return null;
+  }
+}
 const REVEAL_MS = 2200;
 
 interface Props {
@@ -65,6 +97,9 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
   const [paused, setPaused] = useState(false);
   const [miss, setMiss] = useState<Miss | null>(null);
   const [shakeKey, setShakeKey] = useState(0);
+  /** The guess the AI judge is looking at; the clock is paused meanwhile. */
+  const [checking, setChecking] = useState<string | null>(null);
+  const checkingRef = useRef(false);
 
   const inputRef = useRef<HTMLInputElement>(null);
   const startRef = useRef(0);
@@ -94,6 +129,8 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
     setPaused(false);
     lastBeatRef.current = 99;
     startRef.current = performance.now();
+    checkingRef.current = false;
+    setChecking(null);
     setPhase("read");
     inputRef.current?.focus({ preventScroll: true });
   }, []);
@@ -104,6 +141,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
       if (phaseRef.current !== "active") return;
       const elapsed = Math.min(ROUND_SECONDS, (performance.now() - startRef.current) / 1000);
       const tier = entity?.pts ?? 0;
+      const viaArbiter = Boolean(entity && !prompt.entities.includes(entity));
       const result: RoundResult = {
         promptId: prompt.id,
         answer,
@@ -113,7 +151,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
         total: tier,
         elapsed: Math.round(elapsed * 10) / 10,
         timedOut,
-        viaArbiter: false,
+        viaArbiter,
         ghost: ghost ? ghostTurn(ghost, prompt) : undefined,
       };
       tierChime(tier);
@@ -134,8 +172,8 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
    * keeps the guess in the box. A plain miss clears the box so the player can try again.
    */
   const guess = useCallback(
-    (raw: string) => {
-      if (phaseRef.current !== "active") return;
+    async (raw: string) => {
+      if (phaseRef.current !== "active" || checkingRef.current) return;
       const typed = raw.trim();
       if (!typed) return;
       const verdict = judgeGuess(prompt, typed);
@@ -143,6 +181,26 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
         finishRound(typed, verdict.entity, false);
         return;
       }
+      // Close to a listed answer: offer it ("Did you mean X?") instead of asking the AI judge.
+      if (verdict.kind === "miss" && (await judgeAvailable())) {
+        // Not in the bank: let the AI judge rule on it, with the clock paused so the wait costs nothing.
+        checkingRef.current = true;
+        setChecking(typed);
+        setMiss(null);
+        const pausedAt = performance.now();
+        const ruling = await askJudge(prompt.id, typed);
+        startRef.current += performance.now() - pausedAt;
+        checkingRef.current = false;
+        setChecking(null);
+        if (phaseRef.current !== "active") return;
+        if (ruling?.valid && ruling.pts > 0) {
+          const bankEntity = prompt.entities.find((e) => e.name === ruling.name);
+          const entity: Entity = bankEntity ?? { name: ruling.name, pts: ruling.pts as Entity["pts"], note: ruling.note, aliases: [] };
+          finishRound(typed, entity, false);
+          return;
+        }
+      }
+
       setMiss({ typed, suggestion: verdict.kind === "suggest" ? verdict.entity : null });
       if (verdict.kind === "miss") setValue("");
       setShakeKey((k) => k + 1);
@@ -176,6 +234,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
   useEffect(() => {
     if (phase !== "read" && phase !== "active") return;
     const id = window.setInterval(() => {
+      if (checkingRef.current) return; // clock paused while the AI judge rules
       const el = (performance.now() - startRef.current) / 1000;
       if (phaseRef.current === "read") {
         const left = READ_LOCK_SECONDS - el;
@@ -308,7 +367,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                       {current.timedOut && !current.answer ? "Time's up" : `“${current.entityName ?? current.answer}”`}
                     </p>
                     <p className="mt-3 font-mono text-sm font-extrabold uppercase tracking-widest sm:text-base">
-                      +{current.total} pts · climb {climbedThisRound} ft
+                      +{current.total} pts · climb {climbedThisRound} ft{current.viaArbiter && " · judges’ call"}
                     </p>
                     {current.timedOut && (
                       <p className="mt-2 max-w-md font-mono text-xs font-medium tracking-wide text-muted">Nothing locked in before the clock ran out.</p>
@@ -383,7 +442,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                 data-lpignore="true"
                 aria-disabled={phase !== "active"}
               />
-              <button className="btn btn-gold px-6 py-3 font-mono tracking-widest" disabled={phase !== "active" || !value.trim()} onClick={() => guess(value)} aria-label="Lock in answer">
+              <button className="btn btn-gold px-6 py-3 font-mono tracking-widest" disabled={phase !== "active" || !value.trim() || Boolean(checking)} onClick={() => guess(value)} aria-label="Lock in answer">
                 GO
               </button>
             </div>
@@ -395,7 +454,12 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
             {/* fixed-height slot under the input, so the message appears without pushing the input up */}
             {showInput && (
               <div className="-mt-1 flex h-8 items-center overflow-hidden">
-                {phase === "active" && miss && <MissFeedback key={shakeKey} miss={miss} onFill={fillSuggestion} compact />}
+                {phase === "active" && checking && (
+                  <p className="animate-pulse font-mono text-[11px] font-bold uppercase tracking-wide text-muted" role="status" aria-live="polite">
+                    Not on the list. Asking the judges about “{checking}”… (clock paused)
+                  </p>
+                )}
+                {phase === "active" && !checking && miss && <MissFeedback key={shakeKey} miss={miss} onFill={fillSuggestion} compact />}
               </div>
             )}
           </>
