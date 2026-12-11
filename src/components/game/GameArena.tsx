@@ -1,6 +1,6 @@
 "use client";
 
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, motion, useAnimate, useReducedMotion } from "framer-motion";
 import { CornerDownLeft, Lock, X } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { Entity, Prompt } from "@/data/schema";
@@ -9,6 +9,7 @@ import { judgeGuess } from "@/lib/game/judge";
 import { feetFor, READ_LOCK_SECONDS, ROUND_SECONDS, tierInfo, type RoundResult } from "@/lib/game/resolver";
 import { towerFeetFor } from "@/components/scene/CampanileScene";
 import { heartbeat, keyClick, tick, tierChime } from "@/lib/sound";
+import { impactFor, scaledImpact } from "@/lib/game/impact";
 import RevealOverlay from "./RevealOverlay";
 import { fmt } from "@/components/ui";
 
@@ -50,9 +51,11 @@ interface Props {
   variant?: "full" | "dock";
   /** Called whenever the round or results change: current prompt index and each finished round's tier. */
   onProgress?: (p: { round: number; tiers: number[] }) => void;
+  /** Called once when an answer lands (or the clock runs out), with its tier, to drive screen effects. */
+  onImpact?: (tier: number) => void;
 }
 
-export default function GameArena({ title, subtitle, prompts, ghost, onScore, onFinish, onQuit, variant = "full", onProgress }: Props) {
+export default function GameArena({ title, subtitle, prompts, ghost, onScore, onFinish, onQuit, variant = "full", onProgress, onImpact }: Props) {
   const [idx, setIdx] = useState(0);
   const [phase, setPhase] = useState<Phase>("ready");
   const [value, setValue] = useState("");
@@ -71,6 +74,8 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
   const lastBeatRef = useRef(99);
   const phaseRef = useRef<Phase>("ready");
   phaseRef.current = phase;
+  const reduce = !!useReducedMotion();
+  const [cardRef, animateCard] = useAnimate<HTMLDivElement>();
 
   const prompt = prompts[idx];
   const score = results.reduce((acc, r) => acc + r.total, 0);
@@ -112,6 +117,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
         ghost: ghost ? ghostTurn(ghost, prompt) : undefined,
       };
       tierChime(tier);
+      onImpact?.(tier);
       revealAtRef.current = performance.now();
       const next = [...resultsRef.current, result];
       resultsRef.current = next;
@@ -120,7 +126,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
       phaseRef.current = "reveal";
       setPhase("reveal");
     },
-    [prompt, ghost, onScore],
+    [prompt, ghost, onScore, onImpact],
   );
 
   /**
@@ -145,7 +151,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
     [prompt, finishRound],
   );
 
-  /** Tab (or tapping the chip) puts the suggested answer in the box; Enter then sends it. */
+  /** Enter (or tapping the chip) puts the suggested answer in the box; a second Enter sends it. */
   const fillSuggestion = useCallback(() => {
     if (!miss?.suggestion) return;
     setValue(miss.suggestion.name);
@@ -193,6 +199,17 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
     return () => window.clearInterval(id);
   }, [phase, finishRound, miss]);
 
+  /* The prompt card shakes along with the scene when an answer lands: half as hard, same timing. */
+  const landedTier = phase === "reveal" ? current?.tier : undefined;
+  useEffect(() => {
+    if (landedTier === undefined || !cardRef.current) return;
+    const fx = scaledImpact(impactFor(landedTier), reduce);
+    const a = fx.shakePx / 2;
+    if (a <= 0) return;
+    const tilt = fx.shakeStyle === "no" ? [0, 0] : [0, -a * 0.12, a * 0.08, 0];
+    animateCard(cardRef.current, { x: [0, -a, a, -a * 0.5, a * 0.25, 0], rotate: tilt }, { duration: fx.shakeMs / 1000, ease: "easeOut" });
+  }, [landedTier, idx, reduce, animateCard, cardRef]);
+
   /* Reveal auto-advance. */
   useEffect(() => {
     if (phase !== "reveal" || paused || variant === "dock") return;
@@ -224,13 +241,13 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
   }, [beginRound, advance]);
 
   const onInputKey = (e: React.KeyboardEvent<HTMLInputElement>) => {
-    if (e.key === "Tab" && phase === "active" && miss?.suggestion) {
-      e.preventDefault();
+    if (e.key !== "Enter" || e.repeat) return;
+    e.preventDefault();
+    // While "Did you mean X?" is showing for the guess still in the box, Enter fills X in.
+    if (phase === "active" && miss?.suggestion && value.trim() === miss.typed) {
       fillSuggestion();
       return;
     }
-    if (e.key !== "Enter" || e.repeat) return;
-    e.preventDefault();
     if (phase === "active" && value.trim()) guess(value);
     else if (phase === "reveal") advance();
   };
@@ -252,8 +269,12 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
         {phase !== "ready" && (
           <div className="fixed inset-x-0 top-[25vh] z-20 flex justify-center px-3">
             <div
-              className={`relative w-full rounded-md border-2 border-ink px-5 py-4 transition-colors duration-300 sm:px-7 sm:py-5 ${revealing ? "max-w-md bg-surface/45 backdrop-blur-[2px]" : "max-w-xl bg-surface"}`}
-              style={{ boxShadow: "3px 3px 0 var(--shadow)" }}
+              ref={cardRef}
+              className={`relative w-full rounded-md border-2 border-ink px-5 py-4 transition-colors duration-300 sm:px-7 sm:py-5 ${revealing ? "max-w-md bg-surface/45 backdrop-blur-[2px]" : "max-w-xl bg-surface"} ${urgent ? "urgent-border" : ""}`}
+              style={{
+                boxShadow: revealing && t && current.tier >= 60 ? `3px 3px 0 var(--shadow), 0 0 0 3px ${t.color}66, 0 0 28px ${t.color}55` : "3px 3px 0 var(--shadow)",
+                borderColor: revealing && t && current.tier >= 60 ? t.color : undefined,
+              }}
             >
               <div className="flex items-center justify-between gap-3">
                 <span className="font-mono text-[11px] font-bold uppercase tracking-widest text-muted">
@@ -274,7 +295,15 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                     exit={{ opacity: 0 }}
                     transition={{ type: "spring", stiffness: 300, damping: 24 }}
                   >
-                    <p className="font-mono text-2xl font-extrabold uppercase tracking-[0.25em] sm:text-3xl">{t.label}</p>
+                    <motion.p
+                      className="font-mono text-2xl font-extrabold uppercase tracking-[0.25em] sm:text-3xl"
+                      initial={reduce ? false : { scale: 1.7, opacity: 0, rotate: -4 }}
+                      animate={{ scale: 1, opacity: 1, rotate: 0 }}
+                      transition={{ type: "spring", stiffness: 520, damping: current.tier >= 85 ? 14 : 22 }}
+                    >
+                      <span aria-hidden>{t.emoji} </span>
+                      {t.label}
+                    </motion.p>
                     <p className="mt-2 font-mono text-base font-bold sm:text-lg">
                       {current.timedOut && !current.answer ? "Time's up" : `“${current.entityName ?? current.answer}”`}
                     </p>
@@ -549,7 +578,7 @@ function MissFeedback({ miss, onFill, compact = false }: { miss: Miss; onFill: (
             <span>
               Did you mean <span className="font-black">{miss.suggestion.name}</span>?
             </span>
-            <span className="kbd hidden sm:inline">Tab to fill</span>
+            <span className="kbd hidden sm:inline">Enter to fill</span>
           </button>
         </>
       ) : (

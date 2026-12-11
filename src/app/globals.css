@@ -203,3 +203,39 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .miss-shake { animation: none; }
 }
+
+/* Wind high up the tower: thin streaks drifting right to left. */
+@keyframes wind-streak {
+  0% { transform: translateX(110vw); opacity: 0; }
+  15% { opacity: 0.55; }
+  85% { opacity: 0.55; }
+  100% { transform: translateX(-30vw); opacity: 0; }
+}
+.wind-streak {
+  left: 0;
+  animation: wind-streak 3.8s linear infinite;
+}
+
+/* A one-in-a-krillion pip in the HUD: slow gold shimmer. */
+@keyframes pip-shimmer {
+  0%, 100% { box-shadow: 0 0 0 0 #fdb51500, 2px 2px 0 var(--shadow); filter: brightness(1); }
+  50% { box-shadow: 0 0 10px 2px #fdb515aa, 2px 2px 0 var(--shadow); filter: brightness(1.15); }
+}
+.pip-shimmer {
+  animation: pip-shimmer 1.8s ease-in-out infinite;
+}
+
+/* Last five seconds: the prompt card's border pulses red with the heartbeat. */
+@keyframes urgent-border {
+  0%, 100% { border-color: var(--ink); box-shadow: 3px 3px 0 var(--shadow); }
+  50% { border-color: var(--crimson); box-shadow: 3px 3px 0 var(--shadow), 0 0 0 4px color-mix(in srgb, var(--crimson) 25%, transparent); }
+}
+.urgent-border {
+  animation: urgent-border 1s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wind-streak,
+  .pip-shimmer,
+  .urgent-border { animation: none; }
+}

@@ -13,9 +13,11 @@
  *   COMPARISONS   height markers beside the tower, in real tower feet
  */
 
-import { AnimatePresence, motion, useMotionValue, useReducedMotion, useSpring, useTransform } from "framer-motion";
+import { AnimatePresence, motion, useAnimate, useMotionValue, useReducedMotion, useSpring, useTransform } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
-import { FEET_PER_POINT, TOWER_FT } from "@/lib/game/resolver";
+import { FEET_PER_POINT, TOWER_FT, tierInfo } from "@/lib/game/resolver";
+import { impactFor, scaledImpact, type Impact } from "@/lib/game/impact";
+import type { ImpactEvent } from "./ImpactLayer";
 
 export { TOWER_FT };
 /** Points needed to reach the top of the tower. */
@@ -96,6 +98,8 @@ interface Props {
   night: boolean;
   /** "run" holds the climber higher on screen (the game panel covers the bottom) and shows the HUD. */
   mode?: "home" | "run";
+  /** The answer that just landed: shakes the scene and sends the bear up, harder for rarer tiers. */
+  impact?: ImpactEvent | null;
 }
 
 /** How far the scene zooms in during a game (1 = no zoom). */
@@ -103,7 +107,7 @@ const RUN_ZOOM = 1.25;
 /** Speed of the zoom and camera move when a game starts or ends. Lower stiffness = slower (this settles in ~5s). */
 const CAMERA_EASE = { stiffness: 1.5, damping: 3 };
 
-export default function CampanileScene({ feet: realFeet, night, mode = "home" }: Props) {
+export default function CampanileScene({ feet: realFeet, night, mode = "home", impact = null }: Props) {
   const override = useClimbOverride();
   const feet = override ?? realFeet;
   const { w, h } = useViewport();
@@ -154,21 +158,38 @@ export default function CampanileScene({ feet: realFeet, night, mode = "home" }:
   const highSky = useTransform(progress, [0, 1], [0, 1]);
 
 
-  // Each time the climb goes up: pop the points and animate the climber.
-  const [pop, setPop] = useState<{ id: number; pts: number } | null>(null);
-  const [climbing, setClimbing] = useState(false);
-  const prevFeet = useRef(feet);
+  // Each answer that lands: pop its points over the bear and send it scrambling up.
+  // Rarer tiers climb longer and faster.
+  const [pop, setPop] = useState<{ id: number; pts: number; color: string } | null>(null);
+  const [climb, setClimb] = useState<{ stepMs: number } | null>(null);
   useEffect(() => {
-    const gained = feet - prevFeet.current;
-    prevFeet.current = feet;
-    if (gained <= 0) return;
-    setPop({ id: Date.now(), pts: Math.round(gained / 3) });
-    setClimbing(true);
-    const id = window.setTimeout(() => setClimbing(false), 3400);
+    if (!impact || impact.tier <= 0) return;
+    const fx = impactFor(impact.tier);
+    setPop({ id: impact.id, pts: impact.tier, color: tierInfo(impact.tier).color });
+    setClimb({ stepMs: impact.tier >= 85 ? 105 : impact.tier >= 60 ? 125 : 150 });
+    const id = window.setTimeout(() => setClimb(null), fx.climbMs);
     return () => window.clearTimeout(id);
-  }, [feet]);
+  }, [impact]);
+
+  // Screen shake, blur and a quick zoom punch, scaled by tier.
+  const [shakeRef, animateShake] = useAnimate<HTMLDivElement>();
+  useEffect(() => {
+    if (!impact || !shakeRef.current) return;
+    playShake(animateShake, shakeRef.current, scaledImpact(impactFor(impact.tier), !!reduce));
+  }, [impact, reduce, animateShake, shakeRef]);
 
   const climbedFt = Math.round(target * TOWER_FT);
+
+  // "Passed Doe Library": a chip over the bear when the climb crosses a landmark during a game.
+  const [landmark, setLandmark] = useState<{ id: number; label: string } | null>(null);
+  const prevClimbed = useRef(climbedFt);
+  useEffect(() => {
+    const from = prevClimbed.current;
+    prevClimbed.current = climbedFt;
+    if (mode !== "run" || climbedFt <= from) return;
+    const passed = COMPARISONS.filter((c) => c.ft > from && c.ft <= climbedFt).pop();
+    if (passed) setLandmark({ id: Date.now(), label: passed.label });
+  }, [climbedFt, mode]);
   const roomForLabels = mode === "run" && w > L.towerW + 380; // height markers only during a game
   const bearH = Math.max(52, h * 0.1);
   const bearW = bearH * 0.7;
@@ -179,10 +200,11 @@ export default function CampanileScene({ feet: realFeet, night, mode = "home" }:
 
   const sky = night
     ? { low: "linear-gradient(180deg,#070d1f 0%,#13203f 60%,#24345a 100%)", high: "linear-gradient(180deg,#02050d 0%,#0a1430 70%,#16244a 100%)" }
-    : { low: "linear-gradient(180deg,#4a9be6 0%,#8cc8f2 55%,#d6ecfa 100%)", high: "linear-gradient(180deg,#1f6fd1 0%,#5aa6ea 60%,#b3dbf7 100%)" };
+    : { low: "linear-gradient(180deg,#4a9be6 0%,#8cc8f2 55%,#d6ecfa 100%)", high: "linear-gradient(180deg,#14569f 0%,#4f9be3 60%,#b3dbf7 100%)" };
 
   return (
     <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden" aria-hidden="true">
+      <div ref={shakeRef} className="absolute inset-0">
       <motion.div className="absolute inset-0" style={{ scale: zoom, transformOrigin: zoomOrigin }}>
       {/* Sky: deepens as you climb */}
       <div className="absolute inset-0" style={{ background: sky.low }} />
@@ -247,19 +269,41 @@ export default function CampanileScene({ feet: realFeet, night, mode = "home" }:
           className="absolute bottom-0"
           style={{ left: `calc(50% + ${L.towerW * SHAFT_HALF - bearW * 0.4}px)`, width: bearW, height: bearH, y: climberLift }}
         >
-          <ClimberBear climbing={climbing && !reduce} celebrating={target >= 1} night={night} />
+          <ClimberBear climbing={!!climb && !reduce} stepMs={climb?.stepMs ?? 150} celebrating={target >= 1} night={night} />
           <AnimatePresence>
             {pop && (
               <motion.div
                 key={pop.id}
-                className="absolute left-1/2 whitespace-nowrap font-display font-black text-gold"
-                style={{ bottom: "105%", fontSize: Math.max(28, h * 0.06), WebkitTextStroke: "2px #18181b", textShadow: "3px 3px 0 #18181b" }}
+                className="absolute left-1/2 whitespace-nowrap font-display font-black"
+                style={{
+                  bottom: "105%",
+                  fontSize: Math.max(28, h * (pop.pts >= 85 ? 0.075 : 0.06)),
+                  color: pop.pts >= 100 ? "#FDB515" : pop.color,
+                  WebkitTextStroke: "2px #18181b",
+                  textShadow: "3px 3px 0 #18181b",
+                  paintOrder: "stroke fill",
+                }}
                 initial={{ opacity: 0, y: 20, x: "-50%", scale: 0.5 }}
                 animate={{ opacity: [0, 1, 1, 0], y: -h * 0.12, x: "-50%", scale: 1 }}
                 transition={{ duration: 2, times: [0, 0.15, 0.7, 1], ease: "easeOut" }}
                 onAnimationComplete={() => setPop((p) => (p?.id === pop.id ? null : p))}
               >
                 +{pop.pts}
+              </motion.div>
+            )}
+          </AnimatePresence>
+          <AnimatePresence>
+            {landmark && (
+              <motion.div
+                key={landmark.id}
+                className="absolute left-1/2 whitespace-nowrap rounded-md border-2 border-ink bg-gold px-2 py-0.5 font-mono text-[11px] font-extrabold uppercase tracking-wider text-[#18181B]"
+                style={{ top: "105%", boxShadow: "2px 2px 0 #18181b" }}
+                initial={{ opacity: 0, y: 6, x: "-50%", scale: 0.8 }}
+                animate={{ opacity: [0, 1, 1, 0], y: 0, x: "-50%", scale: 1 }}
+                transition={{ duration: 2.6, delay: 1.1, times: [0, 0.12, 0.8, 1] }}
+                onAnimationComplete={() => setLandmark((l) => (l?.id === landmark.id ? null : l))}
+              >
+                ▲ Passed {landmark.label}
               </motion.div>
             )}
           </AnimatePresence>
@@ -278,7 +322,40 @@ export default function CampanileScene({ feet: realFeet, night, mode = "home" }:
         />
       </motion.div>
       </motion.div>
+      </div>
 
+      {/* Wind streaks high up the tower */}
+      {mode === "run" && !reduce && target > 0.6 && <Wind night={night} />}
+    </div>
+  );
+}
+
+type AnimateFn = ReturnType<typeof useAnimate<HTMLDivElement>>[1];
+
+/** Shake (decaying), blur and zoom punch on the whole scene for one landed answer. */
+function playShake(animate: AnimateFn, el: HTMLDivElement, fx: Impact): void {
+  const a = fx.shakePx;
+  if (a > 0) {
+    const sideways = fx.shakeStyle === "no";
+    const x = sideways ? [0, -a, a, -a * 0.6, a * 0.35, 0] : [0, -a, a * 0.8, -a * 0.55, a * 0.35, -a * 0.15, 0];
+    const y = sideways ? x.map(() => 0) : [0, a * 0.6, -a * 0.7, a * 0.45, -a * 0.25, a * 0.1, 0];
+    animate(el, { x, y }, { duration: fx.shakeMs / 1000, ease: "easeOut" });
+  }
+  if (fx.blurPx > 0) animate(el, { filter: [`blur(${fx.blurPx}px)`, "blur(0px)"] }, { duration: 0.45, ease: "easeOut" });
+  if (fx.zoomPunch > 0) animate(el, { scale: [1, 1 + fx.zoomPunch, 1] }, { duration: 0.5, times: [0, 0.2, 1], ease: "easeOut" });
+}
+
+function Wind({ night }: { night: boolean }) {
+  const color = night ? "#c7d2e6" : "#ffffff";
+  return (
+    <div className="absolute inset-0">
+      {[18, 41, 66].map((top, i) => (
+        <span
+          key={top}
+          className="wind-streak absolute h-px w-[22vw] rounded-full"
+          style={{ top: `${top}%`, background: `linear-gradient(90deg, transparent, ${color}, transparent)`, animationDelay: `${i * 1.3}s` }}
+        />
+      ))}
     </div>
   );
 }
@@ -290,13 +367,13 @@ export default function CampanileScene({ feet: realFeet, night, mode = "home" }:
 const CLIMB_CYCLE = [1, 2, 3, 2];
 
 /** Sprite frames: 1 left arm up, 2 arms level, 3 right arm up, 4 celebrating. */
-function ClimberBear({ climbing, celebrating, night }: { climbing: boolean; celebrating: boolean; night: boolean }) {
+function ClimberBear({ climbing, stepMs, celebrating, night }: { climbing: boolean; stepMs: number; celebrating: boolean; night: boolean }) {
   const [step, setStep] = useState(0);
   useEffect(() => {
     if (!climbing) return;
-    const id = window.setInterval(() => setStep((s) => s + 1), 150);
+    const id = window.setInterval(() => setStep((s) => s + 1), stepMs);
     return () => window.clearInterval(id);
-  }, [climbing]);
+  }, [climbing, stepMs]);
   const frame = climbing ? CLIMB_CYCLE[step % CLIMB_CYCLE.length] : celebrating ? 4 : 2;
   return (
     <motion.div

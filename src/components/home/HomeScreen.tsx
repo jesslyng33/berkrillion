@@ -46,16 +46,13 @@ export default function HomeScreen(p: Props) {
       </nav>
 
       {/* title */}
-      <header className="mx-auto mt-12 text-center sm:mt-6">
+      <header className="mx-auto mt-20 text-center sm:mt-16">
         <h1
           className="font-display text-[3.2rem] font-black leading-none tracking-tight text-gold sm:text-[5.5rem]"
           style={{ WebkitTextStroke: "3px #18181b", textShadow: "5px 5px 0 #18181b", paintOrder: "stroke fill" }}
         >
           BERKRILLION
         </h1>
-        <p className="mx-auto mt-3 w-fit rounded-md border-2 border-ink bg-surface px-3 py-1 font-mono text-[11px] font-bold uppercase tracking-widest sm:text-xs" style={{ boxShadow: "3px 3px 0 var(--shadow)" }}>
-          7 prompts · 25 seconds each · rarer answers climb higher
-        </p>
 
         {/* collapsible rules, closed by default */}
         <details className="group mx-auto mt-3 w-fit max-w-lg text-left">
@@ -67,11 +64,10 @@ export default function HomeScreen(p: Props) {
           <ul
             className="mt-2 grid gap-1.5 rounded-md border-2 border-ink/30 bg-surface/75 px-4 py-3 font-mono text-[11px] font-bold uppercase leading-snug tracking-wide text-ink/75 backdrop-blur-sm sm:text-xs"
           >
-            <li>7 prompts a day. Every Bear gets the same ones.</li>
-            <li>25 seconds to name one Berkeley thing. Misses don&apos;t end the round, so keep guessing.</li>
-            <li>Obvious answers barely leave the steps. Deep cuts send your bear up the Campanile.</li>
-            <li className="sm:whitespace-nowrap">{SUMMIT_POINTS} points reaches the spire.</li>
-            <li>One ranked climb per day. Replays are just for fun.</li>
+            <li>7 prompts, 25 seconds each.</li>
+            <li>Rarer answers score more.</li>
+            <li className="sm:whitespace-nowrap">{SUMMIT_POINTS} points to reach the top.</li>
+            <li>One scored play per day.</li>
           </ul>
         </details>
       </header>
@@ -180,7 +176,7 @@ function Leaderboard({ dayNumber, today, name }: { dayNumber: number; today?: Da
   );
 }
 
-/** "Your name" box above the leaderboard, in the same boxed style as the subtitle. Saved in the browser. */
+/** "Your name" box above the leaderboard, in a boxed style. Saved in the browser. */
 function NameBox({ name, onChange }: { name: string; onChange: (name: string) => void }) {
   return (
     <label

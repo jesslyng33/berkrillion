@@ -1,6 +1,9 @@
 "use client";
 
+import { animate, useReducedMotion } from "framer-motion";
+import { useEffect, useRef, useState } from "react";
 import { fmt } from "@/components/ui";
+import { tierInfo } from "@/lib/game/resolver";
 
 interface Props {
   /** Feet climbed up the real 307 ft tower. */
@@ -20,13 +23,15 @@ const SHADOW = { boxShadow: "3px 3px 0 var(--shadow)" };
 /** Top bar of the climb screen: feet climbed on the left, prompt progress in the middle, score on the right. */
 export default function ClimbHud({ climbedFt, towerFt, score, round, rounds, tiers }: Props) {
   const shown = Math.min(round + 1, rounds);
+  const shownFt = useCountUp(climbedFt);
+  const shownScore = useCountUp(score);
   return (
     <div className="pointer-events-none fixed inset-x-0 top-0 z-20 px-3 pt-3 sm:px-5 sm:pt-4">
       <div className="mx-auto flex max-w-3xl items-start justify-between gap-3">
         <div className={`${BOX} min-w-[104px] sm:min-w-[130px]`} style={SHADOW}>
           <p className="font-mono text-[10px] font-bold uppercase tracking-widest text-muted">Climbed</p>
           <p className="font-mono text-2xl font-extrabold leading-none sm:text-3xl">
-            {climbedFt}
+            {shownFt}
             <span className="ml-1 text-sm text-muted">ft</span>
           </p>
           <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-line">
@@ -40,12 +45,17 @@ export default function ClimbHud({ climbedFt, towerFt, score, round, rounds, tie
               // The prompt you're on stays pulsing red through its result screen too, until you press Climb.
               const isCurrent = i === round;
               const done = i < tiers.length && !isCurrent;
-              // finished = gold, current = pulsing red, upcoming = empty
+              // finished = its tier's color (a krillion shimmers), current = pulsing red, upcoming = empty
+              const tier = done ? tiers[i] : null;
               return (
                 <li
                   key={i}
-                  className={`h-4 w-4 rounded-[3px] border-2 border-ink sm:h-5 sm:w-5 ${done ? "bg-gold" : isCurrent ? "animate-[pulse_1s_cubic-bezier(0.4,0,0.6,1)_infinite] bg-crimson" : "bg-surface"}`}
-                  style={{ boxShadow: isCurrent ? "2px 2px 0 var(--shadow)" : undefined }}
+                  className={`h-4 w-4 rounded-[3px] border-2 border-ink sm:h-5 sm:w-5 ${isCurrent ? "animate-[pulse_1s_cubic-bezier(0.4,0,0.6,1)_infinite] bg-crimson" : done ? "" : "bg-surface"} ${tier === 100 ? "pip-shimmer" : ""}`}
+                  style={{
+                    boxShadow: isCurrent ? "2px 2px 0 var(--shadow)" : undefined,
+                    background: tier !== null ? tierInfo(tier).color : undefined,
+                  }}
+                  title={tier !== null ? tierInfo(tier).label : undefined}
                 />
               );
             })}
@@ -57,9 +67,31 @@ export default function ClimbHud({ climbedFt, towerFt, score, round, rounds, tie
 
         <div className={`${BOX} min-w-[104px] text-right sm:min-w-[130px]`} style={SHADOW}>
           <p className="font-mono text-[10px] font-bold uppercase tracking-widest text-muted">Score</p>
-          <p className="font-mono text-2xl font-extrabold leading-none text-crimson sm:text-3xl">{fmt(score)}</p>
+          <p className="font-mono text-2xl font-extrabold leading-none text-crimson sm:text-3xl">{fmt(shownScore)}</p>
         </div>
       </div>
     </div>
   );
+}
+
+/** Rolls a number up to its new value over ~0.6s instead of jumping. */
+function useCountUp(value: number): number {
+  const reduce = useReducedMotion();
+  const [shown, setShown] = useState(value);
+  const from = useRef(value);
+  useEffect(() => {
+    if (reduce || value <= from.current) {
+      from.current = value;
+      setShown(value);
+      return;
+    }
+    const controls = animate(from.current, value, {
+      duration: 0.6,
+      ease: "easeOut",
+      onUpdate: (v) => setShown(Math.round(v)),
+    });
+    from.current = value;
+    return () => controls.stop();
+  }, [value, reduce]);
+  return shown;
 }

@@ -1,9 +1,10 @@
 "use client";
 
 import { CalendarDays, Flame, Moon, Sun, Volume2, VolumeX } from "lucide-react";
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import ArchiveModal from "@/components/home/ArchiveModal";
 import CampanileScene, { TOWER_FT, towerFeetFor } from "@/components/scene/CampanileScene";
+import ImpactLayer, { type ImpactEvent } from "@/components/scene/ImpactLayer";
 import HomeScreen from "@/components/home/HomeScreen";
 import ClimbHud from "@/components/game/ClimbHud";
 import BearTrapMode from "@/components/modes/BearTrapMode";
@@ -12,11 +13,12 @@ import GameArena from "@/components/game/GameArena";
 import ResultsReceipt from "@/components/game/ResultsReceipt";
 import { BERKELEY_PROMPTS } from "@/data/bank";
 import type { Prompt } from "@/data/schema";
-import { dayNumber, pacificDateKey, prettyDate } from "@/lib/daily/calendar";
+import { addDays, dayNumber, LAUNCH_DATE, pacificDateKey, prettyDate } from "@/lib/daily/calendar";
 import { promptsForDate } from "@/lib/daily/schedule";
 import type { GhostMatch } from "@/lib/game/ranked";
 import { submitDailyScore } from "@/lib/leaderboard/client";
 import { feetFor, type RoundResult } from "@/lib/game/resolver";
+import { impactFor } from "@/lib/game/impact";
 import { setMuted } from "@/lib/sound";
 import { liveStreak, useGameStore, type RunMode, type RunSummary } from "@/store/useGameStore";
 
@@ -42,6 +44,7 @@ export default function Page() {
   const [progress, setProgress] = useState<{ round: number; tiers: number[] }>({ round: 0, tiers: [] });
   const [finished, setFinished] = useState<{ results: RoundResult[]; summary: RunSummary } | null>(null);
   const [archiveOpen, setArchiveOpen] = useState(false);
+  const [impact, setImpact] = useState<ImpactEvent | null>(null);
 
   const { streak: savedStreak, lastDailyDate, muted, theme, history, playerName, toggleMute, toggleTheme, setTheme, setPlayerName, recordRun } = useGameStore();
   const streak = liveStreak(savedStreak, lastDailyDate, todayKey);
@@ -70,6 +73,7 @@ export default function Page() {
     setLiveScore(0);
     setProgress({ round: 0, tiers: [] });
     setFinished(null);
+    setImpact(null);
     setArchiveOpen(false);
     setView("run");
   }, []);
@@ -91,6 +95,18 @@ export default function Page() {
     [todayKey, history, launch],
   );
 
+  /* Dev only: ?day=2 plays that day's prompts right away, as an unranked replay (never sent to the leaderboard). */
+  const previewed = useRef(false);
+  useEffect(() => {
+    if (process.env.NODE_ENV === "production" || previewed.current || !todayKey) return;
+    const n = Number(new URLSearchParams(window.location.search).get("day"));
+    if (!Number.isInteger(n) || n < 1) return;
+    previewed.current = true;
+    const dateKey = addDays(LAUNCH_DATE, n - 1);
+    if (dateKey === todayKey) return; // today plays normally from the home screen
+    startDate(dateKey);
+  }, [todayKey, startDate]);
+
   const onFinish = useCallback(
     (results: RoundResult[]) => {
       if (!run) return;
@@ -108,7 +124,20 @@ export default function Page() {
   const goHome = useCallback(() => {
     setView("home");
     setLiveScore(0);
+    setImpact(null);
   }, []);
+
+  /** An answer landed: drive the screen effects, plus a phone buzz scaled by tier (off when muted). */
+  const onImpact = useCallback(
+    (tier: number) => {
+      setImpact({ id: Date.now(), tier });
+      const pattern = impactFor(tier).hapticMs;
+      if (!muted && pattern.length > 0 && typeof navigator !== "undefined" && "vibrate" in navigator) {
+        navigator.vibrate([...pattern]);
+      }
+    },
+    [muted],
+  );
 
   /* Keyboard-first: Enter on the home screen starts today's climb. */
   useEffect(() => {
@@ -168,7 +197,8 @@ export default function Page() {
       </header>
 
       {/* home always shows the bear back at the bottom, even after today's climb */}
-      <CampanileScene feet={view === "home" ? 0 : railFeet} night={theme === "night"} mode={view === "run" ? "run" : "home"} />
+      <CampanileScene feet={view === "home" ? 0 : railFeet} night={theme === "night"} mode={view === "run" ? "run" : "home"} impact={view === "run" ? impact : null} />
+      {view === "run" && <ImpactLayer impact={impact} />}
 
       {view === "home" ? (
         <HomeScreen
@@ -215,6 +245,7 @@ export default function Page() {
                   ghost={run.ghost}
                   onScore={setLiveScore}
                   onProgress={setProgress}
+                  onImpact={onImpact}
                   onFinish={onFinish}
                   onQuit={goHome}
                   variant="dock"
