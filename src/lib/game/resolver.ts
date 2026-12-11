@@ -14,12 +14,12 @@ export interface TierInfo {
 
 export const TIER_LIST: TierInfo[] = [
   { pts: 0, label: "Out of Bounds", emoji: "❌", color: "#D9381E", ink: "#FFFFFF" },
-  { pts: 10, label: "Plankton", emoji: "🦐", color: "#64748B", ink: "#FFFFFF" },
-  { pts: 15, label: "Too Clever", emoji: "🤡", color: "#B45309", ink: "#FFFFFF" },
-  { pts: 30, label: "Schooler", emoji: "🚲", color: "#003262", ink: "#FFFFFF" },
-  { pts: 60, label: "Rare", emoji: "🌲", color: "#2E6F40", ink: "#FFFFFF" },
-  { pts: 85, label: "Deep Cut", emoji: "🦉", color: "#5B3A8C", ink: "#FFFFFF" },
-  { pts: 100, label: "One in a Krillion", emoji: "✨", color: "#FDB515", ink: "#18181B" },
+  { pts: 10, label: "Highschooler", emoji: "🎒", color: "#64748B", ink: "#FFFFFF" },
+  { pts: 15, label: "Freshman", emoji: "🐣", color: "#B45309", ink: "#FFFFFF" },
+  { pts: 30, label: "Sophomore", emoji: "📚", color: "#003262", ink: "#FFFFFF" },
+  { pts: 60, label: "Junior", emoji: "☕", color: "#2E6F40", ink: "#FFFFFF" },
+  { pts: 85, label: "Senior", emoji: "🎓", color: "#5B3A8C", ink: "#FFFFFF" },
+  { pts: 100, label: "1 in a Berkrillion", emoji: "✨", color: "#FDB515", ink: "#18181B" },
 ];
 
 /** Saved games from before the tier change used 35 and 65. */
@@ -152,6 +152,12 @@ function variants(tokens: string[]): string[] {
   return [...out];
 }
 
+/** Every key the matcher already accepts for a phrase (name or alias), with no help from aliases. */
+export function phraseKeys(phrase: string): string[] {
+  const tokens = normalizeTokens(phrase);
+  return tokens.length ? variants(tokens) : [];
+}
+
 function inputKeys(raw: string): string[] {
   const tokens = normalizeTokens(raw);
   if (!tokens.length) return [];
@@ -219,6 +225,8 @@ export function jaroWinkler(a: string, b: string): number {
 /* ---------- Local graph ---------- */
 
 interface PromptIndex {
+  /** The meaningful words of the phrase each key came from, for the per-word typo check. */
+  words: Map<string, string[]>;
   exact: Map<string, Entity>;
   keys: [string, Entity][];
 }
@@ -229,19 +237,27 @@ function indexFor(prompt: Prompt): PromptIndex {
   const hit = indexCache.get(prompt);
   if (hit) return hit;
   const exact = new Map<string, Entity>();
-  const secondary: [string, Entity][] = [];
+  const words = new Map<string, string[]>();
+  const secondary: [string, Entity, string[]][] = [];
   for (const ent of prompt.entities) {
     for (const phrase of [ent.name, ...ent.aliases]) {
       const tokens = normalizeTokens(phrase);
       if (!tokens.length) continue;
       const full = keyOf(tokens);
-      if (!exact.has(full)) exact.set(full, ent);
-      for (const v of variants(tokens)) if (v !== full) secondary.push([v, ent]);
+      if (!exact.has(full)) {
+        exact.set(full, ent);
+        words.set(full, meaningfulWords(tokens));
+      }
+      for (const v of variants(tokens)) if (v !== full) secondary.push([v, ent, meaningfulWords(tokens)]);
     }
   }
   // Shortened forms never override somebody's full name or alias.
-  for (const [k, ent] of secondary) if (!exact.has(k)) exact.set(k, ent);
-  const idx = { exact, keys: [...exact.entries()] };
+  for (const [k, ent, w] of secondary) {
+    if (exact.has(k)) continue;
+    exact.set(k, ent);
+    words.set(k, w);
+  }
+  const idx = { exact, words, keys: [...exact.entries()] };
   indexCache.set(prompt, idx);
   return idx;
 }
@@ -253,6 +269,20 @@ export interface LocalMatch {
 
 const hasDigit = (s: string) => /\d/.test(s);
 
+const FILLER_WORDS = new Set(["and", "of", "the", "at", "a", "an", "in", "on", "for", "to", ...LEADING_NOISE]);
+const meaningfulWords = (tokens: string[]): string[] => tokens.filter((t) => !FILLER_WORDS.has(t) && !GENERIC_TAIL.has(t));
+
+/**
+ * Multi-word names must be close word by word, not just overall: otherwise a shared first name lets a different
+ * person through ("Michael Ball" → Michael Mann, "Media Studies" → Medieval Studies). Each word may carry one typo,
+ * two for words of 7+ letters. Single-word names are left to the whole-key check.
+ */
+export function wordsClose(typed: string[], answer: string[]): boolean {
+  if (typed.length < 2 || answer.length < 2) return true;
+  if (typed.length !== answer.length) return false;
+  return typed.every((t, i) => levenshtein(t, answer[i]) <= (Math.max(t.length, answer[i].length) >= 7 ? 2 : 1));
+}
+
 /** Stage 1: instant local resolution. Exact key first, then guarded fuzzy. */
 export function matchLocal(prompt: Prompt, raw: string): LocalMatch | null {
   const idx = indexFor(prompt);
@@ -262,19 +292,43 @@ export function matchLocal(prompt: Prompt, raw: string): LocalMatch | null {
     if (ent) return { entity: ent, via: "exact" };
   }
   let best: { entity: Entity; score: number } | null = null;
+  const typedWords = meaningfulWords(normalizeTokens(raw));
   for (const k of keys) {
     // Course numbers, bus lines and the like must match exactly: "61A" is not "61B".
     if (k.length < 5 || hasDigit(k)) continue;
-    const maxEdits = k.length >= 14 ? 3 : k.length >= 8 ? 2 : 1;
+    // Owner: lenient on long answers. 5–7 letters: 1 typo · 8–13: 3 · 14+: 4.
+    const maxEdits = k.length >= 14 ? 4 : k.length >= 8 ? 3 : 1;
+    // More typos need a looser similarity floor, or the extra edits could never pass it.
+    const minSimilarity = k.length >= 8 ? 0.85 : 0.9;
     for (const [cand, ent] of idx.keys) {
       if (hasDigit(cand) || Math.abs(cand.length - k.length) > maxEdits) continue;
       const jw = jaroWinkler(k, cand);
-      if (jw < 0.9) continue;
+      if (jw < minSimilarity) continue;
       if (levenshtein(k, cand) > maxEdits) continue;
+      if (!wordsClose(typedWords, idx.words.get(cand) ?? [])) continue;
       if (!best || jw > best.score) best = { entity: ent, score: jw };
     }
   }
-  return best ? { entity: best.entity, via: "fuzzy" } : null;
+  return best ? { entity: best.entity, via: "fuzzy" } : (shortAliasTypo(idx, keys) ?? null);
+}
+
+/**
+ * Short nicknames and acronyms ("pike", "vlsb", "moff") are too short for the general typo rule, so a stricter
+ * one: a 4-letter guess may be one edit (a swap, a wrong letter, one extra or missing letter) from a 3–5 letter
+ * name or alias, and only when exactly one answer is that close. Like every fuzzy result it is only a "Did you
+ * mean?" in play (judgeGuess); scoring paths accept exact matches only.
+ * Three-letter guesses stay exact: too many acronyms sit one letter apart ("dg", "adp", "ckc").
+ */
+function shortAliasTypo(idx: PromptIndex, keys: string[]): LocalMatch | null {
+  const hits = new Set<Entity>();
+  for (const k of keys) {
+    if (k.length !== 4 || hasDigit(k)) continue;
+    for (const [cand, ent] of idx.keys) {
+      if (cand.length < 3 || cand.length > 5 || hasDigit(cand)) continue;
+      if (levenshtein(k, cand) <= 1) hits.add(ent);
+    }
+  }
+  return hits.size === 1 ? { entity: [...hits][0], via: "fuzzy" } : null;
 }
 
 /* ---------- Crowd distribution ---------- */

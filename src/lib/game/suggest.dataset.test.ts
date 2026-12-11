@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { BERKELEY_PROMPTS } from "@/data/bank";
 import { matchLocal } from "./resolver";
+import { judgeGuess } from "./judge";
 import { suggest } from "./suggest";
 
 const byId = Object.fromEntries(BERKELEY_PROMPTS.map((p) => [p.id, p]));
@@ -18,8 +19,21 @@ function outcome(promptId: string, typed: string): string {
 describe("matching against the real dataset", () => {
   it("suggests the intended answer for realistic near-misses", () => {
     expect(outcome("food-berkeley-food-spot", "cheese bored pizza place")).toBe("suggest:Cheese Board Pizza");
-    expect(outcome("location-berkeley-library", "moffit lib")).toBe("suggest:Moffitt Library");
-    expect(outcome("bayarea-bart-stop", "downtown berk")).toBe("suggest:Downtown Berkeley");
+    expect(outcome("location-berkeley-library-or-study-spot", "moffit lib")).toMatch(/^(match|suggest):Moffitt Library$/);
+    expect(outcome("people-famous-berkeley-alum", "steve wosniac")).toMatch(/^(match|suggest):Steve Wozniak$/);
+    expect(outcome("academic-berkeley-major", "molecular sell biollogy")).toMatch(/^(match|suggest):Molecular and Cell Biology$/);
+    expect(outcome("bayarea-bart-stop-or-line", "downtown berk")).toBe("suggest:Downtown Berkeley");
+  });
+
+  it("catches one-letter typos of short nicknames, but only as a question and never for 3 letters", () => {
+    const judge = (id: string, typed: string) => {
+      const j = judgeGuess(byId[id], typed);
+      return j.kind === "miss" ? "miss" : `${j.kind}:${j.entity.name}`;
+    };
+    expect(judge("greek-berkeley-frat-or-sorority", "pkie")).toBe("suggest:Pi Kappa Alpha");
+    expect(judge("location-berkeley-building", "vlbs")).toBe("suggest:Valley Life Sciences Building");
+    expect(judge("food-berkeley-dining-hall-or-grocery-store", "tjss")).toBe("suggest:Trader Joe's");
+    expect(judge("greek-berkeley-frat-or-sorority", "dgg")).toBe("miss");
   });
 
   it("still matches exact answers and small typos instantly", () => {
@@ -42,7 +56,7 @@ describe("matching against the real dataset", () => {
     }
     expect(tried).toBeGreaterThan(1000);
     expect(suggested / tried).toBeLessThan(0.002);
-  }, 60_000); // ~70k cross-category guesses
+  }, 600_000); // ~50k cross-category guesses: ~30s alone, minutes when every test file runs in parallel
 
   it("is fast enough to run on every guess", () => {
     const t = performance.now();

@@ -18,7 +18,7 @@ export interface Suggestion {
 
 const K1 = 1.2;
 const B = 0.75;
-const MIN_CONFIDENCE = 0.6;
+const MIN_CONFIDENCE = 0.5;
 const MIN_LEAD = 0.15;
 /** Share of what the player typed (IDF-weighted) that must belong to the answer. */
 const MIN_PRECISION = 0.55;
@@ -40,6 +40,11 @@ interface Index {
   idf: (gram: string) => number;
   /** How many different answers (not phrases) contain the gram. */
   answersWith: (gram: string) => number;
+  /**
+   * A gram is "distinctive" when at most this many answers share it: 1 in small pools, ~1% of the answers in
+   * big ones (a 500-answer pool has near-twins like "Cheese 'n Stuff" next to Cheese Board Pizza).
+   */
+  distinctiveMax: number;
   avgLen: number;
 }
 
@@ -91,7 +96,8 @@ function indexFor(prompt: Prompt): Index {
     return Math.log(1 + (n - f + 0.5) / (f + 0.5));
   };
   const avgLen = docs.reduce((acc, d) => acc + d.len, 0) / Math.max(1, docs.length);
-  const index = { docs, idf, answersWith, avgLen };
+  const distinctiveMax = Math.max(1, Math.floor(n * 0.01));
+  const index = { docs, idf, answersWith, distinctiveMax, avgLen };
   cache.set(prompt, index);
   return index;
 }
@@ -117,7 +123,7 @@ function confidence(index: Index, query: Map<string, number>, doc: Doc): number 
     q += w;
     if (!doc.tf.has(g)) continue;
     shared += w;
-    if (index.answersWith(g) === 1) distinctive = true;
+    if (index.answersWith(g) <= index.distinctiveMax) distinctive = true;
   }
   for (const g of doc.tf.keys()) d += index.idf(g);
   // The player must have typed something only this answer has, not just a shared word like "library".

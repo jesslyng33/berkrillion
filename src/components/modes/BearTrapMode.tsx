@@ -74,7 +74,9 @@ export default function BearTrapMode({ prompts, onExit }: { prompts: Prompt[]; o
     (raw: string, timedOut: boolean) => {
       if (stageRef.current !== "live") return;
       const me = players[turn];
-      const match = timedOut ? null : matchLocal(prompt, raw);
+      const local = timedOut ? null : matchLocal(prompt, raw);
+      // Bear Trap has no "Did you mean?" step, so only exact names and aliases count.
+      const match = local?.via === "exact" ? local : null;
       const repeat = match ? used.find((u) => u.name === match.entity.name) : undefined;
       let next = players;
       let fb: Feedback;
