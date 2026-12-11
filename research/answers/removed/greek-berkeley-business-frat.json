@@ -1,0 +1,78 @@
+{
+ "removedOn": "2026-12-10",
+ "reason": "merged into greek-berkeley-professional-stem-frat-or-honor-society",
+ "answers": [
+  {
+   "name": "Alpha Kappa Psi",
+   "tier": "Plankton",
+   "note": "Alpha Beta chapter, founded 1921. Berkeley's oldest and best-known business frat",
+   "source": "https://www.facebook.com/ucberkeleyakpsi/",
+   "signals": {
+    "mentions": 1
+   },
+   "aliases": [
+    "akpsi",
+    "ak psi",
+    "akψ",
+    "alpha kappa psi berkeley",
+    "cal akpsi",
+    "akp",
+    "akpsi berkeley"
+   ]
+  },
+  {
+   "name": "Beta Alpha Psi",
+   "tier": "Schooler",
+   "note": "Lambda chapter, established in 1925. Accounting and finance honor/professional frat",
+   "source": "https://www.berkeleybap.org/",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "bap",
+    "beta alpha psi berkeley",
+    "berkeley bap"
+   ]
+  },
+  {
+   "name": "Alpha Epsilon Zeta",
+   "tier": "Rare",
+   "note": "Multidisciplinary professional frat founded at Berkeley in 2003. Runs Paradigm, Zenith, and Innovate@Berkeley",
+   "source": "https://www.aezberkeley.org",
+   "signals": {
+    "mentions": 1
+   },
+   "aliases": [
+    "aez",
+    "alpha epsilon zeta berkeley"
+   ]
+  },
+  {
+   "name": "Phi Beta Lambda",
+   "tier": "Deep Cut",
+   "note": "Collegiate arm of FBLA. A pick for people who were in FBLA in high school",
+   "source": "https://pbl.berkeley.edu",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "pbl",
+    "berkeley pbl",
+    "phi beta lambda berkeley"
+   ]
+  },
+  {
+   "name": "Phi Gamma Nu",
+   "tier": "Deep Cut",
+   "source": "https://callink.berkeley.edu/organization/phigammanu",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "pgn",
+    "pgnu",
+    "phi gamma nu berkeley"
+   ]
+  }
+ ]
+}

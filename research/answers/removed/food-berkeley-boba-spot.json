@@ -1,0 +1,341 @@
+{
+ "removedOn": "2026-12-10",
+ "reason": "merged into food-berkeley-boba-or-coffee-spot (each prompt needs 50+ answers)",
+ "answers": [
+  {
+   "name": "TP Tea",
+   "tier": "Plankton",
+   "note": "Telegraph; Daily Cal budget pick (Apr 2026); unconfirmed: not in OSM — possibly closed",
+   "source": "https://www.dailycal.org/lifestyle/local_guides/berkeley-s-best-boba-on-a-budget/article_28133e4e-dc2f-4f9e-9706-18a504e102e3.html",
+   "signals": {
+    "mentions": 6,
+    "osm": 0
+   },
+   "aliases": [
+    "tptea",
+    "tp tea berkeley",
+    "tea pot tea"
+   ]
+  },
+  {
+   "name": "Asha Tea House",
+   "tier": "Plankton",
+   "note": "2086 University Ave, downtown",
+   "signals": {
+    "mentions": 12,
+    "osm": 17
+   },
+   "aliases": [
+    "asha",
+    "asha tea",
+    "asha teahouse"
+   ]
+  },
+  {
+   "name": "Sharetea",
+   "tier": "Plankton",
+   "note": "Telegraph",
+   "source": "https://www.dailycal.org/lifestyle/local_guides/berkeley-s-best-boba-on-a-budget/article_28133e4e-dc2f-4f9e-9706-18a504e102e3.html",
+   "signals": {
+    "mentions": 5,
+    "osm": 12
+   },
+   "aliases": [
+    "share tea"
+   ]
+  },
+  {
+   "name": "Yifang Taiwan Fruit Tea",
+   "tier": "Plankton",
+   "note": "Bancroft",
+   "source": "https://www.dailycal.org/lifestyle/local_guides/berkeley-s-best-boba-on-a-budget/article_28133e4e-dc2f-4f9e-9706-18a504e102e3.html",
+   "signals": {
+    "mentions": 6,
+    "osm": 0
+   },
+   "aliases": [
+    "yifang",
+    "yi fang",
+    "yi fang fruit tea",
+    "yi fang tea"
+   ]
+  },
+  {
+   "name": "Boba Ninja",
+   "tier": "Too Clever",
+   "note": "2519B Durant; wings + boba, open to ~1am",
+   "source": "https://www.yelp.com/biz/boba-ninja-berkeley",
+   "signals": {
+    "mentions": 3,
+    "osm": 8
+   },
+   "aliases": [
+    "boba ninja berkeley"
+   ]
+  },
+  {
+   "name": "Chicha San Chen",
+   "tier": "Schooler",
+   "note": "Bancroft/Berkeley Way; 'Michelin' boba",
+   "source": "https://www.dailycal.org/lifestyle/local_guides/berkeley-s-best-boba-on-a-budget/article_28133e4e-dc2f-4f9e-9706-18a504e102e3.html",
+   "signals": {
+    "mentions": 11,
+    "osm": 15
+   },
+   "aliases": [
+    "chicha",
+    "chicha san chen berkeley"
+   ]
+  },
+  {
+   "name": "Heytea",
+   "tier": "Schooler",
+   "note": "Shattuck; frequent BOGO",
+   "source": "https://www.dailycal.org/lifestyle/local_guides/berkeley-s-best-boba-on-a-budget/article_28133e4e-dc2f-4f9e-9706-18a504e102e3.html",
+   "signals": {
+    "mentions": 3,
+    "osm": 18
+   },
+   "aliases": [
+    "hey tea",
+    "heytea berkeley"
+   ]
+  },
+  {
+   "name": "Purple Kow",
+   "tier": "Schooler",
+   "note": "Telegraph-area boba",
+   "source": "https://www.yelp.com/search?find_desc=Boba&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704",
+   "signals": {
+    "mentions": 3,
+    "osm": 10
+   },
+   "aliases": [
+    "purple cow",
+    "purplekow"
+   ]
+  },
+  {
+   "name": "Plentea",
+   "tier": "Schooler",
+   "note": "Telegraph-area boba",
+   "source": "https://www.yelp.com/search?find_desc=Boba&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704",
+   "signals": {
+    "mentions": 0,
+    "osm": 6
+   },
+   "aliases": [
+    "plen tea"
+   ]
+  },
+  {
+   "name": "Sweetheart Cafe",
+   "tier": "Schooler",
+   "note": "Telegraph-area boba",
+   "source": "https://www.yelp.com/search?find_desc=Boba&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704",
+   "signals": {
+    "mentions": 4,
+    "osm": 14
+   },
+   "aliases": [
+    "sweetheart",
+    "sweet heart cafe"
+   ]
+  },
+  {
+   "name": "Tibear",
+   "tier": "Schooler",
+   "note": "Downtown boba; unconfirmed: not closed: OSM has it as \"T-Bear\" (1938 Shattuck, website tibearbk); add alias \"t-bear\"",
+   "source": "https://www.yelp.com/search?find_desc=Boba&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704",
+   "signals": {
+    "mentions": 3,
+    "osm": 16
+   },
+   "aliases": [
+    "tibear tea",
+    "ti bear",
+    "t-bear",
+    "T-Bear"
+   ]
+  },
+  {
+   "name": "Cha Thai Tea",
+   "tier": "Rare",
+   "note": "Gourmet Ghetto Thai tea (4.7 Yelp)",
+   "source": "https://www.yelp.com/search?find_desc=Boba&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704",
+   "signals": {
+    "mentions": 1,
+    "osm": 13
+   },
+   "aliases": [
+    "cha thai",
+    "chathai"
+   ]
+  },
+  {
+   "name": "Ceré Tea",
+   "tier": "Rare",
+   "note": "2106 Shattuck; matcha/ube drinks in former Happy Lemon (opened 2026)",
+   "source": "https://richmondside.org/2026/10/13/top-dog-cere-buenos-aires-world-hoagies-delage-upstairs-open/",
+   "signals": {
+    "mentions": 2,
+    "osm": 12
+   },
+   "aliases": [
+    "cere"
+   ]
+  },
+  {
+   "name": "Cafe Think (Ladle and Leaf)",
+   "tier": "Deep Cut",
+   "note": "Inside Haas School of Business; recently added boba",
+   "source": "https://www.dailycal.org/lifestyle/local_guides/berkeley-s-best-boba-on-a-budget/article_28133e4e-dc2f-4f9e-9706-18a504e102e3.html",
+   "signals": {
+    "mentions": 10,
+    "osm": 0
+   },
+   "aliases": [
+    "cafe think",
+    "ladle and leaf",
+    "haas cafe"
+   ]
+  },
+  {
+   "name": "Sheng Kee Bakery",
+   "tier": "One in a Krillion",
+   "note": "Telegraph bakery; cheap milk tea with free add-ons",
+   "source": "https://www.dailycal.org/lifestyle/local_guides/berkeley-s-best-boba-on-a-budget/article_28133e4e-dc2f-4f9e-9706-18a504e102e3.html",
+   "aliases": [
+    "sheng kee",
+    "sheng kee berkeley"
+   ]
+  },
+  {
+   "name": "Teaspoon",
+   "tier": "Schooler",
+   "note": "2129 University Avenue; University Ave; osm 10 tags",
+   "source": "https://www.openstreetmap.org/node/12035126951",
+   "signals": {
+    "mentions": 0,
+    "osm": 10
+   },
+   "aliases": [
+    "tea spoon"
+   ]
+  },
+  {
+   "name": "RareTea",
+   "tier": "Rare",
+   "note": "2440 Bancroft Way; Bancroft; osm 14 tags",
+   "source": "https://www.openstreetmap.org/node/8121733052",
+   "signals": {
+    "mentions": 5,
+    "osm": 14
+   },
+   "aliases": [
+    "rare tea"
+   ]
+  },
+  {
+   "name": "Presotea",
+   "tier": "Rare",
+   "note": "1812 University Avenue; University Ave; osm 9 tags",
+   "source": "https://www.openstreetmap.org/node/12645782955",
+   "signals": {
+    "mentions": 0,
+    "osm": 9
+   },
+   "aliases": [
+    "preso tea"
+   ]
+  },
+  {
+   "name": "ChaHalo",
+   "tier": "Rare",
+   "note": "2041 University Avenue; University Ave; osm 10 tags",
+   "source": "https://www.openstreetmap.org/node/13061272707",
+   "signals": {
+    "mentions": 2,
+    "osm": 10
+   },
+   "aliases": [
+    "cha halo"
+   ]
+  },
+  {
+   "name": "Mochinut",
+   "tier": "Rare",
+   "note": "mochi donuts + boba; osm 6 tags",
+   "source": "https://www.openstreetmap.org/node/10876095870",
+   "signals": {
+    "mentions": 0,
+    "osm": 6
+   },
+   "aliases": [
+    "mochi nut"
+   ]
+  },
+  {
+   "name": "Taiwan Professional Tea",
+   "tier": "Deep Cut",
+   "note": "2383 Telegraph Avenue; Telegraph; osm 11 tags",
+   "source": "https://www.openstreetmap.org/node/10205094247",
+   "signals": {
+    "mentions": 0,
+    "osm": 11
+   }
+  },
+  {
+   "name": "Tea Hut",
+   "tier": "Deep Cut",
+   "note": "1801 Shattuck Avenue; Shattuck; osm 12 tags",
+   "source": "https://www.openstreetmap.org/node/2512329707",
+   "signals": {
+    "mentions": 1,
+    "osm": 12
+   }
+  },
+  {
+   "name": "J's Snacks and Tea",
+   "tier": "Deep Cut",
+   "note": "2505 Hearst Avenue; Hearst/Euclid; osm 8 tags",
+   "source": "https://www.openstreetmap.org/node/9462746178",
+   "signals": {
+    "mentions": 2,
+    "osm": 8
+   },
+   "aliases": [
+    "js snacks",
+    "j's snacks"
+   ]
+  },
+  {
+   "name": "Forest Tea Bar",
+   "tier": "Deep Cut",
+   "note": "2628 Shattuck Avenue; Shattuck; osm 15 tags",
+   "source": "https://www.openstreetmap.org/node/12793538442",
+   "signals": {
+    "mentions": 4,
+    "osm": 15
+   }
+  },
+  {
+   "name": "Happy Lemon",
+   "tier": "Schooler",
+   "source": "https://bubbleteas.moe/boba-in-berkeley/",
+   "signals": {
+    "mentions": 6,
+    "osm": 0
+   }
+  },
+  {
+   "name": "U : Dessert Story",
+   "tier": "Schooler",
+   "source": "https://www.openstreetmap.org/node/314115665",
+   "signals": {
+    "mentions": 2,
+    "osm": 16
+   }
+  }
+ ]
+}

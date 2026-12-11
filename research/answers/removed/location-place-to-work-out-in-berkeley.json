@@ -1,0 +1,363 @@
+{
+ "removedOn": "2026-12-10",
+ "reason": "merged into location-berkeley-workout-or-weekend-thing (each prompt needs 50+ answers)",
+ "answers": [
+  {
+   "name": "Recreational Sports Facility",
+   "tier": "Plankton",
+   "note": "OSM sports_centre; main campus gym",
+   "source": "https://recwell.berkeley.edu/facilities/",
+   "aliases": [
+    "rsf",
+    "the rsf",
+    "rec sports facility",
+    "recreational sports facility (rsf)"
+   ]
+  },
+  {
+   "name": "Memorial Stadium Fitness Center",
+   "tier": "Plankton",
+   "note": "RecWell facility",
+   "source": "https://recwell.berkeley.edu/facilities/",
+   "aliases": [
+    "stadium gym",
+    "memorial stadium gym",
+    "fitwell",
+    "stadium fitness center",
+    "memorial stadium"
+   ]
+  },
+  {
+   "name": "The Big C",
+   "tier": "Plankton",
+   "note": "the classic uphill workout",
+   "source": "https://www.openstreetmap.org/search?query=Big%20C%2C%20Berkeley%2C%20California",
+   "aliases": [
+    "big c hike",
+    "charter hill"
+   ]
+  },
+  {
+   "name": "Berkeley Ironworks",
+   "tier": "Plankton",
+   "note": "OSM sports_centre climbing, 16 tags",
+   "source": "https://www.openstreetmap.org/search?query=Berkeley%20Ironworks%2C%20Berkeley%2C%20California",
+   "aliases": [
+    "ironworks",
+    "berkeley ironworks climbing",
+    "touchstone ironworks"
+   ]
+  },
+  {
+   "name": "Memorial Stadium stairs",
+   "tier": "Too Clever",
+   "note": "the 'hardcore' pick lots of people say",
+   "source": "https://calbears.com/facilities/california-memorial-stadium/1",
+   "aliases": [
+    "stadium stairs",
+    "the stairs",
+    "stair running"
+   ]
+  },
+  {
+   "name": "Indian Rock",
+   "tier": "Too Clever",
+   "note": "bouldering spot; feels niche, widely known",
+   "source": "https://www.openstreetmap.org/search?query=Indian%20Rock%20Park%2C%20Berkeley%2C%20California",
+   "aliases": [
+    "indian rock park",
+    "bouldering at indian rock"
+   ]
+  },
+  {
+   "name": "Hearst Gymnasium",
+   "tier": "Schooler",
+   "note": "RecWell lists Hearst Pool",
+   "source": "https://recwell.berkeley.edu/facilities/",
+   "aliases": [
+    "hearst gym",
+    "hearst pool"
+   ]
+  },
+  {
+   "name": "Spieker Pool",
+   "tier": "Schooler",
+   "note": "RecWell facility; OSM swimming_pool",
+   "source": "https://recwell.berkeley.edu/facilities/",
+   "aliases": [
+    "spieker",
+    "spieker aquatics complex"
+   ]
+  },
+  {
+   "name": "Golden Bear Recreation Center",
+   "tier": "Schooler",
+   "note": "RecWell facility (Clark Kerr)",
+   "source": "https://recwell.berkeley.edu/facilities/",
+   "aliases": [
+    "golden bear pool",
+    "gbrc",
+    "golden bear rec center"
+   ]
+  },
+  {
+   "name": "Strawberry Canyon Recreation Area",
+   "tier": "Schooler",
+   "note": "RecWell facility; OSM swimming_pool",
+   "source": "https://recwell.berkeley.edu/facilities/",
+   "aliases": [
+    "strawberry canyon pool",
+    "strawberry canyon",
+    "strawberry canyon rec area",
+    "scra"
+   ]
+  },
+  {
+   "name": "Fire Trails",
+   "tier": "Schooler",
+   "note": "popular run/hike above the stadium",
+   "source": "https://www.openstreetmap.org/search?query=Strawberry%20Canyon%20Fire%20Trail%2C%20Berkeley%2C%20California",
+   "aliases": [
+    "fire trail",
+    "strawberry canyon fire trail"
+   ]
+  },
+  {
+   "name": "Edwards Stadium",
+   "tier": "Schooler",
+   "note": "RecWell lists Edwards Track",
+   "source": "https://recwell.berkeley.edu/facilities/",
+   "aliases": [
+    "edwards track",
+    "goldman field",
+    "edwards"
+   ]
+  },
+  {
+   "name": "Tilden Regional Park",
+   "tier": "Schooler",
+   "note": "hiking/running",
+   "source": "https://www.ebparks.org/parks/tilden",
+   "aliases": [
+    "tilden",
+    "tilden park"
+   ]
+  },
+  {
+   "name": "Grizzly Peak",
+   "tier": "Schooler",
+   "note": "classic cycling climb",
+   "source": "https://www.openstreetmap.org/search?query=Grizzly%20Peak%20Boulevard%2C%20Berkeley%2C%20California",
+   "aliases": [
+    "grizzly peak boulevard",
+    "grizzly peak ride"
+   ]
+  },
+  {
+   "name": "Berkeley YMCA",
+   "tier": "Schooler",
+   "note": "OSM sports_centre, 19 tags",
+   "source": "https://www.openstreetmap.org/search?query=Berkeley%20YMCA%2C%20Berkeley%2C%20California",
+   "aliases": [
+    "ymca",
+    "the y"
+   ]
+  },
+  {
+   "name": "Equinox",
+   "tier": "Schooler",
+   "note": "OSM fitness_centre, Shattuck Ave",
+   "source": "https://www.openstreetmap.org/search?query=Equinox%2C%20Berkeley%2C%20California",
+   "aliases": [
+    "equinox berkeley"
+   ]
+  },
+  {
+   "name": "Orangetheory Fitness",
+   "tier": "Schooler",
+   "note": "OSM fitness_centre, Shattuck Ave",
+   "source": "https://www.openstreetmap.org/search?query=Orangetheory%20Fitness%2C%20Berkeley%2C%20California",
+   "aliases": [
+    "orangetheory",
+    "otf"
+   ]
+  },
+  {
+   "name": "CorePower Yoga",
+   "tier": "Schooler",
+   "note": "OSM sports_centre yoga",
+   "source": "https://www.openstreetmap.org/search?query=CorePower%20Yoga%2C%20Berkeley%2C%20California",
+   "aliases": [
+    "corepower",
+    "core power yoga"
+   ]
+  },
+  {
+   "name": "Benchmark Climbing",
+   "tier": "Schooler",
+   "note": "OSM sports_centre climbing, 16 tags",
+   "source": "https://www.openstreetmap.org/search?query=Benchmark%20Climbing%2C%20Berkeley%2C%20California",
+   "aliases": [
+    "benchmark"
+   ]
+  },
+  {
+   "name": "Mosaic Boulders",
+   "tier": "Rare",
+   "note": "OSM sports_centre climbing, Telegraph Ave",
+   "source": "https://www.openstreetmap.org/search?query=Mosaic%20Boulders%2C%20Berkeley%2C%20California",
+   "aliases": [
+    "mosaic"
+   ]
+  },
+  {
+   "name": "The Oaks Climbing",
+   "tier": "Rare",
+   "note": "OSM sports_centre climbing, Solano Ave",
+   "source": "https://www.openstreetmap.org/search?query=The%20Oaks%20Climbing%2C%20Berkeley%2C%20California",
+   "aliases": [
+    "the oaks"
+   ]
+  },
+  {
+   "name": "RecWell Fitness Studio",
+   "tier": "Rare",
+   "note": "RecWell facility on Shattuck",
+   "source": "https://recwell.berkeley.edu/facilities/",
+   "aliases": [
+    "recwell studio",
+    "shattuck fitness studio"
+   ]
+  },
+  {
+   "name": "Anchor House Fitness Center",
+   "tier": "Rare",
+   "note": "RecWell facility",
+   "source": "https://recwell.berkeley.edu/facilities/",
+   "aliases": [
+    "anchor house gym"
+   ]
+  },
+  {
+   "name": "UC Aquatic Center",
+   "tier": "Rare",
+   "note": "RecWell facility at the Marina",
+   "source": "https://recwell.berkeley.edu/facilities/",
+   "aliases": [
+    "cal sailing",
+    "aquatic center",
+    "uc aquatic center at the berkeley marina"
+   ]
+  },
+  {
+   "name": "Cal Tennis Courts",
+   "tier": "Rare",
+   "note": "RecWell facility",
+   "source": "https://recwell.berkeley.edu/facilities/",
+   "aliases": [
+    "hellman tennis center",
+    "tennis courts",
+    "clark kerr tennis courts"
+   ]
+  },
+  {
+   "name": "Berkeley Marina",
+   "tier": "Rare",
+   "note": "flat waterfront running loop",
+   "source": "https://www.openstreetmap.org/search?query=Berkeley%20Marina%2C%20Berkeley%2C%20California",
+   "aliases": [
+    "marina run",
+    "cesar chavez park"
+   ]
+  },
+  {
+   "name": "CycleBar",
+   "tier": "Rare",
+   "note": "OSM fitness_centre, University Ave",
+   "source": "https://www.openstreetmap.org/search?query=CycleBar%2C%20Berkeley%2C%20California"
+  },
+  {
+   "name": "Pure Barre",
+   "tier": "Rare",
+   "note": "OSM fitness_centre, Center St",
+   "source": "https://www.openstreetmap.org/search?query=Pure%20Barre%2C%20Berkeley%2C%20California"
+  },
+  {
+   "name": "The Bar Method",
+   "tier": "Rare",
+   "note": "OSM fitness_centre, Rose St",
+   "source": "https://www.openstreetmap.org/search?query=The%20Bar%20Method%2C%20Berkeley%2C%20California"
+  },
+  {
+   "name": "King Pool",
+   "tier": "Deep Cut",
+   "note": "City of Berkeley pool; OSM",
+   "source": "https://www.openstreetmap.org/search?query=King%20Pool%2C%20Berkeley%2C%20California",
+   "aliases": [
+    "king swimming pool"
+   ]
+  },
+  {
+   "name": "West Campus Pool",
+   "tier": "Deep Cut",
+   "note": "City of Berkeley pool; OSM",
+   "source": "https://www.openstreetmap.org/search?query=West%20Campus%20Pool%2C%20Berkeley%2C%20California",
+   "aliases": [
+    "west campus"
+   ]
+  },
+  {
+   "name": "Berkeley Barbell Club",
+   "tier": "Deep Cut",
+   "note": "OSM fitness_centre, Adeline St",
+   "source": "https://www.openstreetmap.org/search?query=Berkeley%20Barbell%20Club%2C%20Berkeley%2C%20California",
+   "aliases": [
+    "berkeley barbell"
+   ]
+  },
+  {
+   "name": "Funky Door Yoga",
+   "tier": "Deep Cut",
+   "note": "hot yoga; OSM fitness_centre",
+   "source": "https://www.openstreetmap.org/search?query=Funky%20Door%20Yoga%2C%20Berkeley%2C%20California",
+   "aliases": [
+    "funky door"
+   ]
+  },
+  {
+   "name": "Anytime Fitness",
+   "tier": "Deep Cut",
+   "note": "OSM fitness_centre, Solano Ave",
+   "source": "https://www.openstreetmap.org/search?query=Anytime%20Fitness%2C%20Berkeley%2C%20California"
+  },
+  {
+   "name": "Lake Anza",
+   "tier": "Deep Cut",
+   "note": "open-water swimming in Tilden (summer)",
+   "source": "https://www.ebparks.org/parks/tilden/lake-anza",
+   "aliases": [
+    "anza"
+   ]
+  },
+  {
+   "name": "Claremont Canyon",
+   "tier": "Deep Cut",
+   "note": "steep hill run",
+   "source": "https://www.ebparks.org/parks/claremont",
+   "aliases": [
+    "claremont canyon regional preserve",
+    "stonewall panoramic trail"
+   ]
+  },
+  {
+   "name": "Berkeley Lawn Bowling Club",
+   "tier": "One in a Krillion",
+   "note": "public lawn bowling greens on Acton St; OSM sports_centre",
+   "source": "https://www.openstreetmap.org/search?query=Berkeley%20Lawn%20Bowling%20Club%2C%20Berkeley%2C%20California",
+   "aliases": [
+    "lawn bowling",
+    "berkeley lawn bowling"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,257 @@
+{
+ "removedOn": "2026-12-10",
+ "reason": "merged into clubs-berkeley-consulting-or-startup-club (each prompt needs 50+ answers)",
+ "answers": [
+  {
+   "name": "Free Ventures",
+   "tier": "Plankton",
+   "note": "student-run pre-seed accelerator, founded 2013",
+   "source": "https://begin.berkeley.edu/resources/free-ventures",
+   "website": "https://www.freeventures.org/",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "fv",
+    "free ventures accelerator"
+   ]
+  },
+  {
+   "name": "Entrepreneurs at Berkeley",
+   "tier": "Plankton",
+   "note": "Haas-sponsored student org",
+   "source": "https://haas.berkeley.edu/undergrad/student-experience/student-government-organizations/",
+   "website": "https://www.entrepreneursatberkeley.com",
+   "signals": {
+    "mentions": 48
+   },
+   "aliases": [
+    "eab",
+    "entrepreneurs at berkeley club",
+    "entrepreneurs"
+   ]
+  },
+  {
+   "name": "Cal Hacks",
+   "tier": "Too Clever",
+   "note": "registered as Hack the Bay; runs the Cal Hacks hackathon",
+   "source": "https://eecs.berkeley.edu/people/students-2/organizations/",
+   "website": "https://www.calhacks.io/",
+   "signals": {
+    "mentions": 4
+   },
+   "aliases": [
+    "calhacks",
+    "hack the bay"
+   ]
+  },
+  {
+   "name": "Launchpad",
+   "tier": "Too Clever",
+   "note": "ML/AI project club",
+   "source": "https://launchpad.studentorg.berkeley.edu",
+   "website": "https://www.callaunchpad.org/",
+   "signals": {
+    "mentions": 4
+   },
+   "aliases": [
+    "launchpad berkeley",
+    "launch pad"
+   ]
+  },
+  {
+   "name": "Berkeley Entrepreneurs Association",
+   "tier": "Schooler",
+   "note": "mainly MBA, cross-campus",
+   "source": "https://bea.berkeley.edu/about/",
+   "signals": {
+    "mentions": 1
+   },
+   "aliases": [
+    "bea",
+    "berkeley entrepreneurs"
+   ]
+  },
+  {
+   "name": "Venture Strategy Solutions",
+   "tier": "Schooler",
+   "note": "consults only for startups; founded 2012, current activity not confirmed; may be defunct (website down)",
+   "source": "https://newsroom.haas.berkeley.edu/undergrads-start-consulting-group-help-startups/",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "vss"
+   ]
+  },
+  {
+   "name": "Sigma Eta Pi",
+   "tier": "Schooler",
+   "note": "entrepreneurship frat; Berkeley chapter confirmed only via national chapter list; Berkeley chapter unverified",
+   "signals": {
+    "mentions": 1
+   },
+   "aliases": [
+    "sep",
+    "sigma eta pi berkeley"
+   ]
+  },
+  {
+   "name": "Codebase",
+   "tier": "Schooler",
+   "note": "builds software for high-growth startups each semester",
+   "source": "https://codebase.studentorg.berkeley.edu",
+   "website": "https://codebase.studentorg.berkeley.edu/",
+   "signals": {
+    "mentions": 4
+   },
+   "aliases": [
+    "code base",
+    "codebase berkeley"
+   ]
+  },
+  {
+   "name": "Berkeley Venture Capital",
+   "tier": "Rare",
+   "note": "MBA-run student fund",
+   "source": "https://begin.berkeley.edu/resources/berkeley-venture-capital/",
+   "website": "https://linktr.ee/berkeleyvc",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "bvc"
+   ]
+  },
+  {
+   "name": "Valley Consulting Group",
+   "tier": "Rare",
+   "note": "first Berkeley consultancy specialized in tech",
+   "source": "https://vcg.studentorg.berkeley.edu/index.html",
+   "website": "https://vcg.studentorg.berkeley.edu/",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "vcg",
+    "valley consulting"
+   ]
+  },
+  {
+   "name": "Blockchain at Berkeley",
+   "tier": "Rare",
+   "note": "started 2014; consulting, education, research",
+   "source": "https://blockchain.studentorg.berkeley.edu/",
+   "website": "https://blockchain.berkeley.edu/",
+   "signals": {
+    "mentions": 8
+   },
+   "aliases": [
+    "b@b",
+    "blockchain@berkeley",
+    "bab",
+    "blockchain"
+   ]
+  },
+  {
+   "name": "Startup@Berkeley",
+   "tier": "Deep Cut",
+   "note": "resource hub site may be dated",
+   "source": "https://startup.studentorg.berkeley.edu",
+   "website": "https://startup.studentorg.berkeley.edu",
+   "signals": {
+    "mentions": 2
+   },
+   "aliases": [
+    "st@b",
+    "startup at berkeley"
+   ]
+  },
+  {
+   "name": "Berkeley Innovation",
+   "tier": "Rare",
+   "source": "https://www.berkeleyinnovation.org/",
+   "signals": {
+    "mentions": 3
+   }
+  },
+  {
+   "name": "Hackers at Berkeley",
+   "tier": "Deep Cut",
+   "source": "https://eecs.berkeley.edu/people/students-2/organizations/",
+   "signals": {
+    "mentions": 11
+   },
+   "aliases": [
+    "h@b",
+    "hackers"
+   ]
+  },
+  {
+   "name": "Association of Chinese Entrepreneurs at Berkeley",
+   "tier": "Deep Cut",
+   "source": "https://berkeleyclubs.com/explore?page=38",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "aceb",
+    "association of chinese entrepreneurs"
+   ]
+  },
+  {
+   "name": "Enactus of Berkeley",
+   "tier": "Deep Cut",
+   "source": "https://berkeleyclubs.com/explore?page=14",
+   "signals": {
+    "mentions": 0
+   }
+  },
+  {
+   "name": "Innovation Factory at Berkeley",
+   "tier": "Deep Cut",
+   "source": "https://berkeleyclubs.com/explore?page=15",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "ifb",
+    "innovation factory"
+   ]
+  },
+  {
+   "name": "Next Generation of Entrepreneurs",
+   "tier": "Deep Cut",
+   "source": "https://berkeleyclubs.com/explore?page=33",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "nge"
+   ]
+  },
+  {
+   "name": "Sustainable Entrepreneurship at Berkeley",
+   "tier": "Deep Cut",
+   "source": "https://berkeleyclubs.com/explore?page=44",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "seb",
+    "sustainable entrepreneurship"
+   ]
+  },
+  {
+   "name": "TAMID Group",
+   "tier": "Deep Cut",
+   "source": "https://berkeleyclubs.com/explore?page=18",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "tamid"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "removedOn": "2026-12-10",
+ "reason": "merged into location-berkeley-neighborhood-street-or-way-around (each prompt needs 50+ answers)",
+ "answers": [
+  {
+   "name": "Telegraph Avenue",
+   "tier": "Plankton",
+   "aliases": [
+    "telegraph",
+    "tele"
+   ]
+  },
+  {
+   "name": "Bancroft Way",
+   "tier": "Plankton",
+   "aliases": [
+    "bancroft"
+   ]
+  },
+  {
+   "name": "Shattuck Avenue",
+   "tier": "Plankton",
+   "aliases": [
+    "shattuck"
+   ]
+  },
+  {
+   "name": "Durant Avenue",
+   "tier": "Schooler",
+   "aliases": [
+    "durant"
+   ]
+  },
+  {
+   "name": "Hearst Avenue",
+   "tier": "Schooler",
+   "aliases": [
+    "hearst"
+   ]
+  },
+  {
+   "name": "University Avenue",
+   "tier": "Schooler",
+   "aliases": [
+    "university"
+   ]
+  },
+  {
+   "name": "Channing Way",
+   "tier": "Schooler",
+   "aliases": [
+    "channing"
+   ]
+  },
+  {
+   "name": "Haste Street",
+   "tier": "Schooler",
+   "aliases": [
+    "haste"
+   ]
+  },
+  {
+   "name": "Dwight Way",
+   "tier": "Schooler",
+   "aliases": [
+    "dwight"
+   ]
+  },
+  {
+   "name": "College Avenue",
+   "tier": "Schooler",
+   "aliases": [
+    "college"
+   ]
+  },
+  {
+   "name": "Euclid Avenue",
+   "tier": "Schooler",
+   "aliases": [
+    "euclid"
+   ]
+  },
+  {
+   "name": "Oxford Street",
+   "tier": "Schooler",
+   "aliases": [
+    "oxford"
+   ]
+  },
+  {
+   "name": "Piedmont Avenue",
+   "tier": "Schooler",
+   "aliases": [
+    "piedmont"
+   ]
+  },
+  {
+   "name": "Center Street",
+   "tier": "Rare",
+   "aliases": [
+    "center"
+   ]
+  },
+  {
+   "name": "Gayley Road",
+   "tier": "Rare",
+   "aliases": [
+    "gayley"
+   ]
+  },
+  {
+   "name": "Bowditch Street",
+   "tier": "Rare",
+   "aliases": [
+    "bowditch"
+   ]
+  },
+  {
+   "name": "Ellsworth Street",
+   "tier": "Rare",
+   "aliases": [
+    "ellsworth"
+   ]
+  },
+  {
+   "name": "Dana Street",
+   "tier": "Rare",
+   "aliases": [
+    "dana"
+   ]
+  },
+  {
+   "name": "Fulton Street",
+   "tier": "Rare",
+   "aliases": [
+    "fulton"
+   ]
+  },
+  {
+   "name": "Le Roy Avenue",
+   "tier": "Rare",
+   "aliases": [
+    "le roy",
+    "leroy",
+    "leroy avenue"
+   ]
+  },
+  {
+   "name": "Ridge Road",
+   "tier": "Rare",
+   "aliases": [
+    "ridge"
+   ]
+  },
+  {
+   "name": "La Loma Avenue",
+   "tier": "Deep Cut",
+   "aliases": [
+    "la loma"
+   ]
+  }
+ ]
+}

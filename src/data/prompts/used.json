@@ -1,9 +1,1 @@
-[
-  {"id":"academic-berkeley-major","category":"academic","pack":"lore","text":"Name a Berkeley major","usedOn":"2026-12-10"},
-  {"id":"clubs-berkeley-club","category":"clubs","pack":"lore","text":"Name a Berkeley club","usedOn":"2026-12-10"},
-  {"id":"people-famous-berkeley-alum","category":"people","pack":"lore","text":"Name a famous Berkeley alum","usedOn":"2026-12-10"},
-  {"id":"greek-berkeley-frat","category":"greek","pack":"lore","text":"Name a Berkeley frat","usedOn":"2026-12-10"},
-  {"id":"food-berkeley-food-spot","category":"food","pack":"eats","text":"Name a Berkeley food spot","usedOn":"2026-12-10"},
-  {"id":"location-berkeley-library","category":"location","pack":"hills","text":"Name a Berkeley library","usedOn":"2026-12-10"},
-  {"id":"bayarea-city-near-berkeley","category":"bayarea","pack":"hills","text":"Name a city near Berkeley","usedOn":"2026-12-10"}
-]
+[]

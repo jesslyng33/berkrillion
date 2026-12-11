@@ -1,0 +1,195 @@
+{
+ "removedOn": "2026-12-10",
+ "reason": "merged into greek-berkeley-professional-stem-frat-or-honor-society",
+ "answers": [
+  {
+   "name": "Order of the Golden Bear",
+   "tier": "Schooler",
+   "source": "https://oac.cdlib.org/view?docId=hb4v19n9zb&doc.view=content&chunk.id=div00511&toc.depth=1&anchor.id=0",
+   "signals": {
+    "mentions": 80
+   },
+   "aliases": [
+    "golden bear",
+    "golden bear honor society",
+    "order of golden bear",
+    "ogb"
+   ]
+  },
+  {
+   "name": "Phi Beta Kappa",
+   "tier": "Plankton",
+   "source": "https://oac.cdlib.org/view?docId=hb4v19n9zb&doc.view=content&chunk.id=div00511&toc.depth=1&anchor.id=0",
+   "signals": {
+    "mentions": 1
+   },
+   "aliases": [
+    "pbk",
+    "phi beta kappa berkeley",
+    "alpha of california"
+   ]
+  },
+  {
+   "name": "Psi Chi",
+   "tier": "Rare",
+   "source": "https://localwiki.org/berkeley/Student_Organizations",
+   "signals": {
+    "mentions": 1
+   },
+   "aliases": [
+    "psi chi berkeley",
+    "psychology honor society",
+    "pc"
+   ]
+  },
+  {
+   "name": "Bioengineering Honor Society",
+   "tier": "Deep Cut",
+   "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "bioehs",
+    "bio e honor society",
+    "bioe honor society",
+    "bioengineering honor"
+   ]
+  },
+  {
+   "name": "Chi Epsilon",
+   "tier": "Rare",
+   "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "xe",
+    "chi epsilon berkeley",
+    "civil engineering honor society",
+    "ce"
+   ]
+  },
+  {
+   "name": "Eta Kappa Nu",
+   "tier": "Plankton",
+   "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "hkn",
+    "hkn berkeley",
+    "hkn eecs",
+    "ieee-eta kappa nu",
+    "ieee hkn",
+    "ekn"
+   ]
+  },
+  {
+   "name": "Golden Key International Honour Society",
+   "tier": "Schooler",
+   "source": "https://goldenkey.berkeley.edu/about/",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "golden key",
+    "golden key honor society",
+    "golden key berkeley",
+    "golden key international honour"
+   ]
+  },
+  {
+   "name": "Mortar Board",
+   "tier": "Rare",
+   "source": "https://localwiki.org/berkeley/Student_Organizations",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "mortarboard",
+    "mortar board berkeley"
+   ]
+  },
+  {
+   "name": "Phi Alpha Theta",
+   "tier": "Rare",
+   "source": "https://history.berkeley.edu/undergraduate/student-activities",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "pat",
+    "phi alpha theta chi chapter",
+    "history honor society"
+   ]
+  },
+  {
+   "name": "Pi Sigma Alpha",
+   "tier": "Rare",
+   "source": "https://localwiki.org/berkeley/Student_Organizations",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "psa",
+    "political science honor society",
+    "pi sigma alpha berkeley"
+   ]
+  },
+  {
+   "name": "Pi Tau Sigma",
+   "tier": "Rare",
+   "source": "https://pts.berkeley.edu/",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "pts",
+    "pts berkeley",
+    "pi tau sigma pi omega"
+   ]
+  },
+  {
+   "name": "Prytanean Women's Honor Society",
+   "tier": "Rare",
+   "source": "https://oac.cdlib.org/view?docId=hb4v19n9zb&doc.view=content&chunk.id=div00511&toc.depth=1&anchor.id=0",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "prytanean",
+    "prytanean honor society",
+    "pryt",
+    "prytanean womens honor"
+   ]
+  },
+  {
+   "name": "Tau Beta Pi",
+   "tier": "Plankton",
+   "source": "https://engineering.berkeley.edu/students/student-life/teams-and-organizations/",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "tbp",
+    "tau beta pi berkeley",
+    "tbp berkeley"
+   ]
+  },
+  {
+   "name": "Upsilon Pi Epsilon",
+   "tier": "Schooler",
+   "source": "https://eecs.berkeley.edu/people/students-2/organizations/",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "upe",
+    "upe berkeley",
+    "upsilon pi epsilon nu chapter"
+   ]
+  }
+ ]
+}

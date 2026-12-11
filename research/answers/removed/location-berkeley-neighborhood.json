@@ -1,0 +1,246 @@
+{
+ "removedOn": "2026-12-10",
+ "reason": "merged into location-berkeley-neighborhood-street-or-way-around (each prompt needs 50+ answers)",
+ "answers": [
+  {
+   "name": "Southside",
+   "tier": "Plankton",
+   "note": "OSM place=neighbourhood",
+   "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley",
+   "aliases": [
+    "south side",
+    "southside berkeley",
+    "telegraph",
+    "telegraph district"
+   ]
+  },
+  {
+   "name": "Northside",
+   "tier": "Plankton",
+   "note": "pv 1.5k/yr; OSM place=neighbourhood",
+   "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley",
+   "aliases": [
+    "north side",
+    "northside berkeley"
+   ]
+  },
+  {
+   "name": "Downtown Berkeley",
+   "tier": "Plankton",
+   "note": "OSM place=neighbourhood",
+   "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley",
+   "aliases": [
+    "downtown"
+   ]
+  },
+  {
+   "name": "North Berkeley",
+   "tier": "Plankton",
+   "note": "OSM place=neighbourhood",
+   "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+  },
+  {
+   "name": "Elmwood",
+   "tier": "Plankton",
+   "note": "OSM place=neighbourhood",
+   "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley",
+   "aliases": [
+    "elmwood district"
+   ]
+  },
+  {
+   "name": "Gourmet Ghetto",
+   "tier": "Too Clever",
+   "note": "renamed North Shattuck in 2018; the 'foodie' pick everyone knows",
+   "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley",
+   "aliases": [
+    "north shattuck",
+    "gourmet ghetto north shattuck"
+   ]
+  },
+  {
+   "name": "Fourth Street",
+   "tier": "Too Clever",
+   "note": "a shopping district inside Ocean View/West Berkeley; feels sneaky, commonly said",
+   "source": "https://www.fourthstreet.com/",
+   "aliases": [
+    "4th street",
+    "fourth street district"
+   ]
+  },
+  {
+   "name": "West Berkeley",
+   "tier": "Schooler",
+   "note": "OSM place=neighbourhood",
+   "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+  },
+  {
+   "name": "South Berkeley",
+   "tier": "Schooler",
+   "note": "OSM place=neighbourhood",
+   "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+  },
+  {
+   "name": "Berkeley Hills",
+   "tier": "Schooler",
+   "note": "OSM place=neighbourhood",
+   "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley",
+   "aliases": [
+    "the hills"
+   ]
+  },
+  {
+   "name": "Claremont",
+   "tier": "Schooler",
+   "note": "OSM place=neighbourhood; straddles Oakland",
+   "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley",
+   "aliases": [
+    "claremont district",
+    "claremont hills"
+   ]
+  },
+  {
+   "name": "Berkeley Marina",
+   "tier": "Schooler",
+   "note": "OSM place=neighbourhood",
+   "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley",
+   "aliases": [
+    "the marina"
+   ]
+  },
+  {
+   "name": "Solano Avenue",
+   "tier": "Schooler",
+   "note": "commercial strip on the Albany border; not an official neighborhood",
+   "source": "https://www.solanoavenueassn.org/",
+   "aliases": [
+    "solano"
+   ]
+  },
+  {
+   "name": "Thousand Oaks",
+   "tier": "Schooler",
+   "note": "OSM place=neighbourhood",
+   "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+  },
+  {
+   "name": "Panoramic Hill",
+   "tier": "Rare",
+   "note": "OSM place=neighbourhood",
+   "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+  },
+  {
+   "name": "Holy Hill",
+   "tier": "Rare",
+   "note": "GTU seminary area north of campus",
+   "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+  },
+  {
+   "name": "Westbrae",
+   "tier": "Rare",
+   "note": "OSM place=neighbourhood",
+   "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+  },
+  {
+   "name": "Northbrae",
+   "tier": "Rare",
+   "note": "OSM place=neighbourhood",
+   "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+  },
+  {
+   "name": "Central Berkeley",
+   "tier": "Rare",
+   "note": "OSM place=neighbourhood",
+   "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley",
+   "aliases": [
+    "the flats",
+    "berkeley flats"
+   ]
+  },
+  {
+   "name": "Lorin District",
+   "tier": "Rare",
+   "note": "OSM place=neighbourhood (Adeline/Alcatraz)",
+   "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley",
+   "aliases": [
+    "lorin",
+    "lorin station"
+   ]
+  },
+  {
+   "name": "LeConte",
+   "tier": "Rare",
+   "note": "OSM place=neighbourhood",
+   "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley",
+   "aliases": [
+    "le conte",
+    "leconte district"
+   ]
+  },
+  {
+   "name": "La Loma Park",
+   "tier": "Rare",
+   "note": "OSM place=neighbourhood",
+   "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley",
+   "aliases": [
+    "nut hill",
+    "la loma"
+   ]
+  },
+  {
+   "name": "Cragmont",
+   "tier": "Deep Cut",
+   "note": "OSM place=neighbourhood",
+   "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+  },
+  {
+   "name": "Poets Corner",
+   "tier": "Deep Cut",
+   "note": "OSM place=neighbourhood; streets named for poets",
+   "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley",
+   "aliases": [
+    "poet's corner",
+    "suds"
+   ]
+  },
+  {
+   "name": "Harmon Tract",
+   "tier": "Deep Cut",
+   "note": "OSM place=neighbourhood",
+   "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley",
+   "aliases": [
+    "harmon"
+   ]
+  },
+  {
+   "name": "San Pablo Park",
+   "tier": "Deep Cut",
+   "note": "OSM place=neighbourhood (South Berkeley)",
+   "source": "https://www.openstreetmap.org/search?query=San%20Pablo%20Park%2C%20Berkeley%2C%20California"
+  },
+  {
+   "name": "Southampton",
+   "tier": "Deep Cut",
+   "note": "hills area above Arlington Ave",
+   "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley"
+  },
+  {
+   "name": "Halcyon",
+   "tier": "Deep Cut",
+   "note": "South Berkeley pocket near Ashby BART / Halcyon Commons",
+   "source": "https://www.openstreetmap.org/search?query=Halcyon%20Commons%2C%20Berkeley%2C%20California",
+   "aliases": [
+    "halcyon district"
+   ]
+  },
+  {
+   "name": "Ocean View",
+   "tier": "One in a Krillion",
+   "note": "OSM place=neighbourhood; the 1850s settlement that became Berkeley",
+   "source": "https://en.wikipedia.org/wiki/List_of_neighborhoods_in_Berkeley",
+   "aliases": [
+    "oceanview"
+   ]
+  }
+ ]
+}

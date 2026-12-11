@@ -1,0 +1,198 @@
+{
+ "removedOn": "2026-12-10",
+ "reason": "merged into academic-berkeley-college-or-research-lab (each prompt needs 50+ answers)",
+ "answers": [
+  {
+   "name": "College of Letters and Science",
+   "tier": "Plankton",
+   "note": "largest college; pv 5.4k/yr, 3 sitelinks",
+   "source": "https://www.berkeley.edu/academics/schools-colleges/",
+   "aliases": [
+    "l&s",
+    "l and s",
+    "letters and science",
+    "letters & science",
+    "cls"
+   ]
+  },
+  {
+   "name": "College of Engineering",
+   "tier": "Plankton",
+   "note": "pv 8.7k/yr",
+   "source": "https://www.berkeley.edu/academics/schools-colleges/",
+   "aliases": [
+    "coe",
+    "engineering",
+    "berkeley engineering"
+   ]
+  },
+  {
+   "name": "Haas School of Business",
+   "tier": "Plankton",
+   "note": "pv 49.7k/yr (top signal), 7 sitelinks",
+   "source": "https://www.berkeley.edu/academics/schools-colleges/",
+   "aliases": [
+    "haas",
+    "haas business school",
+    "berkeley haas",
+    "business school",
+    "haas school"
+   ]
+  },
+  {
+   "name": "College of Computing, Data Science, and Society",
+   "tier": "Schooler",
+   "note": "newest college (2023); 1 sitelink; very visible to undergrads",
+   "source": "https://www.berkeley.edu/academics/schools-colleges/",
+   "aliases": [
+    "cdss",
+    "data science college",
+    "college of computing"
+   ]
+  },
+  {
+   "name": "College of Chemistry",
+   "tier": "Schooler",
+   "note": "pv 4.3k/yr",
+   "source": "https://www.berkeley.edu/academics/schools-colleges/",
+   "aliases": [
+    "coc",
+    "chemistry",
+    "college of chem"
+   ]
+  },
+  {
+   "name": "Berkeley Law",
+   "tier": "Schooler",
+   "note": "9 sitelinks (most of any college) but grad-only; Boalt name dropped 2020",
+   "source": "https://www.berkeley.edu/academics/schools-colleges/",
+   "aliases": [
+    "law school",
+    "school of law",
+    "boalt",
+    "boalt hall",
+    "berkeley law school"
+   ]
+  },
+  {
+   "name": "College of Environmental Design",
+   "tier": "Schooler",
+   "note": "pv 4.0k/yr",
+   "source": "https://www.berkeley.edu/academics/schools-colleges/",
+   "aliases": [
+    "ced",
+    "environmental design",
+    "wurster"
+   ]
+  },
+  {
+   "name": "Rausser College of Natural Resources",
+   "tier": "Schooler",
+   "note": "renamed 2020; 0 sitelinks under new name",
+   "source": "https://www.berkeley.edu/academics/schools-colleges/",
+   "aliases": [
+    "rausser",
+    "cnr",
+    "college of natural resources",
+    "rausser college"
+   ]
+  },
+  {
+   "name": "School of Public Health",
+   "tier": "Rare",
+   "note": "2 sitelinks",
+   "source": "https://www.berkeley.edu/academics/schools-colleges/",
+   "aliases": [
+    "public health",
+    "sph",
+    "berkeley public health"
+   ]
+  },
+  {
+   "name": "Goldman School of Public Policy",
+   "tier": "Rare",
+   "note": "1 sitelink; grad school",
+   "source": "https://www.berkeley.edu/academics/schools-colleges/",
+   "aliases": [
+    "goldman",
+    "gspp",
+    "goldman school",
+    "public policy school"
+   ]
+  },
+  {
+   "name": "Graduate School of Journalism",
+   "tier": "Rare",
+   "note": "1 sitelink",
+   "source": "https://www.berkeley.edu/academics/schools-colleges/",
+   "aliases": [
+    "j-school",
+    "journalism school",
+    "berkeley journalism",
+    "school of journalism"
+   ]
+  },
+  {
+   "name": "School of Information",
+   "tier": "Rare",
+   "note": "1 sitelink; known for MIDS",
+   "source": "https://www.berkeley.edu/academics/schools-colleges/",
+   "aliases": [
+    "i school",
+    "ischool",
+    "i-school",
+    "school of info",
+    "mids",
+    "information school"
+   ]
+  },
+  {
+   "name": "Berkeley School of Education",
+   "tier": "Deep Cut",
+   "note": "renamed from GSE 2019; 0 sitelinks",
+   "source": "https://www.berkeley.edu/academics/schools-colleges/",
+   "aliases": [
+    "school of education",
+    "gse",
+    "graduate school of education",
+    "bse",
+    "education school"
+   ]
+  },
+  {
+   "name": "School of Social Welfare",
+   "tier": "Deep Cut",
+   "note": "2 sitelinks; grad-heavy",
+   "source": "https://www.berkeley.edu/academics/schools-colleges/",
+   "aliases": [
+    "social welfare",
+    "berkeley social welfare",
+    "msw"
+   ]
+  },
+  {
+   "name": "Herbert Wertheim School of Optometry & Vision Science",
+   "tier": "Deep Cut",
+   "note": "2 sitelinks; renamed 2020",
+   "source": "https://www.berkeley.edu/academics/schools-colleges/",
+   "aliases": [
+    "optometry",
+    "school of optometry",
+    "wertheim",
+    "berkeley optometry",
+    "optometry school",
+    "vision science"
+   ]
+  },
+  {
+   "name": "Berkeley City College",
+   "tier": "Too Clever",
+   "note": "loophole: a real college in Berkeley but not part of UC Berkeley; the 'gotcha' answer",
+   "source": "https://www.berkeleycitycollege.edu/",
+   "aliases": [
+    "bcc",
+    "berkeley city"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,340 @@
+{
+ "removedOn": "2026-12-10",
+ "reason": "merged into people-berkeley-creator-or-well-known-student (each prompt needs 50+ answers)",
+ "answers": [
+  {
+   "name": "The Daily Californian",
+   "tier": "Plankton",
+   "note": "Independent student newspaper of UC Berkeley, independent since 1971.",
+   "source": "https://en.wikipedia.org/wiki/The_Daily_Californian",
+   "signals": {
+    "mentions": 360,
+    "pageviews": 4015
+   },
+   "aliases": [
+    "daily cal",
+    "the daily cal",
+    "dailycal"
+   ]
+  },
+  {
+   "name": "DougDoug",
+   "tier": "Plankton",
+   "note": "Twitch/YouTube streamer (~3.15M YT, 1.2M Twitch). Cal CS BA.",
+   "source": "https://en.wikipedia.org/wiki/DougDoug",
+   "signals": {
+    "mentions": 0,
+    "pageviews": 95265
+   },
+   "aliases": [
+    "doug doug",
+    "doug wreden",
+    "douglas wreden",
+    "Doug Doug",
+    "Doug Wreden",
+    "Douglas Scott Wreden",
+    "Douglas Wreden"
+   ]
+  },
+  {
+   "name": "Andrew Huberman",
+   "tier": "Too Clever",
+   "note": "Huberman Lab podcast. MA in psychology from Berkeley (2000). The 'actually he went to Cal' flex.",
+   "source": "https://en.wikipedia.org/wiki/Andrew_Huberman",
+   "aliases": [
+    "huberman",
+    "huberman lab"
+   ]
+  },
+  {
+   "name": "Hannah Hart",
+   "tier": "Schooler",
+   "note": "YouTube 'My Drunk Kitchen' / Harto (~2.15M subs). Cal BA 2009.",
+   "source": "https://en.wikipedia.org/wiki/Hannah_Hart",
+   "signals": {
+    "mentions": 1,
+    "pageviews": 57305
+   },
+   "aliases": [
+    "harto",
+    "my drunk kitchen",
+    "Harto",
+    "Hannah Maud Hart"
+   ]
+  },
+  {
+   "name": "Robert Reich",
+   "tier": "Schooler",
+   "note": "Goldman School professor emeritus. Substack with 1M+ subscribers, YouTube ~1.4M.",
+   "source": "https://en.wikipedia.org/wiki/Robert_Reich",
+   "signals": {
+    "mentions": 16,
+    "pageviews": 476690
+   },
+   "aliases": [
+    "reich",
+    "inequality media"
+   ]
+  },
+  {
+   "name": "The Daily Clog",
+   "tier": "Schooler",
+   "note": "The Daily Cal's student-life blog, launched 2006.",
+   "source": "https://en.wikipedia.org/wiki/The_Daily_Californian"
+  },
+  {
+   "name": "KALX",
+   "tier": "Schooler",
+   "note": "Student/community radio on 90.7 FM, licensed to the university.",
+   "source": "https://en.wikipedia.org/wiki/KALX",
+   "signals": {
+    "mentions": 7,
+    "pageviews": 2920
+   },
+   "aliases": [
+    "kalx 90.7",
+    "kalx radio",
+    "90.7 kalx"
+   ]
+  },
+  {
+   "name": "Samin Nosrat",
+   "tier": "Rare",
+   "note": "Cal English alum. Netflix's Salt Fat Acid Heat and the Home Cooking podcast.",
+   "source": "https://en.wikipedia.org/wiki/Samin_Nosrat",
+   "signals": {
+    "mentions": 1,
+    "pageviews": 54385
+   },
+   "aliases": [
+    "salt fat acid heat",
+    "samin"
+   ]
+  },
+  {
+   "name": "Berkeley Political Review",
+   "tier": "Rare",
+   "note": "Student political magazine.",
+   "source": "https://berkeleypoliticalreview.org/",
+   "signals": {
+    "mentions": 2,
+    "pageviews": 0
+   },
+   "aliases": [
+    "bpr"
+   ]
+  },
+  {
+   "name": "The Berkeley Forum",
+   "tier": "Rare",
+   "note": "Student-run speaker series that livestreams its talks.",
+   "source": "https://berkeleyforum.org/",
+   "signals": {
+    "mentions": 7,
+    "pageviews": 0
+   }
+  },
+  {
+   "name": "ZDoggMD",
+   "tier": "Rare",
+   "note": "Doctor-comedian YouTuber (~481K). Cal BS 1994.",
+   "source": "https://en.wikipedia.org/wiki/ZDoggMD",
+   "signals": {
+    "mentions": 0,
+    "pageviews": 7665
+   },
+   "aliases": [
+    "zdogg",
+    "zubin damania",
+    "Zubin Damania"
+   ]
+  },
+  {
+   "name": "Aimee La Joie",
+   "tier": "Deep Cut",
+   "note": "Actress and TikToker (~122K). Cal 2012.",
+   "source": "https://en.wikipedia.org/wiki/Aimee_La_Joie",
+   "signals": {
+    "mentions": 0,
+    "pageviews": 2190
+   },
+   "aliases": [
+    "aimee lajoie"
+   ]
+  },
+  {
+   "name": "Angelica Song",
+   "tier": "Deep Cut",
+   "note": "Berkeley student TikToker, ~100K followers (2020).",
+   "source": "https://www.collegemagazine.com/?p=118649",
+   "signals": {
+    "mentions": 0,
+    "pageviews": 0
+   }
+  },
+  {
+   "name": "The Heuristic Squelch",
+   "tier": "One in a Krillion",
+   "note": "Cal's student humor magazine, hosted by the OCF. Fun, deep insider pick.",
+   "source": "https://www.squelched.com/",
+   "signals": {
+    "mentions": 0,
+    "pageviews": 0
+   },
+   "aliases": [
+    "squelch",
+    "the squelch"
+   ]
+  },
+  {
+   "name": "DJ Vlad",
+   "tier": "Schooler",
+   "source": "https://en.wikipedia.org/wiki/DJ_Vlad",
+   "signals": {
+    "mentions": 0,
+    "pageviews": 175565
+   },
+   "aliases": [
+    "Vlad Lyubovny",
+    "Vladimir Lyubovny"
+   ]
+  },
+  {
+   "name": "Peter Schiff",
+   "tier": "Schooler",
+   "source": "https://en.wikipedia.org/wiki/Peter_Schiff",
+   "signals": {
+    "mentions": 0,
+    "pageviews": 89060
+   },
+   "aliases": [
+    "Peter David Schiff"
+   ]
+  },
+  {
+   "name": "Michael Huang",
+   "tier": "Schooler",
+   "source": "https://en.wikipedia.org/wiki/Michael_Huang_(animator)",
+   "signals": {
+    "mentions": 0,
+    "pageviews": 72270
+   },
+   "aliases": [
+    "Fotoshop",
+    "fernozzle",
+    "Fuchsiania",
+    "jacknjellify",
+    "Kpop Andy",
+    "Michæl H",
+    "Michael Y. Huang",
+    "notverlis",
+    "ozgq",
+    "sippie jepper",
+    "Zack Bone Productions",
+    "YOYLE CAKE",
+    "Art of Clapping",
+    "Oddcard",
+    "Tob Warder",
+    "Objextioso",
+    "Shrill Otta"
+   ]
+  },
+  {
+   "name": "Steve Gibson",
+   "tier": "Schooler",
+   "source": "https://en.wikipedia.org/wiki/Steve_Gibson_(computer_programmer)",
+   "signals": {
+    "mentions": 1,
+    "pageviews": 9490
+   },
+   "aliases": [
+    "Steven M. Gibson",
+    "Steven Maury ″Tiberius″ Gibson",
+    "Steven Maury Gibson"
+   ]
+  },
+  {
+   "name": "Amir Blumenfeld",
+   "tier": "Schooler",
+   "source": "https://en.wikipedia.org/wiki/Amir_Blumenfeld",
+   "signals": {
+    "mentions": 0,
+    "pageviews": 59495
+   },
+   "aliases": [
+    "Andy Bloom",
+    "Amir Shmuel Blumenfeld"
+   ]
+  },
+  {
+   "name": "John C. Dvorak",
+   "tier": "Rare",
+   "source": "https://en.wikipedia.org/wiki/John_C._Dvorak",
+   "signals": {
+    "mentions": 0,
+    "pageviews": 36135
+   },
+   "aliases": [
+    "John Charles Dvorak"
+   ]
+  },
+  {
+   "name": "Melissa Ong",
+   "tier": "Rare",
+   "source": "https://en.wikipedia.org/wiki/Melissa_Ong",
+   "signals": {
+    "mentions": 1,
+    "pageviews": 3650
+   },
+   "aliases": [
+    "chunkysdead",
+    "Mother Hen"
+   ]
+  },
+  {
+   "name": "Laci Green",
+   "tier": "Rare",
+   "source": "https://en.wikipedia.org/wiki/Laci_Green",
+   "signals": {
+    "mentions": 0,
+    "pageviews": 24455
+   }
+  },
+  {
+   "name": "Marié Digby",
+   "tier": "Rare",
+   "source": "https://en.wikipedia.org/wiki/Mari%C3%A9_Digby",
+   "signals": {
+    "mentions": 0,
+    "pageviews": 8395
+   }
+  },
+  {
+   "name": "Amy Westervelt",
+   "tier": "Rare",
+   "source": "https://en.wikipedia.org/wiki/Amy_Westervelt",
+   "signals": {
+    "mentions": 0,
+    "pageviews": 2920
+   }
+  },
+  {
+   "name": "Jason Snell",
+   "tier": "Deep Cut",
+   "source": "https://en.wikipedia.org/wiki/Jason_Snell_(writer)",
+   "signals": {
+    "mentions": 0,
+    "pageviews": 2555
+   }
+  },
+  {
+   "name": "Artie Vierkant",
+   "tier": "Deep Cut",
+   "source": "https://en.wikipedia.org/wiki/Artie_Vierkant",
+   "signals": {
+    "mentions": 0,
+    "pageviews": 1825
+   }
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "removedOn": "2026-12-10",
+ "reason": "merged into academic-free-thing-discount-or-deal (each prompt needs 50+ answers)",
+ "answers": [
+  {
+   "name": "Cal Performances student tickets",
+   "tier": "Plankton",
+   "note": "50% off single tickets; $10 Golden Bear Circle seats",
+   "source": "https://calperformances.org/tickets/discounts/",
+   "aliases": [
+    "cal performances",
+    "golden bear circle",
+    "zellerbach tickets"
+   ]
+  },
+  {
+   "name": "Spotify Premium Student",
+   "tier": "Plankton",
+   "note": "national .edu deal, valid for Cal students",
+   "source": "https://www.spotify.com/us/student/",
+   "aliases": [
+    "spotify",
+    "spotify student",
+    "spotify premium"
+   ]
+  },
+  {
+   "name": "Amazon Prime Student",
+   "tier": "Plankton",
+   "note": "national .edu deal",
+   "source": "https://www.amazon.com/amazonprime?planOptimizationId=WLPStudentMonthlyEligiblePlans",
+   "aliases": [
+    "prime student",
+    "amazon prime",
+    "amazon student"
+   ]
+  },
+  {
+   "name": "Cal football/basketball student tickets",
+   "tier": "Plankton",
+   "note": "discounted student pricing",
+   "source": "https://calbears.com/sports/2018/5/23/tickets-student-tickets.aspx",
+   "aliases": [
+    "student tickets",
+    "football tickets",
+    "bears pass",
+    "student sports pass",
+    "cal athletics tickets",
+    "basketball tickets",
+    "cal football tickets"
+   ]
+  },
+  {
+   "name": "Apple Education Pricing",
+   "tier": "Schooler",
+   "note": "national .edu deal",
+   "source": "https://www.apple.com/us-edu/store",
+   "aliases": [
+    "apple student discount",
+    "apple education",
+    "apple",
+    "macbook discount"
+   ]
+  },
+  {
+   "name": "Bay Wheels student membership",
+   "tier": "Schooler",
+   "note": "$140/yr discounted student membership",
+   "source": "https://pt.berkeley.edu/active-transport/baywheels-berkeley",
+   "aliases": [
+    "bay wheels",
+    "baywheels",
+    "bike share",
+    "lyft bike"
+   ]
+  },
+  {
+   "name": "Cal Performances Student Rush",
+   "tier": "Rare",
+   "note": "$15 cash tickets an hour before select shows",
+   "source": "https://calperformances.org/tickets/ucb-students/",
+   "aliases": [
+    "student rush",
+    "rush tickets",
+    "$15 rush"
+   ]
+  },
+  {
+   "name": "Cal Performances Flex Pass",
+   "tier": "Rare",
+   "note": "student multi-show pass",
+   "source": "https://calperformances.org/tickets/ucb-students/",
+   "aliases": [
+    "flex pass",
+    "student flex pass"
+   ]
+  },
+  {
+   "name": "Hulu (Spotify Student bundle)",
+   "tier": "Rare",
+   "note": "bundled with Spotify Student",
+   "source": "https://www.spotify.com/us/student/",
+   "aliases": [
+    "hulu",
+    "hulu student"
+   ]
+  },
+  {
+   "name": "YouTube Premium Student",
+   "tier": "Rare",
+   "note": "national .edu deal",
+   "source": "https://www.youtube.com/premium/student",
+   "aliases": [
+    "youtube premium",
+    "youtube student"
+   ]
+  },
+  {
+   "name": "GitHub Student Developer Pack",
+   "tier": "Rare",
+   "note": "national .edu deal; CS-student favorite",
+   "source": "https://education.github.com/pack",
+   "aliases": [
+    "github student pack",
+    "github pack",
+    "github copilot free",
+    "github student"
+   ]
+  },
+  {
+   "name": "Notion Education plan",
+   "tier": "Rare",
+   "note": "national .edu deal",
+   "source": "https://www.notion.com/product/notion-for-education",
+   "aliases": [
+    "notion",
+    "notion student"
+   ]
+  },
+  {
+   "name": "Lawrence Hall of Science",
+   "tier": "Deep Cut",
+   "note": "UC Berkeley affiliate discount; verify current amount",
+   "source": "https://www.lawrencehallofscience.org/",
+   "aliases": [
+    "lhs",
+    "lawrence hall"
+   ]
+  },
+  {
+   "name": "Berkeley Rep student rush / under-30 tickets",
+   "tier": "Deep Cut",
+   "note": "student/under-30 discount; page fetch failed, unverified this round",
+   "source": "https://www.berkeleyrep.org/",
+   "aliases": [
+    "berkeley rep",
+    "berkeley repertory",
+    "berkeley rep rush"
+   ]
+  },
+  {
+   "name": "SF Symphony student tickets",
+   "tier": "Deep Cut",
+   "note": "student rush; unverified this round",
+   "source": "https://www.sfsymphony.org/",
+   "aliases": [
+    "sf symphony",
+    "san francisco symphony"
+   ]
+  }
+ ]
+}

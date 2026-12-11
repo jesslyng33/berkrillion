@@ -1,0 +1,574 @@
+{
+ "removedOn": "2026-12-10",
+ "reason": "merged into food-berkeley-bar-or-late-night-spot (each prompt needs 50+ answers)",
+ "answers": [
+  {
+   "name": "Top Dog",
+   "tier": "Plankton",
+   "note": "Durant Ave original; new downtown outpost inside The BreakRoom (2026); Center St closed 2024",
+   "source": "https://richmondside.org/2026/10/13/top-dog-cere-buenos-aires-world-hoagies-delage-upstairs-open/",
+   "signals": {
+    "mentions": 20,
+    "osm": 0
+   },
+   "aliases": [
+    "topdog",
+    "top dog berkeley",
+    "top dog hot dogs"
+   ]
+  },
+  {
+   "name": "King Pin Donuts",
+   "tier": "Plankton",
+   "note": "2521 Durant Ave; open ~7am-2/3am",
+   "source": "https://bartable.bart.gov/node/107906",
+   "signals": {
+    "mentions": 1,
+    "osm": 12
+   },
+   "aliases": [
+    "kingpin",
+    "kingpin donuts",
+    "king pin",
+    "king pin donut",
+    "kingpin donut"
+   ]
+  },
+  {
+   "name": "Artichoke Basille's Pizza",
+   "tier": "Plankton",
+   "note": "2590 Durant Ave; giant slices, open late",
+   "source": "https://order.online/store/-991957/",
+   "signals": {
+    "mentions": 2,
+    "osm": 0
+   },
+   "aliases": [
+    "artichoke",
+    "artichoke pizza",
+    "artichoke basilles",
+    "artichoke basille's"
+   ]
+  },
+  {
+   "name": "Insomnia Cookies",
+   "tier": "Too Clever",
+   "note": "2580 Bancroft; open to 1-3am",
+   "source": "https://reviews.birdeye.com/insomnia-cookies-173504820026095",
+   "signals": {
+    "mentions": 2,
+    "osm": 0
+   },
+   "aliases": [
+    "insomnia",
+    "insomnia cookie"
+   ]
+  },
+  {
+   "name": "Blondie's Pizza",
+   "tier": "Schooler",
+   "note": "2340 Telegraph; listed open to 1am (3am Fri/Sat)",
+   "source": "https://joinpearl.co/restaurants/berkeley/blondie-s-pizza",
+   "signals": {
+    "mentions": 6,
+    "osm": 0
+   },
+   "aliases": [
+    "blondies",
+    "blondie's"
+   ]
+  },
+  {
+   "name": "Tacos Sinaloa",
+   "tier": "Schooler",
+   "note": "2384 Telegraph; open to midnight most nights",
+   "source": "https://www.berkeleyside.org/2026/09/02/where-to-eat-if-you-are-new-to-berkeley",
+   "signals": {
+    "mentions": 6,
+    "osm": 0
+   },
+   "aliases": [
+    "sinaloa",
+    "taqueria sinaloa",
+    "tacos sinaloa berkeley"
+   ]
+  },
+  {
+   "name": "Boba Ninja",
+   "tier": "Schooler",
+   "note": "2519B Durant; wings + boba, open to ~1am",
+   "source": "https://www.yelp.com/biz/boba-ninja-berkeley",
+   "signals": {
+    "mentions": 3,
+    "osm": 0
+   },
+   "aliases": [
+    "boba ninja berkeley"
+   ]
+  },
+  {
+   "name": "Gypsy's Trattoria Italiana",
+   "tier": "Schooler",
+   "note": "2519 Durant; cheap pasta, listed open to midnight. Some listings conflicting; re-verify periodically",
+   "source": "https://visitberkeley.com/directory/gypsys-trattoria-italiano",
+   "signals": {
+    "mentions": 4,
+    "osm": 0
+   },
+   "aliases": [
+    "gypsys",
+    "gypsy's",
+    "gypsy's trattoria",
+    "gypsies"
+   ]
+  },
+  {
+   "name": "Campus Burgers",
+   "tier": "Rare",
+   "note": "Telegraph; Yelp lists open to 2am",
+   "source": "https://www.yelp.com/search?find_desc=Restaurants+Open+Late&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704",
+   "signals": {
+    "mentions": 2,
+    "osm": 0
+   },
+   "aliases": [
+    "campus burger"
+   ]
+  },
+  {
+   "name": "Smokehouse",
+   "tier": "Rare",
+   "note": "3115 Telegraph at Woolsey; open to midnight Fri/Sat",
+   "source": "https://www.kqed.org/arts/13985780/smokehouse-berkeley-late-night-burgers-hot-dogs-shakes",
+   "signals": {
+    "mentions": 0,
+    "osm": 13
+   },
+   "aliases": [
+    "smokehouse berkeley"
+   ]
+  },
+  {
+   "name": "Little Gem Belgian Waffles",
+   "tier": "Rare",
+   "note": "Telegraph outdoor waffle window; listed open to midnight",
+   "source": "https://www.tripadvisor.com/Restaurants-g32066-zfd9899-Berkeley_California-Ice_Cream.html",
+   "signals": {
+    "mentions": 9,
+    "osm": 10
+   },
+   "aliases": [
+    "little gem",
+    "little gem waffles"
+   ]
+  },
+  {
+   "name": "IB's Hoagies",
+   "tier": "Rare",
+   "note": "Telegraph hoagies; Yelp lists open to midnight; unconfirmed: not in OSM — possibly closed",
+   "source": "https://www.yelp.com/search?find_desc=Restaurants+Open+Late&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704",
+   "aliases": [
+    "ibs",
+    "ib's"
+   ]
+  },
+  {
+   "name": "KoStop",
+   "tier": "Rare",
+   "note": "Korean fast food; Yelp lists open to midnight",
+   "source": "https://www.yelp.com/search?find_desc=Restaurants+Open+Late&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704",
+   "signals": {
+    "mentions": 0,
+    "osm": 0
+   },
+   "aliases": [
+    "ko stop",
+    "kostop berkeley"
+   ]
+  },
+  {
+   "name": "Almare Gelato Italiano",
+   "tier": "Deep Cut",
+   "note": "Downtown; open to 11pm",
+   "source": "https://www.yelp.com/search?cflt=desserts&find_loc=Downtown+Berkeley%2C+Berkeley%2C+CA+94704",
+   "signals": {
+    "mentions": 0,
+    "osm": 11
+   },
+   "aliases": [
+    "almare",
+    "almare gelato",
+    "Almare"
+   ]
+  },
+  {
+   "name": "Yogurt Park",
+   "tier": "Deep Cut",
+   "note": "2433 Durant; open until ~11-11:30pm",
+   "source": "https://www.mapquest.com/us/california/yogurt-park-11931455",
+   "signals": {
+    "mentions": 15,
+    "osm": 13
+   },
+   "aliases": [
+    "yogurt park berkeley",
+    "yogurtpark"
+   ]
+  },
+  {
+   "name": "Sweetheart Cafe",
+   "tier": "Schooler",
+   "note": "2523 Durant Avenue; OSM hours to 2–3am; osm 14 tags",
+   "source": "https://www.openstreetmap.org/node/2688829746",
+   "aliases": [
+    "sweetheart"
+   ]
+  },
+  {
+   "name": "Sharetea",
+   "tier": "Rare",
+   "note": "2328 Telegraph Avenue; OSM hours to 1am (term); osm 12 tags",
+   "source": "https://www.openstreetmap.org/node/8023118913",
+   "signals": {
+    "mentions": 5,
+    "osm": 12
+   },
+   "aliases": [
+    "share tea"
+   ]
+  },
+  {
+   "name": "Thai Basil",
+   "tier": "Rare",
+   "note": "2519F Durant Avenue; OSM hours to 1–2am Fri/Sat; osm 10 tags",
+   "source": "https://www.openstreetmap.org/node/4218253001",
+   "signals": {
+    "mentions": 2,
+    "osm": 10
+   }
+  },
+  {
+   "name": "Bunz",
+   "tier": "Rare",
+   "note": "2518 Durant Avenue; OSM hours 5:30pm–2:30am; osm 11 tags",
+   "source": "https://www.openstreetmap.org/node/3430431123",
+   "signals": {
+    "mentions": 0,
+    "osm": 11
+   },
+   "aliases": [
+    "bunz burgers"
+   ]
+  },
+  {
+   "name": "Nation's Giant Hamburgers",
+   "tier": "Rare",
+   "note": "1800 University Avenue; OSM hours to 12:30/1:30am; osm 16 tags",
+   "source": "https://www.openstreetmap.org/node/288991105",
+   "signals": {
+    "mentions": 0,
+    "osm": 16
+   },
+   "aliases": [
+    "nations",
+    "nation's",
+    "nations giant burgers"
+   ]
+  },
+  {
+   "name": "Eureka!",
+   "tier": "Deep Cut",
+   "note": "2068 Center Street; OSM hours to midnight/1am; osm 12 tags",
+   "source": "https://www.openstreetmap.org/way/264221297",
+   "signals": {
+    "mentions": 0,
+    "osm": 12
+   }
+  },
+  {
+   "name": "University Taqueria",
+   "tier": "Deep Cut",
+   "note": "2021 University Avenue; OSM hours to midnight; osm 16 tags",
+   "source": "https://www.openstreetmap.org/node/2437969084",
+   "signals": {
+    "mentions": 0,
+    "osm": 16
+   }
+  },
+  {
+   "name": "Gold Bean Cafe",
+   "tier": "Deep Cut",
+   "note": "2503 Hearst Avenue; OSM hours 5pm–midnight; osm 10 tags",
+   "source": "https://www.openstreetmap.org/node/8316933705",
+   "signals": {
+    "mentions": 6,
+    "osm": 10
+   },
+   "aliases": [
+    "gold bean"
+   ]
+  },
+  {
+   "name": "Heyma Yemeni Coffee",
+   "tier": "Deep Cut",
+   "note": "1122 University Avenue; OSM hours to midnight Fri/Sat; osm 10 tags",
+   "source": "https://www.openstreetmap.org/node/10555191279",
+   "signals": {
+    "mentions": 5,
+    "osm": 10
+   },
+   "aliases": [
+    "heyma"
+   ]
+  },
+  {
+   "name": "McDonald's",
+   "tier": "Too Clever",
+   "note": "1198 San Pablo Avenue; San Pablo location 24/7 per OSM; osm 18 tags",
+   "source": "https://www.openstreetmap.org/node/4390546116",
+   "signals": {
+    "mentions": 30,
+    "osm": 26
+   },
+   "aliases": [
+    "mcd",
+    "mickey ds"
+   ]
+  },
+  {
+   "name": "Jupiter",
+   "tier": "Plankton",
+   "source": "https://www.openstreetmap.org/node/3191146332",
+   "signals": {
+    "mentions": 47,
+    "osm": 19
+   }
+  },
+  {
+   "name": "Victory Point Cafe",
+   "tier": "Plankton",
+   "source": "https://www.openstreetmap.org/node/3781113864",
+   "signals": {
+    "mentions": 12,
+    "osm": 14
+   },
+   "aliases": [
+    "victory point"
+   ]
+  },
+  {
+   "name": "La Marcha",
+   "tier": "Plankton",
+   "source": "https://www.openstreetmap.org/node/8181411077",
+   "signals": {
+    "mentions": 7,
+    "osm": 14
+   }
+  },
+  {
+   "name": "Roses on Adeline",
+   "tier": "Plankton",
+   "source": "https://www.openstreetmap.org/node/12110803269",
+   "signals": {
+    "mentions": 6,
+    "osm": 17
+   }
+  },
+  {
+   "name": "Taco Bell",
+   "tier": "Schooler",
+   "source": "https://www.tacobell.com/food/late-night",
+   "signals": {
+    "mentions": 15,
+    "osm": 0
+   }
+  },
+  {
+   "name": "Mount Everest",
+   "tier": "Schooler",
+   "source": "https://www.openstreetmap.org/node/7926192173",
+   "signals": {
+    "mentions": 2,
+    "osm": 26
+   }
+  },
+  {
+   "name": "Ippuku",
+   "tier": "Schooler",
+   "source": "https://www.openstreetmap.org/node/1419609091",
+   "signals": {
+    "mentions": 2,
+    "osm": 14
+   }
+  },
+  {
+   "name": "In-N-Out Burger",
+   "tier": "Schooler",
+   "source": "https://www.in-n-out.com/locations",
+   "signals": {
+    "mentions": 4,
+    "osm": 0
+   },
+   "aliases": [
+    "in n out",
+    "innout"
+   ]
+  },
+  {
+   "name": "Domino's",
+   "tier": "Schooler",
+   "source": "https://www.openstreetmap.org/node/11845776353",
+   "signals": {
+    "mentions": 1,
+    "osm": 20
+   }
+  },
+  {
+   "name": "Jack in the Box",
+   "tier": "Schooler",
+   "source": "https://www.openstreetmap.org/node/1519114319",
+   "signals": {
+    "mentions": 1,
+    "osm": 19
+   }
+  },
+  {
+   "name": "Afghan Burrito",
+   "tier": "Schooler",
+   "source": "https://www.openstreetmap.org/node/2131580967",
+   "signals": {
+    "mentions": 1,
+    "osm": 18
+   }
+  },
+  {
+   "name": "Roast & Toast Cafe",
+   "tier": "Rare",
+   "source": "https://www.openstreetmap.org/node/2281414596",
+   "signals": {
+    "mentions": 2,
+    "osm": 12
+   }
+  },
+  {
+   "name": "Kiraku",
+   "tier": "Rare",
+   "source": "https://www.openstreetmap.org/node/3036917827",
+   "signals": {
+    "mentions": 0,
+    "osm": 22
+   }
+  },
+  {
+   "name": "Kinda Izakaya",
+   "tier": "Rare",
+   "source": "https://www.openstreetmap.org/node/2059093052",
+   "signals": {
+    "mentions": 0,
+    "osm": 18
+   }
+  },
+  {
+   "name": "Katsumi Sushi",
+   "tier": "Rare",
+   "source": "https://www.openstreetmap.org/node/9574578737",
+   "signals": {
+    "mentions": 0,
+    "osm": 14
+   }
+  },
+  {
+   "name": "Xpression",
+   "tier": "Rare",
+   "source": "https://www.openstreetmap.org/node/1281866068",
+   "signals": {
+    "mentions": 0,
+    "osm": 14
+   }
+  },
+  {
+   "name": "Gadani",
+   "tier": "Deep Cut",
+   "source": "https://www.openstreetmap.org/node/2491783847",
+   "signals": {
+    "mentions": 0,
+    "osm": 13
+   }
+  },
+  {
+   "name": "Taqueria Montecristo",
+   "tier": "Deep Cut",
+   "source": "https://www.openstreetmap.org/node/828420917",
+   "signals": {
+    "mentions": 0,
+    "osm": 13
+   }
+  },
+  {
+   "name": "Azure Hotpot",
+   "tier": "Deep Cut",
+   "source": "https://www.openstreetmap.org/node/314115581",
+   "signals": {
+    "mentions": 0,
+    "osm": 9
+   }
+  },
+  {
+   "name": "Cream",
+   "tier": "Deep Cut",
+   "source": "https://www.openstreetmap.org/node/1419597327",
+   "signals": {
+    "mentions": 0,
+    "osm": 7
+   }
+  },
+  {
+   "name": "Caffe Strada",
+   "tier": "Schooler",
+   "source": "https://www.yelp.com/search?find_desc=Late+Night+Coffee+Shops&find_loc=Berkeley%2C+CA",
+   "signals": {
+    "mentions": 35,
+    "osm": 0
+   },
+   "aliases": [
+    "strada"
+   ]
+  },
+  {
+   "name": "Sana’a Cafe",
+   "tier": "Schooler",
+   "source": "https://www.yelp.com/search?find_desc=Late+Night+Coffee+Shops&find_loc=Berkeley%2C+CA",
+   "signals": {
+    "mentions": 6,
+    "osm": 0
+   },
+   "aliases": [
+    "sanaa"
+   ]
+  },
+  {
+   "name": "Qargo Coffee",
+   "tier": "Deep Cut",
+   "source": "https://www.yelp.com/search?find_desc=Late+Night+Coffee+Shops&find_loc=Berkeley%2C+CA",
+   "signals": {
+    "mentions": 1,
+    "osm": 0
+   },
+   "aliases": [
+    "qargo"
+   ]
+  },
+  {
+   "name": "Shak Mexican Grill",
+   "tier": "Deep Cut",
+   "source": "https://www.yelp.com/search?find_desc=Restaurants+Open+Late&find_loc=Telegraph+Ave%2C+Berkeley%2C+CA+94704",
+   "signals": {
+    "mentions": 1,
+    "osm": 0
+   },
+   "aliases": [
+    "shak"
+   ]
+  }
+ ]
+}

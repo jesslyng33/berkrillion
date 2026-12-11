@@ -1,0 +1,485 @@
+{
+ "removedOn": "2026-12-10",
+ "reason": "merged into location-berkeley-dorm-or-place-to-live (each prompt needs 50+ answers)",
+ "answers": [
+  {
+   "name": "Unit 1",
+   "tier": "Plankton",
+   "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/unit-1/",
+   "signals": {
+    "mentions": 34
+   },
+   "aliases": [
+    "unit one",
+    "u1"
+   ]
+  },
+  {
+   "name": "Unit 2",
+   "tier": "Plankton",
+   "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/unit-1/",
+   "signals": {
+    "mentions": 40
+   },
+   "aliases": [
+    "unit two",
+    "u2"
+   ]
+  },
+  {
+   "name": "Unit 3",
+   "tier": "Plankton",
+   "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/unit-1/",
+   "signals": {
+    "mentions": 36
+   },
+   "aliases": [
+    "unit three",
+    "u3"
+   ]
+  },
+  {
+   "name": "Clark Kerr Campus",
+   "tier": "Plankton",
+   "source": "https://housing.berkeley.edu/resources/compare-housing-options/",
+   "signals": {
+    "mentions": 68
+   },
+   "aliases": [
+    "ck",
+    "clark kerr",
+    "ckc",
+    "clark kerr residence hall"
+   ]
+  },
+  {
+   "name": "Foothill",
+   "tier": "Plankton",
+   "source": "https://housing.berkeley.edu/resources/compare-housing-options/",
+   "signals": {
+    "mentions": 1
+   },
+   "aliases": [
+    "foothill residence hall",
+    "foothill dorms"
+   ]
+  },
+  {
+   "name": "Bowles Hall",
+   "tier": "Too Clever",
+   "note": "private residential college, not UC Housing since 2015",
+   "source": "https://en.wikipedia.org/wiki/University_of_California,_Berkeley_student_housing",
+   "signals": {
+    "mentions": 9
+   },
+   "aliases": [
+    "bowles",
+    "the castle"
+   ]
+  },
+  {
+   "name": "International House",
+   "tier": "Too Clever",
+   "note": "non-university housing",
+   "source": "https://en.wikipedia.org/wiki/University_of_California,_Berkeley_student_housing",
+   "signals": {
+    "mentions": 45
+   },
+   "aliases": [
+    "i-house",
+    "ihouse",
+    "i house"
+   ]
+  },
+  {
+   "name": "David Blackwell Hall",
+   "tier": "Schooler",
+   "note": "opened 2018",
+   "source": "https://housing.berkeley.edu/resources/compare-housing-options/",
+   "signals": {
+    "mentions": 36
+   },
+   "aliases": [
+    "blackwell",
+    "blackwell hall",
+    "dbh",
+    "blackwell residence hall"
+   ]
+  },
+  {
+   "name": "Stern Hall",
+   "tier": "Schooler",
+   "source": "https://housing.berkeley.edu/resources/compare-housing-options/",
+   "signals": {
+    "mentions": 6
+   },
+   "aliases": [
+    "stern",
+    "stern residence hall"
+   ]
+  },
+  {
+   "name": "Martinez Commons",
+   "tier": "Schooler",
+   "source": "https://housing.berkeley.edu/resources/compare-housing-options/",
+   "signals": {
+    "mentions": 10
+   },
+   "aliases": [
+    "martinez",
+    "maximino martinez commons",
+    "martinez commons residence hall"
+   ]
+  },
+  {
+   "name": "Helen Diller Anchor House",
+   "tier": "Schooler",
+   "note": "transfer-student housing, opened 2024",
+   "source": "https://news.berkeley.edu/2024/07/29/introducing-uc-berkeleys-anchor-house-a-remarkable-gift-built-especially-for-transfer-students/",
+   "signals": {
+    "mentions": 57
+   },
+   "aliases": [
+    "anchor house",
+    "anchor",
+    "diller",
+    "helen diller",
+    "Anchor House",
+    "Hellen Diller Anchor House"
+   ]
+  },
+  {
+   "name": "Beverly Cleary Hall",
+   "tier": "Schooler",
+   "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/unit-1/",
+   "signals": {
+    "mentions": 2
+   },
+   "aliases": [
+    "cleary",
+    "beverly cleary"
+   ]
+  },
+  {
+   "name": "Towle Hall",
+   "tier": "Schooler",
+   "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/unit-1/",
+   "signals": {
+    "mentions": 1
+   },
+   "aliases": [
+    "towle"
+   ]
+  },
+  {
+   "name": "Ida Sproul Hall",
+   "tier": "Schooler",
+   "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/unit-1/",
+   "signals": {
+    "mentions": 29
+   },
+   "aliases": [
+    "ida sproul",
+    "sproul hall"
+   ]
+  },
+  {
+   "name": "Spens-Black Hall",
+   "tier": "Schooler",
+   "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/unit-1/",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "spens black",
+    "spens-black"
+   ]
+  },
+  {
+   "name": "Norton Hall",
+   "tier": "Schooler",
+   "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/unit-1/",
+   "signals": {
+    "mentions": 14
+   },
+   "aliases": [
+    "norton"
+   ]
+  },
+  {
+   "name": "Priestley Hall",
+   "tier": "Schooler",
+   "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/unit-1/",
+   "signals": {
+    "mentions": 1
+   },
+   "aliases": [
+    "priestley",
+    "priestly"
+   ]
+  },
+  {
+   "name": "Cheney Hall",
+   "tier": "Rare",
+   "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/unit-1/",
+   "signals": {
+    "mentions": 1
+   },
+   "aliases": [
+    "cheney"
+   ]
+  },
+  {
+   "name": "Christian Hall",
+   "tier": "Rare",
+   "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/unit-1/",
+   "signals": {
+    "mentions": 70
+   },
+   "aliases": [
+    "christian"
+   ]
+  },
+  {
+   "name": "Freeborn Hall",
+   "tier": "Rare",
+   "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/unit-1/",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "freeborn"
+   ]
+  },
+  {
+   "name": "Putnam Hall",
+   "tier": "Rare",
+   "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/unit-1/",
+   "signals": {
+    "mentions": 4
+   },
+   "aliases": [
+    "putnam"
+   ]
+  },
+  {
+   "name": "Slottman Hall",
+   "tier": "Rare",
+   "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/unit-1/",
+   "signals": {
+    "mentions": 4
+   },
+   "aliases": [
+    "slottman"
+   ]
+  },
+  {
+   "name": "Deutsch Hall",
+   "tier": "Rare",
+   "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/unit-1/",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "deutsch"
+   ]
+  },
+  {
+   "name": "Cunningham Hall",
+   "tier": "Rare",
+   "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/unit-1/",
+   "signals": {
+    "mentions": 8
+   },
+   "aliases": [
+    "cunningham"
+   ]
+  },
+  {
+   "name": "Davidson Hall",
+   "tier": "Rare",
+   "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/unit-1/",
+   "signals": {
+    "mentions": 10
+   },
+   "aliases": [
+    "davidson"
+   ]
+  },
+  {
+   "name": "Ehrman Hall",
+   "tier": "Rare",
+   "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/unit-1/",
+   "signals": {
+    "mentions": 1
+   },
+   "aliases": [
+    "ehrman"
+   ]
+  },
+  {
+   "name": "Griffiths Hall",
+   "tier": "Rare",
+   "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/unit-1/",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "griffiths"
+   ]
+  },
+  {
+   "name": "Wada Apartments",
+   "tier": "Rare",
+   "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/unit-1/",
+   "signals": {
+    "mentions": 2
+   },
+   "aliases": [
+    "wada"
+   ]
+  },
+  {
+   "name": "Channing-Bowditch Apartments",
+   "tier": "Rare",
+   "source": "https://housing.berkeley.edu/resources/compare-housing-options/",
+   "signals": {
+    "mentions": 5
+   },
+   "aliases": [
+    "channing bowditch",
+    "cb",
+    "channing"
+   ]
+  },
+  {
+   "name": "Hillside (Foothill)",
+   "tier": "Deep Cut",
+   "source": "https://en.wikipedia.org/wiki/University_of_California,_Berkeley_student_housing",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "hillside"
+   ]
+  },
+  {
+   "name": "La Loma (Foothill)",
+   "tier": "Deep Cut",
+   "source": "https://en.wikipedia.org/wiki/University_of_California,_Berkeley_student_housing",
+   "signals": {
+    "mentions": 5
+   },
+   "aliases": [
+    "la loma"
+   ]
+  },
+  {
+   "name": "Ida L. Jackson House",
+   "tier": "Deep Cut",
+   "note": "graduate apartments",
+   "source": "https://gradfamilyliving.berkeley.edu/graduate-communities/ida-l-jackson-house/",
+   "signals": {
+    "mentions": 8
+   },
+   "aliases": [
+    "ida jackson",
+    "jackson house",
+    "ida l jackson",
+    "ida jackson house"
+   ]
+  },
+  {
+   "name": "Manville Apartments",
+   "tier": "Deep Cut",
+   "source": "https://housing.berkeley.edu/apartments/",
+   "signals": {
+    "mentions": 8
+   },
+   "aliases": [
+    "manville"
+   ]
+  },
+  {
+   "name": "Enclave Apartments",
+   "tier": "Deep Cut",
+   "source": "https://housing.berkeley.edu/apartments/",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "enclave"
+   ]
+  },
+  {
+   "name": "University Village",
+   "tier": "Deep Cut",
+   "source": "https://housing.berkeley.edu/resources/compare-housing-options/",
+   "signals": {
+    "mentions": 10
+   },
+   "aliases": [
+    "uvillage",
+    "u village",
+    "albany village",
+    "uv",
+    "university village albany"
+   ]
+  },
+  {
+   "name": "xučyun ruwway",
+   "tier": "One in a Krillion",
+   "note": "Albany complex (2024), name from Chochenyo",
+   "source": "https://housing.berkeley.edu/explore-housing-options/apartments/xucyun-ruwway-apartments/",
+   "signals": {
+    "mentions": 13
+   },
+   "aliases": [
+    "xucyun",
+    "ruwway"
+   ]
+  },
+  {
+   "name": "Heumann House",
+   "tier": "Schooler",
+   "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+   "signals": {
+    "mentions": 10
+   },
+   "aliases": [
+    "heumann house apartments"
+   ]
+  },
+  {
+   "name": "Intersection Apartments",
+   "tier": "Rare",
+   "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+   "signals": {
+    "mentions": 4
+   },
+   "aliases": [
+    "intersection"
+   ]
+  },
+  {
+   "name": "Clark Kerr Apartments",
+   "tier": "Deep Cut",
+   "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+   "signals": {
+    "mentions": 1
+   }
+  },
+  {
+   "name": "Panoramic Berkeley Apartments",
+   "tier": "Deep Cut",
+   "source": "https://housing.berkeley.edu/explore-housing-options/compare-housing-options/",
+   "signals": {
+    "mentions": 0
+   },
+   "aliases": [
+    "panoramic",
+    "panoramic berkeley"
+   ]
+  }
+ ]
+}
