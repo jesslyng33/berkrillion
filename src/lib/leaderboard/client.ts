@@ -29,22 +29,64 @@ export function playerId(): string {
   return id;
 }
 
-/** Sends today's answers (not the score: the server works that out). Safe to call more than once. */
-export async function submitDailyScore(date: string, name: string, results: RoundResult[]): Promise<void> {
-  await fetch("/api/scores", {
-    method: "POST",
-    headers: { "content-type": "application/json" },
-    body: JSON.stringify({
-      date,
-      playerId: playerId(),
-      name,
-      rounds: results.map((r) => ({ answer: r.answer, entityName: r.entityName })),
-    }),
-  });
+export interface Standing {
+  betterThan: number;
+  topPct: number;
+  total: number;
+}
+
+export interface SavedRun {
+  /** Share id: the run's link is /s/<id>. */
+  id: string;
+  score: number;
+  feet: number;
+  /** null when fewer than a handful of people have played that day. */
+  standing: Standing | null;
+  /** Every ranked score that day (real players only), for the chart. */
+  scores: number[];
+}
+
+/**
+ * Saves a finished climb and returns its share id and standing. Sends answers, never the score:
+ * the server works that out. "daily" = the player's first ranked climb today (it also goes on the
+ * leaderboard); everything else is a replay. Returns null when saving isn't possible (offline, no Supabase).
+ */
+export async function submitRun(input: { date: string; mode: "daily" | "archive"; name: string; results: RoundResult[] }): Promise<SavedRun | null> {
+  try {
+    const res = await fetch("/api/runs", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({
+        date: input.date,
+        mode: input.mode,
+        playerId: playerId(),
+        name: input.name,
+        rounds: input.results.map((r) => ({ answer: r.answer, entityName: r.entityName })),
+      }),
+    });
+    if (!res.ok) return null;
+    const data = (await res.json()) as Partial<SavedRun> & { available?: boolean };
+    if (!data.available || !data.id) return null;
+    return { id: data.id, score: data.score ?? 0, feet: data.feet ?? 0, standing: data.standing ?? null, scores: data.scores ?? [] };
+  } catch {
+    return null;
+  }
 }
 
 export async function fetchBoard(date: string): Promise<Board> {
   const res = await fetch(`/api/scores?date=${encodeURIComponent(date)}&player=${playerId()}`, { cache: "no-store" });
   if (!res.ok) return { available: false };
   return (await res.json()) as Board;
+}
+
+/** Every ranked score on a date (no names), for the "where you stand" chart. Empty when unavailable. */
+export async function fetchDayScores(date: string): Promise<number[]> {
+  try {
+    const res = await fetch(`/api/board?date=${encodeURIComponent(date)}`, { cache: "no-store" });
+    if (!res.ok) return [];
+    const data = (await res.json()) as { scores?: unknown };
+    return Array.isArray(data.scores) ? data.scores.filter((n): n is number => typeof n === "number") : [];
+  } catch {
+    return [];
+  }
 }

@@ -1,8 +1,7 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
-import { addDays, pacificDateKey, ROUNDS_PER_DAY } from "@/lib/daily/calendar";
-import { promptsForDate } from "@/lib/daily/schedule";
-import { feetFor, matchLocal } from "@/lib/game/resolver";
+import { pacificDateKey, ROUNDS_PER_DAY } from "@/lib/daily/calendar";
+import { acceptedDate, cleanName, scoreRounds } from "@/lib/leaderboard/scoring";
 import { supabaseServer } from "@/lib/leaderboard/server";
 
 /**
@@ -20,10 +19,6 @@ export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 const TOP_N = 10;
-/** A climb started just before midnight can still be submitted for that day this long after. */
-const GRACE_MINUTES = 15;
-const DEFAULT_NAME = "Anonymous Bear";
-const NAME_MAX = 20;
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 
 const SubmitSchema = z.object({
@@ -40,35 +35,6 @@ const SubmitSchema = z.object({
     )
     .length(ROUNDS_PER_DAY),
 });
-
-/** Minutes since midnight in Pacific time. */
-function pacificMinutes(d = new Date()): number {
-  const parts = new Intl.DateTimeFormat("en-US", {
-    timeZone: "America/Los_Angeles",
-    hour: "2-digit",
-    minute: "2-digit",
-    hourCycle: "h23",
-  }).formatToParts(d);
-  const get = (t: string) => Number(parts.find((p) => p.type === t)?.value ?? 0);
-  return get("hour") * 60 + get("minute");
-}
-
-/** The server decides which day counts; the browser's clock is never trusted. */
-function acceptedDate(requested: string): string | null {
-  const today = pacificDateKey();
-  if (requested === today) return today;
-  if (requested === addDays(today, -1) && pacificMinutes() < GRACE_MINUTES) return requested;
-  return null;
-}
-
-function cleanName(raw: string): string {
-  const name = raw
-    .replace(/[\p{C}]/gu, "") // control and invisible characters
-    .replace(/\s+/g, " ")
-    .trim()
-    .slice(0, NAME_MAX);
-  return name || DEFAULT_NAME;
-}
 
 type Row = { name: string; score: number; feet: number; created_at: string };
 
@@ -98,20 +64,7 @@ export async function POST(req: Request) {
   if (!date) return NextResponse.json({ error: "That day's leaderboard is closed." }, { status: 409 });
 
   // Re-score every round against the real prompts for that date.
-  const prompts = promptsForDate(date);
-  const answers = body.data.rounds.map((r, i) => {
-      const prompt = prompts[i];
-      const picked = r.entityName ? prompt.entities.find((e) => e.name === r.entityName) : undefined;
-      // A typed answer scores only on an exact bank match: a typo match is a "Did you mean?", and the round
-      // carries entityName when the player accepted it.
-      const exact = r.answer.trim() ? matchLocal(prompt, r.answer) : null;
-      const entity = picked ?? (exact?.via === "exact" ? exact.entity : undefined);
-      return entity
-        ? { promptId: prompt.id, typed: r.answer, matched: entity.name, pts: entity.pts, via: "bank" }
-        : { promptId: prompt.id, typed: r.answer, matched: null, pts: 0, via: "none" };
-  });
-  const score = answers.reduce((sum, a) => sum + a.pts, 0);
-  const feet = feetFor(score);
+  const { answers, score, feet } = scoreRounds(date, body.data.rounds);
 
   // First climb of the day wins: a repeat submission from the same player is ignored.
   const { error: insertError } = await db

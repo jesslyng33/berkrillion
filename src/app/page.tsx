@@ -8,15 +8,14 @@ import ImpactLayer, { type ImpactEvent } from "@/components/scene/ImpactLayer";
 import HomeScreen from "@/components/home/HomeScreen";
 import ClimbHud from "@/components/game/ClimbHud";
 import BearTrapMode from "@/components/modes/BearTrapMode";
-import { ElevationBar, ElevationRail } from "@/components/game/ElevationRail";
 import GameArena from "@/components/game/GameArena";
-import ResultsReceipt from "@/components/game/ResultsReceipt";
+import ResultsCard from "@/components/game/ResultsCard";
 import { BERKELEY_PROMPTS } from "@/data/bank";
 import type { Prompt } from "@/data/schema";
 import { addDays, dayNumber, LAUNCH_DATE, pacificDateKey, prettyDate } from "@/lib/daily/calendar";
 import { promptsForDate } from "@/lib/daily/schedule";
 import type { GhostMatch } from "@/lib/game/ranked";
-import { submitDailyScore } from "@/lib/leaderboard/client";
+import { submitRun, type SavedRun } from "@/lib/leaderboard/client";
 import { feetFor, type RoundResult } from "@/lib/game/resolver";
 import { impactFor } from "@/lib/game/impact";
 import { setMuted } from "@/lib/sound";
@@ -45,6 +44,8 @@ export default function Page() {
   const [finished, setFinished] = useState<{ results: RoundResult[]; summary: RunSummary } | null>(null);
   const [archiveOpen, setArchiveOpen] = useState(false);
   const [impact, setImpact] = useState<ImpactEvent | null>(null);
+  /** The finished run as saved on the server (share id + percentile); "pending" while it saves. */
+  const [saved, setSaved] = useState<SavedRun | null | "pending">(null);
 
   const { streak: savedStreak, lastDailyDate, muted, theme, history, playerName, toggleMute, toggleTheme, setTheme, setPlayerName, recordRun } = useGameStore();
   const streak = liveStreak(savedStreak, lastDailyDate, todayKey);
@@ -73,6 +74,7 @@ export default function Page() {
     setLiveScore(0);
     setProgress({ round: 0, tiers: [] });
     setFinished(null);
+    setSaved(null);
     setImpact(null);
     setArchiveOpen(false);
     setView("run");
@@ -111,15 +113,20 @@ export default function Page() {
     (results: RoundResult[]) => {
       if (!run) return;
       const summary = recordRun({ mode: run.mode, dateKey: run.dateKey, todayKey, results, ghostMmr: run.ghost?.mmr });
-      // Today's climb goes on the shared leaderboard; the server keeps only the first one per player per day.
-      if (run.mode === "daily") {
-        submitDailyScore(run.dateKey, useGameStore.getState().playerName, results).catch(() => {});
-      }
+      // Every finished climb is saved (for its share link and answer data). The player's first scored
+      // climb of the day also goes on the leaderboard; anything else is a replay.
+      setSaved("pending");
+      const thisRun = runId;
+      submitRun({ date: run.dateKey, mode: summary.ranked ? "daily" : "archive", name: useGameStore.getState().playerName, results }).then(
+        (r) => setSaved((cur) => (cur === "pending" && latestRunId.current === thisRun ? r : cur)),
+      );
       setFinished({ results, summary });
       setView("receipt");
     },
-    [run, todayKey, recordRun],
+    [run, runId, todayKey, recordRun],
   );
+  const latestRunId = useRef(runId);
+  latestRunId.current = runId;
 
   const goHome = useCallback(() => {
     setView("home");
@@ -155,7 +162,6 @@ export default function Page() {
   }, [view, archiveOpen, todayKey, startDate]);
 
   const railFeet = view === "run" ? feetFor(liveScore) : view === "receipt" && finished ? feetFor(finished.summary.score) : (todayRecord?.feet ?? 0);
-  const railLabel = view === "home" ? "Today's climb" : "This climb";
 
 
   if (!mounted || !todayKey) {
@@ -217,11 +223,7 @@ export default function Page() {
         />
       ) : (
       <div className="flex flex-1 gap-5">
-        {view !== "run" && <ElevationRail feet={railFeet} label={railLabel} />}
-
         <main className="flex min-w-0 flex-1 flex-col gap-3">
-          {/* the receipt already shows feet climbed, so the phone progress bar is left off there */}
-          {view !== "beartrap" && view !== "run" && view !== "receipt" && <ElevationBar feet={railFeet} />}
 
           {view === "run" && run && (
             <ClimbHud
@@ -255,13 +257,14 @@ export default function Page() {
           )}
 
           {view === "receipt" && run && finished && (
-            <ResultsReceipt
-              heading={`${run.title} · ${prettyDate(run.dateKey)}`}
-              shareTitle={run.shareTitle}
-              summary={finished.summary}
+            <ResultsCard
+              date={run.dateKey}
+              dayNumber={dayNumber(run.dateKey)}
+              dateLabel={prettyDate(run.dateKey)}
+              ranked={finished.summary.ranked}
               results={finished.results}
               prompts={run.prompts}
-              ghostHandle={run.ghost?.persona.handle}
+              saved={saved}
               onHome={goHome}
             />
           )}

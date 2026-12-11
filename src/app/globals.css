@@ -160,19 +160,6 @@ body {
   line-height: 1.35;
 }
 
-.receipt {
-  background: #fffdf6;
-  color: #18181b;
-  font-family: var(--font-mono);
-  --zig: 10px;
-  mask:
-    conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom / var(--zig) 51% repeat-x,
-    conic-gradient(from 135deg at top, #0000, #000 1deg 89deg, #0000 90deg) top / var(--zig) 51% repeat-x;
-}
-.receipt-rule {
-  border-top: 2px dashed #18181b;
-}
-
 @keyframes urgency {
   0%, 100% { transform: scale(1); }
   50% { transform: scale(1.06); }
