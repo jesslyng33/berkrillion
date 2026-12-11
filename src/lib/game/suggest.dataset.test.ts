@@ -59,6 +59,8 @@ describe("matching against the real dataset", () => {
   }, 600_000); // ~50k cross-category guesses: ~30s alone, minutes when every test file runs in parallel
 
   it("is fast enough to run on every guess", () => {
+    // Build each prompt's index first (once per page load in the game); then time only the guesses.
+    for (const p of BERKELEY_PROMPTS) suggest(p, "warm up");
     const t = performance.now();
     for (let i = 0; i < 500; i++) suggest(BERKELEY_PROMPTS[i % BERKELEY_PROMPTS.length], "some wrong guess");
     expect((performance.now() - t) / 500).toBeLessThan(2);

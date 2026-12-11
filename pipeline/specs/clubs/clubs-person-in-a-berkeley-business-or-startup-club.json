@@ -7,7 +7,11 @@
       "type": "roster",
       "org": "Association of Chinese Entrepreneurs at Berkeley",
       "site": "https://ace.studentorg.berkeley.edu/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://ace.studentorg.berkeley.edu/join.html"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -67,7 +71,12 @@
       "type": "roster",
       "org": "CIB (Capital Investments at Berkeley)",
       "site": "https://www.cibberkeley.com/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://www.cibberkeley.com/people",
+        "https://www.cibberkeley.com/copy-of-members"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -103,7 +112,11 @@
       "type": "roster",
       "org": "Haas Healthcare Association",
       "site": "https://www.healthcareathaas.com/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://www.healthcareathaas.com/about-hha"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -121,7 +134,12 @@
       "type": "roster",
       "org": "NewSpace at Berkeley",
       "site": "https://www.newspaceatberkeley.org/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://newspaceatberkeley.org/about",
+        "https://newspaceatberkeley.org/join-us"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -133,7 +151,11 @@
       "type": "roster",
       "org": "Pride Business Association",
       "site": "https://www.pbaberkeley.com/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://www.pbaberkeley.com/about"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -187,7 +209,11 @@
       "type": "roster",
       "org": "Volunteer Income Tax Assistance Program",
       "site": "https://vita.studentorg.berkeley.edu/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://vita.studentorg.berkeley.edu/"
+      ],
+      "waitFor": 6000
     }
   ],
   "signals": {

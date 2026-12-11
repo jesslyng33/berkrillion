@@ -133,7 +133,12 @@
       "type": "roster",
       "org": "Combat Robotics at Berkeley",
       "site": "https://combatrobotics.studentorg.berkeley.edu/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://combatrobotics.studentorg.berkeley.edu/team.html",
+        "https://combatrobotics.studentorg.berkeley.edu/about.html"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -175,7 +180,12 @@
       "type": "roster",
       "org": "Formula Electric at Berkeley",
       "site": "https://ev.studentorg.berkeley.edu/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://ev.studentorg.berkeley.edu/teams/operations/",
+        "https://ev.studentorg.berkeley.edu/about/"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -199,13 +209,22 @@
       "type": "roster",
       "org": "IEEE Power and Energy at Berkeley",
       "site": "https://powerandenergy.studentorg.berkeley.edu/index.html",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://powerandenergy.studentorg.berkeley.edu/about.html"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
       "org": "IISE (Institute of Industrial and Systems Engineers)",
       "site": "https://iise.berkeley.edu/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://iise.berkeley.edu/about/",
+        "https://iise.berkeley.edu/lucie-kresl/"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -223,7 +242,12 @@
       "type": "roster",
       "org": "MotoStudent of California",
       "site": "https://msoc.studentorg.berkeley.edu/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://msoc.studentorg.berkeley.edu/members.html",
+        "https://msoc.studentorg.berkeley.edu/tracks.html"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -253,7 +277,11 @@
       "type": "roster",
       "org": "Sustainable Housing at California",
       "site": "https://shac.studentorg.berkeley.edu/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://shac.studentorg.berkeley.edu/recruitment/"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -301,13 +329,21 @@
       "type": "roster",
       "org": "Theta Tau",
       "site": "http://www.calthetatau.com/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://calthetatau.com/"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
       "org": "Transportation Team at Berkeley",
       "site": "https://transpo.studentorg.berkeley.edu/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://transpo.studentorg.berkeley.edu/about/"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",

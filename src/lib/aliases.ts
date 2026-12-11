@@ -12,6 +12,7 @@
  *   slash        Civic Center/UN Plaza → civic center, un plaza
  *   abbreviation Mount Tamalpais ↔ mt tamalpais · Telegraph Avenue ↔ telegraph ave
  *   people       Emily Mae Gepilano → emily gepilano, gepilano (last name, only if no one else has it)
+ *   club key     Nova Consulting → nova, Phoenix Consulting Group → phoenix (its first distinctive word)
  *
  * Rules can't know real-world nicknames (VLSB, GGP, "pike", "beast mode"): add those by hand, see CLAUDE.md.
  * Run `npm run aliases` to apply the rules to every answer file; tests fail while any are missing.
@@ -188,12 +189,40 @@ function placeShortForms(name: string, promptId: string): string[] {
   return [w.join(" ")];
 }
 
+/** Business-style name endings: "<Key> Consulting Group", "<Key> Capital", "<Key> Ventures". */
+const BRAND_TAIL = new Set(["consulting", "consultants", "consultancy", "group", "capital", "ventures", "partners", "advisors", "labs", "lab", "strategy", "collective", "fund", "investments"]);
+
+/** Key words that only describe the field ("Venture Capital at Berkeley", "Healthcare Consulting Group"). */
+const DESCRIPTIVE_KEY = new Set([
+  "venture", "ventures", "free", "healthcare", "health", "political", "social", "impact", "global", "international",
+  "business", "tech", "technology", "data", "financial", "finance", "investment", "management", "strategy", "public",
+  "private", "student", "students", "undergraduate", "women", "energy", "environmental", "sustainable", "real", "legal",
+  "marketing", "product", "design", "sports", "creative", "digital", "medical", "biotech", "education", "nonprofit",
+]);
+
+/**
+ * Brand-style clubs go by their key word: Nova Consulting → nova, Phoenix Consulting Group → phoenix,
+ * Piedmont Consulting Group → piedmont. Only names shaped "<key> <business word>…" (optionally "at Berkeley");
+ * a descriptive name's first word isn't what anyone calls it ("Product Space" → space, "East Asian Union" → east).
+ */
+function clubKeyWord(name: string, category: string): string[] {
+  if (category !== "clubs") return [];
+  let w = words(baseName(name));
+  while (w.length && LEADING_NOISE.has(w[0])) w = w.slice(1);
+  const at = w.findIndex((t, i) => i > 0 && (t === "at" || t === "of") && w.slice(i + 1).every((x) => LEADING_NOISE.has(x)));
+  if (at > 0) w = w.slice(0, at);
+  if (w.length < 2 || !w.slice(1).every((t) => BRAND_TAIL.has(t))) return [];
+  const key = w[0];
+  return key.length < 3 || /\d/.test(key) || BRAND_TAIL.has(key) || DESCRIPTIVE_KEY.has(key) ? [] : [key];
+}
+
 /** Raw proposals for one answer, before any filtering. */
 export function proposeAliases(name: string, promptId: string): string[] {
   const category = promptId.split("-")[0];
   const out = [
     ...(isPersonPrompt(promptId) ? [] : initials(name, category)),
     ...withoutOrgSuffix(name, category),
+    ...(isPersonPrompt(promptId) ? [] : clubKeyWord(name, category)),
     ...bracketAndSlashParts(name),
     ...abbreviationSwap(name),
     ...subjectShortForms(name, promptId),

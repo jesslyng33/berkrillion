@@ -39,6 +39,8 @@ export type SourceSpec =
   | ({ type: "roster" } & import("./sources/roster").RosterSpec)
   /** Hand-curated answers kept in the spec, for prompts no structured source covers. */
   /** Hand-curated answers kept in the spec. `pins: true` marks a list that only pins tiers of answers found elsewhere. */
+  /** Every answer of another upcoming prompt (e.g. the BC/DiversaTech/Voyager members inside "person in a consulting club"). */
+  | { type: "prompt"; category: string; prompt: string; sourcePattern?: string }
   | { type: "list"; pins?: boolean; items: { name: string; aliases?: string[]; source?: string; wikipedia?: string; tier?: TierName }[] };
 
 export type TierName = "One in a Krillion" | "Deep Cut" | "Rare" | "Schooler" | "Too Clever" | "Plankton";

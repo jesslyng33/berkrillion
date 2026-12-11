@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { mergeCandidates, unscoredAnswers } from "./candidates";
+import { answersAsCandidates, mergeCandidates, unscoredAnswers } from "./candidates";
 import type { Candidate } from "./types";
 
 const c = (name: string, ids: Candidate["ids"] = {}, aliases: string[] = []): Candidate => ({ name, aliases, ids, attrs: {} });
@@ -53,5 +53,12 @@ describe("unscoredAnswers", () => {
   it("never guesses an article from a bare name unless asked (Michael Jordan would borrow the wrong fame)", () => {
     const out = unscoredAnswers([{ name: "Michael Jordan", tier: "Rare" }], []);
     expect(out[0].ids.wikipedia).toBeUndefined();
+  });
+});
+
+describe("answersAsCandidates", () => {
+  it("carries names, aliases and sources over but not tiers", () => {
+    const out = answersAsCandidates([{ name: "Niah Goudar", tier: "Plankton", aliases: ["niah"], source: "https://bc.example/members" }]);
+    expect(out).toEqual([{ name: "Niah Goudar", aliases: ["niah"], ids: {}, attrs: {}, sourceUrl: "https://bc.example/members" }]);
   });
 });

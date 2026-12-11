@@ -614,6 +614,460 @@
           "source": "https://visit.berkeley.edu/news/study-spot-suggestions-campus"
         }
       ]
+    },
+    {
+      "type": "list",
+      "note": "Dorm and apartment study lounges, each verified on a page that names the building and its study lounge/room (Berkeley Housing, BSC, the building's own site), found with Firecrawl search.",
+      "items": [
+        {
+          "name": "Unit 1 Academic Center",
+          "aliases": [
+            "unit 1 study lounge",
+            "unit 1"
+          ],
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/units-1-2-and-3-residence-halls/"
+        },
+        {
+          "name": "Unit 2 Academic Center",
+          "aliases": [
+            "unit 2 study lounge",
+            "unit 2"
+          ],
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/units-1-2-and-3-residence-halls/"
+        },
+        {
+          "name": "Unit 3 Academic Center",
+          "aliases": [
+            "unit 3 study lounge",
+            "unit 3"
+          ],
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/units-1-2-and-3-residence-halls/"
+        },
+        {
+          "name": "Clark Kerr Campus study lounge",
+          "aliases": [
+            "clark kerr campus study room",
+            "clark kerr campus"
+          ],
+          "source": "https://www.dailycal.org/blogs/clark-kerr-101-a-freshman-s-guide/article_a67f187b-4264-4d08-9e96-54ff11e98ebb.html"
+        },
+        {
+          "name": "Foothill study lounge",
+          "aliases": [
+            "foothill study room",
+            "foothill"
+          ],
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/foothill-residence-hall/"
+        },
+        {
+          "name": "International House study lounge",
+          "aliases": [
+            "international house study room",
+            "international house"
+          ],
+          "source": "https://ihouse.berkeley.edu/live-i-house/why-i-house/amenities"
+        },
+        {
+          "name": "Stern Hall study lounge",
+          "aliases": [
+            "stern hall study room",
+            "stern hall"
+          ],
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/stern-residence-hall/"
+        },
+        {
+          "name": "Helen Diller Anchor House study lounge",
+          "aliases": [
+            "helen diller anchor house study room",
+            "helen diller anchor house"
+          ],
+          "source": "https://housing.berkeley.edu/explore-housing-options/apartments/anchor-house-apartments/"
+        },
+        {
+          "name": "Beverly Cleary Hall study lounge",
+          "aliases": [
+            "beverly cleary hall study room",
+            "beverly cleary hall"
+          ],
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/units-1-2-and-3-residence-halls/"
+        },
+        {
+          "name": "Towle Hall study lounge",
+          "aliases": [
+            "towle hall study room",
+            "towle hall"
+          ],
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/units-1-2-and-3-residence-halls/"
+        },
+        {
+          "name": "Spens-Black Hall study lounge",
+          "aliases": [
+            "spens-black hall study room",
+            "spens-black hall"
+          ],
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/"
+        },
+        {
+          "name": "Priestley Hall study lounge",
+          "aliases": [
+            "priestley hall study room",
+            "priestley hall"
+          ],
+          "source": "https://www.quora.com/Hows-UC-Berkeley-s-Unit-3"
+        },
+        {
+          "name": "Cheney Hall study lounge",
+          "aliases": [
+            "cheney hall study room",
+            "cheney hall"
+          ],
+          "source": "https://www.youtube.com/watch?v=hAzvHOHJ6ZY"
+        },
+        {
+          "name": "Christian Hall study lounge",
+          "aliases": [
+            "christian hall study room",
+            "christian hall"
+          ],
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/units-1-2-and-3-residence-halls/"
+        },
+        {
+          "name": "Freeborn Hall study lounge",
+          "aliases": [
+            "freeborn hall study room",
+            "freeborn hall"
+          ],
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/units-1-2-and-3-residence-halls/"
+        },
+        {
+          "name": "Putnam Hall study lounge",
+          "aliases": [
+            "putnam hall study room",
+            "putnam hall"
+          ],
+          "source": "https://www.mydorm.com/colleges/university-of-california-berkeley/putnam-hall-unit-1/"
+        },
+        {
+          "name": "Slottman Hall study lounge",
+          "aliases": [
+            "slottman hall study room",
+            "slottman hall"
+          ],
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/units-1-2-and-3-residence-halls/"
+        },
+        {
+          "name": "Deutsch Hall study lounge",
+          "aliases": [
+            "deutsch hall study room",
+            "deutsch hall"
+          ],
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/units-1-2-and-3-residence-halls/"
+        },
+        {
+          "name": "Cunningham Hall study lounge",
+          "aliases": [
+            "cunningham hall study room",
+            "cunningham hall"
+          ],
+          "source": "https://www.mydorm.com/colleges/university-of-california-berkeley/cunningham-hall-unit-2/"
+        },
+        {
+          "name": "Ehrman Hall study lounge",
+          "aliases": [
+            "ehrman hall study room",
+            "ehrman hall"
+          ],
+          "source": "https://www.roomsurf.com/dorm-reviews/berkeley/ehrman-hall/19057"
+        },
+        {
+          "name": "Griffiths Hall study lounge",
+          "aliases": [
+            "griffiths hall study room",
+            "griffiths hall"
+          ],
+          "source": "https://www.mydorm.com/colleges/university-of-california-berkeley/griffiths-hall-unit-2/"
+        },
+        {
+          "name": "Wada Apartments study lounge",
+          "aliases": [
+            "wada apartments study room",
+            "wada apartments"
+          ],
+          "source": "https://housing.berkeley.edu/explore-housing-options/apartments/wada-apartments/"
+        },
+        {
+          "name": "Channing-Bowditch Apartments study lounge",
+          "aliases": [
+            "channing-bowditch apartments study room",
+            "channing-bowditch apartments"
+          ],
+          "source": "https://housing.berkeley.edu/explore-housing-options/apartments/channing-bowditch-apartments/"
+        },
+        {
+          "name": "Ida L. Jackson House study lounge",
+          "aliases": [
+            "ida l. jackson house study room",
+            "ida l. jackson house"
+          ],
+          "source": "https://housing.berkeley.edu/explore-housing-options/apartments/ida-l-jackson-house-apartments/"
+        },
+        {
+          "name": "Manville Apartments study lounge",
+          "aliases": [
+            "manville apartments study room",
+            "manville apartments"
+          ],
+          "source": "https://housing.berkeley.edu/explore-housing-options/apartments/manville-apartments/"
+        },
+        {
+          "name": "Enclave Apartments study lounge",
+          "aliases": [
+            "enclave apartments study room",
+            "enclave apartments"
+          ],
+          "source": "https://housing.berkeley.edu/explore-housing-options/apartments/enclave-apartments/"
+        },
+        {
+          "name": "University Village study lounge",
+          "aliases": [
+            "university village study room",
+            "university village"
+          ],
+          "source": "https://gradfamilyliving.berkeley.edu/family-living-university-village/university-village/"
+        },
+        {
+          "name": "xučyun ruwway study lounge",
+          "aliases": [
+            "xučyun ruwway study room",
+            "xučyun ruwway"
+          ],
+          "source": "https://housing.berkeley.edu/explore-housing-options/apartments/xucyun-ruwway-apartments/"
+        },
+        {
+          "name": "Heumann House study lounge",
+          "aliases": [
+            "heumann house study room",
+            "heumann house"
+          ],
+          "source": "https://housing.berkeley.edu/explore-housing-options/apartments/heumann-house-apartments-coming-soon/"
+        },
+        {
+          "name": "Intersection Apartments study lounge",
+          "aliases": [
+            "intersection apartments study room",
+            "intersection apartments"
+          ],
+          "source": "https://gradfamilyliving.berkeley.edu/graduate-communities/intersection-apartments/"
+        },
+        {
+          "name": "Clark Kerr Apartments study lounge",
+          "aliases": [
+            "clark kerr apartments study room",
+            "clark kerr apartments"
+          ],
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/clark-kerr-residence-hall/"
+        },
+        {
+          "name": "Panoramic Berkeley Apartments study lounge",
+          "aliases": [
+            "panoramic berkeley apartments study room",
+            "panoramic berkeley apartments"
+          ],
+          "source": "https://housing.berkeley.edu/explore-housing-options/apartments/"
+        },
+        {
+          "name": "Cloyne Court study lounge",
+          "aliases": [
+            "cloyne court study room",
+            "cloyne court"
+          ],
+          "source": "https://bsc.coop/housing/our-houses-apartments/cloyne-court"
+        },
+        {
+          "name": "Casa Zimbabwe study lounge",
+          "aliases": [
+            "casa zimbabwe study room",
+            "casa zimbabwe"
+          ],
+          "source": "https://www.bsc.coop/housing/our-houses-apartments/casa-zimbabwe"
+        },
+        {
+          "name": "The Standard study lounge",
+          "aliases": [
+            "the standard study room",
+            "the standard"
+          ],
+          "source": "https://thestandardberkeley.landmark-properties.com/amenities/"
+        },
+        {
+          "name": "Rochdale Apartments study lounge",
+          "aliases": [
+            "rochdale apartments study room",
+            "rochdale apartments"
+          ],
+          "source": "https://www.bsc.coop/housing/our-houses-apartments/rochdale-apartments"
+        },
+        {
+          "name": "Telegraph Commons study lounge",
+          "aliases": [
+            "telegraph commons study room",
+            "telegraph commons"
+          ],
+          "source": "https://www.telegraphcommons.com/"
+        },
+        {
+          "name": "Varsity Berkeley study lounge",
+          "aliases": [
+            "varsity berkeley study room",
+            "varsity berkeley"
+          ],
+          "source": "https://www.foundstudy.com/dtberkeley"
+        },
+        {
+          "name": "Stebbins Hall study lounge",
+          "aliases": [
+            "stebbins hall study room",
+            "stebbins hall"
+          ],
+          "source": "https://www.bsc.coop/housing/our-houses-apartments/stebbins"
+        },
+        {
+          "name": "Fenwick Weavers' Village study lounge",
+          "aliases": [
+            "fenwick weavers' village study room",
+            "fenwick weavers' village"
+          ],
+          "source": "https://www.bsc.coop/housing/our-houses-apartments/fenwick-weavers-village"
+        },
+        {
+          "name": "Rumi study lounge",
+          "aliases": [
+            "rumi study room",
+            "rumi"
+          ],
+          "source": "https://rumiatking.com/"
+        },
+        {
+          "name": "Andres Castro Arms study lounge",
+          "aliases": [
+            "andres castro arms study room",
+            "andres castro arms"
+          ],
+          "source": "https://bsc.coop/housing/our-houses-apartments/person-color-theme-house-castro"
+        },
+        {
+          "name": "Wolf House study lounge",
+          "aliases": [
+            "wolf house study room",
+            "wolf house"
+          ],
+          "source": "https://www.bsc.coop/housing/our-houses-apartments/wolf-house"
+        },
+        {
+          "name": "The Durant study lounge",
+          "aliases": [
+            "the durant study room",
+            "the durant"
+          ],
+          "source": "https://www.greystar.com/the-durant-berkeley-ca/p_17648"
+        },
+        {
+          "name": "Oscar Wilde House study lounge",
+          "aliases": [
+            "oscar wilde house study room",
+            "oscar wilde house"
+          ],
+          "source": "https://www.bsc.coop/housing/our-houses-apartments/wilde-house-johnson-rivera-house"
+        },
+        {
+          "name": "The Kittredge study lounge",
+          "aliases": [
+            "the kittredge study room",
+            "the kittredge"
+          ],
+          "source": "https://thekittredge.com/"
+        },
+        {
+          "name": "University Park Apartments study lounge",
+          "aliases": [
+            "university park apartments study room",
+            "university park apartments"
+          ],
+          "source": "https://amberstudent.com/places/university-park-berkeley-2204152551011"
+        },
+        {
+          "name": "The Berkeley Place study lounge",
+          "aliases": [
+            "the berkeley place study room",
+            "the berkeley place"
+          ],
+          "source": "https://www.theberkeleyplace.com/"
+        },
+        {
+          "name": "Wesley House study lounge",
+          "aliases": [
+            "wesley house study room",
+            "wesley house"
+          ],
+          "source": "https://www.berkeleywesleyhouse.com/"
+        },
+        {
+          "name": "Hub Bancroft study lounge",
+          "aliases": [
+            "hub bancroft study room",
+            "hub bancroft"
+          ],
+          "source": "https://www.hubbancroft.com/meet-and-study-spaces-at-our-uc-berkeley-off-campus-housing/"
+        },
+        {
+          "name": "The Lair study lounge",
+          "aliases": [
+            "the lair study room",
+            "the lair"
+          ],
+          "source": "https://www.apartments.com/the-lair-berkeley-ca/bh14k78/"
+        },
+        {
+          "name": "ArtHaus Telegraph study lounge",
+          "aliases": [
+            "arthaus telegraph study room",
+            "arthaus telegraph"
+          ],
+          "source": "https://www.arthaustelegraph.mov/"
+        },
+        {
+          "name": "Stranda Apartments study lounge",
+          "aliases": [
+            "stranda apartments study room",
+            "stranda apartments"
+          ],
+          "source": "https://strandaberkeley.com/"
+        },
+        {
+          "name": "Martinez Commons Apartments study lounge",
+          "aliases": [
+            "martinez commons apartments study room",
+            "martinez commons apartments"
+          ],
+          "source": "https://housing.berkeley.edu/explore-housing-options/residence-halls/martinez-commons-residence-hall/"
+        },
+        {
+          "name": "Aquatic @ U study lounge",
+          "aliases": [
+            "aquatic @ u study room",
+            "aquatic @ u"
+          ],
+          "source": "https://www.zillow.com/apartments/berkeley-ca/aquatic-@-u/CgJ5XD/"
+        },
+        {
+          "name": "The Dwight study lounge",
+          "aliases": [
+            "the dwight study room",
+            "the dwight"
+          ],
+          "source": "https://www.apartments.com/the-dwight-berkeley-ca/jgzpx64/"
+        }
+      ]
     }
   ],
   "signals": {

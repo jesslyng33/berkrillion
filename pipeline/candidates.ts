@@ -1,5 +1,6 @@
 /** Combining candidates from several sources into one list. */
 import { norm, uniq } from "./text";
+import { readUpcoming } from "./answers-store";
 import type { Candidate, StoredAnswer } from "./types";
 
 const defined = (o: Candidate["ids"]) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined)) as Candidate["ids"];
@@ -50,4 +51,21 @@ export function unscoredAnswers(before: StoredAnswer[], found: Candidate[], opti
         ...(a.source ? { sourceUrl: a.source } : {}),
       };
     });
+}
+
+/** Pure: stored answers → candidates (name, aliases and source carried over; tiers are left to the target prompt). */
+export function answersAsCandidates(answers: StoredAnswer[]): Candidate[] {
+  return answers.map((a) => ({ name: a.name, aliases: [...(a.aliases ?? [])], ids: {}, attrs: {}, ...(a.source ? { sourceUrl: a.source } : {}) }));
+}
+
+/**
+ * Another upcoming prompt's answers as candidates; `sourcePattern` keeps only answers whose source URL matches
+ * (e.g. only Codebase and Blueprint members out of "Codebase, Blueprint, or Launchpad"). Throws if the prompt is
+ * gone, so a typo can't silently add nothing.
+ */
+export function promptSource(root: string, category: string, promptId: string, sourcePattern?: string): Candidate[] {
+  const answers = readUpcoming(root, category, promptId);
+  if (!answers) throw new Error(`prompt source ${promptId} is not in answers/upcoming/${category}.json`);
+  const keep = sourcePattern ? new RegExp(sourcePattern, "i") : null;
+  return answersAsCandidates(keep ? answers.filter((a) => keep.test(a.source ?? "")) : answers);
 }

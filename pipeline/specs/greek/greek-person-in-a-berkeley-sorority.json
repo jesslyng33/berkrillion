@@ -6,7 +6,11 @@
     {
       "type": "roster",
       "org": "Kappa Kappa Gamma",
-      "site": "https://berkeley.kappa.org/"
+      "site": "https://berkeley.kappa.org/",
+      "pages": [
+        "https://berkeley.kappa.org/"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -16,7 +20,11 @@
     {
       "type": "roster",
       "org": "Pi Beta Phi",
-      "site": "https://berkeley.pibetaphi.org/"
+      "site": "https://berkeley.pibetaphi.org/",
+      "pages": [
+        "https://berkeley.pibetaphi.org/"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -26,7 +34,12 @@
     {
       "type": "roster",
       "org": "Alpha Phi",
-      "site": "https://www.berkeleyalphaphi.com/"
+      "site": "https://www.berkeleyalphaphi.com/",
+      "pages": [
+        "https://berkeleyalphaphi.com/",
+        "https://www.berkeleyalphaphi.com/campus-involvement"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -36,7 +49,12 @@
     {
       "type": "roster",
       "org": "Chi Omega",
-      "site": "https://berkeley.chiomega.com/"
+      "site": "https://berkeley.chiomega.com/",
+      "pages": [
+        "https://berkeley.chiomega.com/leaders",
+        "https://berkeley.chiomega.com/"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -66,7 +84,12 @@
     {
       "type": "roster",
       "org": "Phi Sigma Rho",
-      "site": "https://berkeley.phisigmarho.org/"
+      "site": "https://berkeley.phisigmarho.org/",
+      "pages": [
+        "https://berkeley.phisigmarho.org/",
+        "https://berkeley.phisigmarho.org/alum"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",

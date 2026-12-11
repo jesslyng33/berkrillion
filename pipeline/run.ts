@@ -9,7 +9,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadCorpus } from "./corpus/store";
 import { readUpcoming, writePromptAnswers } from "./answers-store";
-import { mergeCandidates, unscoredAnswers } from "./candidates";
+import { mergeCandidates, promptSource, unscoredAnswers } from "./candidates";
 import { httpStats } from "./http";
 import { mergePrompt, rebalanceAnswers, type MergeReport } from "./merge";
 import { countMentions } from "./signals/mentions";
@@ -62,6 +62,8 @@ async function gather(source: SourceSpec): Promise<Candidate[]> {
       return roster(source);
     case "list":
       return listSource(source.items);
+    case "prompt":
+      return promptSource(ROOT, source.category, source.prompt, source.sourcePattern);
   }
 }
 

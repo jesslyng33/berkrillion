@@ -37,7 +37,11 @@
       "type": "roster",
       "org": "BERKE1337 Cyber Security Team",
       "site": "https://1337.berkeley.edu/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://1337.berkeley.edu/"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -49,25 +53,45 @@
       "type": "roster",
       "org": "BCS Organizing Committee",
       "site": "https://www.berkeleychinasummit.org/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://www.berkeleychinasummit.org/board",
+        "https://www.berkeleychinasummit.org/blog"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
       "org": "Generative AI at Berkeley",
       "site": "https://www.berkeleygenai.org/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://www.berkeleygenai.org/about",
+        "https://www.berkeleygenai.org/"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
       "org": "Berkeley Innovation",
       "site": "https://www.berkeleyinnovation.org/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://www.berkeleyinnovation.org/faq",
+        "https://www.berkeleyinnovation.org/"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
       "org": "Berkeleytime",
       "site": "https://berkeleytime.com/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://berkeleytime.com/about",
+        "https://berkeleytime.com/"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -103,7 +127,11 @@
       "type": "roster",
       "org": "Code for Good",
       "site": "https://codeforgoodberkeley.github.io/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://codeforgoodberkeley.github.io/about.html"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -115,7 +143,11 @@
       "type": "roster",
       "org": "Codify",
       "site": "https://codifyberkeley.org/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://codifyberkeley.org/"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -157,13 +189,22 @@
       "type": "roster",
       "org": "Data Science Undergraduate Association",
       "site": "https://dsua-berkeley.github.io/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://dsua-berkeley.github.io/"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
       "org": "Entrepreneurs @ Berkeley",
       "site": "https://www.entrepreneursatberkeley.com/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://www.entrepreneursatberkeley.com/about",
+        "https://www.entrepreneursatberkeley.com/join"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -277,7 +318,11 @@
       "type": "roster",
       "org": "Product Space",
       "site": "https://product.berkeley.edu/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://product.berkeley.edu/"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -301,13 +346,22 @@
       "type": "roster",
       "org": "Space Technologies and Rocketry",
       "site": "https://stars.berkeley.edu/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://stars.berkeley.edu/"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
       "org": "Unmanned Aerial Vehicles at Berkeley",
       "site": "https://uav.studentorg.berkeley.edu/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://uav.studentorg.berkeley.edu/join/",
+        "https://uav.studentorg.berkeley.edu/"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -319,13 +373,23 @@
       "type": "roster",
       "org": "Web Development at Berkeley",
       "site": "https://webatberkeley.org/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://webatberkeley.org/apply",
+        "https://webatberkeley.org/"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
       "org": "Women in Computing and Data Science at Berkeley",
       "site": "https://berkeleywicds.wixsite.com/home",
       "fromDirectory": true
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-codebase-blueprint-or-launchpad"
     }
   ],
   "signals": {

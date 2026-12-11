@@ -63,7 +63,11 @@
     {
       "type": "roster",
       "org": "Theta Chi",
-      "site": "https://calthetachi.org/"
+      "site": "https://calthetachi.org/",
+      "pages": [
+        "https://calthetachi.org/"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -73,17 +77,30 @@
     {
       "type": "roster",
       "org": "Tau Kappa Epsilon",
-      "site": "http://www.caltke.com/"
+      "site": "http://www.caltke.com/",
+      "pages": [
+        "http://www.caltke.com/about/about-tau-kappa-epsilon"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
       "org": "Delta Upsilon",
-      "site": "https://ducalifornia.org/"
+      "site": "https://ducalifornia.org/",
+      "pages": [
+        "https://ducalifornia.org/about",
+        "https://ducalifornia.org/"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
       "org": "Phi Kappa Psi",
-      "site": "https://cal.phikappapsi.com/"
+      "site": "https://cal.phikappapsi.com/",
+      "pages": [
+        "https://cal.phikappapsi.com/alumni"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -113,7 +130,11 @@
     {
       "type": "roster",
       "org": "Kappa Delta Rho",
-      "site": "https://www.calkdr.com/"
+      "site": "https://www.calkdr.com/",
+      "pages": [
+        "https://www.calkdr.com/brothers.html"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -123,7 +144,11 @@
     {
       "type": "roster",
       "org": "Theta Tau",
-      "site": "https://calthetatau.com/"
+      "site": "https://calthetatau.com/",
+      "pages": [
+        "https://calthetatau.com/"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",

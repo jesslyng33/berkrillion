@@ -116,13 +116,22 @@
       "type": "roster",
       "org": "Anre AI Berkeley",
       "site": "https://anreai.com/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://www.anreai.com/team"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
       "org": "ASCEND",
       "site": "http://www.ascendberkeley.org/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://ascendberkeley.org/coffee-chat/",
+        "https://ascendberkeley.org/about-us/"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -134,7 +143,12 @@
       "type": "roster",
       "org": "Azure",
       "site": "https://www.azureberkeley.com/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://www.azureberkeley.com/about",
+        "https://www.azureberkeley.com/team"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -146,7 +160,11 @@
       "type": "roster",
       "org": "Behavioral Economics Association at Berkeley",
       "site": "https://www.beaberkeley.com/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://www.beaberkeley.com/about"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -164,7 +182,11 @@
       "type": "roster",
       "org": "Berkeley Business Society",
       "site": "http://berkeleybusinesssociety.com/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "http://www.berkeleybusinesssociety.com/about"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -182,7 +204,12 @@
       "type": "roster",
       "org": "Nova Consulting",
       "site": "http://berkeleynova.org/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://www.berkeleynova.org/members",
+        "https://www.berkeleynova.org/about"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -200,13 +227,21 @@
       "type": "roster",
       "org": "Big Data at Berkeley",
       "site": "https://bd.studentorg.berkeley.edu/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://bd.studentorg.berkeley.edu/online_course/about/"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
       "org": "Blockchain at Berkeley",
       "site": "https://blockchain.berkeley.edu",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://blockchain.berkeley.edu/"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -218,7 +253,12 @@
       "type": "roster",
       "org": "Cub Consulting at Berkeley",
       "site": "https://www.cubconsultingberkeley.com/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://www.cubconsultingberkeley.com/team",
+        "https://www.cubconsultingberkeley.com/join"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -230,13 +270,21 @@
       "type": "roster",
       "org": "DataStory",
       "site": "https://www.datastoryberkeley.com/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://www.datastoryberkeley.com/"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
       "org": "Data Science Society at Berkeley",
       "site": "https://www.dssberkeley.org/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://www.dssberkeley.org/about"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -266,7 +314,12 @@
       "type": "roster",
       "org": "Healthcare Consulting Group at Berkeley",
       "site": "https://www.berkeleyhcg.com/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://www.berkeleyhcg.com/members",
+        "https://www.berkeleyhcg.com/about-us"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -284,7 +337,11 @@
       "type": "roster",
       "org": "International Software Product Management Association at Berkeley",
       "site": "https://spcberkeley.org/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://www.spcberkeley.org/"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -308,7 +365,12 @@
       "type": "roster",
       "org": "MTC (Muslim Tech Collaborative)",
       "site": "https://mtc.so/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://mtc.so/about",
+        "https://mtc.so/"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -320,7 +382,12 @@
       "type": "roster",
       "org": "Neurotechnology at Berkeley",
       "site": "https://neurotech.studentorg.berkeley.edu/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://neurotech.studentorg.berkeley.edu/about.html",
+        "https://neurotech.studentorg.berkeley.edu/divisions/operations.html"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -350,13 +417,22 @@
       "type": "roster",
       "org": "PlexTech",
       "site": "https://plextech.studentorg.berkeley.edu/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://plextech.studentorg.berkeley.edu/about",
+        "https://plextech.studentorg.berkeley.edu/team"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
       "org": "Roots Consulting",
       "site": "https://slu296.wixsite.com/rootsconsulting",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://slu296.wixsite.com/rootsconsulting"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -374,7 +450,12 @@
       "type": "roster",
       "org": "The Eclipse Group",
       "site": "http://eclipseberkeley.com/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://eclipseberkeley.com/manifesto",
+        "https://eclipseberkeley.com/"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",
@@ -657,6 +738,311 @@
         {
           "name": "Sriya Amati",
           "source": "https://www.phoenixconsultinggroup.org/membershome"
+        }
+      ]
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-berkeley-consulting-diversatech-or-voyager"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-vcg-the-berkeley-group-or-180-degrees-consulting"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-codebase-blueprint-or-launchpad",
+      "sourcePattern": "calblueprint\\.org|codebase\\.studentorg"
+    },
+    {
+      "type": "roster",
+      "org": "Chec Consulting",
+      "site": "https://axs.berkeley.edu/",
+      "pages": [
+        "https://axs.berkeley.edu/cocclasses/studentlife/chec.html"
+      ],
+      "waitFor": 6000,
+      "fromSearch": true
+    },
+    {
+      "type": "roster",
+      "org": "Phalanx Consulting",
+      "site": "http://phalanxberkeley.weebly.com/",
+      "waitFor": 6000,
+      "fromSearch": true
+    },
+    {
+      "type": "roster",
+      "org": "International Consulting Club",
+      "site": "https://berkeleyint.org/",
+      "waitFor": 6000,
+      "fromSearch": true
+    },
+    {
+      "type": "roster",
+      "org": "Cases over Coffee",
+      "site": "https://casesovercoffeeatberkeley.weebly.com/",
+      "waitFor": 6000,
+      "fromSearch": true
+    },
+    {
+      "type": "roster",
+      "org": "Analytics Consulting Organization",
+      "site": "https://sites.google.com/berkeley.edu/analyticsconsulting/home",
+      "waitFor": 6000,
+      "fromSearch": true
+    },
+    {
+      "type": "roster",
+      "org": "BIS Consulting Group",
+      "site": "https://berc.berkeley.edu/programs/berc-innovative-solutions",
+      "waitFor": 6000,
+      "fromSearch": true
+    },
+    {
+      "type": "list",
+      "gallery": "https://www.berkeleynova.org/members",
+      "note": "Nova Consulting: names and roles read in a browser from the member gallery embedded on the club's own page (gstack /browse). Nothing else kept.",
+      "items": [
+        {
+          "name": "Natalia Ochoa",
+          "source": "https://www.berkeleynova.org/members"
+        },
+        {
+          "name": "Sarah Gomez",
+          "source": "https://www.berkeleynova.org/members"
+        },
+        {
+          "name": "Cassius McNeill",
+          "source": "https://www.berkeleynova.org/members"
+        },
+        {
+          "name": "Christian Alvarez",
+          "source": "https://www.berkeleynova.org/members"
+        },
+        {
+          "name": "Diya Bambawale",
+          "source": "https://www.berkeleynova.org/members"
+        },
+        {
+          "name": "Sufyan Ashraf",
+          "source": "https://www.berkeleynova.org/members"
+        },
+        {
+          "name": "Riyaz Mehta",
+          "source": "https://www.berkeleynova.org/members"
+        },
+        {
+          "name": "Aydin Khalaji",
+          "source": "https://www.berkeleynova.org/members"
+        },
+        {
+          "name": "Grace Sun",
+          "source": "https://www.berkeleynova.org/members"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "gallery": "https://www.cubconsultingberkeley.com/team",
+      "note": "Cub Consulting: names and roles read in a browser from the member gallery embedded on the club's own page (gstack /browse). Nothing else kept.",
+      "items": [
+        {
+          "name": "Kayden Nishimura",
+          "source": "https://www.cubconsultingberkeley.com/team",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Shreya Korlipara",
+          "source": "https://www.cubconsultingberkeley.com/team",
+          "tier": "Plankton"
+        },
+        {
+          "name": "Jeffrey Zou",
+          "source": "https://www.cubconsultingberkeley.com/team",
+          "tier": "Plankton"
+        },
+        {
+          "name": "Tanaisha Mistry",
+          "source": "https://www.cubconsultingberkeley.com/team",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Andre Lao",
+          "source": "https://www.cubconsultingberkeley.com/team",
+          "tier": "Schooler"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "gallery": "https://www.berkeleyhcg.com/members",
+      "note": "Healthcare Consulting Group: names and roles read in a browser from the member gallery embedded on the club's own page (gstack /browse). Nothing else kept.",
+      "items": [
+        {
+          "name": "Justin Wahyudi",
+          "source": "https://www.berkeleyhcg.com/members",
+          "tier": "Plankton"
+        },
+        {
+          "name": "Devan Melwani",
+          "source": "https://www.berkeleyhcg.com/members",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Natalie Tang",
+          "source": "https://www.berkeleyhcg.com/members",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Dylan Gruber",
+          "source": "https://www.berkeleyhcg.com/members",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Sania Moghe",
+          "source": "https://www.berkeleyhcg.com/members",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Varsha Raju",
+          "source": "https://www.berkeleyhcg.com/members",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Macey Naritomi",
+          "source": "https://www.berkeleyhcg.com/members",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Danny Li",
+          "source": "https://www.berkeleyhcg.com/members",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Mohit Gandluru",
+          "source": "https://www.berkeleyhcg.com/members",
+          "tier": "Schooler"
+        },
+        {
+          "name": "Juwariyah Qazi",
+          "source": "https://www.berkeleyhcg.com/members"
+        },
+        {
+          "name": "Matthew Wang",
+          "source": "https://www.berkeleyhcg.com/members"
+        },
+        {
+          "name": "Rohan Melwani",
+          "source": "https://www.berkeleyhcg.com/members"
+        },
+        {
+          "name": "Karishma Nagin",
+          "source": "https://www.berkeleyhcg.com/members"
+        },
+        {
+          "name": "Bryson Leong",
+          "source": "https://www.berkeleyhcg.com/members"
+        },
+        {
+          "name": "Nethra Dhamodaran",
+          "source": "https://www.berkeleyhcg.com/members"
+        },
+        {
+          "name": "Tanisha Mehta",
+          "source": "https://www.berkeleyhcg.com/members"
+        },
+        {
+          "name": "Danisha Panigrahi",
+          "source": "https://www.berkeleyhcg.com/members"
+        },
+        {
+          "name": "Ayaan Khan",
+          "source": "https://www.berkeleyhcg.com/members"
+        },
+        {
+          "name": "Kailer Fuentebella",
+          "source": "https://www.berkeleyhcg.com/members"
+        },
+        {
+          "name": "Anika Shah",
+          "source": "https://www.berkeleyhcg.com/members"
+        },
+        {
+          "name": "Dorothy Lee",
+          "source": "https://www.berkeleyhcg.com/members"
+        },
+        {
+          "name": "Shayna Mehta",
+          "source": "https://www.berkeleyhcg.com/members"
+        },
+        {
+          "name": "Tiffany Kim",
+          "source": "https://www.berkeleyhcg.com/members"
+        },
+        {
+          "name": "Prahalad Srinivasan",
+          "source": "https://www.berkeleyhcg.com/members"
+        },
+        {
+          "name": "Jannet Ngo",
+          "source": "https://www.berkeleyhcg.com/members"
+        },
+        {
+          "name": "Rachel An",
+          "source": "https://www.berkeleyhcg.com/members"
+        },
+        {
+          "name": "Tessa Kim",
+          "source": "https://www.berkeleyhcg.com/members"
+        },
+        {
+          "name": "Arushi Singhal",
+          "source": "https://www.berkeleyhcg.com/members",
+          "tier": "Rare"
+        },
+        {
+          "name": "Neel Dankar",
+          "source": "https://www.berkeleyhcg.com/members",
+          "tier": "Rare"
+        },
+        {
+          "name": "Martin Luu",
+          "source": "https://www.berkeleyhcg.com/members",
+          "tier": "Rare"
+        },
+        {
+          "name": "Danielle Nguyen",
+          "source": "https://www.berkeleyhcg.com/members",
+          "tier": "Rare"
+        },
+        {
+          "name": "Anshi Kanodia",
+          "source": "https://www.berkeleyhcg.com/members",
+          "tier": "Rare"
+        },
+        {
+          "name": "Abhay Dharnidharka",
+          "source": "https://www.berkeleyhcg.com/members"
+        },
+        {
+          "name": "Marco Cabebe",
+          "source": "https://www.berkeleyhcg.com/members"
+        },
+        {
+          "name": "Sarah Mounajjed",
+          "source": "https://www.berkeleyhcg.com/members"
+        },
+        {
+          "name": "Neha Ravikumar",
+          "source": "https://www.berkeleyhcg.com/members"
+        },
+        {
+          "name": "Zane Amir Qureshi",
+          "source": "https://www.berkeleyhcg.com/members"
         }
       ]
     }

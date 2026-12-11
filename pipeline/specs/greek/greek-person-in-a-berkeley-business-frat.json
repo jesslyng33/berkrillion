@@ -6,7 +6,11 @@
     {
       "type": "roster",
       "org": "Alpha Kappa Psi",
-      "site": "https://www.berkeleyakpsi.com/"
+      "site": "https://www.berkeleyakpsi.com/",
+      "pages": [
+        "https://www.berkeleyakpsi.com/members"
+      ],
+      "waitFor": 6000
     },
     {
       "type": "roster",

@@ -48,6 +48,19 @@ describe("alias rules", () => {
     expect(one("location-berkeley-store", "Sweet Shop")).toEqual([]);
   });
 
+  it("gives clubs their key word, but never a generic or shared one", () => {
+    expect(one("clubs-berkeley-consulting-or-startup-club", "Nova Consulting")).toContain("nova");
+    expect(one("clubs-berkeley-consulting-or-startup-club", "Phoenix Consulting Group")).toContain("phoenix");
+    expect(one("clubs-berkeley-consulting-or-startup-club", "Berkeley Consulting")).not.toContain("consulting");
+    expect(one("clubs-berkeley-business-club", "Women in Business")).not.toContain("women");
+    expect(one("clubs-berkeley-tech-club", "Machine Learning at Berkeley")).not.toContain("machine");
+    expect(one("clubs-berkeley-club", "Operation Smile at Berkeley")).not.toContain("operation");
+    expect(one("clubs-berkeley-tech-club", "Product Space")).not.toContain("space");
+    expect(one("clubs-berkeley-business-club", "Venture Capital at Berkeley")).not.toContain("venture");
+    expect(one("clubs-berkeley-consulting-or-startup-club", "Piedmont Consulting Group at Berkeley")).toContain("piedmont");
+    expect(one("clubs-berkeley-consulting-or-startup-club", "Delta Consulting", ["Delta Capital"])).not.toContain("delta");
+  });
+
   it("gives people their last name and first + last name", () => {
     expect(one("people-cal-football-player", "Marshawn Terrell Lynch")).toEqual(expect.arrayContaining(["lynch", "marshawn lynch"]));
     expect(one("clubs-person-in-a-berkeley-tech-club", "Arianne de Guzman")).toContain("de guzman");
