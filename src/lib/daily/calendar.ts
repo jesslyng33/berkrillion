@@ -1,11 +1,21 @@
 /** Pacific-time calendar helpers for the daily puzzle. Dates are "YYYY-MM-DD" keys. */
 
 /** Day #1 of BERKRILLION, as a Pacific-time calendar date. */
-export const LAUNCH_DATE = "2026-12-11";
+export const LAUNCH_DATE = "2026-12-12";
 export const ROUNDS_PER_DAY = 7;
 
-/** YYYY-MM-DD for "now" in America/Los_Angeles, so the day flips at Pacific midnight. */
+/**
+ * Today's puzzle date: YYYY-MM-DD for "now" in America/Los_Angeles, so the day flips at Pacific midnight.
+ * Never earlier than LAUNCH_DATE: before launch, the site already shows Day 1, and Day 1 then runs through
+ * launch day until the next Pacific midnight.
+ */
 export function pacificDateKey(d: Date = new Date()): string {
+  const key = pacificCalendarKey(d);
+  return key < LAUNCH_DATE ? LAUNCH_DATE : key;
+}
+
+/** YYYY-MM-DD for "now" in America/Los_Angeles: the real calendar date, before launch included. */
+export function pacificCalendarKey(d: Date = new Date()): string {
   const parts = new Intl.DateTimeFormat("en-CA", {
     timeZone: "America/Los_Angeles",
     year: "numeric",
