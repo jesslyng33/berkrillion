@@ -13,8 +13,6 @@ export interface ShareCard {
   dateLabel: string;
   ranked: boolean;
   standing: Standing | null;
-  /** Set while simulated players fill out the board: how many real ones there are. */
-  realPlayers?: number;
 }
 
 export const loadShareCard = cache(async (id: string): Promise<ShareCard | null> => {
@@ -31,7 +29,6 @@ export const loadShareCard = cache(async (id: string): Promise<ShareCard | null>
     ranked,
     // Worked out when the link is opened, so it stays current as more people play that day.
     standing: standingIn(board.scores, run.score, ranked),
-    realPlayers: board.simulated ? board.real : undefined,
   };
 });
 

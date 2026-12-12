@@ -122,10 +122,8 @@ export default function CampanileScene({ feet: realFeet, night, mode = "home", i
   const hMv = useMotionValue(h);
   // Camera framing eases between home and game together with the zoom, so starting a climb is one smooth move.
   const focusMv = useSpring(focus, CAMERA_EASE);
-  // On the home screen the ground stays pinned to the bottom edge; during a run it lifts above the game panel.
-  // During a run the ground lifts only by about the game card's height (as a fraction of the screen),
-  // so the campus art still reaches the bottom edge instead of leaving a plain fill below it.
-  const RUN_LIFT = 0.13;
+  // Ground stays pinned to the bottom so the campus art fills the screen behind the input.
+  const RUN_LIFT = 0;
   const floorMv = useSpring(mode === "run" ? -RUN_LIFT : 0, CAMERA_EASE);
   useEffect(() => hMv.set(h), [h, hMv]);
   useEffect(() => focusMv.set(focus), [focus, focusMv]);

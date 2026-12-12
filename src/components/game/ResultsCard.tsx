@@ -4,13 +4,13 @@ import { motion } from "framer-motion";
 import { Check, Home, Share2 } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Prompt } from "@/data/schema";
-import { feetFor, tierInfo, TOWER_FT, type RoundResult } from "@/lib/game/resolver";
+import { feetFor, prettyName, tierInfo, TOWER_FT, type RoundResult } from "@/lib/game/resolver";
 import { fetchDayScores, type SavedRun } from "@/lib/leaderboard/client";
 import { boardFor, standingIn } from "@/lib/leaderboard/distribution";
 import { fanfare } from "@/lib/sound";
 import { fmt } from "@/components/ui";
 import DistributionChart from "./DistributionChart";
-import { StandingBanner, TierSquares } from "./ScoreBits";
+import { StandingBanner } from "./ScoreBits";
 
 interface Props {
   /** The puzzle's date key (YYYY-MM-DD). */
@@ -55,7 +55,7 @@ export default function ResultsCard({ date, dayNumber, dateLabel, ranked, result
   }, []);
 
   const onShare = async () => {
-    const outcome = await shareRun({ dayNumber, score, run, topPct: standing?.topPct ?? null });
+    const outcome = await shareRun({ dayNumber, score, run, betterThan: standing?.betterThan ?? null });
     if (outcome === "copied") {
       setShared("copied");
       window.setTimeout(() => setShared(null), 1800);
@@ -71,7 +71,7 @@ export default function ResultsCard({ date, dayNumber, dateLabel, ranked, result
       transition={{ type: "spring", stiffness: 220, damping: 24 }}
     >
       <div className="card overflow-hidden">
-        <StandingBanner standing={standing} ranked={ranked} dayNumber={dayNumber} loading={!board} realPlayers={board?.simulated ? board.real : undefined} />
+        <StandingBanner standing={standing} ranked={ranked} dayNumber={dayNumber} loading={!board} />
 
         <div className="px-5 pb-4 pt-4">
           <p className="font-mono text-[11px] font-bold uppercase tracking-widest text-muted">
@@ -87,7 +87,6 @@ export default function ResultsCard({ date, dayNumber, dateLabel, ranked, result
               {fmt(feet)} <span className="text-muted">/ {TOWER_FT} ft</span>
             </p>
           </div>
-          <TierSquares tiers={results.map((r) => r.tier)} className="mt-3" />
           {board && (
             <div className="mt-4">
               <DistributionChart board={board} score={score} />
@@ -103,7 +102,7 @@ export default function ResultsCard({ date, dayNumber, dateLabel, ranked, result
               <li key={r.promptId} className="flex items-center justify-between gap-3 border-b border-line px-5 py-2 last:border-b-0">
                 <div className="min-w-0">
                   <p className="truncate text-[11px] font-semibold text-muted">{prompt?.text ?? `Prompt ${i + 1}`}</p>
-                  <p className="truncate text-sm font-bold">{r.entityName ?? <span className="text-muted">—</span>}</p>
+                  <p className="truncate text-sm font-bold">{r.entityName ? prettyName(r.entityName) : <span className="text-muted">—</span>}</p>
                 </div>
                 <span
                   className="shrink-0 rounded-md px-2 py-0.5 font-mono text-[11px] font-extrabold"
@@ -138,9 +137,9 @@ export default function ResultsCard({ date, dayNumber, dateLabel, ranked, result
  * Opens the phone/OS share sheet with the run's link when the browser has one; otherwise copies it.
  * Without a saved run (offline, no database) it shares plain text instead.
  */
-async function shareRun({ dayNumber, score, run, topPct }: { dayNumber: number; score: number; run: SavedRun | null; topPct: number | null }): Promise<"shared" | "copied" | "failed"> {
+async function shareRun({ dayNumber, score, run, betterThan }: { dayNumber: number; score: number; run: SavedRun | null; betterThan: number | null }): Promise<"shared" | "copied" | "failed"> {
   const title = `BERKRILLION #${dayNumber}`;
-  const text = `${title} · ${fmt(score)} pts${topPct ? ` · Top ${topPct}%` : ""}`;
+  const text = `${title} · ${fmt(score)} pts${betterThan !== null ? ` · Better than ${betterThan}% of today's players` : ""}`;
   const url = run ? `${window.location.origin}/s/${run.id}` : null;
   if (url && typeof navigator.share === "function") {
     try {

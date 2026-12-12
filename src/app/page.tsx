@@ -1,6 +1,6 @@
 "use client";
 
-import { CalendarDays, Flame, Moon, Sun, Volume2, VolumeX } from "lucide-react";
+import { CalendarDays, Moon, Sun, Volume2, VolumeX } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import ArchiveModal from "@/components/home/ArchiveModal";
 import CampanileScene, { TOWER_FT, towerFeetFor } from "@/components/scene/CampanileScene";
@@ -19,7 +19,7 @@ import { submitRun, type SavedRun } from "@/lib/leaderboard/client";
 import { feetFor, type RoundResult } from "@/lib/game/resolver";
 import { impactFor } from "@/lib/game/impact";
 import { setMuted } from "@/lib/sound";
-import { liveStreak, useGameStore, type RunMode, type RunSummary } from "@/store/useGameStore";
+import { useGameStore, type RunMode, type RunSummary } from "@/store/useGameStore";
 
 interface RunConfig {
   mode: RunMode;
@@ -47,8 +47,7 @@ export default function Page() {
   /** The finished run as saved on the server (share id + percentile); "pending" while it saves. */
   const [saved, setSaved] = useState<SavedRun | null | "pending">(null);
 
-  const { streak: savedStreak, lastDailyDate, muted, theme, history, playerName, toggleMute, toggleTheme, setTheme, setPlayerName, recordRun } = useGameStore();
-  const streak = liveStreak(savedStreak, lastDailyDate, todayKey);
+  const { muted, theme, history, playerName, toggleMute, toggleTheme, setTheme, setPlayerName, recordRun } = useGameStore();
 
   useEffect(() => {
     setMounted(true);
@@ -82,6 +81,7 @@ export default function Page() {
 
   const startDate = useCallback(
     (dateKey: string) => {
+      if (dateKey < LAUNCH_DATE) return;
       const n = dayNumber(dateKey);
       const isToday = dateKey === todayKey;
       const ranked = isToday && !history[dateKey];
@@ -183,13 +183,10 @@ export default function Page() {
             className="mt-2 hidden w-fit rounded-md border-2 border-ink bg-surface px-2.5 py-0.5 font-mono text-[11px] font-bold uppercase tracking-widest text-ink sm:block"
             style={{ boxShadow: "3px 3px 0 var(--shadow)" }}
           >
-            #{dayNumber(todayKey)} · {prettyDate(todayKey)} · Pacific
+            #{dayNumber(todayKey)} · {prettyDate(todayKey)}
           </span>
         </button>
         <nav className="flex shrink-0 items-center gap-1 sm:gap-2" aria-label="Game controls">
-          <span className="pill bg-surface" title="Daily streak" aria-label={`${streak} day streak`}>
-            <Flame size={12} className="text-crimson" /> <span className="font-mono">{streak}</span>
-          </span>
           <button className="btn btn-icon" onClick={() => setArchiveOpen(true)} aria-label="Past climbs">
             <CalendarDays size={18} />
           </button>
@@ -213,7 +210,6 @@ export default function Page() {
           todayRecord={todayRecord}
           playerName={playerName}
           onPlayerNameChange={setPlayerName}
-          streak={streak}
           theme={theme}
           muted={muted}
           onStartToday={() => startDate(todayKey)}
@@ -237,7 +233,7 @@ export default function Page() {
           )}
           {view === "run" && run && (
             /* The game panel docks at the bottom so the Campanile climb fills the screen above it. */
-            <div className="fixed inset-x-0 bottom-0 z-20 max-h-[50dvh] overflow-y-auto bg-gradient-to-t from-[#0d1b2a] via-[#0d1b2a]/85 to-transparent px-2 pt-8 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-4">
+            <div className="fixed inset-x-0 bottom-0 z-20 max-h-[50dvh] overflow-y-auto px-2 pt-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-4">
               <div className="mx-auto max-w-2xl">
                 <GameArena
                   key={runId}

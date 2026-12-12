@@ -57,6 +57,12 @@ describe("live check approvals", () => {
     expect(out.answers[i]).toMatchObject({ matched: "Dumplings Family", pts: LIVE_PTS, via: "live" });
   });
 
+  it("still scores as a deep cut when the live source stored its own name", () => {
+    const approved = new Map([[liveApprovalKey(place.id, "dumplings family"), { entityName: "Dumpling Family" }]]);
+    const out = scoreRounds(DATE, rounds, approved);
+    expect(out.answers[i]).toMatchObject({ matched: "Dumplings Family", pts: LIVE_PTS, via: "live" });
+  });
+
   it("scores Google's place as the listed answer when it's already on the list", () => {
     const listed = place.entities[0];
     const approved = new Map([[liveApprovalKey(place.id, "Dumplings Family"), { entityName: listed.name }]]);

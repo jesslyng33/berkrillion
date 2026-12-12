@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import { CornerDownLeft, Ghost } from "lucide-react";
 import type { Prompt } from "@/data/schema";
-import { crowdFor, feetFor, tierInfo, type RoundResult } from "@/lib/game/resolver";
+import { crowdFor, feetFor, prettyName, tierInfo, type RoundResult } from "@/lib/game/resolver";
 import { fmt } from "@/components/ui";
 
 interface Props {
@@ -62,7 +62,7 @@ export default function RevealOverlay({ prompt, result, ghostHandle, isLast, aut
 
         <div className="min-w-0">
           <p className="font-display text-xl font-black leading-tight">
-            {result.entityName ?? (result.timedOut ? "Time expired" : `“${result.answer}”`)}
+            {result.entityName ? prettyName(result.entityName) : result.timedOut ? "Time expired" : `“${prettyName(result.answer)}”`}
           </p>
           <p className="mt-1 text-sm font-medium leading-snug text-muted">
             {result.note ??

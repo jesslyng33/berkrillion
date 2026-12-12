@@ -12,7 +12,7 @@ import { newShareId } from "@/lib/leaderboard/shareId";
  * Saves every finished climb (ranked daily and replays) to `runs`, with a short id for its share link.
  * A daily climb on today's date also goes on the leaderboard (daily_scores; the first one per player counts).
  * Scores are worked out here from what was typed, never taken from the browser.
- * Returns the run's id, the day's real scores and where this one stands ("Top 18%").
+ * Returns the run's id, the day's real scores and where this one stands.
  * With Supabase unset it returns { available: false } and the game carries on without it.
  */
 

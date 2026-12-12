@@ -1,4 +1,4 @@
-/** Where a score stands among that day's ranked players ("Top 18%"). Pure, so the server and tests share it. */
+/** Where a score stands among that day's ranked players ("better than 18%"). Pure, so the server and tests share it. */
 
 /** Below this many players a percentile means nothing, so none is shown. */
 export const MIN_BOARD = 5;

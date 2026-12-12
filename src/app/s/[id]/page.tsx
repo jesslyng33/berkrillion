@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { standingLines, TierSquares } from "@/components/game/ScoreBits";
+import { standingLines } from "@/components/game/ScoreBits";
 import { TOWER_FT } from "@/lib/game/resolver";
 import { loadShareCard, siteUrl } from "@/lib/leaderboard/share";
 
@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   if (!card) return { title: "BERKRILLION" };
   const title = `${card.run.name} scored ${card.run.score} on BERKRILLION #${card.day}`;
   const description = card.standing
-    ? `${card.realPlayers !== undefined ? "About top" : "Top"} ${card.standing.topPct}% · ${card.run.feet} ft up the Campanile. Can you climb higher?`
+    ? `Better than ${card.standing.betterThan}% of today's players · ${card.run.feet} ft up the Campanile. Can you climb higher?`
     : `${card.run.feet} ft up the Campanile. Can you climb higher?`;
   return {
     metadataBase: siteUrl(),
@@ -31,8 +31,8 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 export default async function SharePage({ params }: Params) {
   const card = await loadShareCard((await params).id);
   if (!card) notFound();
-  const { run, day, dateLabel, ranked, standing, realPlayers } = card;
-  const lines = standingLines(standing, ranked, day, realPlayers);
+  const { run, day, dateLabel, ranked, standing } = card;
+  const lines = standingLines(standing, ranked, day);
 
   return (
     <main className="grid min-h-dvh place-items-center px-4 py-10">
@@ -46,7 +46,7 @@ export default async function SharePage({ params }: Params) {
 
         <div className="card w-full overflow-hidden">
           <div className="border-b-2 border-ink bg-gold px-5 py-3 text-[#18181B]">
-            <p className="font-display text-2xl font-black leading-tight">{lines.head}</p>
+            <p className="font-display text-xl font-black leading-tight">{lines.head}</p>
             {lines.sub && <p className="font-mono text-[11px] font-bold uppercase tracking-wider opacity-80">{lines.sub}</p>}
           </div>
           <div className="px-5 py-4">
@@ -63,7 +63,6 @@ export default async function SharePage({ params }: Params) {
                 {run.feet} <span className="text-muted">/ {TOWER_FT} ft</span>
               </p>
             </div>
-            <TierSquares tiers={run.tiers} className="mt-3" />
           </div>
         </div>
 

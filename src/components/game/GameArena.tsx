@@ -7,7 +7,7 @@ import type { Entity, Prompt } from "@/data/schema";
 import { ghostTurn, type GhostMatch } from "@/lib/game/ranked";
 import { judgeGuess } from "@/lib/game/judge";
 import { liveCheckOf, livePts } from "@/lib/game/live";
-import { feetFor, READ_LOCK_SECONDS, ROUND_SECONDS, tierInfo, type RoundResult } from "@/lib/game/resolver";
+import { feetFor, prettyName, READ_LOCK_SECONDS, ROUND_SECONDS, tierInfo, type RoundResult } from "@/lib/game/resolver";
 import { towerFeetFor } from "@/components/scene/CampanileScene";
 import { heartbeat, keyClick, tick, tierChime } from "@/lib/sound";
 import { impactFor, scaledImpact } from "@/lib/game/impact";
@@ -42,7 +42,7 @@ interface Miss {
 const REVEAL_MS = 2200;
 
 /** What /api/check says about a guess the list doesn't have (see src/app/api/check/route.ts). */
-type LiveVerdict = { verdict: "bank"; entityName: string } | { verdict: "live" } | { verdict: "no" } | { available: false };
+type LiveVerdict = { verdict: "bank"; entityName: string } | { verdict: "live"; name?: string } | { verdict: "no" } | { available: false };
 
 interface Props {
   title: string;
@@ -184,7 +184,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
       }
       const check = liveCheckOf(prompt);
       if (res && "verdict" in res && res.verdict === "live" && check) {
-        return finishRound(typed, { name: typed, pts: livePts(check), note: "", aliases: [] }, false);
+        return finishRound(typed, { name: res.name?.trim() || prettyName(typed), pts: livePts(check), note: "", aliases: [] }, false);
       }
       showMiss(typed, null);
     },
@@ -365,7 +365,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                       {t.label}
                     </motion.p>
                     <p className="mt-2 font-mono text-base font-bold sm:text-lg">
-                      {current.timedOut && !current.answer ? "Time's up" : `“${current.entityName ?? current.answer}”`}
+                      {current.timedOut && !current.answer ? "Time's up" : `“${prettyName(current.entityName ?? current.answer)}”`}
                     </p>
                     <p className="mt-3 font-mono text-sm font-extrabold uppercase tracking-widest sm:text-base">
                       +{current.total} pts · climb {climbedThisRound} ft

@@ -65,6 +65,24 @@ export interface GhostRound {
 /** Feet climbed for a score, capped at the top of the tower. */
 export const feetFor = (pts: number): number => Math.min(TOWER_FT, Math.round(pts * FEET_PER_POINT));
 
+/**
+ * Title-case a player-typed guess so "dumplings family" reads like the rest of the results.
+ * Mixed-case names (the answer list, Google, Wikidata) stay as written.
+ */
+export function prettyName(raw: string): string {
+  const s = raw.trim().replace(/\s+/g, " ");
+  if (!s) return s;
+  let hasLetter = false;
+  for (const c of s) {
+    if (/\p{L}/u.test(c)) {
+      hasLetter = true;
+      if (c !== c.toLowerCase()) return s;
+    }
+  }
+  if (!hasLetter) return s;
+  return s.replace(/(^|[\s/&+\-–—(])(\p{L})/gu, (_, a: string, c: string) => a + c.toUpperCase());
+}
+
 /* ---------- Normalization ---------- */
 
 const TOKEN_CANON: Record<string, string> = {

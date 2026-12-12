@@ -1,12 +1,12 @@
 "use client";
 
-import { CalendarDays, Flame, Moon, Sun, Volume2, VolumeX } from "lucide-react";
+import { CalendarDays, Moon, Sun, Volume2, VolumeX } from "lucide-react";
 import { fmt } from "@/components/ui";
 import { useEffect, useState } from "react";
-import { pacificDateKey } from "@/lib/daily/calendar";
+import { LAUNCH_DATE, pacificDateKey, prettyDate } from "@/lib/daily/calendar";
 import { fetchBoard, type Board } from "@/lib/leaderboard/client";
 import { PLAYER_NAME_MAX, type DailyRecord } from "@/store/useGameStore";
-import { SUMMIT_POINTS } from "@/components/scene/CampanileScene";
+import { TOWER_FT } from "@/lib/game/resolver";
 
 interface Props {
   dayNumber: number;
@@ -14,7 +14,6 @@ interface Props {
   todayRecord?: DailyRecord;
   playerName: string;
   onPlayerNameChange: (name: string) => void;
-  streak: number;
   theme: "day" | "night";
   muted: boolean;
   onStartToday: () => void;
@@ -26,14 +25,12 @@ interface Props {
 /** Home: the Campanile scene stays visible, with the title on top and the main buttons at the bottom. */
 export default function HomeScreen(p: Props) {
   const played = !!p.todayRecord;
+  const live = p.dayNumber >= 1;
 
   return (
     <div className="relative flex min-h-dvh flex-col px-3 pb-4 pt-3 sm:px-5">
       {/* top-right controls */}
       <nav className="absolute right-3 top-3 z-10 flex items-center gap-1 sm:right-5 sm:gap-2" aria-label="Game controls">
-        <span className="pill bg-surface" title="Daily streak" aria-label={`${p.streak} day streak`}>
-          <Flame size={12} className="text-crimson" /> <span className="font-mono">{p.streak}</span>
-        </span>
         <button className="btn btn-icon" onClick={p.onArchive} aria-label="Past climbs" title="Past climbs">
           <CalendarDays size={18} />
         </button>
@@ -66,7 +63,7 @@ export default function HomeScreen(p: Props) {
           >
             <li>7 prompts, 25 seconds each.</li>
             <li>Rarer answers score more.</li>
-            <li className="sm:whitespace-nowrap">{SUMMIT_POINTS} points to reach the top.</li>
+            <li className="sm:whitespace-nowrap">{TOWER_FT} ft to the top of the Campanile.</li>
             <li>One scored play per day.</li>
           </ul>
         </details>
@@ -78,17 +75,23 @@ export default function HomeScreen(p: Props) {
       {/* left column: name + leaderboard (wide screens only) */}
       <div className="absolute left-5 top-1/2 hidden w-60 -translate-y-1/2 flex-col gap-3 lg:flex">
         <NameBox name={p.playerName} onChange={p.onPlayerNameChange} />
-        <Leaderboard dayNumber={p.dayNumber} today={p.todayRecord} name={p.playerName} />
+        <Leaderboard dayNumber={p.dayNumber} today={p.todayRecord} name={p.playerName} launched={live} />
       </div>
 
       {/* main buttons + footer */}
       <div className="mx-auto mt-6 flex w-full max-w-xl flex-col items-center gap-3">
-        <button className="btn btn-gold w-full max-w-sm py-4 text-lg" onClick={p.onStartToday} autoFocus>
-          {played ? "Replay today's climb" : "Start today's climb"} <span className="kbd">Enter</span>
+        <button className="btn btn-gold w-full max-w-sm py-4 text-lg" onClick={p.onStartToday} disabled={!live} autoFocus={live}>
+          {live ? (
+            <>
+              {played ? "Replay today's climb" : "Start today's climb"} <span className="kbd">Enter</span>
+            </>
+          ) : (
+            `Opens ${prettyDate(LAUNCH_DATE)}`
+          )}
         </button>
         <p className="flex flex-wrap justify-center gap-2 text-[11px] font-semibold">
           <span className="rounded-md border-2 border-ink bg-surface px-2 py-0.5">
-            Berkrillion #{p.dayNumber} · {p.dateLabel}
+            {live ? `Berkrillion #${p.dayNumber} · ${p.dateLabel}` : `Launches ${prettyDate(LAUNCH_DATE)}`}
           </span>
         </p>
       </div>
@@ -104,14 +107,32 @@ const BOARD_REFRESH_MS = 60_000;
  * Shows the top rows, plus the player's own row if they're further down.
  * Until Supabase is set up it falls back to just the player's own score.
  */
-function Leaderboard({ dayNumber, today, name }: { dayNumber: number; today?: DailyRecord; name: string }) {
-  const [board, setBoard] = useState<Board | null>(null);
+function cachedBoard(date: string): Board | null {
+  try {
+    const raw = sessionStorage.getItem(`berkrillion-board:${date}`);
+    return raw ? (JSON.parse(raw) as Board) : null;
+  } catch {
+    return null;
+  }
+}
+
+function Leaderboard({ dayNumber, today, name, launched }: { dayNumber: number; today?: DailyRecord; name: string; launched: boolean }) {
+  const date = pacificDateKey();
+  const [board, setBoard] = useState<Board | null>(() => cachedBoard(date));
 
   useEffect(() => {
     let live = true;
     const load = () =>
-      fetchBoard(pacificDateKey())
-        .then((b) => live && setBoard(b))
+      fetchBoard(date)
+        .then((b) => {
+          if (!live) return;
+          setBoard(b);
+          try {
+            sessionStorage.setItem(`berkrillion-board:${date}`, JSON.stringify(b));
+          } catch {
+            /* private mode */
+          }
+        })
         .catch(() => live && setBoard({ available: false }));
     load();
     const id = window.setInterval(load, BOARD_REFRESH_MS);
@@ -119,7 +140,7 @@ function Leaderboard({ dayNumber, today, name }: { dayNumber: number; today?: Da
       live = false;
       window.clearInterval(id);
     };
-  }, [today?.score]);
+  }, [date, today?.score]);
 
   const top = board?.available ? (board.top ?? []).slice(0, BOARD_ROWS) : [];
   const me = board?.available ? board.me : null;
@@ -130,9 +151,13 @@ function Leaderboard({ dayNumber, today, name }: { dayNumber: number; today?: Da
       className="rounded-md border-2 border-ink/25 bg-surface/55 px-4 py-3 font-mono text-ink/70 backdrop-blur-sm"
       aria-label="Leaderboard"
     >
-      <h2 className="text-[11px] font-bold uppercase tracking-widest text-ink/60">Leaderboard · #{dayNumber}</h2>
+      <h2 className="text-[11px] font-bold uppercase tracking-widest text-ink/60">
+        {launched ? `Leaderboard · #${dayNumber}` : "Leaderboard"}
+      </h2>
       <ol className="mt-2 grid gap-1 text-xs font-bold">
-        {board?.available ? (
+        {board === null ? (
+          <li className="px-2 py-1 text-ink/45">Loading…</li>
+        ) : board.available ? (
           <>
             {top.map((r, i) => {
               const mine = meInTop && me && r.rank === me.rank && r.name === me.name && r.score === me.score;
@@ -167,7 +192,7 @@ function Leaderboard({ dayNumber, today, name }: { dayNumber: number; today?: Da
       </ol>
       <p className="mt-2 text-[10px] font-semibold uppercase tracking-wide text-ink/45">
         {board === null
-          ? "Loading…"
+          ? "\u00a0"
           : board.available
             ? `${fmt(board.total ?? 0)} climber${board.total === 1 ? "" : "s"} today`
             : "Live rankings coming soon"}
