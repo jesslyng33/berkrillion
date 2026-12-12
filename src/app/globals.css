@@ -248,6 +248,7 @@ body {
 html.kb-open .prompt-float {
   top: calc(var(--vv-top, 0px) + 5.25rem);
 }
+/* No transform here: the prompt card is position: fixed inside the dock, and a transform would re-anchor it. */
 html.kb-open .vv-bottom {
   padding-bottom: 0.5rem;
 }

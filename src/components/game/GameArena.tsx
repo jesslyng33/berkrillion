@@ -149,6 +149,8 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
       tierChime(tier);
       onImpact?.(tier);
       revealAtRef.current = performance.now();
+      // On a phone the keyboard would cover half the tier reveal: drop it. The "Climb" tap brings it back.
+      if (window.matchMedia?.("(pointer: coarse)").matches) inputRef.current?.blur();
       const next = [...resultsRef.current, result];
       resultsRef.current = next;
       setResults(next);
