@@ -6,6 +6,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { Entity, Prompt } from "@/data/schema";
 import { ghostTurn, type GhostMatch } from "@/lib/game/ranked";
 import { judgeGuess } from "@/lib/game/judge";
+import { isPlacePrompt, PLACES_PTS } from "@/lib/game/places";
 import { feetFor, READ_LOCK_SECONDS, ROUND_SECONDS, tierInfo, type RoundResult } from "@/lib/game/resolver";
 import { towerFeetFor } from "@/components/scene/CampanileScene";
 import { heartbeat, keyClick, tick, tierChime } from "@/lib/sound";
@@ -40,6 +41,9 @@ interface Miss {
 
 const REVEAL_MS = 2200;
 
+/** What /api/places says about a guess the list doesn't have (see src/app/api/places/route.ts). */
+type PlaceVerdict = { verdict: "bank"; entityName: string } | { verdict: "place" } | { verdict: "no" } | { available: false };
+
 interface Props {
   title: string;
   subtitle: string;
@@ -66,6 +70,10 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
   const [paused, setPaused] = useState(false);
   const [miss, setMiss] = useState<Miss | null>(null);
   const [shakeKey, setShakeKey] = useState(0);
+  /** The guess being checked on Google Maps right now; the clock is paused meanwhile. */
+  const [checking, setChecking] = useState<string | null>(null);
+  const checkingAtRef = useRef<number | null>(null);
+  const roundRef = useRef(0);
 
   const inputRef = useRef<HTMLInputElement>(null);
   const startRef = useRef(0);
@@ -79,6 +87,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
   const [cardRef, animateCard] = useAnimate<HTMLDivElement>();
 
   const prompt = prompts[idx];
+  roundRef.current = idx;
   const score = results.reduce((acc, r) => acc + r.total, 0);
   const ghostScore = results.reduce((acc, r) => acc + (r.ghost?.total ?? 0), 0);
   const current = results[idx];
@@ -90,6 +99,8 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
   const beginRound = useCallback(() => {
     setValue("");
     setMiss(null);
+    setChecking(null);
+    checkingAtRef.current = null;
     setRemaining(ROUND_SECONDS);
     setReadLeft(READ_LOCK_SECONDS);
     setPaused(false);
@@ -135,9 +146,53 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
    * Exact answers send instantly. A near-miss never sends on its own: it asks "Did you mean X?" and
    * keeps the guess in the box. A plain miss clears the box so the player can try again.
    */
+  const showMiss = useCallback((typed: string, suggestion: Entity | null) => {
+    setMiss({ typed, suggestion });
+    if (!suggestion) setValue("");
+    setShakeKey((k) => k + 1);
+    inputRef.current?.focus({ preventScroll: true });
+  }, []);
+
+  /**
+   * A place prompt's miss gets one more chance: the server asks Google Maps whether it's a real place of the right
+   * kind in Berkeley. The clock pauses while it checks. Any failure is just a normal miss.
+   */
+  const checkPlace = useCallback(
+    async (typed: string) => {
+      const round = roundRef.current;
+      checkingAtRef.current = performance.now();
+      setChecking(typed);
+      let res: PlaceVerdict | null = null;
+      try {
+        const r = await fetch("/api/places", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ promptId: prompt.id, answer: typed }),
+          signal: AbortSignal.timeout(7000),
+        });
+        res = r.ok ? ((await r.json()) as PlaceVerdict) : null;
+      } catch {
+        res = null;
+      }
+      if (checkingAtRef.current === null || roundRef.current !== round || phaseRef.current !== "active") return;
+      startRef.current += performance.now() - checkingAtRef.current; // resume the clock where it stopped
+      checkingAtRef.current = null;
+      setChecking(null);
+      if (res && "verdict" in res && res.verdict === "bank") {
+        const entity = prompt.entities.find((e) => e.name === res.entityName);
+        if (entity) return finishRound(typed, entity, false);
+      }
+      if (res && "verdict" in res && res.verdict === "place") {
+        return finishRound(typed, { name: typed, pts: PLACES_PTS, note: "", aliases: [] }, false);
+      }
+      showMiss(typed, null);
+    },
+    [prompt, finishRound, showMiss],
+  );
+
   const guess = useCallback(
     (raw: string) => {
-      if (phaseRef.current !== "active") return;
+      if (phaseRef.current !== "active" || checkingAtRef.current !== null) return;
       const typed = raw.trim();
       if (!typed) return;
       const verdict = judgeGuess(prompt, typed);
@@ -145,12 +200,13 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
         finishRound(typed, verdict.entity, false);
         return;
       }
-      setMiss({ typed, suggestion: verdict.kind === "suggest" ? verdict.entity : null });
-      if (verdict.kind === "miss") setValue("");
-      setShakeKey((k) => k + 1);
-      inputRef.current?.focus({ preventScroll: true });
+      if (verdict.kind === "miss" && isPlacePrompt(prompt.id)) {
+        void checkPlace(typed);
+        return;
+      }
+      showMiss(typed, verdict.kind === "suggest" ? verdict.entity : null);
     },
-    [prompt, finishRound],
+    [prompt, finishRound, checkPlace, showMiss],
   );
 
   /** Enter (or tapping the chip) puts the suggested answer in the box; a second Enter sends it. */
@@ -190,6 +246,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
         } else setReadLeft(left);
         return;
       }
+      if (checkingAtRef.current !== null) return; // paused while Google Maps is checked
       const left = Math.max(0, ROUND_SECONDS - el);
       setRemaining(left);
       if (left <= 5 && Math.ceil(left) < lastBeatRef.current && left > 0) {
@@ -310,7 +367,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                       {current.timedOut && !current.answer ? "Time's up" : `“${current.entityName ?? current.answer}”`}
                     </p>
                     <p className="mt-3 font-mono text-sm font-extrabold uppercase tracking-widest sm:text-base">
-                      +{current.total} pts · climb {climbedThisRound} ft{current.viaArbiter && " · judges’ call"}
+                      +{current.total} pts · climb {climbedThisRound} ft
                     </p>
                     {current.timedOut && (
                       <p className="mt-2 max-w-md font-mono text-xs font-medium tracking-wide text-muted">Nothing locked in before the clock ran out.</p>
@@ -372,7 +429,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                   keyClick();
                 }}
                 onKeyDown={onInputKey}
-                readOnly={phase !== "active"}
+                readOnly={phase !== "active" || !!checking}
                 placeholder={phase === "read" ? `Read carefully… ${readLeft.toFixed(1)}` : miss ? "Try again…" : "Type an answer…"}
                 autoComplete="off"
                 autoCorrect="off"
@@ -385,7 +442,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                 data-lpignore="true"
                 aria-disabled={phase !== "active"}
               />
-              <button className="btn btn-gold px-6 py-3 font-mono tracking-widest" disabled={phase !== "active" || !value.trim()} onClick={() => guess(value)} aria-label="Lock in answer">
+              <button className="btn btn-gold px-6 py-3 font-mono tracking-widest" disabled={phase !== "active" || !value.trim() || !!checking} onClick={() => guess(value)} aria-label="Lock in answer">
                 GO
               </button>
             </div>
@@ -397,7 +454,8 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
             {/* fixed-height slot under the input, so the message appears without pushing the input up */}
             {showInput && (
               <div className="-mt-1 flex h-8 items-center overflow-hidden">
-                {phase === "active" && miss && <MissFeedback key={shakeKey} miss={miss} onFill={fillSuggestion} compact />}
+                {phase === "active" && checking && <CheckingMaps compact />}
+                {phase === "active" && !checking && miss && <MissFeedback key={shakeKey} miss={miss} onFill={fillSuggestion} compact />}
               </div>
             )}
           </>
@@ -523,7 +581,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                   keyClick();
                 }}
                 onKeyDown={onInputKey}
-                readOnly={phase !== "active"}
+                readOnly={phase !== "active" || !!checking}
                 placeholder={phase === "read" ? "READ CAREFULLY..." : miss ? "Try again" : "Type your deepest cut"}
                 autoComplete="off"
                 autoCorrect="off"
@@ -538,7 +596,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
               />
               <button
                 className="btn btn-gold"
-                disabled={phase !== "active" || !value.trim()}
+                disabled={phase !== "active" || !value.trim() || !!checking}
                 onClick={() => guess(value)}
                 aria-label="Lock in answer"
               >
@@ -548,7 +606,8 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
             </div>
           </div>
 
-          {phase === "active" && miss && <MissFeedback key={shakeKey} miss={miss} onFill={fillSuggestion} />}
+          {phase === "active" && checking && <CheckingMaps />}
+          {phase === "active" && !checking && miss && <MissFeedback key={shakeKey} miss={miss} onFill={fillSuggestion} />}
 
           {phase === "reveal" && current && (
             <RevealOverlay
@@ -565,6 +624,15 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
         </>
       )}
     </section>
+  );
+}
+
+/** Shown while a place guess is checked on Google Maps (the clock is paused). */
+function CheckingMaps({ compact = false }: { compact?: boolean }) {
+  return (
+    <p className={`${compact ? "-mt-1 text-xs" : "text-sm"} animate-pulse font-mono font-bold uppercase tracking-wide text-muted`} role="status" aria-live="polite">
+      Checking answer…
+    </p>
   );
 }
 
