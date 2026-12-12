@@ -30,6 +30,11 @@ export interface OvertureSpec {
   minConfidence?: number;
   /** A release like "2026-11-18.0". Default: the latest, from Overture's release catalog. */
   release?: string;
+  /**
+   * Keep a place only Overture found (no other source, not already an answer) only if the corpus mentions it at
+   * least this often. Overture lists every storefront; one with no mentions is rarely one students would name.
+   */
+  minMentions?: number;
 }
 
 const CATALOG = "https://stac.overturemaps.org/catalog.json";
@@ -178,4 +183,19 @@ export async function overture(spec: OvertureSpec): Promise<Candidate[]> {
     fs.writeFileSync(file, JSON.stringify(rows));
   }
   return parseOverture(rows, spec.locality);
+}
+
+/**
+ * Pure: drops candidates that only Overture found and that the corpus mentions fewer than `min` times.
+ * `confirmed` holds the normalized names other sources found or that are already answers; those always stay.
+ */
+export function dropUnmentioned<T extends Candidate & { signals: Partial<Record<string, number>> }>(cands: T[], confirmed: ReadonlySet<string>, min: number): { kept: T[]; dropped: string[] } {
+  const kept: T[] = [];
+  const dropped: string[] = [];
+  for (const c of cands) {
+    const known = [c.name, ...c.aliases].some((n) => confirmed.has(norm(n)));
+    if (!known && c.ids.overture && (c.signals.mentions ?? 0) < min) dropped.push(c.name);
+    else kept.push(c);
+  }
+  return { kept, dropped };
 }

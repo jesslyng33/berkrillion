@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { buildOvertureQuery, cleanPlaceName, parseOverture, type OvertureRow } from "./sources/overture";
+import { buildOvertureQuery, cleanPlaceName, dropUnmentioned, parseOverture, type OvertureRow } from "./sources/overture";
 
 const BERKELEY: [number, number, number, number] = [-122.33, 37.84, -122.23, 37.91];
 
@@ -79,5 +79,19 @@ describe("overture rows", () => {
     expect(out[0].attrs.tagCount).toBeUndefined();
     expect(out[1].aliases).toEqual(["ChaHalo 茶话弄 - Berkeley"]);
     expect(out[1].sourceUrl).toMatch(/^https:\/\/explore\.overturemaps\.org\/#18\//);
+  });
+});
+
+describe("dropUnmentioned", () => {
+  const place = (name: string, mentions: number, overture = true) => ({ name, aliases: [], ids: overture ? { overture: name } : {}, attrs: {}, signals: { mentions } });
+
+  it("drops places only Overture found that nobody mentions", () => {
+    const { kept, dropped } = dropUnmentioned([place("Highwire Coffee", 14), place("Nest Of Comforts", 0), place("Signal Coffee", 0)], new Set(["signal coffee"]), 1);
+    expect(kept.map((c) => c.name)).toEqual(["Highwire Coffee", "Signal Coffee"]); // Signal: another source found it
+    expect(dropped).toEqual(["Nest Of Comforts"]);
+  });
+
+  it("never drops a place no Overture row backs", () => {
+    expect(dropUnmentioned([place("Hand Listed", 0, false)], new Set(), 1).kept).toHaveLength(1);
   });
 });

@@ -19,7 +19,7 @@ import { bartRidership, bartStations } from "./sources/bart";
 import { page } from "./sources/page";
 import { jsonSource, listSource, wikipediaCategory } from "./sources/structured";
 import { overpass } from "./sources/overpass";
-import { overture } from "./sources/overture";
+import { dropUnmentioned, overture } from "./sources/overture";
 import { callink } from "./sources/callink";
 import { sitemapPages } from "./sources/sitemap";
 import { roleTier, roster } from "./sources/roster";
@@ -173,12 +173,15 @@ async function runSpec(spec: Spec, dry: boolean): Promise<string> {
 
   // Sources fail independently (a 404'd page shouldn't sink the spec); the merge keeps existing answers anyway.
   const lists: Candidate[][] = [];
+  const confirmed = new Set<string>(); // names a source other than Overture found (see minMentions)
   const sourceErrors: string[] = [];
   const pinSources = spec.sources.filter((x): x is Extract<SourceSpec, { type: "list" }> => x.type === "list" && x.pins === true);
   for (const source of spec.sources) {
     if (source.type === "list" && source.pins === true) continue; // applied below, never adds answers
     try {
-      lists.push(await gather(source));
+      const got = await gather(source);
+      lists.push(got);
+      if (source.type !== "overture") for (const c of got) for (const n of [c.name, ...c.aliases]) confirmed.add(norm(n));
     } catch (err) {
       sourceErrors.push(`source ${source.type}${"url" in source ? ` ${source.url}` : ""} failed: ${(err as Error).message}`);
     }
@@ -213,8 +216,13 @@ async function runSpec(spec: Spec, dry: boolean): Promise<string> {
   const cands = withCuratedAliases(merged, before);
   const checked = spec.relevance ? await relevantArticles(cands, spec.relevance) : { cands, dropped: [] };
   const relevanceNotes = checked.dropped.length ? [`article check: dropped the Wikipedia link of ${checked.dropped.join(", ")} (disambiguation page or not about Berkeley/Cal)`] : [];
-  const { withSignals, notes: signalNotes } = await computeSignals(spec, checked.cands);
-  const notes = [...sourceErrors.map((e) => `WARNING ${e}`), ...pinWarnings.map((w) => `WARNING ${w}`), ...relevanceNotes, ...signalNotes];
+  const { withSignals: allSignals, notes: signalNotes } = await computeSignals(spec, checked.cands);
+  // Overture's minMentions: a storefront only Overture knows, that nobody mentions, isn't added.
+  const minMentions = Math.max(0, ...spec.sources.map((x) => (x.type === "overture" ? (x.minMentions ?? 0) : 0)));
+  for (const a of before) for (const n of [a.name, ...(a.aliases ?? [])]) confirmed.add(norm(n));
+  const { kept: withSignals, dropped: unmentioned } = minMentions ? dropUnmentioned(allSignals, confirmed, minMentions) : { kept: allSignals, dropped: [] };
+  const mentionNotes = unmentioned.length ? [`overture: skipped ${unmentioned.length} place(s) only Overture found with under ${minMentions} mention(s): ${unmentioned.join(", ")}`] : [];
+  const notes = [...sourceErrors.map((e) => `WARNING ${e}`), ...pinWarnings.map((w) => `WARNING ${w}`), ...relevanceNotes, ...signalNotes, ...mentionNotes];
   const scored = combine(withSignals, spec.signals);
   const tiers = assignTiers(scored, spec.corePool ?? DEFAULT_CORE_POOL);
 
