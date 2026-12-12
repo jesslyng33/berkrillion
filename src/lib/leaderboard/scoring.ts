@@ -1,6 +1,6 @@
 import { addDays, LAUNCH_DATE, pacificDateKey } from "@/lib/daily/calendar";
 import { promptsForDate } from "@/lib/daily/schedule";
-import { isLivePrompt, liveKey, LIVE_PTS } from "@/lib/game/live";
+import { liveCheckOf, liveKey, livePts } from "@/lib/game/live";
 import { feetFor, matchLocal } from "@/lib/game/resolver";
 
 /**
@@ -48,7 +48,7 @@ export function liveLookups(date: string, rounds: readonly SubmittedRound[]): { 
   const prompts = promptsForDate(date);
   return rounds.flatMap((r, i) => {
     const prompt = prompts[i];
-    if (!prompt || !isLivePrompt(prompt.id) || !r.answer.trim()) return [];
+    if (!prompt || !liveCheckOf(prompt) || !r.answer.trim()) return [];
     if (r.entityName && prompt.entities.some((e) => e.name === r.entityName)) return [];
     if (matchLocal(prompt, r.answer)?.via === "exact") return [];
     return [{ promptId: prompt.id, answerKey: liveKey(r.answer) }];
@@ -67,7 +67,8 @@ export function scoreRounds(date: string, rounds: readonly SubmittedRound[], app
     const viaLive = approval?.entityName ? prompt.entities.find((e) => e.name === approval.entityName) : undefined;
     const entity = picked ?? (exact?.via === "exact" ? exact.entity : viaLive);
     // A live check confirmed an answer the list doesn't have: it scores as a deep cut. Only the player's words are kept.
-    if (!entity && approval) return { promptId: prompt.id, typed: r.answer, matched: r.answer.trim(), pts: LIVE_PTS, via: "live" };
+    const check = liveCheckOf(prompt);
+    if (!entity && approval && check) return { promptId: prompt.id, typed: r.answer, matched: r.answer.trim(), pts: livePts(check), via: "live" };
     return entity
       ? { promptId: prompt.id, typed: r.answer, matched: entity.name, pts: entity.pts, via: "bank" }
       : { promptId: prompt.id, typed: r.answer, matched: null, pts: 0, via: "none" };

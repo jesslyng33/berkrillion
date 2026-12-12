@@ -6,7 +6,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { Entity, Prompt } from "@/data/schema";
 import { ghostTurn, type GhostMatch } from "@/lib/game/ranked";
 import { judgeGuess } from "@/lib/game/judge";
-import { isLivePrompt, LIVE_PTS } from "@/lib/game/live";
+import { liveCheckOf, livePts } from "@/lib/game/live";
 import { feetFor, READ_LOCK_SECONDS, ROUND_SECONDS, tierInfo, type RoundResult } from "@/lib/game/resolver";
 import { towerFeetFor } from "@/components/scene/CampanileScene";
 import { heartbeat, keyClick, tick, tierChime } from "@/lib/sound";
@@ -182,8 +182,9 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
         const entity = prompt.entities.find((e) => e.name === res.entityName);
         if (entity) return finishRound(typed, entity, false);
       }
-      if (res && "verdict" in res && res.verdict === "live") {
-        return finishRound(typed, { name: typed, pts: LIVE_PTS, note: "", aliases: [] }, false);
+      const check = liveCheckOf(prompt);
+      if (res && "verdict" in res && res.verdict === "live" && check) {
+        return finishRound(typed, { name: typed, pts: livePts(check), note: "", aliases: [] }, false);
       }
       showMiss(typed, null);
     },
@@ -200,7 +201,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
         finishRound(typed, verdict.entity, false);
         return;
       }
-      if (verdict.kind === "miss" && isLivePrompt(prompt.id)) {
+      if (verdict.kind === "miss" && liveCheckOf(prompt)) {
         void checkLive(typed);
         return;
       }

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { isPlacePrompt, nameFits, typeFits } from "./places";
+import { nameFits, typeFits } from "./places";
 
 describe("nameFits", () => {
   it("accepts the place the player meant", () => {
@@ -23,21 +23,16 @@ describe("nameFits", () => {
 });
 
 describe("typeFits", () => {
-  it("takes the kind of place each prompt asks for", () => {
-    const dimSum = ["dim_sum_restaurant", "dumpling_restaurant", "chinese_restaurant", "restaurant", "food"];
-    expect(typeFits("food-berkeley-restaurant", dimSum)).toBe(true);
-    expect(typeFits("food-berkeley-food-spot", dimSum)).toBe(true);
-    expect(typeFits("food-berkeley-boba-or-coffee-spot", dimSum)).toBe(false);
-    expect(typeFits("food-berkeley-boba-or-coffee-spot", ["tea_house", "cafe", "food"])).toBe(true);
-    expect(typeFits("food-berkeley-pizza-or-dessert-spot", ["pizza_restaurant", "restaurant"])).toBe(true);
-    expect(typeFits("food-berkeley-dining-hall-or-grocery-store", ["gas_station", "convenience_store"])).toBe(true);
-    expect(typeFits("location-berkeley-store", ["clothing_store", "store"])).toBe(true);
-    expect(typeFits("location-berkeley-store", ["restaurant"])).toBe(false);
-  });
+  const restaurant = ["restaurant", "*_restaurant", "meal_takeaway"];
+  const dimSum = ["dim_sum_restaurant", "dumpling_restaurant", "chinese_restaurant", "food"];
 
-  it("only place prompts take the check", () => {
-    expect(isPlacePrompt("food-berkeley-restaurant")).toBe(true);
-    expect(isPlacePrompt("clubs-berkeley-tech-club")).toBe(false);
-    expect(typeFits("clubs-berkeley-tech-club", ["restaurant"])).toBe(false);
+  it("matches any of a prompt's place types, with * as a wildcard", () => {
+    expect(typeFits(restaurant, dimSum)).toBe(true);
+    expect(typeFits(["cafe", "tea_house"], dimSum)).toBe(false);
+    expect(typeFits(["pizza*", "*_pizza*"], ["pizza_restaurant"])).toBe(true);
+    expect(typeFits(["*dessert*"], ["dessert_shop"])).toBe(true);
+    expect(typeFits(["*"], ["dentist"])).toBe(true);
+    expect(typeFits(["store", "*_store"], ["clothing_store"])).toBe(true);
+    expect(typeFits(["store", "*_store"], ["restaurant"])).toBe(false);
   });
 });

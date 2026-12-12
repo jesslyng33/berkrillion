@@ -1,8 +1,9 @@
 import "server-only";
-import { BERKELEY_BOX } from "@/lib/game/places";
+import type { LiveArea } from "@/data/schema";
+import { AREAS } from "@/lib/game/places";
 
 /**
- * Google Places API (New) Text Search, limited to Berkeley. Server only: the key never reaches the browser.
+ * Google Places API (New) Text Search, limited to one live-check area. Server only: the key never reaches the browser.
  * Google's terms allow storing only the place id, so callers keep that and nothing else from the response.
  */
 
@@ -19,12 +20,12 @@ const FIELD_MASK = "places.id,places.displayName,places.types,places.businessSta
 
 export const placesKey = (): string | undefined => process.env.GOOGLE_PLACES_API_KEY?.trim() || undefined;
 
-/** Up to 5 places in Berkeley for a name. Throws on any API or network error. */
-export async function searchBerkeley(query: string, key: string): Promise<GooglePlace[]> {
+/** Up to 5 places in `area` for a name. Throws on any API or network error. */
+export async function searchPlaces(query: string, area: LiveArea, key: string): Promise<GooglePlace[]> {
   const res = await fetch(ENDPOINT, {
     method: "POST",
     headers: { "Content-Type": "application/json", "X-Goog-Api-Key": key, "X-Goog-FieldMask": FIELD_MASK },
-    body: JSON.stringify({ textQuery: query, pageSize: 5, languageCode: "en", locationRestriction: { rectangle: BERKELEY_BOX } }),
+    body: JSON.stringify({ textQuery: query, pageSize: 5, languageCode: "en", locationRestriction: { rectangle: AREAS[area] } }),
     signal: AbortSignal.timeout(5000),
     cache: "no-store",
   });

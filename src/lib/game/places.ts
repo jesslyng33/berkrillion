@@ -1,42 +1,30 @@
 /**
  * Live Google Places check for place prompts ("Name a Berkeley boba or coffee spot").
  *
- * When a guess isn't on the list, the server asks Google Places whether a real place by that name is in Berkeley and
- * is the right kind of place for the prompt (see live.ts for how it scores).
+ * When a guess isn't on the list, the server asks Google Places whether a real place by that name is in the prompt's
+ * area and is one of the prompt's place types (each prompt's "live" setting in src/data/prompts/upcoming.json).
  *
- * This file is pure (no network): which prompts take the check, what kind of place each accepts, and whether a
- * Google result is really what the player typed. The request itself is in src/lib/live/google.ts.
+ * This file is pure (no network): the search areas, the type check, and whether a Google result is really what the
+ * player typed. The request itself is in src/lib/live/google.ts.
  */
+import type { LiveArea } from "@/data/schema";
 import { levenshtein, normalizeTokens } from "./resolver";
 
-/** Berkeley, as Google's search rectangle. Same box the Overture pipeline source uses. */
-export const BERKELEY_BOX = { low: { latitude: 37.84, longitude: -122.33 }, high: { latitude: 37.91, longitude: -122.23 } };
-
-const RESTAURANT = /^(restaurant|.+_restaurant|meal_takeaway|fast_food_restaurant|food_court|deli|sandwich_shop|diner)$/;
-const CAFE = /^(cafe|coffee_shop|tea_house|bubble_tea_store|juice_shop|cafeteria|internet_cafe|cat_cafe|dog_cafe)$/;
-const DESSERT = /^(.*dessert.*|ice_cream_shop|bakery|donut_shop|chocolate_shop|candy_store|confectionery|cake_shop|pastry_shop|acai_shop|bagel_shop)$/;
-
-/**
- * Prompts that take the live check, and the Google place types each accepts (any one of a place's types).
- * Types: https://developers.google.com/maps/documentation/places/web-service/place-types (Table A).
- */
-export const PLACE_PROMPTS: Readonly<Record<string, RegExp>> = {
-  "food-berkeley-food-spot": new RegExp(`${RESTAURANT.source}|${CAFE.source}|${DESSERT.source}|^(food|food_store|market)$`),
-  "food-berkeley-restaurant": RESTAURANT,
-  "food-berkeley-boba-or-coffee-spot": CAFE,
-  "food-berkeley-bar-or-late-night-spot": new RegExp(`^(bar|pub|night_club|wine_bar|cocktail_bar|sports_bar|lounge_bar|brewery|brewpub|beer_garden|bar_and_grill)$|${RESTAURANT.source}`),
-  "food-berkeley-pizza-or-dessert-spot": new RegExp(`^pizza.*|.*_pizza.*$|${DESSERT.source}`),
-  "food-berkeley-dining-hall-or-grocery-store": /^(grocery_store|supermarket|convenience_store|market|food_store|asian_grocery_store|health_food_store|butcher_shop|cafeteria|farmers_market)$/,
-  "location-berkeley-store": /^(store|.+_store|shopping_mall|market|book_store|thrift_store)$/,
-  "location-berkeley-library-or-study-spot": new RegExp(`^(library|university|study_hall|coworking_space)$|${CAFE.source}`),
+/** Google search rectangles for each live-check area. Berkeley matches the Overture pipeline source's box. */
+export const AREAS: Readonly<Record<LiveArea, { low: { latitude: number; longitude: number }; high: { latitude: number; longitude: number } }>> = {
+  berkeley: { low: { latitude: 37.84, longitude: -122.33 }, high: { latitude: 37.91, longitude: -122.23 } },
+  oakland: { low: { latitude: 37.7, longitude: -122.34 }, high: { latitude: 37.89, longitude: -122.11 } },
+  sf: { low: { latitude: 37.7, longitude: -122.52 }, high: { latitude: 37.84, longitude: -122.35 } },
+  // The nine Bay Area counties, roughly: Gilroy to Cloverdale, the coast to Fairfield.
+  bay_area: { low: { latitude: 36.89, longitude: -123.54 }, high: { latitude: 38.86, longitude: -121.2 } },
 };
 
-export const isPlacePrompt = (promptId: string): boolean => Object.hasOwn(PLACE_PROMPTS, promptId);
+const asRegex = (pattern: string): RegExp => new RegExp(`^${pattern.replace(/\*/g, ".*")}$`);
 
-/** Whether a Google place is the kind of place this prompt asks for. */
-export function typeFits(promptId: string, types: readonly string[]): boolean {
-  const re = PLACE_PROMPTS[promptId];
-  return !!re && types.some((t) => re.test(t));
+/** Whether a Google place has any of the prompt's place types. "*" in a type is a wildcard: "*_restaurant", "*". */
+export function typeFits(patterns: readonly string[], placeTypes: readonly string[]): boolean {
+  const res = patterns.map(asRegex);
+  return placeTypes.some((t) => res.some((re) => re.test(t)));
 }
 
 /** Words that don't tell two places apart ("Peet's Coffee" is "Peet's"); a guess made only of these never matches. */

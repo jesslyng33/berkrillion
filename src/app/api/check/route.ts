@@ -1,16 +1,17 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { PROMPTS_BY_ID } from "@/data/bank";
-import { liveKey, liveSource, type LiveSource } from "@/lib/game/live";
+import type { LiveCheck } from "@/data/schema";
+import { liveCheck, liveKey } from "@/lib/game/live";
 import { nameFits, typeFits } from "@/lib/game/places";
 import { matchLocal } from "@/lib/game/resolver";
 import { supabaseServer } from "@/lib/leaderboard/server";
-import { placesKey, searchBerkeley } from "@/lib/live/google";
-import { checkPerson } from "@/lib/live/wikidata";
+import { placesKey, searchPlaces } from "@/lib/live/google";
+import { checkWikidata } from "@/lib/live/wikidata";
 
 /**
  * POST { promptId, answer }: one more chance for a guess the answer list doesn't have.
- * Place prompts ask Google Places; people prompts ask Wikidata (see src/lib/game/live.ts).
+ * The prompt's "live" setting says whether to ask Google Places or Wikidata, and for what (see src/lib/game/live.ts).
  *
  * Answers:
  * - { verdict: "bank", entityName }  it's already on the list under another name: score that answer.
@@ -46,12 +47,12 @@ type Verdict = { verdict: "bank"; entityName: string } | { verdict: "live" } | {
 type Found = { id: string; name: string } | null;
 
 /** Asks the prompt's live source. Null when there's nothing to ask with (no Google key); throws when the source fails. */
-async function ask(source: LiveSource, promptId: string, answer: string): Promise<Found | undefined> {
-  if (source === "wikidata") return checkPerson(promptId, answer);
+async function ask(check: LiveCheck, answer: string): Promise<Found | undefined> {
+  if (check.source === "wikidata") return checkWikidata(check.where, answer);
   const key = placesKey();
   if (!key) return undefined;
-  const places = await searchBerkeley(answer, key);
-  const hit = places.find((p) => p.businessStatus !== "CLOSED_PERMANENTLY" && typeFits(promptId, p.types) && nameFits(answer, p.name));
+  const places = await searchPlaces(answer, check.area, key);
+  const hit = places.find((p) => p.businessStatus !== "CLOSED_PERMANENTLY" && typeFits(check.types, p.types) && nameFits(answer, p.name));
   return hit ? { id: hit.id, name: hit.name } : null;
 }
 
@@ -60,9 +61,9 @@ export async function POST(req: Request) {
   if (!parsed.success) return NextResponse.json({ error: "Invalid request." }, { status: 400 });
   const { promptId, answer } = parsed.data;
   const prompt = PROMPTS_BY_ID.get(promptId);
-  const source = liveSource(promptId);
-  if (!prompt || !source) return NextResponse.json({ available: false });
-  if (source === "google_places" && !placesKey()) return NextResponse.json({ available: false });
+  const check = liveCheck(promptId);
+  if (!prompt || !check) return NextResponse.json({ available: false });
+  if (check.source === "google_places" && !placesKey()) return NextResponse.json({ available: false });
 
   const answerKey = liveKey(answer);
   if (answerKey.replace(/ /g, "").length < 3) return NextResponse.json({ verdict: "no" } satisfies Verdict);
@@ -91,9 +92,9 @@ export async function POST(req: Request) {
 
   let hit: Found | undefined;
   try {
-    hit = await ask(source, promptId, answer);
+    hit = await ask(check, answer);
   } catch (err) {
-    console.warn(`[berkrillion] live check (${source}) failed: ${(err as Error).message}`);
+    console.warn(`[berkrillion] live check (${check.source}) failed: ${(err as Error).message}`);
     return NextResponse.json({ available: false });
   }
   if (hit === undefined) return NextResponse.json({ available: false });
@@ -106,7 +107,7 @@ export async function POST(req: Request) {
     const { error } = await db.from("answer_checks").upsert({
       prompt_id: promptId,
       answer_key: answerKey,
-      source,
+      source: check.source,
       valid: !!hit,
       external_id: hit?.id ?? null,
       entity_name: verdict.verdict === "bank" ? verdict.entityName : null,

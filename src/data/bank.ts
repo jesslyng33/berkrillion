@@ -12,7 +12,7 @@
  * Research notes behind the answers live in /research/answers/.
  */
 import { LAUNCH_DATE, addDays } from "@/lib/daily/calendar";
-import { CATEGORY_IDS, PACK_IDS, type CategoryId, type Entity, type PlayedDay, type Prompt, type Question, type Tier, type UsedQuestion } from "./schema";
+import { CATEGORY_IDS, LIVE_AREAS, PACK_IDS, type CategoryId, type Entity, type LiveCheck, type PlayedDay, type Prompt, type Question, type Tier, type UsedQuestion } from "./schema";
 import upcomingQuestions from "./prompts/upcoming.json";
 import usedQuestions from "./prompts/used.json";
 import playedDays from "./prompts/days.json";
@@ -81,12 +81,27 @@ function isRawAnswer(a: unknown): a is RawAnswer {
   );
 }
 
+const TIERS: readonly Tier[] = [10, 15, 30, 60, 85, 100];
+
+/** A prompt's "live" setting: false, or a well-formed live check. Anything else is a data error. */
+function isLive(v: unknown): v is LiveCheck | false {
+  if (v === false) return true;
+  if (!v || typeof v !== "object") return false;
+  const l = v as Record<string, unknown>;
+  if (l.pts !== undefined && !TIERS.includes(l.pts as Tier)) return false;
+  if (l.source === "google_places") {
+    return Array.isArray(l.types) && l.types.length > 0 && l.types.every((t) => typeof t === "string" && /^[a-z_*]+$/.test(t)) && isOneOf(LIVE_AREAS, l.area);
+  }
+  return l.source === "wikidata" && isStr(l.where);
+}
+
 function readQuestion(raw: unknown, file: string, i: number): Question {
   const q = (raw ?? {}) as Record<string, unknown>;
   if (!isStr(q.id) || !isOneOf(CATEGORY_IDS, q.category) || !isOneOf(PACK_IDS, q.pack) || !isStr(q.text)) {
     throw new Error(`prompts/${file} [${i}] is invalid: ${JSON.stringify(raw)}`);
   }
-  return { id: q.id, category: q.category, pack: q.pack, text: q.text };
+  if (q.live !== undefined && !isLive(q.live)) throw new Error(`prompts/${file} [${i}] "${q.id}" has an invalid "live": ${JSON.stringify(q.live)}`);
+  return { id: q.id, category: q.category, pack: q.pack, text: q.text, ...(q.live !== undefined ? { live: q.live as LiveCheck | false } : {}) };
 }
 
 function readUsedQuestion(raw: unknown, i: number): UsedQuestion {
@@ -149,6 +164,7 @@ const toPrompt = (bucket: Bucket) => (q: Question): Prompt => ({
   category: q.category,
   pack: q.pack,
   text: q.text,
+  ...(q.live !== undefined ? { live: q.live } : {}),
   entities: entitiesFor(bucket, q),
 });
 

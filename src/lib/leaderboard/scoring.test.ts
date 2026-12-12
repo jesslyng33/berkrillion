@@ -1,7 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { promptsForDate } from "@/lib/daily/schedule";
 import { feetFor } from "@/lib/game/resolver";
-import { isPlacePrompt } from "@/lib/game/places";
 import { LIVE_PTS } from "@/lib/game/live";
 import { cleanName, liveApprovalKey, liveLookups, scoreRounds } from "./scoring";
 
@@ -39,7 +38,7 @@ describe("scoreRounds", () => {
 });
 
 describe("live check approvals", () => {
-  const i = prompts.findIndex((p) => isPlacePrompt(p.id));
+  const i = prompts.findIndex((p) => p.live && p.live.source === "google_places" && (p.live.pts ?? LIVE_PTS) === LIVE_PTS);
   const place = prompts[i];
   const rounds = prompts.map((_, j) => (j === i ? { answer: "Dumplings Family", entityName: "Dumplings Family" } : blank));
 
