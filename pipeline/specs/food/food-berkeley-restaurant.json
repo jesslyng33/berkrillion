@@ -1,7 +1,7 @@
 {
   "prompt": "food-berkeley-restaurant",
   "category": "food",
-  "description": "Named restaurants and sit-down or notable fast-food places OpenStreetMap has inside the City of Berkeley (relation 2833528). Ranked mostly by Berkeley-corpus mentions; only the recognizable ~70 rise above Deep Cut. Also the Visit Berkeley 'Dine' directory (7 pages), to catch restaurants OSM lacks; bakeries, ice cream, coffee, catering, bars and duplicates of existing answers are excluded.",
+  "description": "Named restaurants and sit-down or notable fast-food places OpenStreetMap has inside the City of Berkeley (relation 2833528). Ranked mostly by Berkeley-corpus mentions; only the recognizable ~70 rise above Deep Cut. Also the Visit Berkeley 'Dine' directory (7 pages), to catch restaurants OSM lacks; bakeries, ice cream, coffee, catering, bars and duplicates of existing answers are excluded. Also Overture Maps places (open data from Meta, Microsoft, Foursquare and others; CDLA-Permissive-2.0) in the City of Berkeley, to catch shops OpenStreetMap lacks; closed and low-confidence places are skipped.",
   "sources": [
     {
       "type": "overpass",
@@ -9,6 +9,27 @@
       "selectors": [
         "[\"amenity\"=\"restaurant\"]",
         "[\"amenity\"=\"fast_food\"][\"cuisine\"~\"pizza|burger|hot_dog|mexican|chicken|noodle|sandwich\"]"
+      ]
+    },
+    {
+      "type": "overture",
+      "bbox": [
+        -122.33,
+        37.84,
+        -122.23,
+        37.91
+      ],
+      "locality": "Berkeley",
+      "categories": [
+        "restaurant"
+      ],
+      "excludeCategories": [
+        "bakery",
+        "dessert_shop",
+        "ice_cream_shop",
+        "coffee_shop",
+        "cafe",
+        "bar"
       ]
     },
     {

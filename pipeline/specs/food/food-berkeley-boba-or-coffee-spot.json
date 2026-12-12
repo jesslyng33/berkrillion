@@ -1,7 +1,7 @@
 {
   "prompt": "food-berkeley-boba-or-coffee-spot",
   "category": "food",
-  "description": "Merged so the prompt has 50+ answers: food-berkeley-boba-spot, food-berkeley-coffee-shop.",
+  "description": "Merged so the prompt has 50+ answers: food-berkeley-boba-spot, food-berkeley-coffee-shop. Also Overture Maps places (open data from Meta, Microsoft, Foursquare and others; CDLA-Permissive-2.0) in the City of Berkeley, to catch shops OpenStreetMap lacks; closed and low-confidence places are skipped.",
   "sources": [
     {
       "type": "overpass",
@@ -164,6 +164,23 @@
         "[\"shop\"=\"coffee\"][\"name\"]",
         "[\"amenity\"~\"^(cafe|fast_food|restaurant)$\"][\"cuisine\"~\"coffee\"][\"name\"]",
         "[\"amenity\"~\"^(cafe|restaurant|fast_food|bar)$\"][\"name\"~\"Coffee|Espresso|Roaster|Roasting|Caffe|Caffè|Latte\",i]"
+      ]
+    },
+    {
+      "type": "overture",
+      "bbox": [
+        -122.33,
+        37.84,
+        -122.23,
+        37.91
+      ],
+      "locality": "Berkeley",
+      "categories": [
+        "bubble_tea_shop",
+        "tea_room",
+        "coffee_shop",
+        "cafe",
+        "coffee_roastery"
       ]
     }
   ],

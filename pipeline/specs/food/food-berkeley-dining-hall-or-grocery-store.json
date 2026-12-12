@@ -1,7 +1,7 @@
 {
   "prompt": "food-berkeley-dining-hall-or-grocery-store",
   "category": "food",
-  "description": "Merged so the prompt has 50+ answers: food-berkeley-dining-hall, food-berkeley-grocery-store.",
+  "description": "Merged so the prompt has 50+ answers: food-berkeley-dining-hall, food-berkeley-grocery-store. Also Overture Maps places (open data from Meta, Microsoft, Foursquare and others; CDLA-Permissive-2.0) in the City of Berkeley, to catch shops OpenStreetMap lacks; closed and low-confidence places are skipped.",
   "sources": [
     {
       "type": "page",
@@ -71,6 +71,21 @@
       "selectors": [
         "[\"shop\"~\"^(supermarket|greengrocer|health_food|deli|butcher|seafood|convenience|grocery|organic)$\"][\"name\"]",
         "[\"amenity\"=\"marketplace\"][\"name\"]"
+      ]
+    },
+    {
+      "type": "overture",
+      "bbox": [
+        -122.33,
+        37.84,
+        -122.23,
+        37.91
+      ],
+      "locality": "Berkeley",
+      "categories": [
+        "grocery_store",
+        "convenience_store",
+        "farmers_market"
       ]
     }
   ],
