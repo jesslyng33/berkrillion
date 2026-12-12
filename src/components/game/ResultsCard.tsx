@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Check, Home, Share2 } from "lucide-react";
+import { Check, ChevronDown, Home, Share2 } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Prompt } from "@/data/schema";
 import { feetFor, prettyName, tierInfo, TOWER_FT, type RoundResult } from "@/lib/game/resolver";
@@ -26,6 +26,10 @@ interface Props {
   onHome: () => void;
 }
 
+/** The top tier: the answers a row reveals when opened. */
+const GEM_PTS = 100;
+const gemTier = tierInfo(GEM_PTS);
+
 /** End-of-game card: where you stand, your score, and each answer. Share makes a link to a score card. */
 export default function ResultsCard({ date, dayNumber, dateLabel, ranked, results, prompts, saved, onHome }: Props) {
   const score = results.reduce((sum, r) => sum + r.total, 0);
@@ -33,6 +37,14 @@ export default function ResultsCard({ date, dayNumber, dateLabel, ranked, result
   const run = saved === "pending" ? null : saved;
   const shareRef = useRef<HTMLButtonElement>(null);
   const [shared, setShared] = useState<"copied" | null>(null);
+  /** Which rows have their 1-in-a-Berkrillion answers showing. */
+  const [open, setOpen] = useState<ReadonlySet<string>>(new Set());
+  const toggle = (id: string) =>
+    setOpen((prev) => {
+      const next = new Set(prev);
+      if (!next.delete(id)) next.add(id);
+      return next;
+    });
 
   // The day's real scores: from the save if it worked, otherwise read separately (a replay, or the save failed).
   const [fetched, setFetched] = useState<number[] | null>(null);
@@ -98,13 +110,22 @@ export default function ResultsCard({ date, dayNumber, dateLabel, ranked, result
           {results.map((r, i) => {
             const t = tierInfo(r.tier);
             const prompt = prompts.find((p) => p.id === r.promptId);
-            return (
-              <li key={r.promptId} className="flex items-center justify-between gap-3 border-b border-line px-4 py-2 last:border-b-0 sm:px-5">
-                <div className="min-w-0">
+            // The rarest answers on the list for this prompt, shown when the row is opened.
+            const gems = prompt?.entities.filter((e) => e.pts === GEM_PTS) ?? [];
+            const isOpen = open.has(r.promptId);
+            const panelId = `gems-${r.promptId}`;
+            const row = (
+              <>
+                <div className="min-w-0 flex-1">
                   <p className="truncate text-[11px] font-semibold text-muted">{prompt?.text ?? `Prompt ${i + 1}`}</p>
-                  <p className="line-clamp-2 break-words text-sm font-bold leading-snug">
-                    {r.entityName ? prettyName(r.entityName) : <span className="text-muted">—</span>}
-                  </p>
+                  <div className="flex items-center gap-1">
+                    <p className="line-clamp-2 min-w-0 break-words text-sm font-bold leading-snug">
+                      {r.entityName ? prettyName(r.entityName) : <span className="text-muted">—</span>}
+                    </p>
+                    {gems.length > 0 && (
+                      <ChevronDown size={16} strokeWidth={2.5} aria-hidden className={`shrink-0 text-muted transition-transform ${isOpen ? "rotate-180" : ""}`} />
+                    )}
+                  </div>
                 </div>
                 {/* The tier name is printed, not a hover tooltip: phones can't hover. */}
                 <span
@@ -118,6 +139,28 @@ export default function ResultsCard({ date, dayNumber, dateLabel, ranked, result
                   </span>
                   <span className="text-[11px] font-extrabold">{r.tier > 0 ? `+${r.total}` : "0"}</span>
                 </span>
+              </>
+            );
+            const rowClass = "flex w-full items-center justify-between gap-3 px-4 py-2 text-left sm:px-5";
+            return (
+              <li key={r.promptId} className="border-b border-line last:border-b-0">
+                {gems.length ? (
+                  <button type="button" className={`${rowClass} cursor-pointer`} aria-expanded={isOpen} aria-controls={panelId} onClick={() => toggle(r.promptId)}>
+                    {row}
+                    <span className="sr-only">{isOpen ? "Hide" : "Show"} the {gemTier.label} answers</span>
+                  </button>
+                ) : (
+                  <div className={rowClass}>{row}</div>
+                )}
+                {isOpen && gems.length > 0 && (
+                  <p id={panelId} className="px-4 pb-2.5 text-xs leading-snug sm:px-5">
+                    <span className="text-muted">{gemTier.label}: </span>
+                    {/* Gold darkened toward the ink colour: plain gold text is too faint to read on the card. */}
+                    <span className="font-bold" style={{ color: "color-mix(in srgb, var(--gold) 68%, var(--ink))" }}>
+                      {gems.map((g) => g.name).join(", ")}
+                    </span>
+                  </p>
+                )}
               </li>
             );
           })}
