@@ -3,13 +3,14 @@
 import { AnimatePresence, motion, useAnimate, useReducedMotion } from "framer-motion";
 import { CornerDownLeft, X } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { flushSync } from "react-dom";
+import { createPortal, flushSync } from "react-dom";
 import type { Entity, Prompt } from "@/data/schema";
 import { ghostTurn, type GhostMatch } from "@/lib/game/ranked";
 import { judgeGuess } from "@/lib/game/judge";
 import { liveCheckOf, livePts } from "@/lib/game/live";
 import { feetFor, prettyName, ROUND_SECONDS, tierInfo, type RoundResult } from "@/lib/game/resolver";
 import { towerFeetFor } from "@/components/scene/CampanileScene";
+import { isTouchDevice } from "@/lib/mobileKeyboard";
 import { heartbeat, keyClick, tick, tierChime } from "@/lib/sound";
 import { impactFor, scaledImpact } from "@/lib/game/impact";
 import RevealOverlay from "./RevealOverlay";
@@ -59,6 +60,11 @@ interface Props {
   onProgress?: (p: { round: number; tiers: number[] }) => void;
   /** Called once when an answer lands (or the clock runs out), with its tier, to drive screen effects. */
   onImpact?: (tier: number) => void;
+}
+
+/** Renders fixed overlays straight into <body>, outside any scrolling or transformed container. */
+function floatTo(node: React.ReactNode) {
+  return typeof document === "undefined" ? node : createPortal(node, document.body);
 }
 
 export default function GameArena({ title, subtitle, prompts, ghost, onScore, onFinish, onQuit, variant = "full", onProgress, onImpact }: Props) {
@@ -149,8 +155,9 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
       tierChime(tier);
       onImpact?.(tier);
       revealAtRef.current = performance.now();
-      // On a phone the keyboard would cover half the tier reveal: drop it. The "Climb" tap brings it back.
-      if (window.matchMedia?.("(pointer: coarse)").matches) inputRef.current?.blur();
+      // On a phone the keyboard would cover half the tier reveal: drop it. The docked climb's "Climb" tap brings it
+      // back (the full layout can auto-advance without a tap, which couldn't reopen it, so it keeps the keyboard up).
+      if (variant === "dock" && isTouchDevice()) inputRef.current?.blur();
       const next = [...resultsRef.current, result];
       resultsRef.current = next;
       setResults(next);
@@ -158,7 +165,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
       phaseRef.current = "reveal";
       setPhase("reveal");
     },
-    [prompt, ghost, onScore, onImpact],
+    [prompt, ghost, onScore, onImpact, variant],
   );
 
   /**
@@ -246,7 +253,9 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
       onFinish(results);
       return;
     }
-    setIdx(idx + 1);
+    // Commit the next prompt in the same synchronous pass as the round reset, so the old prompt never shows
+    // for a frame with the clock running (auto-advance comes from a timer, not a click).
+    flushSync(() => setIdx(idx + 1));
     beginRound();
   }, [idx, prompts.length, results, onFinish, beginRound]);
 
@@ -333,12 +342,14 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
     const climbedThisRound = current ? towerFeetFor(feetFor(score)) - towerFeetFor(feetFor(score - current.total)) : 0;
     return (
       <section className="flex flex-col gap-2" aria-label={title}>
-        {/* Prompt card: floats in the upper middle of the screen, over the scene */}
-        {phase !== "ready" && (
-          <div className="prompt-float fixed inset-x-0 z-20 flex justify-center px-3">
+        {/* Prompt card: floats in the upper middle of the screen, over the scene. Portaled to <body> so the
+            scrolling dock can't clip it or re-anchor it (iOS WebKit didn't paint it from inside the dock). */}
+        {phase !== "ready" &&
+          floatTo(
+          <div className="prompt-float fixed inset-x-0 z-20 flex justify-center px-3" role="region" aria-label={`${title}: prompt ${idx + 1} of ${prompts.length}`}>
             <div
               ref={cardRef}
-              className={`relative w-full rounded-md border-2 border-ink px-5 py-4 transition-colors duration-300 sm:px-7 sm:py-5 ${revealing ? "max-w-md bg-surface/45 backdrop-blur-[2px]" : "max-w-xl bg-surface"} ${urgent ? "urgent-border" : ""}`}
+              className={`relative w-full rounded-md border-2 border-ink px-5 py-4 transition-colors duration-300 sm:px-7 sm:py-5 ${revealing ? "max-w-md bg-surface/90 sm:bg-surface/45 sm:backdrop-blur-[2px]" : "max-w-xl bg-surface"} ${urgent ? "urgent-border" : ""}`}
               style={{
                 boxShadow: revealing && t && current.tier >= 60 ? `3px 3px 0 var(--shadow), 0 0 0 3px ${t.color}66, 0 0 28px ${t.color}55` : "3px 3px 0 var(--shadow)",
                 borderColor: revealing && t && current.tier >= 60 ? t.color : undefined,
@@ -358,6 +369,8 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                   <motion.div
                     key={`result-${idx}`}
                     className="flex flex-col items-center text-center"
+                    role="status"
+                    aria-live="polite"
                     initial={{ opacity: 0, scale: 0.96 }}
                     animate={{ opacity: 1, scale: 1 }}
                     exit={{ opacity: 0 }}
@@ -389,7 +402,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                   </motion.div>
                 ) : (
                   <motion.div key={prompt.id} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.2 }}>
-                    <h2 className="mt-2 font-mono text-xl font-extrabold leading-snug tracking-wide sm:text-3xl">{prompt.text}</h2>
+                    <h2 id="prompt-text" className="mt-2 font-mono text-xl font-extrabold leading-snug tracking-wide sm:text-3xl">{prompt.text}</h2>
                     <p className="mt-2 font-mono text-[11px] font-bold uppercase tracking-widest text-muted">▲ rarer answers climb higher ▲</p>
                   </motion.div>
                 )}
@@ -430,6 +443,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
               <input
                 id="answer"
                 ref={inputRef}
+                aria-describedby="prompt-text"
                 className="min-w-0 flex-1 rounded-md border-2 border-ink bg-surface px-3 py-3 font-mono text-base font-bold outline-none placeholder:font-mono placeholder:text-sm placeholder:font-bold placeholder:uppercase placeholder:tracking-widest placeholder:text-muted focus:border-gold"
                 value={value}
                 onChange={(e) => {

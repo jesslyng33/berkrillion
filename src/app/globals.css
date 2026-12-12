@@ -251,4 +251,6 @@ html.kb-open .prompt-float {
 /* No transform here: the prompt card is position: fixed inside the dock, and a transform would re-anchor it. */
 html.kb-open .vv-bottom {
   padding-bottom: 0.5rem;
+  /* dvh doesn't shrink for the iOS keyboard: cap the dock to what's actually visible. */
+  max-height: calc(var(--vv-height, 100dvh) - 6rem);
 }
