@@ -9,3 +9,6 @@ next-env.d.ts
 .gstack/
 pipeline/.cache/
 pipeline/reports/
+
+# macOS
+.DS_Store
