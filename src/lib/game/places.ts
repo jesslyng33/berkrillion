@@ -2,16 +2,12 @@
  * Live Google Places check for place prompts ("Name a Berkeley boba or coffee spot").
  *
  * When a guess isn't on the list, the server asks Google Places whether a real place by that name is in Berkeley and
- * is the right kind of place for the prompt. A real one scores PLACES_PTS (it wasn't on the list, so it's a deep cut).
+ * is the right kind of place for the prompt (see live.ts for how it scores).
  *
  * This file is pure (no network): which prompts take the check, what kind of place each accepts, and whether a
- * Google result is really what the player typed. The request itself is in src/app/api/places/route.ts.
+ * Google result is really what the player typed. The request itself is in src/lib/live/google.ts.
  */
-import type { Tier } from "@/data/schema";
 import { levenshtein, normalizeTokens } from "./resolver";
-
-/** Points for a place Google confirms but the list doesn't have: Senior. */
-export const PLACES_PTS: Tier = 85;
 
 /** Berkeley, as Google's search rectangle. Same box the Overture pipeline source uses. */
 export const BERKELEY_BOX = { low: { latitude: 37.84, longitude: -122.33 }, high: { latitude: 37.91, longitude: -122.23 } };
@@ -36,11 +32,6 @@ export const PLACE_PROMPTS: Readonly<Record<string, RegExp>> = {
 };
 
 export const isPlacePrompt = (promptId: string): boolean => Object.hasOwn(PLACE_PROMPTS, promptId);
-
-/** The key a guess is saved under: its normalized words ("The Cheese Board!" → "cheese board"). */
-export function placeKey(raw: string): string {
-  return normalizeTokens(raw).join(" ");
-}
 
 /** Whether a Google place is the kind of place this prompt asks for. */
 export function typeFits(promptId: string, types: readonly string[]): boolean {

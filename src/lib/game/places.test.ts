@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { isPlacePrompt, nameFits, placeKey, typeFits } from "./places";
+import { isPlacePrompt, nameFits, typeFits } from "./places";
 
 describe("nameFits", () => {
   it("accepts the place the player meant", () => {
@@ -39,12 +39,5 @@ describe("typeFits", () => {
     expect(isPlacePrompt("food-berkeley-restaurant")).toBe(true);
     expect(isPlacePrompt("clubs-berkeley-tech-club")).toBe(false);
     expect(typeFits("clubs-berkeley-tech-club", ["restaurant"])).toBe(false);
-  });
-});
-
-describe("placeKey", () => {
-  it("saves a guess under its normalized words", () => {
-    expect(placeKey("The Cheese Board!")).toBe(placeKey("cheese board"));
-    expect(placeKey("  Dumplings   Family ")).toBe("dumplings family");
   });
 });

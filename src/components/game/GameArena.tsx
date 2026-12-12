@@ -6,7 +6,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { Entity, Prompt } from "@/data/schema";
 import { ghostTurn, type GhostMatch } from "@/lib/game/ranked";
 import { judgeGuess } from "@/lib/game/judge";
-import { isPlacePrompt, PLACES_PTS } from "@/lib/game/places";
+import { isLivePrompt, LIVE_PTS } from "@/lib/game/live";
 import { feetFor, READ_LOCK_SECONDS, ROUND_SECONDS, tierInfo, type RoundResult } from "@/lib/game/resolver";
 import { towerFeetFor } from "@/components/scene/CampanileScene";
 import { heartbeat, keyClick, tick, tierChime } from "@/lib/sound";
@@ -41,8 +41,8 @@ interface Miss {
 
 const REVEAL_MS = 2200;
 
-/** What /api/places says about a guess the list doesn't have (see src/app/api/places/route.ts). */
-type PlaceVerdict = { verdict: "bank"; entityName: string } | { verdict: "place" } | { verdict: "no" } | { available: false };
+/** What /api/check says about a guess the list doesn't have (see src/app/api/check/route.ts). */
+type LiveVerdict = { verdict: "bank"; entityName: string } | { verdict: "live" } | { verdict: "no" } | { available: false };
 
 interface Props {
   title: string;
@@ -70,7 +70,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
   const [paused, setPaused] = useState(false);
   const [miss, setMiss] = useState<Miss | null>(null);
   const [shakeKey, setShakeKey] = useState(0);
-  /** The guess being checked on Google Maps right now; the clock is paused meanwhile. */
+  /** The guess being checked live (Google Places or Wikidata) right now; the clock is paused meanwhile. */
   const [checking, setChecking] = useState<string | null>(null);
   const checkingAtRef = useRef<number | null>(null);
   const roundRef = useRef(0);
@@ -154,23 +154,23 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
   }, []);
 
   /**
-   * A place prompt's miss gets one more chance: the server asks Google Maps whether it's a real place of the right
-   * kind in Berkeley. The clock pauses while it checks. Any failure is just a normal miss.
+   * A miss on a place or people prompt gets one more chance: the server asks Google Places or Wikidata whether it's
+   * real and the right kind of answer. The clock pauses while it checks. Any failure is just a normal miss.
    */
-  const checkPlace = useCallback(
+  const checkLive = useCallback(
     async (typed: string) => {
       const round = roundRef.current;
       checkingAtRef.current = performance.now();
       setChecking(typed);
-      let res: PlaceVerdict | null = null;
+      let res: LiveVerdict | null = null;
       try {
-        const r = await fetch("/api/places", {
+        const r = await fetch("/api/check", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ promptId: prompt.id, answer: typed }),
           signal: AbortSignal.timeout(7000),
         });
-        res = r.ok ? ((await r.json()) as PlaceVerdict) : null;
+        res = r.ok ? ((await r.json()) as LiveVerdict) : null;
       } catch {
         res = null;
       }
@@ -182,8 +182,8 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
         const entity = prompt.entities.find((e) => e.name === res.entityName);
         if (entity) return finishRound(typed, entity, false);
       }
-      if (res && "verdict" in res && res.verdict === "place") {
-        return finishRound(typed, { name: typed, pts: PLACES_PTS, note: "", aliases: [] }, false);
+      if (res && "verdict" in res && res.verdict === "live") {
+        return finishRound(typed, { name: typed, pts: LIVE_PTS, note: "", aliases: [] }, false);
       }
       showMiss(typed, null);
     },
@@ -200,13 +200,13 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
         finishRound(typed, verdict.entity, false);
         return;
       }
-      if (verdict.kind === "miss" && isPlacePrompt(prompt.id)) {
-        void checkPlace(typed);
+      if (verdict.kind === "miss" && isLivePrompt(prompt.id)) {
+        void checkLive(typed);
         return;
       }
       showMiss(typed, verdict.kind === "suggest" ? verdict.entity : null);
     },
-    [prompt, finishRound, checkPlace, showMiss],
+    [prompt, finishRound, checkLive, showMiss],
   );
 
   /** Enter (or tapping the chip) puts the suggested answer in the box; a second Enter sends it. */
@@ -246,7 +246,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
         } else setReadLeft(left);
         return;
       }
-      if (checkingAtRef.current !== null) return; // paused while Google Maps is checked
+      if (checkingAtRef.current !== null) return; // paused while the answer is checked live
       const left = Math.max(0, ROUND_SECONDS - el);
       setRemaining(left);
       if (left <= 5 && Math.ceil(left) < lastBeatRef.current && left > 0) {
@@ -454,7 +454,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
             {/* fixed-height slot under the input, so the message appears without pushing the input up */}
             {showInput && (
               <div className="-mt-1 flex h-8 items-center overflow-hidden">
-                {phase === "active" && checking && <CheckingMaps compact />}
+                {phase === "active" && checking && <CheckingLive compact />}
                 {phase === "active" && !checking && miss && <MissFeedback key={shakeKey} miss={miss} onFill={fillSuggestion} compact />}
               </div>
             )}
@@ -606,7 +606,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
             </div>
           </div>
 
-          {phase === "active" && checking && <CheckingMaps />}
+          {phase === "active" && checking && <CheckingLive />}
           {phase === "active" && !checking && miss && <MissFeedback key={shakeKey} miss={miss} onFill={fillSuggestion} />}
 
           {phase === "reveal" && current && (
@@ -627,8 +627,8 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
   );
 }
 
-/** Shown while a place guess is checked on Google Maps (the clock is paused). */
-function CheckingMaps({ compact = false }: { compact?: boolean }) {
+/** Shown while a guess is checked live (the clock is paused). */
+function CheckingLive({ compact = false }: { compact?: boolean }) {
   return (
     <p className={`${compact ? "-mt-1 text-xs" : "text-sm"} animate-pulse font-mono font-bold uppercase tracking-wide text-muted`} role="status" aria-live="polite">
       Checking answer…

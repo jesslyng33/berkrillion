@@ -5,7 +5,7 @@ import { boardFor, standingIn } from "@/lib/leaderboard/distribution";
 import { dayScores } from "@/lib/leaderboard/runs";
 import { acceptedDate, cleanName, replayableDate, scoreRounds } from "@/lib/leaderboard/scoring";
 import { supabaseServer } from "@/lib/leaderboard/server";
-import { placeApprovals } from "@/lib/places/approvals";
+import { liveApprovals } from "@/lib/live/approvals";
 import { newShareId } from "@/lib/leaderboard/shareId";
 
 /**
@@ -65,7 +65,7 @@ export async function POST(req: Request) {
   const date = rankedDate ?? body.data.date;
   if (!rankedDate && !replayableDate(date)) return NextResponse.json({ error: "That day can't be played yet." }, { status: 409 });
 
-  const { answers, tiers, score, feet } = scoreRounds(date, rounds, await placeApprovals(db, date, rounds));
+  const { answers, tiers, score, feet } = scoreRounds(date, rounds, await liveApprovals(db, date, rounds));
   const name = cleanName(body.data.name);
   const id = newShareId();
 

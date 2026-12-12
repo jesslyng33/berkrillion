@@ -1,17 +1,17 @@
 import "server-only";
 import type { SupabaseClient } from "@supabase/supabase-js";
-import { placeLookups, type PlaceApproval, type SubmittedRound } from "@/lib/leaderboard/scoring";
+import { liveLookups, type LiveApproval, type SubmittedRound } from "@/lib/leaderboard/scoring";
 
 /**
- * The submitted guesses the live Google Places check confirmed (from place_verdicts), for scoreRounds().
+ * The submitted guesses a live check (Google Places or Wikidata) confirmed (from answer_checks), for scoreRounds().
  * Only rows the server wrote count, so a player can't approve their own answer. Errors mean "none approved".
  */
-export async function placeApprovals(db: SupabaseClient, date: string, rounds: readonly SubmittedRound[]): Promise<Map<string, PlaceApproval>> {
-  const out = new Map<string, PlaceApproval>();
-  const lookups = placeLookups(date, rounds);
+export async function liveApprovals(db: SupabaseClient, date: string, rounds: readonly SubmittedRound[]): Promise<Map<string, LiveApproval>> {
+  const out = new Map<string, LiveApproval>();
+  const lookups = liveLookups(date, rounds);
   if (!lookups.length) return out;
   const { data, error } = await db
-    .from("place_verdicts")
+    .from("answer_checks")
     .select("prompt_id, answer_key, entity_name")
     .eq("valid", true)
     .in("prompt_id", [...new Set(lookups.map((l) => l.promptId))])
