@@ -1,7 +1,7 @@
 {
   "prompt": "academic-berkeley-major",
   "category": "academic",
-  "description": "Every undergraduate major in the official UC Berkeley Undergraduate Catalog (undergraduate.catalog.berkeley.edu/programs, JS catalog, Bachelor of Arts / Bachelor of Science / joint and business-combined majors; minors and dual degrees with Sciences Po / HKU excluded), cross-checked against the 2024-25 Academic Guide archive (filter_6 = Majors). The catalog is JavaScript-paginated (12 pages), so it is transcribed here with catalog names normalized to the guide's wording, plus student aliases. Ranked by Berkeley-corpus mentions; existing curated tiers kept.",
+  "description": "Every undergraduate major in the official UC Berkeley Undergraduate Catalog (undergraduate.catalog.berkeley.edu/programs, JS catalog, Bachelor of Arts / Bachelor of Science / joint and business-combined majors; minors and dual degrees with Sciences Po / HKU excluded), cross-checked against the 2024-25 Academic Guide archive (filter_6 = Majors). The catalog is JavaScript-paginated (12 pages), so it is transcribed here with catalog names normalized to the guide's wording, plus student aliases. Ranked by Berkeley-corpus mentions; existing curated tiers kept. Catalog pass: every Bachelor's program in Berkeley's official undergraduate catalog.",
   "sources": [
     {
       "type": "list",
@@ -874,6 +874,90 @@
           ]
         }
       ]
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/programs?page=1",
+      "itemPattern": "\\*\\*([^*\\n]+)\\*\\* \\\\\\n\\\\\\nBachelor of [A-Za-z ]+\\]",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/programs?page=2",
+      "itemPattern": "\\*\\*([^*\\n]+)\\*\\* \\\\\\n\\\\\\nBachelor of [A-Za-z ]+\\]",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/programs?page=3",
+      "itemPattern": "\\*\\*([^*\\n]+)\\*\\* \\\\\\n\\\\\\nBachelor of [A-Za-z ]+\\]",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/programs?page=4",
+      "itemPattern": "\\*\\*([^*\\n]+)\\*\\* \\\\\\n\\\\\\nBachelor of [A-Za-z ]+\\]",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/programs?page=5",
+      "itemPattern": "\\*\\*([^*\\n]+)\\*\\* \\\\\\n\\\\\\nBachelor of [A-Za-z ]+\\]",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/programs?page=6",
+      "itemPattern": "\\*\\*([^*\\n]+)\\*\\* \\\\\\n\\\\\\nBachelor of [A-Za-z ]+\\]",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/programs?page=7",
+      "itemPattern": "\\*\\*([^*\\n]+)\\*\\* \\\\\\n\\\\\\nBachelor of [A-Za-z ]+\\]",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/programs?page=8",
+      "itemPattern": "\\*\\*([^*\\n]+)\\*\\* \\\\\\n\\\\\\nBachelor of [A-Za-z ]+\\]",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/programs?page=9",
+      "itemPattern": "\\*\\*([^*\\n]+)\\*\\* \\\\\\n\\\\\\nBachelor of [A-Za-z ]+\\]",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/programs?page=10",
+      "itemPattern": "\\*\\*([^*\\n]+)\\*\\* \\\\\\n\\\\\\nBachelor of [A-Za-z ]+\\]",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/programs?page=11",
+      "itemPattern": "\\*\\*([^*\\n]+)\\*\\* \\\\\\n\\\\\\nBachelor of [A-Za-z ]+\\]",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/programs?page=12",
+      "itemPattern": "\\*\\*([^*\\n]+)\\*\\* \\\\\\n\\\\\\nBachelor of [A-Za-z ]+\\]",
+      "catalog": true
     }
   ],
   "signals": {

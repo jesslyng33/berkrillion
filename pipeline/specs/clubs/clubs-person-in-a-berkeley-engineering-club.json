@@ -72,8 +72,13 @@
     {
       "type": "roster",
       "org": "Biofuels Technology Club",
-      "site": "https://btc.studentorg.berkeley.edu/",
-      "fromDirectory": true
+      "site": "https://www.ocf.berkeley.edu/",
+      "fromDirectory": true,
+      "pages": [
+        "https://www.ocf.berkeley.edu/~btc/officers/"
+      ],
+      "waitFor": 6000,
+      "foundWith": "exa"
     },
     {
       "type": "roster",
@@ -149,8 +154,13 @@
     {
       "type": "roster",
       "org": "Concrete Canoe",
-      "site": "https://concretecanoe.studentorg.berkeley.edu/",
-      "fromDirectory": true
+      "site": "https://www.ocf.berkeley.edu/",
+      "fromDirectory": true,
+      "pages": [
+        "https://www.ocf.berkeley.edu/~calcanoe/officers-3/"
+      ],
+      "waitFor": 6000,
+      "foundWith": "exa"
     },
     {
       "type": "roster",
@@ -244,10 +254,10 @@
       "site": "https://msoc.studentorg.berkeley.edu/",
       "fromDirectory": true,
       "pages": [
-        "https://msoc.studentorg.berkeley.edu/members.html",
-        "https://msoc.studentorg.berkeley.edu/tracks.html"
+        "https://msoc.studentorg.berkeley.edu/contact.html"
       ],
-      "waitFor": 6000
+      "waitFor": 6000,
+      "foundWith": "exa"
     },
     {
       "type": "roster",
@@ -270,8 +280,13 @@
     {
       "type": "roster",
       "org": "Space Enterprise at Berkeley",
-      "site": "https://asparchives.org/nu",
-      "fromDirectory": true
+      "site": "https://www.berkeleyse.org/",
+      "fromDirectory": true,
+      "pages": [
+        "https://www.berkeleyse.org/team"
+      ],
+      "waitFor": 6000,
+      "foundWith": "exa"
     },
     {
       "type": "roster",
@@ -286,8 +301,13 @@
     {
       "type": "roster",
       "org": "Society of Engineering Sciences",
-      "site": "https://ses.studentorg.berkeley.edu/#/Home",
-      "fromDirectory": true
+      "site": "https://www.ocf.berkeley.edu/",
+      "fromDirectory": true,
+      "pages": [
+        "https://www.ocf.berkeley.edu/~ejc/execs.html"
+      ],
+      "waitFor": 6000,
+      "foundWith": "exa"
     },
     {
       "type": "roster",

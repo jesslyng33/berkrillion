@@ -530,6 +530,11 @@
           "source": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html"
         }
       ]
+    },
+    {
+      "type": "page",
+      "url": "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/emeritus.html",
+      "itemPattern": "^(?![^\\n]* [A-Z]\\. )([A-Z][^\\n\\d,@:;()]{3,40})\\n(?:Below The Line |Acting |Visiting |Adjunct |Distinguished |Associate |Assistant |Teaching |Continuing |Senior |Research |Emeritus |Chancellor)?(?:Professor|Lecturer|Teaching|Continuing|Emerit|Adjunct|Visiting|Research|Specialist|Instructor|Chair|Dean|Vice)"
     }
   ],
   "signals": {

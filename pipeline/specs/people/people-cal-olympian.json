@@ -5,7 +5,7 @@
   "sources": [
     {
       "type": "wikidata",
-      "query": "SELECT DISTINCT ?item ?itemLabel ?article ?alias WHERE { { ?item wdt:P54 ?team . ?team rdfs:label ?tl . FILTER(LANG(?tl)=\"en\" && STRSTARTS(?tl, \"California Golden Bears\")) } UNION { ?item wdt:P69 wd:Q168756 . } ?item wdt:P1344 ?g . ?g wdt:P31 wd:Q18536594 . OPTIONAL { ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . } OPTIONAL { ?item skos:altLabel ?alias . FILTER(LANG(?alias) = \"en\") } SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+      "query": "SELECT DISTINCT ?item ?itemLabel ?article ?alias WHERE { { ?item wdt:P54 ?team . ?team rdfs:label ?tl . FILTER(LANG(?tl)=\"en\" && STRSTARTS(?tl, \"California Golden Bears\")) } UNION { ?item wdt:P69 wd:Q168756 . } ?item wdt:P1344 ?g . { ?g wdt:P31 wd:Q18536594 . } UNION { ?g wdt:P31 wd:Q159821 . } UNION { ?g wdt:P31 wd:Q82414 . } UNION { ?g wdt:P361 ?games . ?games wdt:P31 wd:Q159821 . } OPTIONAL { ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . } OPTIONAL { ?item skos:altLabel ?alias . FILTER(LANG(?alias) = \"en\") } SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
     }
   ],
   "signals": {

@@ -56,8 +56,11 @@ async function gather(source: SourceSpec): Promise<Candidate[]> {
       return wikidata(source.query);
     case "bart-stations":
       return bartStations();
-    case "page":
-      return page(source.url, source.itemPattern, source.render, source.raw);
+    case "page": {
+      const found = await page(source.url, source.itemPattern, source.render, source.raw);
+      const template = source.nameTemplate;
+      return template ? found.map((c) => ({ ...c, name: template.replace("$1", c.name) })) : found;
+    }
     case "json":
       return jsonSource(source.url, source.itemsPath, source.nameField, source.aliasFields);
     case "wikipedia-category":

@@ -202,8 +202,13 @@
     {
       "type": "roster",
       "org": "UWEB (Undergraduate Women in Economics at Berkeley)",
-      "site": "https://uweb.studentorg.berkeley.edu/",
-      "fromDirectory": true
+      "site": "https://uweb-berkeley.base44.app/",
+      "fromDirectory": true,
+      "pages": [
+        "https://uweb-berkeley.base44.app/about"
+      ],
+      "waitFor": 6000,
+      "foundWith": "exa"
     },
     {
       "type": "roster",
