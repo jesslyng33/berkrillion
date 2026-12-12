@@ -52,6 +52,8 @@ and run `npm run aliases -- --add <file>`. They go through the same checks.
   categories in `DAILY_CATEGORY_ORDER`; from then on each day shuffles the category order with its date as the seed
   (`categoryOrderFor` in `src/lib/daily/schedule.ts`), so all players see the same order on a given day. Never change
   the order of a day that has already gone out.
+- A prompt with `"slot":"<category>"` is asked in that category's place in the day while keeping its own category
+  (a people prompt can fill the food slot). Its answers stay in its own category's file.
 - **The app is not public yet: archive nothing.** Asked prompts and their answers move to `prompts/used.json` and
   `answers/used/` only when the owner says the app is live, by running `npm run prompts:archive` by hand. It no
   longer runs before `npm run dev`; don't add it back. Only add new answers to `answers/upcoming/`. Never re-add

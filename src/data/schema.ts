@@ -48,6 +48,8 @@ export interface Question {
   category: CategoryId;
   pack: PackId;
   text: string;
+  /** The daily slot it is asked in, when that isn't its own category's (a people prompt filling the food slot). */
+  slot?: CategoryId;
   /** Its live check, or false for "decided: none". Omitted means no live check. */
   live?: LiveCheck | false;
 }

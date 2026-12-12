@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import type { CategoryId } from "@/data/schema";
 import { LAUNCH_DATE, ROUNDS_PER_DAY, addDays } from "./calendar";
 import { HAS_CONTENT, localBank } from "@/test/localBank";
-import { DAILY_CATEGORY_ORDER, PINNED_CATEGORY_ORDERS, SHUFFLE_FROM, categoryOrderFor, planDay, promptsForDate as promptsFor, scheduleInputFrom } from "./schedule";
+import { DAILY_CATEGORY_ORDER, PINNED_CATEGORY_ORDERS, SHUFFLE_FROM, categoryOrderFor, planDay, promptsForDate as promptsFor, scheduleInputFrom, slotOf } from "./schedule";
 
 const promptsForDate = (date: string) => promptsFor(localBank(), date);
 
@@ -58,11 +58,11 @@ describe("pinned category orders", () => {
 describe.skipIf(!HAS_CONTENT)("the real prompt bank", () => {
   it("asks one of each category per day: the agreed order before SHUFFLE_FROM, shuffled per date after", () => {
     expect(DAILY_CATEGORY_ORDER).toHaveLength(ROUNDS_PER_DAY);
-    expect(promptsForDate(day(1)).map((p) => p.category)).toEqual(DAILY_CATEGORY_ORDER);
+    expect(promptsForDate(day(1)).map(slotOf)).toEqual(DAILY_CATEGORY_ORDER);
     for (let d = LAUNCH_DATE; d < SHUFFLE_FROM; d = addDays(d, 1)) expect(categoryOrderFor(d)).toEqual(DAILY_CATEGORY_ORDER);
     const orders = new Set<string>();
     for (let n = 2; n <= 26; n++) {
-      const cats = promptsForDate(day(n)).map((p) => p.category);
+      const cats = promptsForDate(day(n)).map(slotOf);
       expect([...cats].sort()).toEqual([...DAILY_CATEGORY_ORDER].sort());
       expect(cats).toEqual(categoryOrderFor(day(n)));
       orders.add(cats.join(","));
@@ -77,14 +77,14 @@ describe.skipIf(!HAS_CONTENT)("the real prompt bank", () => {
   it("walks each category's prompts in written order", () => {
     const first = localBank().playedDays.length + 1;
     for (const category of DAILY_CATEGORY_ORDER) {
-      const queue = localBank().queuePrompts.filter((p) => p.category === category).map((p) => p.id);
-      const asked = queue.map((_, i) => promptsForDate(day(first + i)).find((p) => p.category === category)!.id);
+      const queue = localBank().queuePrompts.filter((p) => slotOf(p) === category).map((p) => p.id);
+      const asked = queue.map((_, i) => promptsForDate(day(first + i)).find((p) => slotOf(p) === category)!.id);
       expect(asked).toEqual(queue);
     }
   });
 
   it("only has categories the daily knows how to place", () => {
-    for (const p of localBank().upcomingPrompts) expect(DAILY_CATEGORY_ORDER).toContain(p.category);
+    for (const p of localBank().upcomingPrompts) expect(DAILY_CATEGORY_ORDER).toContain(slotOf(p));
   });
 
   it("is the same for every caller", () => {

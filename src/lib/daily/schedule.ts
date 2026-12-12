@@ -10,6 +10,7 @@
  *   1. A day already recorded in prompts/days.json shows exactly what it showed then.
  *   2. Each later day takes the next upcoming prompt from every category.
  *   3. A category that runs out of upcoming prompts starts over from its own first prompt.
+ *   4. A prompt with a "slot" is asked in that category's place in the day instead of its own.
  *
  * Archiving (moving a day's prompts to used/ and recording it in days.json) never changes any day:
  * it only turns rule 2 into rule 1 for days that have arrived.
@@ -58,10 +59,15 @@ export interface ScheduleInput {
 interface PromptRef {
   id: string;
   category: CategoryId;
+  /** The category whose place in the day it takes, when not its own. */
+  slot?: CategoryId;
 }
 
+/** The category whose place in the day a prompt is asked in. */
+export const slotOf = (p: PromptRef): CategoryId => p.slot ?? p.category;
+
 const group = (refs: readonly PromptRef[]): ByCategory =>
-  refs.reduce<Partial<Record<CategoryId, string[]>>>((acc, r) => ({ ...acc, [r.category]: [...(acc[r.category] ?? []), r.id] }), {});
+  refs.reduce<Partial<Record<CategoryId, string[]>>>((acc, r) => ({ ...acc, [slotOf(r)]: [...(acc[slotOf(r)] ?? []), r.id] }), {});
 
 /** Builds the schedule input from playable prompts: used (in play order) and upcoming (in asking order). */
 export function scheduleInputFrom(played: readonly PlayedDay[], usedPlayable: readonly PromptRef[], queue: readonly PromptRef[]): ScheduleInput {

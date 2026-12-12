@@ -82,7 +82,8 @@ export function readQuestion(raw: unknown, file: string, i: number): Question {
     throw new Error(`prompts/${file} [${i}] is invalid: ${JSON.stringify(raw)}`);
   }
   if (q.live !== undefined && !isLive(q.live)) throw new Error(`prompts/${file} [${i}] "${q.id}" has an invalid "live": ${JSON.stringify(q.live)}`);
-  return { id: q.id, category: q.category, pack: q.pack, text: q.text, ...(q.live !== undefined ? { live: q.live as LiveCheck | false } : {}) };
+  if (q.slot !== undefined && !isOneOf(CATEGORY_IDS, q.slot)) throw new Error(`prompts/${file} [${i}] "${q.id}" has an invalid "slot": ${JSON.stringify(q.slot)}`);
+  return { id: q.id, category: q.category, pack: q.pack, text: q.text, ...(q.slot !== undefined ? { slot: q.slot } : {}), ...(q.live !== undefined ? { live: q.live as LiveCheck | false } : {}) };
 }
 
 export function readUsedQuestion(raw: unknown, i: number): UsedQuestion {
@@ -155,6 +156,7 @@ export const toPrompt = (q: Question, entities: Entity[]): Prompt => ({
   category: q.category,
   pack: q.pack,
   text: q.text,
+  ...(q.slot !== undefined ? { slot: q.slot } : {}),
   ...(q.live !== undefined ? { live: q.live } : {}),
   entities,
 });
