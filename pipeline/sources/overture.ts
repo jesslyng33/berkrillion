@@ -95,14 +95,29 @@ const NON_LATIN = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Scrip
  */
 export function cleanPlaceName(raw: string, locality?: string): { name: string; aliases: string[] } {
   let name = raw.replace(/\s+/g, " ").trim();
+  // "RareTea - Formerly TeaOne", "Cafe X (formerly Y)": the old name is an alias, not part of the name.
+  const formerly: string[] = [];
+  name = name
+    .replace(/\s*(?:[-–—|:,]\s*|\(\s*)(?:formerly|previously|fka|f\.k\.a\.)\s+([^()]+?)\s*\)?\s*$/i, (_, old: string) => {
+      formerly.push(old.trim());
+      return "";
+    })
+    .trim();
   if (locality) {
     const loc = locality.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
     name = name.replace(new RegExp(`\\s*(?:[-–—|:,]\\s*${loc}(?:,? ?CA)?|\\(${loc}\\))\\s*$`, "i"), "").trim();
+    // "Cafe Buenos Aires Berkeley": a bare trailing city name, but only when two or more words are left and the city
+    // isn't part of the name, so "Sushi Berkeley" and "University of California Berkeley" keep it.
+    const bare = name.replace(new RegExp(`\\s+${loc}(?:,? ?CA)?$`, "i"), "");
+    const left = bare.split(" ");
+    const partOfName = left.some((w) => /^(?:of|in|at)$/i.test(w)) || /^(?:the|and|&)$/i.test(left[left.length - 1]);
+    if (bare !== name && left.length >= 2 && !partOfName) name = bare;
   }
   const latinOnly = name.replace(NON_LATIN, " ").replace(/\s+/g, " ").replace(/^[\s\-–—|:,]+|[\s\-–—|:,]+$/g, "").trim();
   if (/[A-Za-z]/.test(latinOnly) && latinOnly !== name) name = latinOnly;
   if (!name) name = raw.trim();
-  return { name, aliases: norm(name) === norm(raw) ? [] : [raw.trim()] };
+  const aliases = [...(norm(name) === norm(raw) ? [] : [raw.trim()]), ...formerly.filter((f) => norm(f) !== norm(name))];
+  return { name, aliases };
 }
 
 /** Pure: query rows → candidates (chains merged by name, like parseOverpass). */

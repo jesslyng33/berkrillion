@@ -42,11 +42,20 @@ describe("overture names", () => {
   it("drops a city suffix and non-Latin script, keeping the original as an alias", () => {
     expect(cleanPlaceName("ChaHalo 茶话弄 - Berkeley", "Berkeley")).toEqual({ name: "ChaHalo", aliases: ["ChaHalo 茶话弄 - Berkeley"] });
     expect(cleanPlaceName("Asha Tea House (Berkeley)", "Berkeley").name).toBe("Asha Tea House");
+    expect(cleanPlaceName("Cafe Buenos Aires Berkeley", "Berkeley").name).toBe("Cafe Buenos Aires");
+  });
+
+  it("moves a former name into the aliases", () => {
+    expect(cleanPlaceName("RareTea - Formerly TeaOne", "Berkeley")).toEqual({ name: "RareTea", aliases: ["RareTea - Formerly TeaOne", "TeaOne"] });
+    expect(cleanPlaceName("Cafe Clem (formerly Cafe Durant)", "Berkeley").name).toBe("Cafe Clem");
   });
 
   it("leaves names that are about the city alone", () => {
     expect(cleanPlaceName("Berkeley Bowl", "Berkeley")).toEqual({ name: "Berkeley Bowl", aliases: [] });
     expect(cleanPlaceName("Top Dog", "Berkeley")).toEqual({ name: "Top Dog", aliases: [] });
+    expect(cleanPlaceName("Sushi Berkeley", "Berkeley").name).toBe("Sushi Berkeley"); // one word left: keep the city
+    expect(cleanPlaceName("Downtown Berkeley", "Berkeley").name).toBe("Downtown Berkeley");
+    expect(cleanPlaceName("University of California Berkeley", "Berkeley").name).toBe("University of California Berkeley");
   });
 
   it("keeps an all non-Latin name as it is", () => {
