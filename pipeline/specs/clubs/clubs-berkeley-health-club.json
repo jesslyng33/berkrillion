@@ -1,7 +1,7 @@
 {
   "prompt": "clubs-berkeley-health-club",
   "category": "clubs",
-  "description": "UC Berkeley health and pre-health student organizations (pre-med, pre-dental, pre-pharmacy, pre-nursing, global/public health, student-run clinics, pre-health fraternities). Sources: the MCB advising Student Clubs page (public, berkeley.edu), the UC Global Health Institute's UC Berkeley organizations list, and the public Premed at Berkeley club list, each item sourced by URL. Club names only, never members. Small curated pool, so retier is false: the build only adds new answers and keeps existing curated tiers.",
+  "description": "UC Berkeley health and pre-health student organizations (pre-med, pre-dental, pre-pharmacy, pre-nursing, global/public health, student-run clinics, pre-health fraternities). Sources: the MCB advising Student Clubs page (public, berkeley.edu), the UC Global Health Institute's UC Berkeley organizations list, and the public Premed at Berkeley club list, each item sourced by URL. Club names only, never members. Small curated pool, so retier is false: the build only adds new answers and keeps existing curated tiers. Also CalLink, Berkeley's official registered-org directory (a saved export in pipeline/data/callink-orgs.tsv, since the live directory needs a login), filtered by CalLink category. Org names only.",
   "sources": [
     {
       "type": "page",
@@ -692,6 +692,20 @@
       "include": [
         "Pre-Health",
         "Health/Wellness"
+      ]
+    },
+    {
+      "type": "callink",
+      "exclude": [
+        "CalGreeks"
+      ],
+      "keywords": "\\b(health\\w*|medical|medicine|pre-?med\\w*|pre-?health|pre-?dental|nursing|dental|dentistry|pharmacy|pharmaceutical|hospital|emt|ems|physicians?|surg\\w*|optometr\\w*|mental|psychiatr\\w*|cancer|bioethic\\w*|red cross)\\b",
+      "nameOnly": true
+    },
+    {
+      "type": "callink",
+      "include": [
+        "Health & Wellness"
       ]
     }
   ],

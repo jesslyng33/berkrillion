@@ -1,7 +1,7 @@
 {
   "prompt": "food-berkeley-food-spot",
   "category": "food",
-  "description": "Every named place to eat in the City of Berkeley (OSM relation 2833528): restaurants, fast food, cafes, ice cream, food courts, bakeries, delis, pastry, confectionery, coffee and tea shops, plus Cal Dining locations. Ranked mostly by how often students and local press mention them; OSM richness is a minor signal and Wikipedia pageviews are deliberately not used so national chains do not dominate. `exclude` drops places OSM tags as food that are not eating spots.",
+  "description": "Every named place to eat in the City of Berkeley (OSM relation 2833528): restaurants, fast food, cafes, ice cream, food courts, bakeries, delis, pastry, confectionery, coffee and tea shops, plus Cal Dining locations. Ranked mostly by how often students and local press mention them; OSM richness is a minor signal and Wikipedia pageviews are deliberately not used so national chains do not dominate. `exclude` drops places OSM tags as food that are not eating spots. Also Overture Maps places (open data from Meta, Microsoft, Foursquare and others; CDLA-Permissive-2.0) in the City of Berkeley, to catch shops OpenStreetMap lacks; closed and low-confidence places are skipped.",
   "sources": [
     {
       "type": "overpass",
@@ -9,6 +9,28 @@
       "selectors": [
         "[\"amenity\"~\"^(restaurant|fast_food|cafe|ice_cream|food_court)$\"]",
         "[\"shop\"~\"^(bakery|deli|pastry|confectionery|coffee|tea)$\"]"
+      ]
+    },
+    {
+      "type": "overture",
+      "bbox": [
+        -122.33,
+        37.84,
+        -122.23,
+        37.91
+      ],
+      "locality": "Berkeley",
+      "categories": [
+        "restaurant",
+        "casual_eatery",
+        "cafe",
+        "coffee_shop",
+        "bakery",
+        "dessert_shop",
+        "ice_cream_shop",
+        "bubble_tea_shop",
+        "tea_room",
+        "food_court"
       ]
     },
     {

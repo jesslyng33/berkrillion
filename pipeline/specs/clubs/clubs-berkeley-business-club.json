@@ -1,7 +1,7 @@
 {
   "prompt": "clubs-berkeley-business-club",
   "category": "clubs",
-  "description": "Business-oriented UC Berkeley student clubs: the Haas-sponsored student organizations (HSOs) listed on Haas's undergraduate Student Government & Organizations page, plus well-known campus business, finance, consulting, marketing and entrepreneurship clubs the Haas page omits, each sourced to a public page. Club names only, never members. Ranked by Berkeley-corpus mentions. Curated pool (sources mostly confirm the existing list): the build only adds new answers and keeps the curated tiers (retier: false). Business fraternities (AKPsi, PBL, BAP, AEZ, Phi Gamma Nu) count as business clubs (owner, 2026-12-10).",
+  "description": "Business-oriented UC Berkeley student clubs: the Haas-sponsored student organizations (HSOs) listed on Haas's undergraduate Student Government & Organizations page, plus well-known campus business, finance, consulting, marketing and entrepreneurship clubs the Haas page omits, each sourced to a public page. Club names only, never members. Ranked by Berkeley-corpus mentions. Curated pool (sources mostly confirm the existing list): the build only adds new answers and keeps the curated tiers (retier: false). Business fraternities (AKPsi, PBL, BAP, AEZ, Phi Gamma Nu) count as business clubs (owner, 2026-12-10). Also CalLink, Berkeley's official registered-org directory (a saved export in pipeline/data/callink-orgs.tsv, since the live directory needs a login), filtered by CalLink category. Org names only.",
   "sources": [
     {
       "type": "page",
@@ -529,6 +529,25 @@
         "Sales",
         "Consulting"
       ]
+    },
+    {
+      "type": "callink",
+      "include": [
+        "Professional"
+      ],
+      "exclude": [
+        "CalGreeks"
+      ],
+      "keywords": "\\b(business|finance|financial|invest\\w*|banking|accounting|marketing|real estate|trading|economics|entrepreneur\\w*|ventures?|consult\\w*|capital|product management|fintech)\\b"
+    },
+    {
+      "type": "callink",
+      "include": [
+        "Haas MBA RSO",
+        "HSO - Haas"
+      ],
+      "keywords": "\\b(product|analytics|business|finance|financial|invest\\w*|banking|accounting|marketing|real estate|trading|economics|entrepreneur\\w*|ventures?|consult\\w*|capital|product management|fintech)\\b",
+      "nameOnly": true
     }
   ],
   "signals": {

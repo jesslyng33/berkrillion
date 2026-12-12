@@ -1,7 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { promptsForDate } from "@/lib/daily/schedule";
 import { feetFor } from "@/lib/game/resolver";
-import { cleanName, scoreRounds } from "./scoring";
+import { LIVE_PTS } from "@/lib/game/live";
+import { cleanName, liveApprovalKey, liveLookups, scoreRounds } from "./scoring";
 
 const DATE = "2026-12-12";
 const prompts = promptsForDate(DATE);
@@ -33,6 +34,34 @@ describe("scoreRounds", () => {
   it("ignores an entityName that isn't an answer to that prompt", () => {
     const out = scoreRounds(DATE, [{ answer: "", entityName: "Definitely Not Real" }, blank, blank, blank, blank, blank, blank]);
     expect(out.score).toBe(0);
+  });
+});
+
+describe("live check approvals", () => {
+  const i = prompts.findIndex((p) => p.live && p.live.source === "google_places" && (p.live.pts ?? LIVE_PTS) === LIVE_PTS);
+  const place = prompts[i];
+  const rounds = prompts.map((_, j) => (j === i ? { answer: "Dumplings Family", entityName: "Dumplings Family" } : blank));
+
+  it("asks for approval only for off-list guesses on place prompts", () => {
+    expect(i).toBeGreaterThanOrEqual(0);
+    expect(liveLookups(DATE, rounds)).toEqual([{ promptId: place.id, answerKey: "dumplings family" }]);
+    const onList = prompts.map((_, j) => (j === i ? { answer: place.entities[0].name, entityName: null } : blank));
+    expect(liveLookups(DATE, onList)).toEqual([]);
+  });
+
+  it("scores a confirmed place as a deep cut, keeping only the player's words", () => {
+    expect(scoreRounds(DATE, rounds).score).toBe(0);
+    const approved = new Map([[liveApprovalKey(place.id, "dumplings family"), { entityName: null }]]);
+    const out = scoreRounds(DATE, rounds, approved);
+    expect(out.score).toBe(LIVE_PTS);
+    expect(out.answers[i]).toMatchObject({ matched: "Dumplings Family", pts: LIVE_PTS, via: "live" });
+  });
+
+  it("scores Google's place as the listed answer when it's already on the list", () => {
+    const listed = place.entities[0];
+    const approved = new Map([[liveApprovalKey(place.id, "Dumplings Family"), { entityName: listed.name }]]);
+    const out = scoreRounds(DATE, rounds, approved);
+    expect(out.answers[i]).toMatchObject({ matched: listed.name, pts: listed.pts, via: "bank" });
   });
 });
 

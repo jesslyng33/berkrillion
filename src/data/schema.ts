@@ -28,12 +28,28 @@ export interface Entity {
   aliases: string[];
 }
 
+/** Where a Google Places live check searches (rectangles in src/lib/game/places.ts). */
+export const LIVE_AREAS = ["berkeley", "oakland", "sf", "bay_area"] as const;
+export type LiveArea = (typeof LIVE_AREAS)[number];
+
+/**
+ * A prompt's live check: one more chance for a guess its answer list doesn't have (see src/lib/game/live.ts).
+ * - google_places: a real place in `area` with any of `types` (Google place types; "*" is a wildcard, "*_restaurant").
+ * - wikidata: a real thing matching `where`, a SPARQL condition on ?item ($alum, $staff, … are shorthands).
+ * `pts` is what a confirmed answer scores (default 85).
+ */
+export type LiveCheck =
+  | { source: "google_places"; types: string[]; area: LiveArea; pts?: Tier }
+  | { source: "wikidata"; where: string; pts?: Tier };
+
 /** A question as written in src/data/prompts/*.json, before its answers are joined in. */
 export interface Question {
   id: string;
   category: CategoryId;
   pack: PackId;
   text: string;
+  /** Its live check, or false for "decided: none". Omitted means no live check. */
+  live?: LiveCheck | false;
 }
 
 /** A question that has been asked: lives in src/data/prompts/used.json. */

@@ -1,7 +1,7 @@
 {
   "prompt": "clubs-berkeley-engineering-club",
   "category": "clubs",
-  "description": "UC Berkeley engineering student clubs and teams from the College of Engineering's public Teams and Organizations page (academic and professional, competition teams, design/make/hack, honor societies, project teams, outreach, ASUC service orgs, graduate orgs). Club names only, never members. Ranked by Berkeley-corpus mentions. Curated pool: the build only adds new answers and keeps the curated tiers (retier: false).",
+  "description": "UC Berkeley engineering student clubs and teams from the College of Engineering's public Teams and Organizations page (academic and professional, competition teams, design/make/hack, honor societies, project teams, outreach, ASUC service orgs, graduate orgs). Club names only, never members. Ranked by Berkeley-corpus mentions. Curated pool: the build only adds new answers and keeps the curated tiers (retier: false). Also CalLink, Berkeley's official registered-org directory (a saved export in pipeline/data/callink-orgs.tsv, since the live directory needs a login), filtered by CalLink category. Org names only.",
   "sources": [
     {
       "type": "page",
@@ -381,6 +381,12 @@
       "filterPattern": "\\\\\"filters\\\\\":(\\[[^\\]]*\\])",
       "include": [
         "Engineering"
+      ]
+    },
+    {
+      "type": "callink",
+      "include": [
+        "Engineering/Computer Science"
       ]
     }
   ],

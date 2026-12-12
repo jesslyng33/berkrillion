@@ -74,7 +74,6 @@ export default function RevealOverlay({ prompt, result, ghostHandle, isLast, aut
             {result.tier > 0 ? (
               <>
                 {result.total} pts · ▲ {fmt(feetFor(result.total))} ft · {result.elapsed.toFixed(1)}s
-                {result.viaArbiter && " · arbiter ruling"}
               </>
             ) : (
               <>0 pts · no elevation gained</>

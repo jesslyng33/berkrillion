@@ -40,6 +40,12 @@ and run `npm run aliases -- --add <file>`. They go through the same checks.
   longer runs before `npm run dev`; don't add it back. Only add new answers to `answers/upcoming/`. Never re-add
   answers for a prompt that is in `prompts/used.json` to `upcoming/`.
 - `npm run prompts:status` shows what goes out on which day.
+- **Every food, location, Bay Area and people prompt needs a `"live"` setting** on its line in `upcoming.json`
+  (`npm test` fails without one). It's the check for a guess the answer list doesn't have:
+  `{"source":"google_places","types":[...],"area":"berkeley|oakland|sf|bay_area"}` (Google place types, `*` wildcard),
+  `{"source":"wikidata","where":"<SPARQL on ?item>"}` (shorthands like `$alum`, `$town` in `src/lib/game/wikidataQuery.ts`),
+  or `false` when nothing can check it (slang, BART lines). Add `"pts":60` for broad prompts (SF, Oakland, Bay Area);
+  the default is 85.
 
 ## Checks
 

@@ -1,7 +1,7 @@
 {
   "prompt": "food-berkeley-pizza-or-dessert-spot",
   "category": "food",
-  "description": "Merged so the prompt has 50+ answers: food-berkeley-pizza-spot, food-berkeley-dessert-spot.",
+  "description": "Merged so the prompt has 50+ answers: food-berkeley-pizza-spot, food-berkeley-dessert-spot. Also Overture Maps places (open data from Meta, Microsoft, Foursquare and others; CDLA-Permissive-2.0) in the City of Berkeley, to catch shops OpenStreetMap lacks; closed and low-confidence places are skipped.",
   "sources": [
     {
       "type": "overpass",
@@ -21,6 +21,34 @@
         "[\"amenity\"~\"^(cafe|restaurant|fast_food)$\"][\"cuisine\"~\"dessert|ice_cream|frozen_yogurt|crepe|donut|doughnut|waffle|cake|pastry|bakery|gelato|churro|cookie|chocolate|mochi|pancake\"]",
         "[\"amenity\"~\"^(cafe|restaurant|fast_food|ice_cream)$\"][\"name\"~\"Ice Cream|Gelato|Frozen Yogurt|Froyo|Donut|Doughnut|Crepe|Bakery|Dessert|Creamery|Chocolate|Cookie|Cake|Sweet|Waffle|Mochi|Churro|Pastry|Patisserie|Yogurt|Custard|Scoop|Treat\",i]"
       ]
+    },
+    {
+      "type": "list",
+      "items": [
+        { "name": "Latest Scoop", "aliases": ["latest scoop italian ice cream"] }
+      ]
+    },
+    {
+      "type": "overture",
+      "minMentions": 1,
+      "bbox": [
+        -122.33,
+        37.84,
+        -122.23,
+        37.91
+      ],
+      "locality": "Berkeley",
+      "categories": [
+        "pizza_restaurant",
+        "dessert_shop",
+        "ice_cream_shop",
+        "frozen_yogurt_shop",
+        "gelato_shop",
+        "bakery",
+        "donut_shop",
+        "cupcake_shop",
+        "pie_shop"
+      ]
     }
   ],
   "signals": {
@@ -30,11 +58,28 @@
   },
   "corePool": 60,
   "exclude": [
+    "Alta Mira Baking Company",
+    "Baron Baking",
+    "Belmo Café",
+    "Brazilian Breads",
+    "Caravaggio Gelato Lab",
+    "Cheese Board Collective Pizzeria",
     "Crepevine",
+    "FatApple's Berkeley Restaurant and Bakery",
+    "Grateful Bread",
+    "Hopkins Street Bakery",
+    "KOLSHIkwachi",
+    "Latest Scoop-italian Ice Cream - Headquarters",
     "Masterpiece Coffee",
+    "Passione Brands",
+    "Portable Pastries & Potage",
     "Revival Kitchen",
+    "Sweet Adeline Bakeshop",
     "Sweet Basil",
     "Sweetgreen",
-    "Sweetheart Cafe"
+    "Sweetheart Cafe",
+    "The Acme Bread Co",
+    "Vital Vittles Organic Bakery",
+    "Year Of The Snake"
   ]
 }

@@ -3,6 +3,7 @@ import { z } from "zod";
 import { pacificDateKey, ROUNDS_PER_DAY } from "@/lib/daily/calendar";
 import { acceptedDate, cleanName, scoreRounds } from "@/lib/leaderboard/scoring";
 import { supabaseServer } from "@/lib/leaderboard/server";
+import { liveApprovals } from "@/lib/live/approvals";
 
 /**
  * Daily leaderboard.
@@ -64,7 +65,7 @@ export async function POST(req: Request) {
   if (!date) return NextResponse.json({ error: "That day's leaderboard is closed." }, { status: 409 });
 
   // Re-score every round against the real prompts for that date.
-  const { answers, score, feet } = scoreRounds(date, body.data.rounds);
+  const { answers, score, feet } = scoreRounds(date, body.data.rounds, await liveApprovals(db, date, body.data.rounds));
 
   // First climb of the day wins: a repeat submission from the same player is ignored.
   const { error: insertError } = await db

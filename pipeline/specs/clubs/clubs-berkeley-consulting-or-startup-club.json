@@ -1,7 +1,7 @@
 {
   "prompt": "clubs-berkeley-consulting-or-startup-club",
   "category": "clubs",
-  "description": "Merged so the prompt has 50+ answers: clubs-berkeley-tech-consulting-club, clubs-berkeley-startup-club, clubs-berkeley-consulting-club.",
+  "description": "Merged so the prompt has 50+ answers: clubs-berkeley-tech-consulting-club, clubs-berkeley-startup-club, clubs-berkeley-consulting-club. Also CalLink, Berkeley's official registered-org directory (a saved export in pipeline/data/callink-orgs.tsv, since the live directory needs a login), filtered by CalLink category. Org names only.",
   "sources": [
     {
       "type": "page",
@@ -1320,6 +1320,24 @@
         "Consulting",
         "Entrepreneurship"
       ]
+    },
+    {
+      "type": "callink",
+      "exclude": [
+        "CalGreeks"
+      ],
+      "keywords": "\\b(consult\\w*|start-?ups?|ventures?|entrepreneur\\w*|incubator|accelerator|founders?)\\b",
+      "nameOnly": true
+    },
+    {
+      "type": "callink",
+      "include": [
+        "Professional"
+      ],
+      "exclude": [
+        "CalGreeks"
+      ],
+      "keywords": "\\bconsult(ing|ancy|ants?)\\b"
     }
   ],
   "signals": {

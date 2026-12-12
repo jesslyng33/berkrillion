@@ -1,7 +1,7 @@
 {
   "prompt": "clubs-berkeley-dance-team-or-club-sport",
   "category": "clubs",
-  "description": "Merged so the prompt has 50+ answers: clubs-berkeley-dance-team, clubs-berkeley-club-sport.",
+  "description": "Merged so the prompt has 50+ answers: clubs-berkeley-dance-team, clubs-berkeley-club-sport. Also CalLink, Berkeley's official registered-org directory (a saved export in pipeline/data/callink-orgs.tsv, since the live directory needs a login), filtered by CalLink category. Org names only.",
   "sources": [
     {
       "type": "list",
@@ -472,6 +472,20 @@
         "Dance",
         "Club Sports"
       ]
+    },
+    {
+      "type": "callink",
+      "include": [
+        "Sports Club"
+      ]
+    },
+    {
+      "type": "callink",
+      "include": [
+        "Performing Arts",
+        "Recreational"
+      ],
+      "keywords": "\\bdanc\\w*"
     }
   ],
   "signals": {

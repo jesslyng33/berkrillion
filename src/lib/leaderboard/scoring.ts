@@ -1,5 +1,6 @@
 import { addDays, LAUNCH_DATE, pacificDateKey } from "@/lib/daily/calendar";
 import { promptsForDate } from "@/lib/daily/schedule";
+import { liveCheckOf, liveKey, livePts } from "@/lib/game/live";
 import { feetFor, matchLocal } from "@/lib/game/resolver";
 
 /**
@@ -23,7 +24,7 @@ export interface ScoredAnswer {
   typed: string;
   matched: string | null;
   pts: number;
-  via: "bank" | "none";
+  via: "bank" | "live" | "none";
 }
 
 export interface ScoredRun {
@@ -34,7 +35,27 @@ export interface ScoredRun {
   feet: number;
 }
 
-export function scoreRounds(date: string, rounds: readonly SubmittedRound[]): ScoredRun {
+/** A guess a live check (Google Places or Wikidata) confirmed, from answer_checks, keyed by liveApprovalKey(). */
+export interface LiveApproval {
+  /** Set when the confirmed answer is already on the list under this name: it scores as that answer. */
+  entityName: string | null;
+}
+
+export const liveApprovalKey = (promptId: string, answer: string): string => `${promptId}\u0000${liveKey(answer)}`;
+
+/** The rounds whose guess is off the list but could have been confirmed by a live check. */
+export function liveLookups(date: string, rounds: readonly SubmittedRound[]): { promptId: string; answerKey: string }[] {
+  const prompts = promptsForDate(date);
+  return rounds.flatMap((r, i) => {
+    const prompt = prompts[i];
+    if (!prompt || !liveCheckOf(prompt) || !r.answer.trim()) return [];
+    if (r.entityName && prompt.entities.some((e) => e.name === r.entityName)) return [];
+    if (matchLocal(prompt, r.answer)?.via === "exact") return [];
+    return [{ promptId: prompt.id, answerKey: liveKey(r.answer) }];
+  });
+}
+
+export function scoreRounds(date: string, rounds: readonly SubmittedRound[], approved: ReadonlyMap<string, LiveApproval> = new Map()): ScoredRun {
   const prompts = promptsForDate(date);
   const answers = rounds.map((r, i): ScoredAnswer => {
     const prompt = prompts[i];
@@ -42,7 +63,12 @@ export function scoreRounds(date: string, rounds: readonly SubmittedRound[]): Sc
     // A typed answer scores only on an exact bank match: a typo match is a "Did you mean?", and the round
     // carries entityName when the player accepted it.
     const exact = r.answer.trim() ? matchLocal(prompt, r.answer) : null;
-    const entity = picked ?? (exact?.via === "exact" ? exact.entity : undefined);
+    const approval = !picked && exact?.via !== "exact" && r.answer.trim() ? approved.get(liveApprovalKey(prompt.id, r.answer)) : undefined;
+    const viaLive = approval?.entityName ? prompt.entities.find((e) => e.name === approval.entityName) : undefined;
+    const entity = picked ?? (exact?.via === "exact" ? exact.entity : viaLive);
+    // A live check confirmed an answer the list doesn't have: it scores as a deep cut. Only the player's words are kept.
+    const check = liveCheckOf(prompt);
+    if (!entity && approval && check) return { promptId: prompt.id, typed: r.answer, matched: r.answer.trim(), pts: livePts(check), via: "live" };
     return entity
       ? { promptId: prompt.id, typed: r.answer, matched: entity.name, pts: entity.pts, via: "bank" }
       : { promptId: prompt.id, typed: r.answer, matched: null, pts: 0, via: "none" };

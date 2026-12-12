@@ -72,6 +72,7 @@ Source types:
 | type | Use for | Notes |
 |---|---|---|
 | `overpass` | places (food, stores, gyms, parks, beaches, venues) | `areaRelation` is an OSM relation id: Berkeley `2833528`. Each `selectors` entry is an Overpass filter. |
+| `overture` | places OSM misses (small shops, new openings) | [Overture Maps](https://overturemaps.org) places, read with DuckDB straight from the public release files (no key). Give `bbox` `[west, south, east, north]` (Berkeley `[-122.33, 37.84, -122.23, 37.91]`), `locality` (`"Berkeley"`), and `categories` from Overture's taxonomy (`bubble_tea_shop`, `coffee_shop`, `restaurant`, `grocery_store`, …; a parent like `restaurant` takes every kind). Optional `excludeCategories`, `minConfidence` (default 0.6), `release` (default latest). Skips closed places, merges chains, trims "- Berkeley" and non-Latin text from names. Put it after `overpass` so OSM's attributes win. Data license CDLA-Permissive-2.0: credit "Overture Maps Foundation". |
 | `wikidata` | people, companies, teams, colleges, labs | SPARQL that selects `?item ?itemLabel`, optionally `?article ?alias`. Cal football = `wdt:P54 wd:Q3650742`. Educated at UC Berkeley = `wdt:P69 wd:Q168756`. |
 | `bart-stations` | BART stops | Official station API. Pair it with the `ridership` signal. |
 | `firecrawl` | JavaScript-heavy pages (club team pages, deal pages) | Needs `FIRECRAWL_API_KEY` (skipped without it). `itemPattern` is a regex whose first group is one name. Rosters: names and roles from the club's own public page only. |

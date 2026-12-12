@@ -4,7 +4,7 @@
 export interface Candidate {
   name: string;
   aliases: string[];
-  ids: { wikidata?: string; wikipedia?: string; osm?: string; bart?: string };
+  ids: { wikidata?: string; wikipedia?: string; osm?: string; bart?: string; overture?: string };
   /** Facts used by signals (e.g. OSM tag count, number of locations). */
   attrs: Record<string, number | string>;
   /** A URL that confirms the candidate exists. */
@@ -25,6 +25,10 @@ export type SourceSpec =
    * for a closed outline (e.g. the UC Berkeley campus polygon). Give exactly one.
    */
   | { type: "overpass"; areaRelation?: number; areaWay?: number; selectors: string[]; source?: string }
+  /** Overture Maps places (open, fuller than OSM for small shops). See sources/overture.ts. */
+  | ({ type: "overture" } & import("./sources/overture").OvertureSpec)
+  /** Registered student orgs from a saved CalLink export, filtered by CalLink category. See sources/callink.ts. */
+  | ({ type: "callink" } & import("./sources/callink").CallinkSpec)
   | { type: "wikidata"; query: string; source?: string }
   | { type: "bart-stations" }
   /** Any page; `render: true` uses Firecrawl for JavaScript-heavy pages. Regex group 1 = name, group 2 = alias. */

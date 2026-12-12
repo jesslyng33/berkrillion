@@ -1,7 +1,7 @@
 {
   "prompt": "greek-berkeley-frat-or-sorority",
   "category": "greek",
-  "description": "Merged so the prompt has 50+ answers: greek-berkeley-frat, greek-berkeley-sorority.",
+  "description": "Merged so the prompt has 50+ answers: greek-berkeley-frat, greek-berkeley-sorority. Also CalLink, Berkeley's official registered-org directory (a saved export in pipeline/data/callink-orgs.tsv, since the live directory needs a login), filtered by CalLink category. Org names only.",
   "sources": [
     {
       "type": "page",
@@ -466,6 +466,15 @@
       "type": "page",
       "url": "https://lead.berkeley.edu/cal-greeks/find-a-chapter/",
       "itemPattern": "^(Alpha Delta Pi|Alpha Phi|Chi Omega|Delta Delta Delta)$"
+    },
+    {
+      "type": "callink",
+      "include": [
+        "CalGreeks"
+      ],
+      "exclude": [
+        "Affinity"
+      ]
     }
   ],
   "signals": {
