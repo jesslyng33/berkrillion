@@ -160,6 +160,44 @@
           "source": "https://www.yelp.com/search?find_desc=Late+Night+Coffee+Shops&find_loc=Berkeley%2C+CA"
         }
       ]
+    },
+    {
+      "type": "list",
+      "note": "late-night spots verified with Exa",
+      "items": [
+        {
+          "name": "Club Cali",
+          "source": "https://www.berkeleyside.org/2025/02/13/telegraph-avenue-bars-arent-just-for-undergrads-or-cal-fans"
+        },
+        {
+          "name": "Revival Bar + Kitchen",
+          "source": "https://www.visitberkeley.com/blog/berkeley-bars/"
+        },
+        {
+          "name": "Book Society",
+          "source": "https://www.visitberkeley.com/blog/berkeley-bars/"
+        },
+        {
+          "name": "Mile Limit",
+          "source": "https://www.berkeleyside.org/2026/06/30/el-barrio-mile-limit-jjamppong-zizon"
+        },
+        {
+          "name": "Free House",
+          "source": "https://www.telegraphberkeley.org/dine"
+        },
+        {
+          "name": "Vino!",
+          "source": "https://www.visitberkeley.com/food-drinks/coffee-shops/"
+        },
+        {
+          "name": "Cellarmaker Brewing Co.",
+          "source": "https://www.restaurantji.com/ca/berkeley/"
+        },
+        {
+          "name": "Morgan's Bar & Lounge",
+          "source": "https://www.restaurantji.com/ca/berkeley/"
+        }
+      ]
     }
   ],
   "signals": {

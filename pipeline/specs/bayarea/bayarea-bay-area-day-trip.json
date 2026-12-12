@@ -435,6 +435,128 @@
           "source": "https://en.wikipedia.org/wiki/Locke,_California"
         }
       ]
+    },
+    {
+      "type": "list",
+      "note": "exa day trips",
+      "items": [
+        {
+          "name": "Devil's Slide Trail",
+          "source": "https://www.dailycal.org/3-terrific-day-trips-to-take-from-berkeley/article_59e3a101-8b42-4168-a988-337db60176b4.html"
+        },
+        {
+          "name": "Oakland",
+          "source": "https://visit-berkeley.com/plan/day-trips-from-berkeley/"
+        },
+        {
+          "name": "Walnut Creek",
+          "source": "https://visit-berkeley.com/plan/day-trips-from-berkeley/"
+        },
+        {
+          "name": "John Muir National Historic Site",
+          "source": "https://visit-berkeley.com/plan/day-trips-from-berkeley/"
+        },
+        {
+          "name": "San Jose",
+          "source": "https://www.lonelyplanet.com/articles/best-day-trips-from-san-francisco"
+        },
+        {
+          "name": "Winchester Mystery House",
+          "source": "https://secretsanfrancisco.com/best-day-trips-sf/"
+        },
+        {
+          "name": "Lake Berryessa",
+          "source": "https://secretsanfrancisco.com/best-day-trips-sf/"
+        },
+        {
+          "name": "Wilder Ranch State Park",
+          "source": "https://secretsanfrancisco.com/best-day-trips-sf/"
+        },
+        {
+          "name": "Castello di Amorosa",
+          "source": "https://secretsanfrancisco.com/best-day-trips-sf/"
+        },
+        {
+          "name": "Davenport",
+          "source": "https://secretsanfrancisco.com/best-day-trips-sf/"
+        },
+        {
+          "name": "Alamere Falls",
+          "source": "https://secretsanfrancisco.com/best-day-trips-sf/"
+        },
+        {
+          "name": "Inverness",
+          "source": "https://secretsanfrancisco.com/best-day-trips-sf/"
+        },
+        {
+          "name": "Amador City",
+          "source": "https://secretsanfrancisco.com/best-day-trips-sf/"
+        },
+        {
+          "name": "Pulgas Water Temple",
+          "source": "https://secretsanfrancisco.com/best-day-trips-sf/"
+        },
+        {
+          "name": "Suisun Valley",
+          "source": "https://www.lonelyplanet.com/articles/best-day-trips-from-san-francisco"
+        },
+        {
+          "name": "Elkhorn Slough",
+          "source": "https://www.lonelyplanet.com/articles/best-day-trips-from-san-francisco"
+        },
+        {
+          "name": "Alameda",
+          "source": "https://www.lonelyplanet.com/articles/best-day-trips-from-san-francisco"
+        },
+        {
+          "name": "Apple Hill",
+          "source": "https://travellemming.com/day-trips-from-san-francisco/"
+        },
+        {
+          "name": "Guerneville",
+          "source": "https://travellemming.com/day-trips-from-san-francisco/"
+        },
+        {
+          "name": "Point Arena",
+          "source": "https://travellemming.com/day-trips-from-san-francisco/"
+        },
+        {
+          "name": "Nevada City",
+          "source": "https://travellemming.com/day-trips-from-san-francisco/"
+        },
+        {
+          "name": "Columbia State Historic Park",
+          "source": "https://travellemming.com/day-trips-from-san-francisco/"
+        },
+        {
+          "name": "Sebastopol",
+          "source": "https://www.timeout.com/san-francisco/things-to-do/best-day-trips-from-san-francisco"
+        },
+        {
+          "name": "Woodside",
+          "source": "https://www.timeout.com/san-francisco/things-to-do/best-day-trips-from-san-francisco"
+        },
+        {
+          "name": "Gold Country",
+          "source": "https://www.timeout.com/san-francisco/things-to-do/best-day-trips-from-san-francisco"
+        },
+        {
+          "name": "Los Gatos",
+          "source": "https://www.timeout.com/san-francisco/things-to-do/best-day-trips-from-san-francisco"
+        },
+        {
+          "name": "Reinhardt Redwood Regional Park",
+          "source": "https://californiacrossroads.com/bay-area-day-trips-from-san-francisco/"
+        },
+        {
+          "name": "Shark Fin Cove",
+          "source": "https://www.themandagies.com/day-trips-from-san-francisco/"
+        },
+        {
+          "name": "Bixby Creek Bridge",
+          "source": "https://www.themandagies.com/day-trips-from-san-francisco/"
+        }
+      ]
     }
   ],
   "signals": {

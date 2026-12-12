@@ -73,6 +73,84 @@
       "url": "https://www.visitberkeley.com/food-drinks/restaurants/?page=7",
       "raw": true,
       "itemPattern": "<h4 class=\"card__title\">\\s*<a [^>]*>([^<]+)</a>"
+    },
+    {
+      "type": "list",
+      "note": "found with Exa",
+      "items": [
+        {
+          "name": "The Burger Fix",
+          "source": "https://www.berkeleyside.org/2026/11/03/braid-"
+        },
+        {
+          "name": "Shattuck & Butter",
+          "source": "https://www.berkeleyside.org/2026/11/03/braid-"
+        },
+        {
+          "name": "Narwal Urban Village",
+          "source": "https://www.berkeleyside.org/2026/05/26/hinodeya-dera-dh-noodles-doppio-"
+        },
+        {
+          "name": "Masa Ramen Bistro",
+          "source": "https://www.theinfatuation.com/san-francisco/neighborhoods/berkeley?page=2"
+        },
+        {
+          "name": "Maison Bleue",
+          "source": "https://sf.eater.com/maps/best-restaurants-bars-cafes-downtown-berkeley"
+        },
+        {
+          "name": "Tharaphu Burmese Street Food",
+          "source": "https://sf.eater.com/maps/best-restaurants-bars-cafes-downtown-berkeley"
+        },
+        {
+          "name": "'ammatka",
+          "source": "https://richmondside.org/2026/03/05/lulus-ammatka-saints-smokehouse-ox9-east-bay-openings/"
+        },
+        {
+          "name": "Katsami Sushi",
+          "source": "https://www.telegraphberkeley.org/dine"
+        },
+        {
+          "name": "Cal Gyro Mediterranean",
+          "source": "https://www.telegraphberkeley.org/dine"
+        },
+        {
+          "name": "Moku Hawaiian BBQ",
+          "source": "https://www.telegraphberkeley.org/dine"
+        },
+        {
+          "name": "Ijo Izakaya",
+          "source": "https://www.northshattuck.org/eat-drink"
+        },
+        {
+          "name": "Troy Greek Cuisine",
+          "source": "https://solanoavenueberkeley.com/directory/eat/"
+        },
+        {
+          "name": "Cugini",
+          "source": "https://www.restaurantji.com/ca/berkeley/"
+        },
+        {
+          "name": "Asaka Sushi",
+          "source": "https://www.restaurantji.com/ca/berkeley/"
+        },
+        {
+          "name": "The Station Smashburgers",
+          "source": "https://www.restaurantji.com/ca/berkeley/"
+        },
+        {
+          "name": "Limewood Bar & Restaurant",
+          "source": "https://www.restaurantji.com/ca/berkeley/"
+        },
+        {
+          "name": "Seoul Hotdog",
+          "source": "https://life.berkeley.edu/northside-study-spots"
+        },
+        {
+          "name": "Trattoria La Siciliana",
+          "source": "https://www.opentable.com/r/trattoria-la-siciliana-berkeley"
+        }
+      ]
     }
   ],
   "signals": {

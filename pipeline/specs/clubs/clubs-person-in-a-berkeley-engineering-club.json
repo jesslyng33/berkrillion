@@ -75,10 +75,10 @@
       "site": "https://www.ocf.berkeley.edu/",
       "fromDirectory": true,
       "pages": [
-        "https://www.ocf.berkeley.edu/~btc/officers/"
+        "https://www.ocf.berkeley.edu/~btc/members/"
       ],
       "waitFor": 6000,
-      "foundWith": "exa"
+      "foundWith": "exa-agent"
     },
     {
       "type": "roster",
@@ -160,7 +160,7 @@
         "https://www.ocf.berkeley.edu/~calcanoe/officers-3/"
       ],
       "waitFor": 6000,
-      "foundWith": "exa"
+      "foundWith": "exa-agent"
     },
     {
       "type": "roster",
@@ -254,10 +254,10 @@
       "site": "https://msoc.studentorg.berkeley.edu/",
       "fromDirectory": true,
       "pages": [
-        "https://msoc.studentorg.berkeley.edu/contact.html"
+        "https://msoc.studentorg.berkeley.edu/members.html"
       ],
       "waitFor": 6000,
-      "foundWith": "exa"
+      "foundWith": "exa-agent"
     },
     {
       "type": "roster",
@@ -280,13 +280,13 @@
     {
       "type": "roster",
       "org": "Space Enterprise at Berkeley",
-      "site": "https://www.berkeleyse.org/",
+      "site": "https://berkeleyse.org/",
       "fromDirectory": true,
       "pages": [
-        "https://www.berkeleyse.org/team"
+        "https://berkeleyse.org/team"
       ],
       "waitFor": 6000,
-      "foundWith": "exa"
+      "foundWith": "exa-agent"
     },
     {
       "type": "roster",
@@ -336,8 +336,13 @@
     {
       "type": "roster",
       "org": "Surge - Electric Motorcycles at Berkeley",
-      "site": "http://surgeemb.com/",
-      "fromDirectory": true
+      "site": "https://www.surgeemb.com/",
+      "fromDirectory": true,
+      "pages": [
+        "https://www.surgeemb.com/team"
+      ],
+      "waitFor": 6000,
+      "foundWith": "exa-agent"
     },
     {
       "type": "roster",
@@ -375,7 +380,12 @@
       "type": "roster",
       "org": "Underwater Robotics at Berkeley",
       "site": "https://urobotics.studentorg.berkeley.edu/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://urobotics.studentorg.berkeley.edu/?page_id=232"
+      ],
+      "waitFor": 6000,
+      "foundWith": "exa-agent"
     },
     {
       "type": "roster",

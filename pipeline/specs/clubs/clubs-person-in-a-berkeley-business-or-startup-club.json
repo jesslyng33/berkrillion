@@ -9,9 +9,10 @@
       "site": "https://ace.studentorg.berkeley.edu/",
       "fromDirectory": true,
       "pages": [
-        "https://ace.studentorg.berkeley.edu/join.html"
+        "https://ace.studentorg.berkeley.edu/about.html"
       ],
-      "waitFor": 6000
+      "waitFor": 6000,
+      "foundWith": "exa-agent"
     },
     {
       "type": "roster",
@@ -22,8 +23,13 @@
     {
       "type": "roster",
       "org": "BBI (Bio-Business Initiative)",
-      "site": "https://www.berkeleybbi.com/",
-      "fromDirectory": true
+      "site": "https://bbi.studentorg.berkeley.edu/",
+      "fromDirectory": true,
+      "pages": [
+        "https://bbi.studentorg.berkeley.edu/"
+      ],
+      "waitFor": 6000,
+      "foundWith": "exa-agent"
     },
     {
       "type": "roster",
@@ -121,8 +127,13 @@
     {
       "type": "roster",
       "org": "Eta Omega Chi",
-      "site": "https://calhox.com/",
-      "fromDirectory": true
+      "site": "https://566995057366240395.weebly.com/",
+      "fromDirectory": true,
+      "pages": [
+        "https://566995057366240395.weebly.com/brothers"
+      ],
+      "waitFor": 6000,
+      "foundWith": "exa-agent"
     },
     {
       "type": "roster",
@@ -144,8 +155,13 @@
     {
       "type": "roster",
       "org": "Partnership for Pre-Professional Pilipinxs",
-      "site": "https://p4marketingpr.wixsite.com/ucbp4",
-      "fromDirectory": true
+      "site": "https://www.ocf.berkeley.edu/",
+      "fromDirectory": true,
+      "pages": [
+        "https://www.ocf.berkeley.edu/~ppilipinx/meet-core-21/"
+      ],
+      "waitFor": 6000,
+      "foundWith": "exa-agent"
     },
     {
       "type": "roster",
@@ -160,8 +176,13 @@
     {
       "type": "roster",
       "org": "PSE (Pi Sigma Epsilon)",
-      "site": "http://www.berkeleypse.org/",
-      "fromDirectory": true
+      "site": "https://berkeleypse.wixsite.com/",
+      "fromDirectory": true,
+      "pages": [
+        "https://berkeleypse.wixsite.com/pseberkeley/executives"
+      ],
+      "waitFor": 6000,
+      "foundWith": "exa-agent"
     },
     {
       "type": "roster",
@@ -172,8 +193,13 @@
     {
       "type": "roster",
       "org": "The Beauty Hub at Berkeley",
-      "site": "https://berkeleybeautyhub.wixsite.com/thebeautyhub",
-      "fromDirectory": true
+      "site": "https://berkeleybeautyhub.wixsite.com/",
+      "fromDirectory": true,
+      "pages": [
+        "https://berkeleybeautyhub.wixsite.com/thebeautyhub/general-7"
+      ],
+      "waitFor": 6000,
+      "foundWith": "exa-agent"
     },
     {
       "type": "roster",
@@ -197,7 +223,12 @@
       "type": "roster",
       "org": "UREC (Undergraduate Real Estate Club)",
       "site": "https://www.urecberkeley.com/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://www.urecberkeley.com/members"
+      ],
+      "waitFor": 6000,
+      "foundWith": "exa-agent"
     },
     {
       "type": "roster",

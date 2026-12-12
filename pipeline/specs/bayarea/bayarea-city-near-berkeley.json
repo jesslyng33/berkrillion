@@ -5,7 +5,7 @@
   "sources": [
     {
       "type": "wikidata",
-      "query": "SELECT ?item ?itemLabel ?article ?alias WHERE { VALUES ?type { wd:Q17343829 wd:Q13218357 wd:Q15127012 wd:Q1093829 wd:Q515 wd:Q3957 wd:Q15284 wd:Q1549591 wd:Q484170 wd:Q498162 } SERVICE wikibase:around { ?item wdt:P625 ?loc . bd:serviceParam wikibase:center \"Point(-122.2727 37.8716)\"^^geo:wktLiteral . bd:serviceParam wikibase:radius \"45\" . } ?item wdt:P31 ?type . ?item wdt:P131* wd:Q99 . OPTIONAL { ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . } OPTIONAL { ?item skos:altLabel ?alias . FILTER(LANG(?alias) = \"en\") } SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+      "query": "SELECT ?item ?itemLabel ?article ?alias WHERE { VALUES ?type { wd:Q13218357 wd:Q15127012 wd:Q1093829 wd:Q515 wd:Q3957 wd:Q15284 wd:Q1549591 wd:Q484170 wd:Q498162 } SERVICE wikibase:around { ?item wdt:P625 ?loc . bd:serviceParam wikibase:center \"Point(-122.2727 37.8716)\"^^geo:wktLiteral . bd:serviceParam wikibase:radius \"45\" . } ?item wdt:P31 ?type . OPTIONAL { ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . } OPTIONAL { ?item skos:altLabel ?alias . FILTER(LANG(?alias) = \"en\") } SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
     },
     {
       "type": "list",

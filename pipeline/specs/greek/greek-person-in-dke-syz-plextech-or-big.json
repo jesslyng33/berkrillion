@@ -1,0 +1,66 @@
+{
+  "prompt": "greek-person-in-dke-syz-plextech-or-big",
+  "category": "greek",
+  "description": "Members of Delta Kappa Epsilon, Sigma Psi Zeta, PlexTech, Berkeley Investment Group (one frat, one sorority, two clubs), reused from the Greek and club person prompts: each org's own site or official Instagram. Names only.",
+  "sources": [
+    {
+      "type": "prompt",
+      "category": "greek",
+      "prompt": "greek-person-in-a-berkeley-frat",
+      "sourcePattern": "thetazeta-dke|syz\\.berkeley|plextech|berkeleyinvestment\\.group"
+    },
+    {
+      "type": "prompt",
+      "category": "greek",
+      "prompt": "greek-person-in-a-berkeley-sorority",
+      "sourcePattern": "thetazeta-dke|syz\\.berkeley|plextech|berkeleyinvestment\\.group"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-a-berkeley-consulting-club",
+      "sourcePattern": "thetazeta-dke|syz\\.berkeley|plextech|berkeleyinvestment\\.group"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-a-berkeley-tech-club",
+      "sourcePattern": "thetazeta-dke|syz\\.berkeley|plextech|berkeleyinvestment\\.group"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-vcg-the-berkeley-group-or-180-degrees-consulting",
+      "sourcePattern": "thetazeta-dke|syz\\.berkeley|plextech|berkeleyinvestment\\.group"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-codebase-blueprint-or-launchpad",
+      "sourcePattern": "thetazeta-dke|syz\\.berkeley|plextech|berkeleyinvestment\\.group"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-berkeley-consulting-diversatech-or-voyager",
+      "sourcePattern": "thetazeta-dke|syz\\.berkeley|plextech|berkeleyinvestment\\.group"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-a-berkeley-business-or-startup-club",
+      "sourcePattern": "thetazeta-dke|syz\\.berkeley|plextech|berkeleyinvestment\\.group"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-a-berkeley-engineering-club",
+      "sourcePattern": "thetazeta-dke|syz\\.berkeley|plextech|berkeleyinvestment\\.group"
+    }
+  ],
+  "signals": {
+    "mentions": 1
+  },
+  "corePool": 20,
+  "retier": false
+}

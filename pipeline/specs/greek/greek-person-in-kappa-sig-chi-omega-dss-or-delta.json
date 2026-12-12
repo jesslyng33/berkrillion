@@ -1,0 +1,66 @@
+{
+  "prompt": "greek-person-in-kappa-sig-chi-omega-dss-or-delta",
+  "category": "greek",
+  "description": "Members of Kappa Sigma, Chi Omega, Data Science Society, Delta Consulting (one frat, one sorority, two clubs), reused from the Greek and club person prompts: each org's own site or official Instagram. Names only.",
+  "sources": [
+    {
+      "type": "prompt",
+      "category": "greek",
+      "prompt": "greek-person-in-a-berkeley-frat",
+      "sourcePattern": "calkappasigma|chiomega\\.com|dssberkeley|delta\\.studentorg|instagram\\.com/deltaberkeley"
+    },
+    {
+      "type": "prompt",
+      "category": "greek",
+      "prompt": "greek-person-in-a-berkeley-sorority",
+      "sourcePattern": "calkappasigma|chiomega\\.com|dssberkeley|delta\\.studentorg|instagram\\.com/deltaberkeley"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-a-berkeley-consulting-club",
+      "sourcePattern": "calkappasigma|chiomega\\.com|dssberkeley|delta\\.studentorg|instagram\\.com/deltaberkeley"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-a-berkeley-tech-club",
+      "sourcePattern": "calkappasigma|chiomega\\.com|dssberkeley|delta\\.studentorg|instagram\\.com/deltaberkeley"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-vcg-the-berkeley-group-or-180-degrees-consulting",
+      "sourcePattern": "calkappasigma|chiomega\\.com|dssberkeley|delta\\.studentorg|instagram\\.com/deltaberkeley"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-codebase-blueprint-or-launchpad",
+      "sourcePattern": "calkappasigma|chiomega\\.com|dssberkeley|delta\\.studentorg|instagram\\.com/deltaberkeley"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-berkeley-consulting-diversatech-or-voyager",
+      "sourcePattern": "calkappasigma|chiomega\\.com|dssberkeley|delta\\.studentorg|instagram\\.com/deltaberkeley"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-a-berkeley-business-or-startup-club",
+      "sourcePattern": "calkappasigma|chiomega\\.com|dssberkeley|delta\\.studentorg|instagram\\.com/deltaberkeley"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-a-berkeley-engineering-club",
+      "sourcePattern": "calkappasigma|chiomega\\.com|dssberkeley|delta\\.studentorg|instagram\\.com/deltaberkeley"
+    }
+  ],
+  "signals": {
+    "mentions": 1
+  },
+  "corePool": 20,
+  "retier": false
+}

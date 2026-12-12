@@ -1,0 +1,368 @@
+{
+  "prompt": "greek-person-in-alpha-sig-kgd-mlab-or-ascend",
+  "category": "greek",
+  "description": "Members of Alpha Sigma Phi, Kappa Gamma Delta, ML@B and ASCEND (one frat, one sorority, two clubs). Greek and ASCEND members reused from the Greek and club person prompts (each org's own site or official Instagram); the ML@B roster is the owner's list. Names only.",
+  "sources": [
+    {
+      "type": "prompt",
+      "category": "greek",
+      "prompt": "greek-person-in-a-berkeley-frat",
+      "sourcePattern": "ocf\\.berkeley\\.edu/~alphasig|calkgd\\.com|ascendberkeley"
+    },
+    {
+      "type": "prompt",
+      "category": "greek",
+      "prompt": "greek-person-in-a-berkeley-sorority",
+      "sourcePattern": "ocf\\.berkeley\\.edu/~alphasig|calkgd\\.com|ascendberkeley"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-a-berkeley-consulting-club",
+      "sourcePattern": "ocf\\.berkeley\\.edu/~alphasig|calkgd\\.com|ascendberkeley"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-a-berkeley-tech-club",
+      "sourcePattern": "ocf\\.berkeley\\.edu/~alphasig|calkgd\\.com|ascendberkeley"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-vcg-the-berkeley-group-or-180-degrees-consulting",
+      "sourcePattern": "ocf\\.berkeley\\.edu/~alphasig|calkgd\\.com|ascendberkeley"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-codebase-blueprint-or-launchpad",
+      "sourcePattern": "ocf\\.berkeley\\.edu/~alphasig|calkgd\\.com|ascendberkeley"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-berkeley-consulting-diversatech-or-voyager",
+      "sourcePattern": "ocf\\.berkeley\\.edu/~alphasig|calkgd\\.com|ascendberkeley"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-a-berkeley-business-or-startup-club",
+      "sourcePattern": "ocf\\.berkeley\\.edu/~alphasig|calkgd\\.com|ascendberkeley"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-a-berkeley-engineering-club",
+      "sourcePattern": "ocf\\.berkeley\\.edu/~alphasig|calkgd\\.com|ascendberkeley"
+    },
+    {
+      "type": "list",
+      "note": "ML@B roster from the owner",
+      "items": [
+        {
+          "name": "Sarrah Rose",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Andrew Goldberg",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Tim Xie",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Skyla Ma",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Maggie Dong",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Sanjana Ryali",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Sardaana Eginova",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Timothy Gao",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Adi Ghai",
+          "source": "https://ml.studentorg.berkeley.edu/",
+          "aliases": [
+            "aditya ghai"
+          ]
+        },
+        {
+          "name": "Andrea Li",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Arshia Nayebnazar",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Annie Yun",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Aaditya Agnihotri",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Julia Mathew",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Rishi Athavale",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Tiffany Dang",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Tanmayi Dasari",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Akshay Anand",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Chris John",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Anagha Badriprasad",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Lucas Gu",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Aditya Dawar",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Avy Harish",
+          "source": "https://ml.studentorg.berkeley.edu/",
+          "aliases": [
+            "avyukth harish"
+          ]
+        },
+        {
+          "name": "Evan Luo",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Kavish Kondap",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Prakrat Agrawal",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Sahir Tandon",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Surya Krishnapillai",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Deena Sun",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Jaansi Parsa",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Ethan Kou",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Sandeep Bajamahal",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Alexander Tian",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Haoming Chen",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Sunny Moon",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Alon Ragoler",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Cici Cai",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Miranda Christ",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Samhita Konduri",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Aditya Lakshminarasimhan",
+          "source": "https://ml.studentorg.berkeley.edu/",
+          "tier": "One in a Krillion",
+          "aliases": [
+            "diddy"
+          ]
+        },
+        {
+          "name": "Aleksey Valouev",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Alex Dils",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Kennice Tee",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Adithya Giri",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Aneya Sobalkar",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Pratham Rangwala",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Johnny Yu",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Yolanda Wei",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Richard Zhang",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Yash Saxena",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Aniketh Tummala",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Rachel Ding",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Abhinav Kasturi",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Abhinav Shukla",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Noah Bates",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Aditya Pericherla",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Ananya Pradhan",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Arjun Desikan",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Harshil Nukala",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Justin Ma",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Kavya Gupta",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Krishiv Kothari",
+          "source": "https://ml.studentorg.berkeley.edu/",
+          "tier": "Deep Cut"
+        },
+        {
+          "name": "Luise Haller",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Max Huddleston",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Miles Hua",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Rohan Aggarwal",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Saanvi Sheoran",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Samir Kassam",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Shrey Vishen",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Trisanth Srinivasan",
+          "source": "https://ml.studentorg.berkeley.edu/"
+        },
+        {
+          "name": "Saffin Singh",
+          "source": "https://ml.studentorg.berkeley.edu/",
+          "tier": "Deep Cut"
+        }
+      ]
+    }
+  ],
+  "signals": {
+    "mentions": 1
+  },
+  "corePool": 20,
+  "retier": false
+}

@@ -91,6 +91,208 @@
           "tier": "Schooler"
         }
       ]
+    },
+    {
+      "type": "list",
+      "note": "found with Exa",
+      "items": [
+        {
+          "name": "The Burger Fix",
+          "source": "https://www.berkeleyside.org/2026/11/03/braid-"
+        },
+        {
+          "name": "Shattuck & Butter",
+          "source": "https://www.berkeleyside.org/2026/11/03/braid-"
+        },
+        {
+          "name": "Epicurious Garden",
+          "source": "https://www.berkeleyside.org/2026/11/03/braid-"
+        },
+        {
+          "name": "Narwal Urban Village",
+          "source": "https://www.berkeleyside.org/2026/05/26/hinodeya-dera-dh-noodles-doppio-"
+        },
+        {
+          "name": "Nudi Blue",
+          "source": "https://www.berkeleyside.org/2026/10/13/top-dog-cere-buenos-aires-world-hoagies-delage-upstairs-open"
+        },
+        {
+          "name": "Masa Ramen Bistro",
+          "source": "https://www.theinfatuation.com/san-francisco/neighborhoods/berkeley?page=2"
+        },
+        {
+          "name": "Maison Bleue",
+          "source": "https://sf.eater.com/maps/best-restaurants-bars-cafes-downtown-berkeley"
+        },
+        {
+          "name": "Tharaphu Burmese Street Food",
+          "source": "https://sf.eater.com/maps/best-restaurants-bars-cafes-downtown-berkeley"
+        },
+        {
+          "name": "'ammatka",
+          "source": "https://richmondside.org/2026/03/05/lulus-ammatka-saints-smokehouse-ox9-east-bay-openings/"
+        },
+        {
+          "name": "Mile Limit",
+          "source": "https://richmondside.org/2026/07/10/mix-bar-reems-athletic-club-millenium-hopkins-cafe-open/"
+        },
+        {
+          "name": "GA.RA Cafe",
+          "source": "https://www.telegraphberkeley.org/dine"
+        },
+        {
+          "name": "Katsami Sushi",
+          "source": "https://www.telegraphberkeley.org/dine"
+        },
+        {
+          "name": "Cal Gyro Mediterranean",
+          "source": "https://www.telegraphberkeley.org/dine"
+        },
+        {
+          "name": "Moku Hawaiian BBQ",
+          "source": "https://www.telegraphberkeley.org/dine"
+        },
+        {
+          "name": "Free House",
+          "source": "https://www.telegraphberkeley.org/dine"
+        },
+        {
+          "name": "Alchemy Collective Cafe",
+          "source": "https://www.visitberkeley.com/food-drinks/coffee-shops/"
+        },
+        {
+          "name": "Poindexter Coffee",
+          "source": "https://www.visitberkeley.com/food-drinks/coffee-shops/"
+        },
+        {
+          "name": "Kol Juice Bar",
+          "source": "https://www.visitberkeley.com/food-drinks/coffee-shops/"
+        },
+        {
+          "name": "Kuboba Spot",
+          "source": "https://www.visitberkeley.com/food-drinks/coffee-shops/"
+        },
+        {
+          "name": "Vino!",
+          "source": "https://www.visitberkeley.com/food-drinks/coffee-shops/"
+        },
+        {
+          "name": "Batter Bakery",
+          "source": "https://www.visitberkeley.com/blog/best-bakeries/"
+        },
+        {
+          "name": "Sesame Tiny Bakery",
+          "source": "https://www.visitberkeley.com/blog/best-bakeries/"
+        },
+        {
+          "name": "Ijo Izakaya",
+          "source": "https://www.northshattuck.org/eat-drink"
+        },
+        {
+          "name": "Earthbar",
+          "source": "https://www.fourthstreet.com/food-beverages"
+        },
+        {
+          "name": "Troy Greek Cuisine",
+          "source": "https://solanoavenueberkeley.com/directory/eat/"
+        },
+        {
+          "name": "Teance Fine Teas",
+          "source": "https://www.restaurantji.com/ca/berkeley/"
+        },
+        {
+          "name": "Bench Cafe Patisserie",
+          "source": "https://www.restaurantji.com/ca/berkeley/"
+        },
+        {
+          "name": "Aunty Pooeys Sweet Tooth",
+          "source": "https://www.restaurantji.com/ca/berkeley/"
+        },
+        {
+          "name": "Cellarmaker Brewing Co.",
+          "source": "https://www.restaurantji.com/ca/berkeley/"
+        },
+        {
+          "name": "Morgan's Bar & Lounge",
+          "source": "https://www.restaurantji.com/ca/berkeley/"
+        },
+        {
+          "name": "Cugini",
+          "source": "https://www.restaurantji.com/ca/berkeley/"
+        },
+        {
+          "name": "Asaka Sushi",
+          "source": "https://www.restaurantji.com/ca/berkeley/"
+        },
+        {
+          "name": "The Station Smashburgers",
+          "source": "https://www.restaurantji.com/ca/berkeley/"
+        },
+        {
+          "name": "Limewood Bar & Restaurant",
+          "source": "https://www.restaurantji.com/ca/berkeley/"
+        },
+        {
+          "name": "Goldie's",
+          "source": "https://life.berkeley.edu/cal-campus-cafe-list"
+        },
+        {
+          "name": "Seoul Hotdog",
+          "source": "https://life.berkeley.edu/northside-study-spots"
+        },
+        {
+          "name": "Trattoria La Siciliana",
+          "source": "https://www.opentable.com/r/trattoria-la-siciliana-berkeley"
+        },
+        {
+          "name": "Book Society",
+          "source": "https://edibleeastbay.com/2026/02/14/slow-down-at-book-society/"
+        },
+        {
+          "name": "Caffe Mediterraneum",
+          "source": "https://www.berkeleyside.org/2016/12/02/photos-goodbye-to-berkeleys-iconic-caffe-med"
+        },
+        {
+          "name": "Spenger's Fresh Fish Grotto",
+          "source": "https://abc7news.com/spengers-fish-grotto-berkeley-closed/4551967/"
+        },
+        {
+          "name": "Brennan's",
+          "source": "https://www.berkeleyside.org/2018/08/16/almost-60-year-old-brennans-restaurant-in-berkeley-is-closing"
+        },
+        {
+          "name": "Pyramid Alehouse",
+          "source": "https://www.berkeleyside.org/2015/07/21/berkeleys-pyramid-alehouse-abruptly-closes"
+        },
+        {
+          "name": "Au Coquelet",
+          "source": "https://www.berkeleyside.org/2020/12/28/coronavirus-casualties-10-berkeley-restaurants-that-will-be-missed"
+        },
+        {
+          "name": "Smart Alec's",
+          "source": "https://alumni.berkeley.edu/11-shuttered-berkeley-establishments-cal-alumni-still-cry-over"
+        },
+        {
+          "name": "Larry Blake's",
+          "source": "https://www.berkeleyside.org/2022/04/05/berkeley-oakland-restaurants-closed-march"
+        },
+        {
+          "name": "Cafe Fanny",
+          "source": "https://www.tablehopper.com/berkeley-report-cafe-fanny-becoming-bartavelle-coffee-wine-bar-addies-closes/"
+        },
+        {
+          "name": "Bartavelle",
+          "source": "https://www.visitberkeley.com/directory/evergreen-cafe"
+        },
+        {
+          "name": "Guerilla Cafe",
+          "source": "https://www.berkeleyside.org/2026/05/26/hinodeya-dera-dh-noodles-doppio-"
+        },
+        {
+          "name": "Berkeley Thai House",
+          "source": "https://www.enprimeurclub.com/restaurants/berkeley-thai-house-berkeley-restaurant"
+        }
+      ]
     }
   ],
   "signals": {

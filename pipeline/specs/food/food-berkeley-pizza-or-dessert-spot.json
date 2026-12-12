@@ -25,7 +25,12 @@
     {
       "type": "list",
       "items": [
-        { "name": "Latest Scoop", "aliases": ["latest scoop italian ice cream"] }
+        {
+          "name": "Latest Scoop",
+          "aliases": [
+            "latest scoop italian ice cream"
+          ]
+        }
       ]
     },
     {
@@ -48,6 +53,28 @@
         "donut_shop",
         "cupcake_shop",
         "pie_shop"
+      ]
+    },
+    {
+      "type": "list",
+      "note": "found with Exa",
+      "items": [
+        {
+          "name": "Batter Bakery",
+          "source": "https://www.visitberkeley.com/blog/best-bakeries/"
+        },
+        {
+          "name": "Sesame Tiny Bakery",
+          "source": "https://www.visitberkeley.com/blog/best-bakeries/"
+        },
+        {
+          "name": "Bench Cafe Patisserie",
+          "source": "https://www.restaurantji.com/ca/berkeley/"
+        },
+        {
+          "name": "Aunty Pooeys Sweet Tooth",
+          "source": "https://www.restaurantji.com/ca/berkeley/"
+        }
       ]
     }
   ],

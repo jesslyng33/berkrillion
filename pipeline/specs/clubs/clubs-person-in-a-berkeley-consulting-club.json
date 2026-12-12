@@ -97,13 +97,13 @@
     {
       "type": "roster",
       "org": "American Chemical Society at Berkeley Student Chapter",
-      "site": "https://acs.studentorg.berkeley.edu/",
+      "site": "https://www.ocf.berkeley.edu/",
       "fromDirectory": true,
       "pages": [
-        "https://acs.studentorg.berkeley.edu/our-family/past-leadership/"
+        "https://www.ocf.berkeley.edu/~amchem/our-family/"
       ],
       "waitFor": 6000,
-      "foundWith": "exa"
+      "foundWith": "exa-agent"
     },
     {
       "type": "roster",
@@ -247,7 +247,7 @@
         "https://blockchain.studentorg.berkeley.edu/apply/"
       ],
       "waitFor": 6000,
-      "foundWith": "exa"
+      "foundWith": "exa-agent"
     },
     {
       "type": "roster",
@@ -275,12 +275,13 @@
     {
       "type": "roster",
       "org": "DataStory",
-      "site": "https://www.datastoryberkeley.com/",
+      "site": "https://www.datastoryberkeley.org/",
       "fromDirectory": true,
       "pages": [
-        "https://www.datastoryberkeley.com/"
+        "https://www.datastoryberkeley.org/team"
       ],
-      "waitFor": 6000
+      "waitFor": 6000,
+      "foundWith": "exa-agent"
     },
     {
       "type": "roster",
@@ -369,8 +370,13 @@
     {
       "type": "roster",
       "org": "Machine Learning at Berkeley",
-      "site": "https://ml.studentorg.berkeley.edu/",
-      "fromDirectory": true
+      "site": "https://mlabatberkeley.framer.ai/",
+      "fromDirectory": true,
+      "pages": [
+        "https://mlabatberkeley.framer.ai/about"
+      ],
+      "waitFor": 6000,
+      "foundWith": "exa-agent"
     },
     {
       "type": "roster",
@@ -790,9 +796,9 @@
       "waitFor": 6000,
       "fromSearch": true,
       "pages": [
-        "https://phalanxberkeley.weebly.com/2022-consultants.html"
+        "https://phalanxberkeley.weebly.com/2023-consultants.html"
       ],
-      "foundWith": "exa"
+      "foundWith": "exa-agent"
     },
     {
       "type": "roster",
@@ -817,7 +823,7 @@
       "pages": [
         "https://sites.google.com/berkeley.edu/analyticsconsulting/our-teams"
       ],
-      "foundWith": "exa"
+      "foundWith": "exa-agent"
     },
     {
       "type": "roster",

@@ -1,0 +1,66 @@
+{
+  "prompt": "greek-person-in-phi-delt-sopi-genai-or-phoenix",
+  "category": "greek",
+  "description": "Members of Phi Delta Theta, Sigma Omicron Pi, GenAI at Berkeley, Phoenix Consulting Group (one frat, one sorority, two clubs), reused from the Greek and club person prompts: each org's own site or official Instagram. Names only.",
+  "sources": [
+    {
+      "type": "prompt",
+      "category": "greek",
+      "prompt": "greek-person-in-a-berkeley-frat",
+      "sourcePattern": "calphidelts|sopi\\.studentorg|berkeleygenai|phoenixconsultinggroup"
+    },
+    {
+      "type": "prompt",
+      "category": "greek",
+      "prompt": "greek-person-in-a-berkeley-sorority",
+      "sourcePattern": "calphidelts|sopi\\.studentorg|berkeleygenai|phoenixconsultinggroup"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-a-berkeley-consulting-club",
+      "sourcePattern": "calphidelts|sopi\\.studentorg|berkeleygenai|phoenixconsultinggroup"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-a-berkeley-tech-club",
+      "sourcePattern": "calphidelts|sopi\\.studentorg|berkeleygenai|phoenixconsultinggroup"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-vcg-the-berkeley-group-or-180-degrees-consulting",
+      "sourcePattern": "calphidelts|sopi\\.studentorg|berkeleygenai|phoenixconsultinggroup"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-codebase-blueprint-or-launchpad",
+      "sourcePattern": "calphidelts|sopi\\.studentorg|berkeleygenai|phoenixconsultinggroup"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-berkeley-consulting-diversatech-or-voyager",
+      "sourcePattern": "calphidelts|sopi\\.studentorg|berkeleygenai|phoenixconsultinggroup"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-a-berkeley-business-or-startup-club",
+      "sourcePattern": "calphidelts|sopi\\.studentorg|berkeleygenai|phoenixconsultinggroup"
+    },
+    {
+      "type": "prompt",
+      "category": "clubs",
+      "prompt": "clubs-person-in-a-berkeley-engineering-club",
+      "sourcePattern": "calphidelts|sopi\\.studentorg|berkeleygenai|phoenixconsultinggroup"
+    }
+  ],
+  "signals": {
+    "mentions": 1
+  },
+  "corePool": 20,
+  "retier": false
+}

@@ -86,10 +86,10 @@
       "org": "Phi Sigma Rho",
       "site": "https://berkeley.phisigmarho.org/",
       "pages": [
-        "https://berkeley.phisigmarho.org/",
-        "https://berkeley.phisigmarho.org/alum"
+        "https://berkeley.phisigmarho.org/leaders"
       ],
-      "waitFor": 6000
+      "waitFor": 6000,
+      "foundWith": "exa-agent"
     },
     {
       "type": "roster",

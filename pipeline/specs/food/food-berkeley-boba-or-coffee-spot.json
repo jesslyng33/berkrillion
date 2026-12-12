@@ -183,6 +183,44 @@
         "cafe",
         "coffee_roastery"
       ]
+    },
+    {
+      "type": "list",
+      "note": "found with Exa",
+      "items": [
+        {
+          "name": "Nudi Blue",
+          "source": "https://www.berkeleyside.org/2026/10/13/top-dog-cere-buenos-aires-world-hoagies-delage-upstairs-open"
+        },
+        {
+          "name": "GA.RA Cafe",
+          "source": "https://www.telegraphberkeley.org/dine"
+        },
+        {
+          "name": "Alchemy Collective Cafe",
+          "source": "https://www.visitberkeley.com/food-drinks/coffee-shops/"
+        },
+        {
+          "name": "Poindexter Coffee",
+          "source": "https://www.visitberkeley.com/food-drinks/coffee-shops/"
+        },
+        {
+          "name": "Kol Juice Bar",
+          "source": "https://www.visitberkeley.com/food-drinks/coffee-shops/"
+        },
+        {
+          "name": "Kuboba Spot",
+          "source": "https://www.visitberkeley.com/food-drinks/coffee-shops/"
+        },
+        {
+          "name": "Earthbar",
+          "source": "https://www.fourthstreet.com/food-beverages"
+        },
+        {
+          "name": "Teance Fine Teas",
+          "source": "https://www.restaurantji.com/ca/berkeley/"
+        }
+      ]
     }
   ],
   "signals": {

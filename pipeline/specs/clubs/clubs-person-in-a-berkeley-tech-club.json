@@ -52,7 +52,7 @@
         "https://berkeley.the-it-club.org/team"
       ],
       "waitFor": 6000,
-      "foundWith": "exa"
+      "foundWith": "exa-agent"
     },
     {
       "type": "roster",
@@ -74,7 +74,7 @@
         "https://www.berkeleygenai.org/community"
       ],
       "waitFor": 6000,
-      "foundWith": "exa"
+      "foundWith": "exa-agent"
     },
     {
       "type": "roster",
@@ -82,10 +82,10 @@
       "site": "https://www.berkeleyinnovation.org/",
       "fromDirectory": true,
       "pages": [
-        "https://www.berkeleyinnovation.org/faq",
-        "https://www.berkeleyinnovation.org/"
+        "https://www.berkeleyinnovation.org/about"
       ],
-      "waitFor": 6000
+      "waitFor": 6000,
+      "foundWith": "exa-agent"
     },
     {
       "type": "roster",
@@ -196,9 +196,10 @@
       "site": "https://dsua-berkeley.github.io/",
       "fromDirectory": true,
       "pages": [
-        "https://dsua-berkeley.github.io/"
+        "https://dsua-berkeley.github.io/officers.html"
       ],
-      "waitFor": 6000
+      "waitFor": 6000,
+      "foundWith": "exa-agent"
     },
     {
       "type": "roster",
@@ -268,7 +269,12 @@
       "type": "roster",
       "org": "IEEE Student Branch",
       "site": "https://ieee.berkeley.edu/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://ieee.berkeley.edu/committees.html"
+      ],
+      "waitFor": 6000,
+      "foundWith": "exa-agent"
     },
     {
       "type": "roster",
@@ -348,8 +354,13 @@
     {
       "type": "roster",
       "org": "SAGB (Sports Analytics Group at Berkeley)",
-      "site": "https://sportsanalytics.studentorg.berkeley.edu/index.html",
-      "fromDirectory": true
+      "site": "https://sportsanalytics.studentorg.berkeley.edu/",
+      "fromDirectory": true,
+      "pages": [
+        "https://sportsanalytics.studentorg.berkeley.edu/about-us.html"
+      ],
+      "waitFor": 6000,
+      "foundWith": "exa-agent"
     },
     {
       "type": "roster",

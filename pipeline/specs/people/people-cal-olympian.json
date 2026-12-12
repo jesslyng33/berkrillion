@@ -6,6 +6,680 @@
     {
       "type": "wikidata",
       "query": "SELECT DISTINCT ?item ?itemLabel ?article ?alias WHERE { { ?item wdt:P54 ?team . ?team rdfs:label ?tl . FILTER(LANG(?tl)=\"en\" && STRSTARTS(?tl, \"California Golden Bears\")) } UNION { ?item wdt:P69 wd:Q168756 . } ?item wdt:P1344 ?g . { ?g wdt:P31 wd:Q18536594 . } UNION { ?g wdt:P31 wd:Q159821 . } UNION { ?g wdt:P31 wd:Q82414 . } UNION { ?g wdt:P361 ?games . ?games wdt:P31 wd:Q159821 . } OPTIONAL { ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . } OPTIONAL { ?item skos:altLabel ?alias . FILTER(LANG(?alias) = \"en\") } SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }"
+    },
+    {
+      "type": "list",
+      "note": "Cal Athletics Olympian lists (found with Exa)",
+      "items": [
+        {
+          "name": "Agneta Martensson",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Alan Kolling",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Aleksa Saponjic",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Alex Lim",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Alicia Wilson",
+          "source": "https://calbears.com/news/2021/7/19/olympics-bears-send-55-to-tokyo"
+        },
+        {
+          "name": "Amin Nikfar",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Amy Fuller",
+          "source": "http://www.olympedia.org/affiliations/290"
+        },
+        {
+          "name": "Andi Murez",
+          "source": "https://calbears.com/news/2024/7/24/olympics-record-setting-59-golden-bears-head-to-paris"
+        },
+        {
+          "name": "Angus Dawson",
+          "source": "https://calbears.com/news/2021/7/19/olympics-bears-send-55-to-tokyo"
+        },
+        {
+          "name": "Anna Illes",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Anna Simcic",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Anton Kaljich",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Art Shurlock",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Augustus Pope",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Ayla Spitz",
+          "source": "https://calbears.com/news/2024/7/24/olympics-record-setting-59-golden-bears-head-to-paris"
+        },
+        {
+          "name": "Barry Weitzenberg",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Bartosz Sikora",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Ben McLachlan",
+          "source": "https://calbears.com/news/2021/7/19/olympics-bears-send-55-to-tokyo"
+        },
+        {
+          "name": "Bill Neufeld",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Bob Kiesel",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Bob McNeil",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Brooks Curry",
+          "source": "https://calbears.com/news/2024/7/24/olympics-record-setting-59-golden-bears-head-to-paris"
+        },
+        {
+          "name": "Brutus Hamilton",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Butch Curry",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Candi Clark Wozniak",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Cara Heads-Lane",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Chang Hui-Chien",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Chris Humbert",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Chris Huntington",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Chris McKibben",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Chris Oeding",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Chuck Berkeley",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Colby Slater",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Conny van Bentum",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Dan Cantore",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Dave DeRuff",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Dave Maggard",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "David Brink",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "David Brown",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "David Chiono",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "David Dantes",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "David Kruse",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Dick Williams",
+          "source": "http://www.olympedia.org/affiliations/290"
+        },
+        {
+          "name": "Djordje Visacki",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Dominik Galic",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Dora Antal",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "E. Lars Zebroski",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Ed Graff",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Ed Kirwan",
+          "source": "http://www.olympedia.org/affiliations/290"
+        },
+        {
+          "name": "Ed Lynch",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Ed Nemir",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Ed Turkington",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Elizabeth Swaney",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Elliot Hovey",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Frank Medanich",
+          "source": "http://www.olympedia.org/affiliations/290"
+        },
+        {
+          "name": "Fred Allen",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Fred Honebein",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Frederik Breuer",
+          "source": "https://calbears.com/news/2024/7/24/olympics-record-setting-59-golden-bears-head-to-paris"
+        },
+        {
+          "name": "Gavin Arroyo",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Gennaro di Mauro",
+          "source": "https://calbears.com/news/2021/7/19/olympics-bears-send-55-to-tokyo"
+        },
+        {
+          "name": "George Davis",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "George Dixon",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "George Fish",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "George Giziotis",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "George Greenfield",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "George Mitchell",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "George Schroth",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "George Watkins",
+          "source": "http://www.olympedia.org/affiliations/290"
+        },
+        {
+          "name": "Gordan Kozulj",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Graeme Moore",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Guy Barnea",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Helen Jameson",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Henrique Barbosa",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Hunter Armstrong",
+          "source": "https://calbears.com/news/2024/7/24/olympics-record-setting-59-golden-bears-head-to-paris"
+        },
+        {
+          "name": "Inger Kavlie",
+          "source": "https://calbears.com/news/2024/7/24/olympics-record-setting-59-golden-bears-head-to-paris"
+        },
+        {
+          "name": "Jack Robertson",
+          "source": "https://calbears.com/news/2024/7/24/olympics-record-setting-59-golden-bears-head-to-paris"
+        },
+        {
+          "name": "James Winston",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Jarod Hatch",
+          "source": "https://calbears.com/news/2024/7/24/olympics-record-setting-59-golden-bears-head-to-paris"
+        },
+        {
+          "name": "Jerry Siebert",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Jill Savery",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Jim Carter",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Jon Svendsen",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Joshua Yuan",
+          "source": "https://calbears.com/news/2024/7/24/olympics-record-setting-59-golden-bears-head-to-paris"
+        },
+        {
+          "name": "Julian Munoz",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Julian Venonsky",
+          "source": "https://calbears.com/news/2021/7/19/olympics-bears-send-55-to-tokyo"
+        },
+        {
+          "name": "Julie Nichols",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Kaare Vefling",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Karen Moe-Thornton",
+          "source": "http://www.olympedia.org/affiliations/290"
+        },
+        {
+          "name": "Kari Karlsson",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Karim Ressang",
+          "source": "http://www.olympedia.org/affiliations/290"
+        },
+        {
+          "name": "Kelly McKee",
+          "source": "https://calbears.com/news/2021/7/19/olympics-bears-send-55-to-tokyo"
+        },
+        {
+          "name": "Ken Churchill",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Kendall Chase",
+          "source": "https://calbears.com/news/2021/7/19/olympics-bears-send-55-to-tokyo"
+        },
+        {
+          "name": "Kim Chen",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Kirk Everist",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Leah Polonsky",
+          "source": "https://calbears.com/news/2024/7/24/olympics-record-setting-59-golden-bears-head-to-paris"
+        },
+        {
+          "name": "Lee Concepcion",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Leif Ericsson",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Lilou Ressencourt",
+          "source": "https://calbears.com/news/2024/7/24/olympics-record-setting-59-golden-bears-head-to-paris"
+        },
+        {
+          "name": "Lindsay James",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Lisa Martinez",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Liz Miles",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Lon Spurrier",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Louis DiResta",
+          "source": "http://www.olympedia.org/affiliations/290"
+        },
+        {
+          "name": "Lowell North",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Luke Walton",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Malachi Davis",
+          "source": "http://www.olympedia.org/affiliations/290"
+        },
+        {
+          "name": "Margot Thien",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Mark Zembsch",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Marko Marjanovic",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Martin Roberts",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Marty Biles",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Mary-Ambre Moluh",
+          "source": "https://calbears.com/news/2024/7/24/olympics-record-setting-59-golden-bears-head-to-paris"
+        },
+        {
+          "name": "Mathias Gydesen",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Maureen O'Toole",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Michael Soderlund",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Miguel Molina",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Mike Teti",
+          "source": "https://en.wikipedia.org/wiki/Mike_Teti"
+        },
+        {
+          "name": "Nareg Guregian",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Natan Węgrzycki-Szymczyk",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Nicole DiSalvio",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Nikhil Kumar",
+          "source": "https://writeforcalifornia.com/p/cal-tokyo-olympic-calympians-full-list-2020-2021"
+        },
+        {
+          "name": "Niki van Sprang",
+          "source": "https://calbears.com/news/2021/7/19/olympics-bears-send-55-to-tokyo"
+        },
+        {
+          "name": "Nikolas Antoniou",
+          "source": "https://calbears.com/news/2024/7/24/olympics-record-setting-59-golden-bears-head-to-paris"
+        },
+        {
+          "name": "Nion Tucker",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Nito Simonsen",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Norris Williams",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Oleh Kosiak",
+          "source": "http://www.olympedia.org/affiliations/290"
+        },
+        {
+          "name": "P.A. Magnusson",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Paolo Revelli",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Pat Hayes",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Patricia Spratlen",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Patrick Sagisi",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Patrycja Czepiec",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Paul Prioleau",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Pelle Holmertz",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Peter Schnugg",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Phillip Durbrow",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Price King",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Quentin Brooks",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Quentin Wheeler",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Ralph Stone",
+          "source": "http://www.olympedia.org/affiliations/290"
+        },
+        {
+          "name": "Richard Thornton",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Robin Hanson",
+          "source": "https://calbears.com/news/2021/7/19/olympics-bears-send-55-to-tokyo"
+        },
+        {
+          "name": "Rolandas Gimbutis",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Ron Volmer",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Rowan McKellar",
+          "source": "https://calbears.com/news/2021/7/19/olympics-bears-send-55-to-tokyo"
+        },
+        {
+          "name": "Ryan Patterson",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Sayaka Matsumoto",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Scott Goldblatt",
+          "source": "http://www.olympedia.org/affiliations/290"
+        },
+        {
+          "name": "Sean Nolan",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Shannon Day",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Sheila Conover",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Sherry Tsai",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Sid Freudenstein",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Sture Bjorvig",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Tammy Crow",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Thomas McGuirk",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Tim Roth",
+          "source": "https://calbears.com/news/2024/7/24/olympics-record-setting-59-golden-bears-head-to-paris"
+        },
+        {
+          "name": "Tom Beach",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Tommy F. Angell",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Troy Barnhart",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Valerie McClain",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Walter McClure",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Will Dean",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Zach Valhos",
+          "source": "https://calbears.com/sports/2015/7/10/210201159"
+        },
+        {
+          "name": "Ziyad Saleem",
+          "source": "https://calbears.com/news/2024/7/24/olympics-record-setting-59-golden-bears-head-to-paris"
+        }
+      ]
     }
   ],
   "signals": {

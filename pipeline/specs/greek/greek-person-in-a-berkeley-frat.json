@@ -77,11 +77,12 @@
     {
       "type": "roster",
       "org": "Tau Kappa Epsilon",
-      "site": "http://www.caltke.com/",
+      "site": "https://www.caltke.com/",
       "pages": [
-        "http://www.caltke.com/about/about-tau-kappa-epsilon"
+        "http://www.caltke.com/member-directory"
       ],
-      "waitFor": 6000
+      "waitFor": 6000,
+      "foundWith": "exa-agent"
     },
     {
       "type": "roster",
@@ -173,7 +174,12 @@
     {
       "type": "roster",
       "org": "Phi Gamma Delta",
-      "site": "https://www.calfiji.org/"
+      "site": "https://www.calfiji.org/",
+      "pages": [
+        "https://www.calfiji.org/past-leaders"
+      ],
+      "waitFor": 6000,
+      "foundWith": "exa-agent"
     },
     {
       "type": "roster",
