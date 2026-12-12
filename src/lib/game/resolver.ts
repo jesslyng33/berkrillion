@@ -33,7 +33,6 @@ export function tierInfo(pts: number): TierInfo {
 /* ---------- Scoring ---------- */
 
 export const ROUND_SECONDS = 25;
-export const READ_LOCK_SECONDS = 2.5;
 /** Real height of Sather Tower (the Campanile): the top of the climb. */
 export const TOWER_FT = 307;
 /** Feet up the Campanile per point. 0.8 → the top takes about 384 points (of 700 possible). */

@@ -1,13 +1,14 @@
 "use client";
 
 import { AnimatePresence, motion, useAnimate, useReducedMotion } from "framer-motion";
-import { CornerDownLeft, Lock, X } from "lucide-react";
+import { CornerDownLeft, X } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { flushSync } from "react-dom";
 import type { Entity, Prompt } from "@/data/schema";
 import { ghostTurn, type GhostMatch } from "@/lib/game/ranked";
 import { judgeGuess } from "@/lib/game/judge";
 import { liveCheckOf, livePts } from "@/lib/game/live";
-import { feetFor, prettyName, READ_LOCK_SECONDS, ROUND_SECONDS, tierInfo, type RoundResult } from "@/lib/game/resolver";
+import { feetFor, prettyName, ROUND_SECONDS, tierInfo, type RoundResult } from "@/lib/game/resolver";
 import { towerFeetFor } from "@/components/scene/CampanileScene";
 import { heartbeat, keyClick, tick, tierChime } from "@/lib/sound";
 import { impactFor, scaledImpact } from "@/lib/game/impact";
@@ -31,7 +32,7 @@ export const CATEGORY_LABEL: Record<string, string> = {
   bayarea: "Bay Area",
 };
 
-type Phase = "ready" | "read" | "active" | "reveal";
+type Phase = "ready" | "active" | "reveal";
 
 /** The last wrong guess this round, and the answer it was probably aiming at. */
 interface Miss {
@@ -65,7 +66,6 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
   const [phase, setPhase] = useState<Phase>("ready");
   const [value, setValue] = useState("");
   const [remaining, setRemaining] = useState(ROUND_SECONDS);
-  const [readLeft, setReadLeft] = useState(READ_LOCK_SECONDS);
   const [results, setResults] = useState<RoundResult[]>([]);
   const [paused, setPaused] = useState(false);
   const [miss, setMiss] = useState<Miss | null>(null);
@@ -96,19 +96,36 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
     onProgress?.({ round: idx, tiers: results.map((r) => r.tier) });
   }, [idx, results, onProgress]);
 
-  const beginRound = useCallback(() => {
-    setValue("");
-    setMiss(null);
-    setChecking(null);
+  /**
+   * Starts a round with the clock running and the box ready to type in. Called from a tap or Enter: the state is
+   * committed synchronously (flushSync) so the input is visible and editable when it's focused inside that same
+   * gesture, which is the only time iOS and Android will open the on-screen keyboard.
+   */
+  const startRound = useCallback((sync: boolean) => {
+    const reset = () => {
+      setValue("");
+      setMiss(null);
+      setChecking(null);
+      setRemaining(ROUND_SECONDS);
+      setPaused(false);
+      setPhase("active");
+    };
+    if (sync) flushSync(reset);
+    else reset();
     checkingAtRef.current = null;
-    setRemaining(ROUND_SECONDS);
-    setReadLeft(READ_LOCK_SECONDS);
-    setPaused(false);
     lastBeatRef.current = 99;
     startRef.current = performance.now();
-    setPhase("read");
+    phaseRef.current = "active";
+    tick();
     inputRef.current?.focus({ preventScroll: true });
   }, []);
+  /** From a tap or key press. */
+  const beginRound = useCallback(() => startRound(true), [startRound]);
+
+  /* Whenever a round goes live, the answer box has focus (it takes it over from the keyboard primer on phones). */
+  useEffect(() => {
+    if (phase === "active") inputRef.current?.focus({ preventScroll: true });
+  }, [phase, idx]);
 
   /** Ends the round: with the matched answer, or with nothing when the clock ran out. */
   const finishRound = useCallback(
@@ -231,22 +248,11 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
     beginRound();
   }, [idx, prompts.length, results, onFinish, beginRound]);
 
-  /* 2.5s read lock, then the 25.0s clock. Timestamps, not tick counts, so it never drifts. */
+  /* The 25.0s clock. Timestamps, not tick counts, so it never drifts. */
   useEffect(() => {
-    if (phase !== "read" && phase !== "active") return;
+    if (phase !== "active") return;
     const id = window.setInterval(() => {
       const el = (performance.now() - startRef.current) / 1000;
-      if (phaseRef.current === "read") {
-        const left = READ_LOCK_SECONDS - el;
-        if (left <= 0) {
-          startRef.current = performance.now();
-          phaseRef.current = "active";
-          setPhase("active");
-          tick();
-          inputRef.current?.focus({ preventScroll: true });
-        } else setReadLeft(left);
-        return;
-      }
       if (checkingAtRef.current !== null) return; // paused while the answer is checked live
       const left = Math.max(0, ROUND_SECONDS - el);
       setRemaining(left);
@@ -283,8 +289,8 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
 
   /* The docked climb has no Start card: the first prompt begins as soon as the run opens. */
   useEffect(() => {
-    if (variant === "dock" && phaseRef.current === "ready") beginRound();
-  }, [variant, beginRound]);
+    if (variant === "dock" && phaseRef.current === "ready") startRound(false);
+  }, [variant, startRound]);
 
   /* Enter works even when focus has wandered off the input. */
   useEffect(() => {
@@ -313,13 +319,13 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
   };
 
   const urgent = phase === "active" && remaining <= 5;
-  const showInput = phase === "read" || phase === "active";
+  const showInput = phase === "active";
 
   if (variant === "dock") {
     const t = current ? tierInfo(current.tier) : null;
-    const pct = phase === "read" ? 100 : (remaining / ROUND_SECONDS) * 100;
+    const pct = (remaining / ROUND_SECONDS) * 100;
     const isLast = idx + 1 >= prompts.length;
-    const secs = phase === "read" ? ROUND_SECONDS : Math.ceil(remaining);
+    const secs = Math.ceil(remaining);
     const revealing = phase === "reveal" && current && t;
     // Feet this answer climbed on the real 307 ft tower (what the top bar shows).
     const climbedThisRound = current ? towerFeetFor(feetFor(score)) - towerFeetFor(feetFor(score - current.total)) : 0;
@@ -327,7 +333,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
       <section className="flex flex-col gap-2" aria-label={title}>
         {/* Prompt card: floats in the upper middle of the screen, over the scene */}
         {phase !== "ready" && (
-          <div className="fixed inset-x-0 top-[25vh] z-20 flex justify-center px-3">
+          <div className="prompt-float fixed inset-x-0 z-20 flex justify-center px-3">
             <div
               ref={cardRef}
               className={`relative w-full rounded-md border-2 border-ink px-5 py-4 transition-colors duration-300 sm:px-7 sm:py-5 ${revealing ? "max-w-md bg-surface/45 backdrop-blur-[2px]" : "max-w-xl bg-surface"} ${urgent ? "urgent-border" : ""}`}
@@ -356,7 +362,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                     transition={{ type: "spring", stiffness: 300, damping: 24 }}
                   >
                     <motion.p
-                      className="font-mono text-2xl font-extrabold uppercase tracking-[0.25em] sm:text-3xl"
+                      className="max-w-full text-balance break-words font-mono text-[clamp(1.05rem,5.4vw,1.5rem)] font-extrabold uppercase leading-tight tracking-[0.12em] sm:text-3xl sm:tracking-[0.25em]"
                       initial={reduce ? false : { scale: 1.7, opacity: 0, rotate: -4 }}
                       animate={{ scale: 1, opacity: 1, rotate: 0 }}
                       transition={{ type: "spring", stiffness: 520, damping: current.tier >= 85 ? 14 : 22 }}
@@ -367,7 +373,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                     <p className="mt-2 font-mono text-base font-bold sm:text-lg">
                       {current.timedOut && !current.answer ? "Time's up" : `“${prettyName(current.entityName ?? current.answer)}”`}
                     </p>
-                    <p className="mt-3 font-mono text-sm font-extrabold uppercase tracking-widest sm:text-base">
+                    <p className="mt-3 font-mono text-xs font-extrabold uppercase tracking-wider sm:text-base sm:tracking-widest">
                       +{current.total} pts · climb {climbedThisRound} ft
                     </p>
                     {current.timedOut && (
@@ -407,7 +413,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
 
             {revealing && (
               <motion.div className="flex justify-center" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.25 }}>
-                <button className="btn btn-gold px-10 py-4 font-mono text-lg tracking-[0.25em]" onClick={advance}>
+                <button className="btn btn-gold px-8 py-4 font-mono text-lg tracking-[0.18em] sm:px-10 sm:tracking-[0.25em]" onClick={advance}>
                   {isLast ? "See results" : "Climb ▲"} <span className="kbd">Enter</span>
                 </button>
               </motion.div>
@@ -431,7 +437,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                 }}
                 onKeyDown={onInputKey}
                 readOnly={phase !== "active" || !!checking}
-                placeholder={phase === "read" ? `Read carefully… ${readLeft.toFixed(1)}` : miss ? "Try again…" : "Type an answer…"}
+                placeholder={miss ? "Try again…" : "Type an answer…"}
                 autoComplete="off"
                 autoCorrect="off"
                 autoCapitalize="off"
@@ -508,7 +514,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
         <div className="card p-5 text-center sm:p-8">
           <p className="font-display text-2xl font-black sm:text-3xl">{prompts.length} prompts. 25 seconds each.</p>
           <p className="mx-auto mt-2 max-w-md text-sm font-medium text-muted">
-            You get 2.5 seconds to read, then the clock starts. Name the most obscure answer that still counts.
+            The clock starts as soon as the prompt appears. Name the most obscure answer that still counts.
           </p>
           {ghost && (
             <p className="mx-auto mt-3 max-w-md rounded-lg border-2 border-ink bg-canvas p-2 text-sm font-semibold">
@@ -526,14 +532,10 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
           <div className="card px-3 py-2 sm:p-3">
             <div className="flex items-center justify-between gap-3">
               <span className={`font-mono text-2xl font-extrabold leading-none sm:text-4xl ${urgent ? "urgent" : ""}`} aria-live="off">
-                {phase === "read" ? ROUND_SECONDS.toFixed(1) : remaining.toFixed(1)}
+                {remaining.toFixed(1)}
                 <span className="text-base">s</span>
               </span>
-              {phase === "read" ? (
-                <span className="pill bg-ink text-surface">
-                  <Lock size={11} /> Read carefully… {readLeft.toFixed(1)}
-                </span>
-              ) : phase === "active" ? null : (
+              {phase === "active" ? null : (
                 <span className="pill bg-surface">Locked</span>
               )}
             </div>
@@ -541,7 +543,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
               <div
                 className="h-full"
                 style={{
-                  width: `${phase === "read" ? 100 : (remaining / ROUND_SECONDS) * 100}%`,
+                  width: `${(remaining / ROUND_SECONDS) * 100}%`,
                   background: urgent ? "var(--crimson)" : remaining > 13 ? "var(--moss)" : "var(--gold)",
                 }}
               />
@@ -583,7 +585,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                 }}
                 onKeyDown={onInputKey}
                 readOnly={phase !== "active" || !!checking}
-                placeholder={phase === "read" ? "READ CAREFULLY..." : miss ? "Try again" : "Type your deepest cut"}
+                placeholder={miss ? "Try again" : "Type your deepest cut"}
                 autoComplete="off"
                 autoCorrect="off"
                 autoCapitalize="off"

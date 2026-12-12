@@ -272,7 +272,7 @@ export default function CampanileScene({ feet: realFeet, night, mode = "home", i
             {pop && (
               <motion.div
                 key={pop.id}
-                className="absolute left-1/2 whitespace-nowrap font-display font-black"
+                className="absolute right-0 whitespace-nowrap font-display font-black"
                 style={{
                   bottom: "105%",
                   fontSize: Math.max(28, h * (pop.pts >= 85 ? 0.075 : 0.06)),
@@ -281,8 +281,8 @@ export default function CampanileScene({ feet: realFeet, night, mode = "home", i
                   textShadow: "3px 3px 0 #18181b",
                   paintOrder: "stroke fill",
                 }}
-                initial={{ opacity: 0, y: 20, x: "-50%", scale: 0.5 }}
-                animate={{ opacity: [0, 1, 1, 0], y: -h * 0.12, x: "-50%", scale: 1 }}
+                initial={{ opacity: 0, y: 20, scale: 0.5 }}
+                animate={{ opacity: [0, 1, 1, 0], y: -h * 0.12, scale: 1 }}
                 transition={{ duration: 2, times: [0, 0.15, 0.7, 1], ease: "easeOut" }}
                 onAnimationComplete={() => setPop((p) => (p?.id === pop.id ? null : p))}
               >
@@ -294,10 +294,10 @@ export default function CampanileScene({ feet: realFeet, night, mode = "home", i
             {landmark && (
               <motion.div
                 key={landmark.id}
-                className="absolute left-1/2 whitespace-nowrap rounded-md border-2 border-ink bg-gold px-2 py-0.5 font-mono text-[11px] font-extrabold uppercase tracking-wider text-[#18181B]"
+                className="absolute right-0 whitespace-nowrap rounded-md border-2 border-ink bg-gold px-2 py-0.5 font-mono text-[11px] font-extrabold uppercase tracking-wider text-[#18181B]"
                 style={{ top: "105%", boxShadow: "2px 2px 0 #18181b" }}
-                initial={{ opacity: 0, y: 6, x: "-50%", scale: 0.8 }}
-                animate={{ opacity: [0, 1, 1, 0], y: 0, x: "-50%", scale: 1 }}
+                initial={{ opacity: 0, y: 6, scale: 0.8 }}
+                animate={{ opacity: [0, 1, 1, 0], y: 0, scale: 1 }}
                 transition={{ duration: 2.6, delay: 1.1, times: [0, 0.12, 0.8, 1] }}
                 onAnimationComplete={() => setLandmark((l) => (l?.id === landmark.id ? null : l))}
               >
@@ -480,9 +480,9 @@ function Birds({ bottom, still, night }: { bottom: number; still: boolean; night
       transition={{ duration: 28, repeat: Infinity, ease: "linear", delay: 4 }}
     >
       <svg viewBox="0 0 90 40" width="100%" height="100%" fill="none" stroke={color} strokeWidth="2.2" strokeLinecap="round">
-        <motion.path d="M5 20q7-8 14 0q7-8 14 0" animate={{ d: ["M5 20q7-8 14 0q7-8 14 0", "M5 16q7 6 14 4q7 2 14-4"] }} transition={{ duration: 0.5, repeat: Infinity, repeatType: "mirror" }} />
-        <motion.path d="M50 10q6-7 12 0q6-7 12 0" animate={{ d: ["M50 10q6-7 12 0q6-7 12 0", "M50 7q6 5 12 3q6 2 12-3"] }} transition={{ duration: 0.45, repeat: Infinity, repeatType: "mirror", delay: 0.2 }} />
-        <motion.path d="M38 32q5-6 10 0q5-6 10 0" animate={{ d: ["M38 32q5-6 10 0q5-6 10 0", "M38 29q5 4 10 3q5 1 10-3"] }} transition={{ duration: 0.5, repeat: Infinity, repeatType: "mirror", delay: 0.1 }} />
+        <motion.path d="M5 20 q7 -8 14 0 q7 -8 14 0" animate={{ d: ["M5 20 q7 -8 14 0 q7 -8 14 0", "M5 16 q7 6 14 4 q7 2 14 -4"] }} transition={{ duration: 0.5, repeat: Infinity, repeatType: "mirror" }} />
+        <motion.path d="M50 10 q6 -7 12 0 q6 -7 12 0" animate={{ d: ["M50 10 q6 -7 12 0 q6 -7 12 0", "M50 7 q6 5 12 3 q6 2 12 -3"] }} transition={{ duration: 0.45, repeat: Infinity, repeatType: "mirror", delay: 0.2 }} />
+        <motion.path d="M38 32 q5 -6 10 0 q5 -6 10 0" animate={{ d: ["M38 32 q5 -6 10 0 q5 -6 10 0", "M38 29 q5 4 10 3 q5 1 10 -3"] }} transition={{ duration: 0.5, repeat: Infinity, repeatType: "mirror", delay: 0.1 }} />
       </svg>
     </motion.div>
   );

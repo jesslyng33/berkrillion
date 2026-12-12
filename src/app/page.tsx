@@ -9,6 +9,7 @@ import HomeScreen from "@/components/home/HomeScreen";
 import ClimbHud from "@/components/game/ClimbHud";
 import BearTrapMode from "@/components/modes/BearTrapMode";
 import GameArena from "@/components/game/GameArena";
+import { primeKeyboard } from "@/lib/mobileKeyboard";
 import ResultsCard from "@/components/game/ResultsCard";
 import { BERKELEY_PROMPTS } from "@/data/bank";
 import type { Prompt } from "@/data/schema";
@@ -212,7 +213,10 @@ export default function Page() {
           onPlayerNameChange={setPlayerName}
           theme={theme}
           muted={muted}
-          onStartToday={() => startDate(todayKey)}
+          onStartToday={() => {
+            primeKeyboard();
+            startDate(todayKey);
+          }}
           onArchive={() => setArchiveOpen(true)}
           onToggleTheme={toggleTheme}
           onToggleMute={toggleMute}
@@ -233,7 +237,7 @@ export default function Page() {
           )}
           {view === "run" && run && (
             /* The game panel docks at the bottom so the Campanile climb fills the screen above it. */
-            <div className="fixed inset-x-0 bottom-0 z-20 max-h-[50dvh] overflow-y-auto px-2 pt-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-4">
+            <div className="vv-bottom fixed inset-x-0 z-20 max-h-[50dvh] overflow-y-auto px-2 pt-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-4">
               <div className="mx-auto max-w-2xl">
                 <GameArena
                   key={runId}
@@ -271,7 +275,10 @@ export default function Page() {
       </div>
       )}
 
-      <ArchiveModal open={archiveOpen} onClose={() => setArchiveOpen(false)} todayKey={todayKey} onPlayDate={startDate} />
+      <ArchiveModal open={archiveOpen} onClose={() => setArchiveOpen(false)} todayKey={todayKey} onPlayDate={(d) => {
+          primeKeyboard();
+          startDate(d);
+        }} />
     </div>
   );
 }

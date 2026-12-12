@@ -45,7 +45,7 @@ export default function HomeScreen(p: Props) {
       {/* title */}
       <header className="mx-auto mt-20 text-center sm:mt-16">
         <h1
-          className="font-display text-[3.2rem] font-black leading-none tracking-tight text-gold sm:text-[5.5rem]"
+          className="font-display text-[clamp(2rem,11.2vw,3.2rem)] font-black leading-none tracking-tight text-gold sm:text-[5.5rem]"
           style={{ WebkitTextStroke: "3px #18181b", textShadow: "5px 5px 0 #18181b", paintOrder: "stroke fill" }}
         >
           BERKRILLION

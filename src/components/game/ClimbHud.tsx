@@ -26,9 +26,9 @@ export default function ClimbHud({ climbedFt, towerFt, score, round, rounds, tie
   const shownFt = useCountUp(climbedFt);
   const shownScore = useCountUp(score);
   return (
-    <div className="pointer-events-none fixed inset-x-0 top-0 z-20 px-3 pt-3 sm:px-5 sm:pt-4">
-      <div className="mx-auto flex max-w-3xl items-start justify-between gap-3">
-        <div className={`${BOX} min-w-[104px] sm:min-w-[130px]`} style={SHADOW}>
+    <div className="vv-top pointer-events-none fixed inset-x-0 z-20 px-3 pt-3 sm:px-5 sm:pt-4">
+      <div className="mx-auto flex max-w-3xl items-start justify-between gap-2 sm:gap-3">
+        <div className={`${BOX} min-w-[84px] sm:min-w-[130px]`} style={SHADOW}>
           <p className="font-mono text-[10px] font-bold uppercase tracking-widest text-muted">Climbed</p>
           <p className="font-mono text-2xl font-extrabold leading-none sm:text-3xl">
             {shownFt}
@@ -40,7 +40,7 @@ export default function ClimbHud({ climbedFt, towerFt, score, round, rounds, tie
         </div>
 
         <div className="flex flex-col items-center pt-1">
-          <ol className="flex gap-1.5" aria-label={`Prompt ${shown} of ${rounds}`}>
+          <ol className="flex gap-1 sm:gap-1.5" aria-label={`Prompt ${shown} of ${rounds}`}>
             {Array.from({ length: rounds }, (_, i) => {
               // The prompt you're on stays pulsing red through its result screen too, until you press Climb.
               const isCurrent = i === round;
@@ -50,7 +50,7 @@ export default function ClimbHud({ climbedFt, towerFt, score, round, rounds, tie
               return (
                 <li
                   key={i}
-                  className={`h-4 w-4 rounded-[3px] border-2 border-ink sm:h-5 sm:w-5 ${isCurrent ? "animate-[pulse_1s_cubic-bezier(0.4,0,0.6,1)_infinite] bg-crimson" : done ? "" : "bg-surface"} ${tier === 100 ? "pip-shimmer" : ""}`}
+                  className={`h-3.5 w-3.5 rounded-[3px] border-2 border-ink sm:h-5 sm:w-5 ${isCurrent ? "animate-[pulse_1s_cubic-bezier(0.4,0,0.6,1)_infinite] bg-crimson" : done ? "" : "bg-surface"} ${tier === 100 ? "pip-shimmer" : ""}`}
                   style={{
                     boxShadow: isCurrent ? "2px 2px 0 var(--shadow)" : undefined,
                     background: tier !== null ? tierInfo(tier).color : undefined,
@@ -65,7 +65,7 @@ export default function ClimbHud({ climbedFt, towerFt, score, round, rounds, tie
           </p>
         </div>
 
-        <div className={`${BOX} min-w-[104px] text-right sm:min-w-[130px]`} style={SHADOW}>
+        <div className={`${BOX} min-w-[84px] text-right sm:min-w-[130px]`} style={SHADOW}>
           <p className="font-mono text-[10px] font-bold uppercase tracking-widest text-muted">Score</p>
           <p className="font-mono text-2xl font-extrabold leading-none text-crimson sm:text-3xl">{fmt(shownScore)}</p>
         </div>

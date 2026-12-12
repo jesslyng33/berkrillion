@@ -3,6 +3,7 @@ import "@fontsource-variable/fraunces";
 import "@fontsource-variable/plus-jakarta-sans";
 import "@fontsource-variable/jetbrains-mono";
 import "./globals.css";
+import ViewportVars from "@/components/ViewportVars";
 
 export const metadata: Metadata = {
   title: "BERKRILLION — the Berkeley deep-cut trivia climb",
@@ -22,7 +23,10 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" data-theme="day" suppressHydrationWarning>
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">
+        <ViewportVars />
+        {children}
+      </body>
     </html>
   );
 }

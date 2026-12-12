@@ -99,17 +99,24 @@ export default function ResultsCard({ date, dayNumber, dateLabel, ranked, result
             const t = tierInfo(r.tier);
             const prompt = prompts.find((p) => p.id === r.promptId);
             return (
-              <li key={r.promptId} className="flex items-center justify-between gap-3 border-b border-line px-5 py-2 last:border-b-0">
+              <li key={r.promptId} className="flex items-center justify-between gap-3 border-b border-line px-4 py-2 last:border-b-0 sm:px-5">
                 <div className="min-w-0">
                   <p className="truncate text-[11px] font-semibold text-muted">{prompt?.text ?? `Prompt ${i + 1}`}</p>
-                  <p className="truncate text-sm font-bold">{r.entityName ? prettyName(r.entityName) : <span className="text-muted">—</span>}</p>
+                  <p className="line-clamp-2 break-words text-sm font-bold leading-snug">
+                    {r.entityName ? prettyName(r.entityName) : <span className="text-muted">—</span>}
+                  </p>
                 </div>
+                {/* The tier name is printed, not a hover tooltip: phones can't hover. */}
                 <span
-                  className="shrink-0 rounded-md px-2 py-0.5 font-mono text-[11px] font-extrabold"
+                  className="flex shrink-0 flex-col items-end rounded-md px-2 py-1 text-right font-mono leading-tight"
                   style={{ background: t.color, color: t.ink }}
-                  title={t.label}
+                  aria-label={`${t.label}, ${r.tier > 0 ? `${r.total} points` : "no points"}`}
                 >
-                  {r.tier > 0 ? `+${r.total}` : "0"}
+                  <span className="whitespace-nowrap text-[10px] font-bold uppercase tracking-normal sm:tracking-wide">
+                    <span aria-hidden>{t.emoji} </span>
+                    {t.label}
+                  </span>
+                  <span className="text-[11px] font-extrabold">{r.tier > 0 ? `+${r.total}` : "0"}</span>
                 </span>
               </li>
             );

@@ -226,3 +226,28 @@ body {
   .pip-shimmer,
   .urgent-border { animation: none; }
 }
+
+/* Touch screens have no Enter key to hint at. */
+@media (hover: none) and (pointer: coarse) {
+  .kbd {
+    display: none;
+  }
+}
+
+/* Fixed game UI follows the visible area when a phone keyboard is open (vars set by ViewportVars). */
+.vv-top {
+  top: var(--vv-top, 0px);
+}
+.vv-bottom {
+  bottom: var(--kb, 0px);
+}
+.prompt-float {
+  top: calc(var(--vv-top, 0px) + 25vh);
+}
+/* Keyboard up: little room left, so the prompt sits right under the HUD, clear of the answer box. */
+html.kb-open .prompt-float {
+  top: calc(var(--vv-top, 0px) + 5.25rem);
+}
+html.kb-open .vv-bottom {
+  padding-bottom: 0.5rem;
+}
