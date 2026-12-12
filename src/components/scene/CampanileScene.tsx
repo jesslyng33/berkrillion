@@ -18,6 +18,8 @@ import { useEffect, useRef, useState } from "react";
 import { FEET_PER_POINT, TOWER_FT, tierInfo } from "@/lib/game/resolver";
 import { impactFor, scaledImpact, type Impact } from "@/lib/game/impact";
 import type { ImpactEvent } from "./ImpactLayer";
+import { useImagesReady } from "@/lib/useImagesReady";
+import { SCENE_ART_DIR, SCENE_DAY_ART } from "./art";
 
 export { TOWER_FT };
 /** Points needed to reach the top of the tower. */
@@ -38,7 +40,9 @@ const GROUND_STAIRS_TOP = 0.592; // top of the stairs, as a fraction of ground h
 const HORIZON_ASPECT = 3200 / 416;
 const LAWN = "#648f47"; // matches the bottom edge of ground.webp
 
-const ART = "/scene";
+const ART = SCENE_ART_DIR;
+/** How long after the day art loads to start fetching the night tower. */
+const NIGHT_ART_DELAY_MS = 3000;
 const NIGHT_FILTER = "brightness(0.42) saturate(0.75) hue-rotate(-8deg)";
 
 // Berkeley landmarks at the same height. approx = estimated from the number of stories, not a published figure.
@@ -53,10 +57,23 @@ const COMPARISONS: Comparison[] = [
 ];
 const ftLabel = (c: Comparison) => `${c.ft} ft`;
 
+/** A height-only change smaller than this is a phone's URL bar sliding in or out: not worth re-laying out the scene. */
+const URL_BAR_MAX_PX = 120;
+
+const readViewport = () =>
+  typeof window === "undefined" ? { w: 1200, h: 800 } : { w: window.innerWidth, h: window.innerHeight };
+
 function useViewport() {
-  const [size, setSize] = useState({ w: 1200, h: 800 });
+  // Read the real size on the first render (the scene only renders in the browser), so the first frame
+  // isn't laid out for a made-up 800px screen and then snapped to the real one.
+  const [size, setSize] = useState(readViewport);
   useEffect(() => {
-    const read = () => setSize({ w: window.innerWidth, h: window.innerHeight });
+    const read = () =>
+      setSize((prev) => {
+        const next = readViewport();
+        const urlBarOnly = next.w === prev.w && Math.abs(next.h - prev.h) < URL_BAR_MAX_PX;
+        return urlBarOnly ? prev : next;
+      });
     read();
     window.addEventListener("resize", read);
     return () => window.removeEventListener("resize", read);
@@ -111,6 +128,20 @@ export default function CampanileScene({ feet: realFeet, night, mode = "home", i
   const override = useClimbOverride();
   const feet = override ?? realFeet;
   const { w, h } = useViewport();
+  const artReady = useImagesReady(SCENE_DAY_ART);
+  const artFade = { opacity: artReady ? 1 : 0, transition: "opacity 400ms ease-out" };
+  // The night tower stays out of the first load: it's fetched a moment after the day art is in (so the first
+  // switch to night still cross-fades), or right away if night mode comes on before then.
+  const [nightSeen, setNightSeen] = useState(night);
+  useEffect(() => {
+    if (night) {
+      setNightSeen(true);
+      return;
+    }
+    if (!artReady) return;
+    const id = window.setTimeout(() => setNightSeen(true), NIGHT_ART_DELAY_MS);
+    return () => window.clearTimeout(id);
+  }, [night, artReady]);
   const L = layoutFor(h);
   const reduce = useReducedMotion();
   const focus = mode === "run" ? 0.37 : 0.42; // climber's height on screen, as a fraction from the bottom
@@ -210,7 +241,7 @@ export default function CampanileScene({ feet: realFeet, night, mode = "home", i
       {night && <Stars />}
 
       {/* Horizon: the Bay, SF and the Golden Gate */}
-      <motion.div className="absolute left-1/2" style={{ bottom: L.groundH * 0.25, y: yFar, x: "-50%", width: Math.max(w, h * 0.34 * HORIZON_ASPECT) }}>
+      <motion.div className="absolute left-1/2" style={{ bottom: L.groundH * 0.25, y: yFar, x: "-50%", width: Math.max(w, h * 0.34 * HORIZON_ASPECT), ...artFade }}>
         <img src={`${ART}/horizon.webp`} alt="" className="block w-full" style={{ filter: dim }} draggable={false} />
         {/* the East Bay hills continue below the image edge */}
         <div className="absolute inset-x-0 top-full -mt-px" style={{ height: h * 2, background: "#47696f", filter: dim }} />
@@ -224,11 +255,13 @@ export default function CampanileScene({ feet: realFeet, night, mode = "home", i
       </motion.div>
 
       {/* The world: tower, campus, climber */}
-      <motion.div className="absolute inset-0" style={{ y: cam }}>
+      <motion.div className="absolute inset-0" style={{ y: cam, ...artFade }}>
         {/* tower (day and night art cross-fade) */}
         <div className="absolute left-1/2" style={{ bottom: L.towerBottom, width: L.towerW, height: L.towerH, marginLeft: -L.towerW / 2 }}>
           <img src={`${ART}/tower.webp`} alt="" className="absolute inset-0 h-full w-full transition-opacity duration-700" style={{ opacity: night ? 0 : 1 }} draggable={false} />
-          <img src={`${ART}/tower-night.webp`} alt="" className="absolute inset-0 h-full w-full transition-opacity duration-700" style={{ opacity: night ? 1 : 0 }} draggable={false} />
+          {nightSeen && (
+            <img src={`${ART}/tower-night.webp`} alt="" className="absolute inset-0 h-full w-full transition-opacity duration-700" style={{ opacity: night ? 1 : 0 }} draggable={false} />
+          )}
         </div>
 
         {roomForLabels && <HeightTape L={L} />}
@@ -309,7 +342,7 @@ export default function CampanileScene({ feet: realFeet, night, mode = "home", i
       </motion.div>
 
       {/* Foreground: pollarded plane trees, moving faster than the world */}
-      <motion.div className="absolute inset-0" style={{ y: yFront }}>
+      <motion.div className="absolute inset-0" style={{ y: yFront, ...artFade }}>
         <img src={`${ART}/tree.webp`} alt="" className="absolute block" style={{ left: -h * 0.12, bottom: -h * 0.05, height: h * 0.62, filter: dim }} draggable={false} />
         <img
           src={`${ART}/tree.webp`}

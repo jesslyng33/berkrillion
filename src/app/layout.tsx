@@ -4,6 +4,7 @@ import "@fontsource-variable/plus-jakarta-sans";
 import "@fontsource-variable/jetbrains-mono";
 import "./globals.css";
 import ViewportVars from "@/components/ViewportVars";
+import { SCENE_DAY_ART } from "@/components/scene/art";
 
 export const metadata: Metadata = {
   title: "BERKRILLION — the Berkeley deep-cut trivia climb",
@@ -23,6 +24,12 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" data-theme="day" suppressHydrationWarning>
+      <head>
+        {/* Start downloading the scene art with the HTML, not after the JavaScript runs. */}
+        {SCENE_DAY_ART.map((src) => (
+          <link key={src} rel="preload" as="image" href={src} fetchPriority="high" />
+        ))}
+      </head>
       <body className="antialiased">
         <ViewportVars />
         {children}

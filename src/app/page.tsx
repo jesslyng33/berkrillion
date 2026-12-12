@@ -166,7 +166,8 @@ export default function Page() {
 
 
   if (!mounted || !todayKey) {
-    return <div className="grid min-h-dvh place-items-center font-display text-2xl font-black">BERKRILLION</div>;
+    // Same sky as the scene, so the page fades into it instead of flashing from a blank screen.
+    return <div className="min-h-dvh" style={{ background: "linear-gradient(180deg,#4a9be6 0%,#8cc8f2 55%,#d6ecfa 100%)" }} aria-busy="true" />;
   }
 
   return (
