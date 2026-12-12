@@ -1,7 +1,7 @@
 {
   "prompt": "clubs-berkeley-club",
   "category": "clubs",
-  "description": "Every registered UC Berkeley student organization listed on berkeleyclubs.com/explore (1,124 clubs, 24 per page, mirrored from CalLink), rendered through Firecrawl because the site sits behind a JavaScript browser check. Club names only. Existing curated answers keep their tiers; new clubs are tiered by Berkeley-corpus mentions.",
+  "description": "Every registered UC Berkeley student organization listed on berkeleyclubs.com/explore (1,124 clubs, 24 per page, mirrored from CalLink), rendered through Firecrawl because the site sits behind a JavaScript browser check. Club names only. Existing curated answers keep their tiers; new clubs are tiered by Berkeley-corpus mentions. Also CalLink, Berkeley's official registered-org directory (a saved export in pipeline/data/callink-orgs.tsv, since the live directory needs a login), filtered by CalLink category. Org names only.",
   "sources": [
     {
       "type": "page",
@@ -315,6 +315,12 @@
       "stripFromName": " — UC Berkeley Club \\| Berkeley Goggles$",
       "aliasesPattern": "\\\\\"tags\\\\\":(\\[[^\\]]*\\])",
       "filterPattern": "\\\\\"filters\\\\\":(\\[[^\\]]*\\])"
+    },
+    {
+      "type": "callink",
+      "exclude": [
+        "CalGreeks"
+      ]
     }
   ],
   "signals": {

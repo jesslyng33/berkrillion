@@ -20,6 +20,7 @@ import { page } from "./sources/page";
 import { jsonSource, listSource, wikipediaCategory } from "./sources/structured";
 import { overpass } from "./sources/overpass";
 import { overture } from "./sources/overture";
+import { callink } from "./sources/callink";
 import { sitemapPages } from "./sources/sitemap";
 import { roleTier, roster } from "./sources/roster";
 import { wikidata } from "./sources/wikidata";
@@ -49,6 +50,8 @@ async function gather(source: SourceSpec): Promise<Candidate[]> {
       return overpass({ areaRelation: source.areaRelation, areaWay: source.areaWay }, source.selectors);
     case "overture":
       return overture(source);
+    case "callink":
+      return callink(source, ROOT);
     case "wikidata":
       return wikidata(source.query);
     case "bart-stations":

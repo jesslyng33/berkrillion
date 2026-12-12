@@ -27,6 +27,8 @@ export type SourceSpec =
   | { type: "overpass"; areaRelation?: number; areaWay?: number; selectors: string[]; source?: string }
   /** Overture Maps places (open, fuller than OSM for small shops). See sources/overture.ts. */
   | ({ type: "overture" } & import("./sources/overture").OvertureSpec)
+  /** Registered student orgs from a saved CalLink export, filtered by CalLink category. See sources/callink.ts. */
+  | ({ type: "callink" } & import("./sources/callink").CallinkSpec)
   | { type: "wikidata"; query: string; source?: string }
   | { type: "bart-stations" }
   /** Any page; `render: true` uses Firecrawl for JavaScript-heavy pages. Regex group 1 = name, group 2 = alias. */

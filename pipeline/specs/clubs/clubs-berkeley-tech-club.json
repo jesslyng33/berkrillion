@@ -1,7 +1,7 @@
 {
   "prompt": "clubs-berkeley-tech-club",
   "category": "clubs",
-  "description": "UC Berkeley technology-oriented student clubs from the EECS department's public Student Organizations page (EECS, EE, CS and campus STEM groups) and the Student Technology Services organizations page, plus well-known tech clubs on club sites. Club names only, no members or rosters. Ranked by Berkeley-corpus mentions. Curated pool (sources mostly confirm the existing list): the build only adds new answers and keeps the curated tiers (retier: false).",
+  "description": "UC Berkeley technology-oriented student clubs from the EECS department's public Student Organizations page (EECS, EE, CS and campus STEM groups) and the Student Technology Services organizations page, plus well-known tech clubs on club sites. Club names only, no members or rosters. Ranked by Berkeley-corpus mentions. Curated pool (sources mostly confirm the existing list): the build only adds new answers and keeps the curated tiers (retier: false). Also CalLink, Berkeley's official registered-org directory (a saved export in pipeline/data/callink-orgs.tsv, since the live directory needs a login), filtered by CalLink category. Org names only.",
   "sources": [
     {
       "type": "page",
@@ -599,6 +599,21 @@
         "Tech",
         "Product"
       ]
+    },
+    {
+      "type": "callink",
+      "exclude": [
+        "CalGreeks"
+      ],
+      "keywords": "\\b(tech|technology|software|computers?|computing|coding|code|hack\\w*|data|ai|ml|machine learning|web|blockchain|crypto|cyber\\w*|robotics?|quantum|developers?|programming|eecs|cs)\\b",
+      "nameOnly": true
+    },
+    {
+      "type": "callink",
+      "include": [
+        "Engineering/Computer Science"
+      ],
+      "keywords": "\\b(software|computing|computer science|coding|programming|hackathons?|data science|machine learning|artificial intelligence|web development|app development|cyber\\w*|blockchain|crypto\\w*|quantum computing)\\b"
     }
   ],
   "signals": {
