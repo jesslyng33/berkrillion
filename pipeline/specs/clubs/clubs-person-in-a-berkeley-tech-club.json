@@ -47,7 +47,12 @@
       "type": "roster",
       "org": "The IT Club at Berkeley",
       "site": "https://berkeley.the-it-club.org/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://berkeley.the-it-club.org/team"
+      ],
+      "waitFor": 6000,
+      "foundWith": "exa"
     },
     {
       "type": "roster",
@@ -66,10 +71,10 @@
       "site": "https://www.berkeleygenai.org/",
       "fromDirectory": true,
       "pages": [
-        "https://www.berkeleygenai.org/about",
-        "https://www.berkeleygenai.org/"
+        "https://www.berkeleygenai.org/community"
       ],
-      "waitFor": 6000
+      "waitFor": 6000,
+      "foundWith": "exa"
     },
     {
       "type": "roster",
@@ -233,8 +238,13 @@
     {
       "type": "roster",
       "org": "Haas Artificial Intelligence Club",
-      "site": "https://haas-ai-club.webflow.io/",
-      "fromDirectory": true
+      "site": "https://haasaiclub.com/",
+      "fromDirectory": true,
+      "pages": [
+        "https://haasaiclub.com/team.html"
+      ],
+      "waitFor": 6000,
+      "foundWith": "exa"
     },
     {
       "type": "roster",
@@ -306,7 +316,12 @@
       "type": "roster",
       "org": "PASAE (Pilipinx Association of Scientists, Architects, and Engineers)",
       "site": "https://pasae.studentorg.berkeley.edu/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://pasae.studentorg.berkeley.edu/core"
+      ],
+      "waitFor": 6000,
+      "foundWith": "exa"
     },
     {
       "type": "roster",

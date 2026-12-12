@@ -1,7 +1,7 @@
 {
   "prompt": "academic-berkeley-cs-class",
   "category": "academic",
-  "description": "Every course on the official EECS 'CS Courses' list (www2.eecs.berkeley.edu/Courses/CS/), read from the course links ('CS 61A. The Structure and Interpretation of Computer Programs'); the title becomes an alias. Hand-listed extras carry the short aliases students use (61a, cs61a, cs 61a) for the famous courses and the cross-listed Data/EECS courses. Course-number mentions are unreliable (short numeric aliases are ignored as generic), so retier is false: existing curated tiers (Plankton 61A/B/C, 70, 161, 162, 170, 188, 189) stay and the build only adds new courses.",
+  "description": "Every course on the official EECS 'CS Courses' list (www2.eecs.berkeley.edu/Courses/CS/), read from the course links ('CS 61A. The Structure and Interpretation of Computer Programs'); the title becomes an alias. Hand-listed extras carry the short aliases students use (61a, cs61a, cs 61a) for the famous courses and the cross-listed Data/EECS courses. Course-number mentions are unreliable (short numeric aliases are ignored as generic), so retier is false: existing curated tiers (Plankton 61A/B/C, 70, 161, 162, 170, 188, 189) stay and the build only adds new courses. Catalog pass: every COMPSCI, DATA and EECS course in Berkeley's official course catalog (undergraduate and graduate), named like 'CS 61A', with the course title as an alias.",
   "sources": [
     {
       "type": "page",
@@ -12,31 +12,377 @@
     {
       "type": "list",
       "items": [
-        { "name": "CS 61A", "source": "https://www2.eecs.berkeley.edu/Courses/CS61A", "aliases": ["61a", "cs61a", "cs 61a", "compsci 61a", "sicp", "structure and interpretation of computer programs"] },
-        { "name": "CS 61B", "source": "https://www2.eecs.berkeley.edu/Courses/CS61B", "aliases": ["61b", "cs61b", "cs 61b", "compsci 61b", "data structures"] },
-        { "name": "CS 61C", "source": "https://www2.eecs.berkeley.edu/Courses/CS61C", "aliases": ["61c", "cs61c", "cs 61c", "compsci 61c", "great ideas in computer architecture", "machine structures"] },
-        { "name": "CS 70", "source": "https://www2.eecs.berkeley.edu/Courses/CS70", "aliases": ["70", "cs70", "cs 70", "compsci 70", "discrete math", "discrete mathematics and probability theory"] },
-        { "name": "CS 170", "source": "https://www2.eecs.berkeley.edu/Courses/CS170", "aliases": ["170", "cs170", "cs 170", "compsci 170", "efficient algorithms and intractable problems"] },
-        { "name": "CS 161", "source": "https://www2.eecs.berkeley.edu/Courses/CS161", "aliases": ["161", "cs161", "cs 161", "compsci 161", "computer security"] },
-        { "name": "CS 162", "source": "https://www2.eecs.berkeley.edu/Courses/CS162", "aliases": ["162", "cs162", "cs 162", "compsci 162", "operating systems and system programming"] },
-        { "name": "CS 188", "source": "https://www2.eecs.berkeley.edu/Courses/CS188", "aliases": ["188", "cs188", "cs 188", "compsci 188", "intro to ai", "introduction to artificial intelligence"] },
-        { "name": "CS 189", "source": "https://www2.eecs.berkeley.edu/Courses/CS189", "aliases": ["189", "cs189", "cs 189", "compsci 189", "intro to machine learning", "introduction to machine learning"] },
-        { "name": "CS 186", "source": "https://www2.eecs.berkeley.edu/Courses/CS186", "aliases": ["186", "cs186", "cs 186", "databases", "introduction to database systems"] },
-        { "name": "CS 10", "source": "https://www2.eecs.berkeley.edu/Courses/CS10", "aliases": ["cs10", "cs 10", "bjc", "beauty and joy of computing"] },
-        { "name": "CS 160", "source": "https://www2.eecs.berkeley.edu/Courses/CS160", "aliases": ["160", "cs160", "cs 160", "user interface design and development"] },
-        { "name": "CS 164", "source": "https://www2.eecs.berkeley.edu/Courses/CS164", "aliases": ["164", "cs164", "cs 164", "compilers"] },
-        { "name": "CS 168", "source": "https://www2.eecs.berkeley.edu/Courses/CS168", "aliases": ["168", "cs168", "cs 168", "intro to the internet"] },
-        { "name": "CS 182", "source": "https://www2.eecs.berkeley.edu/Courses/CS182", "aliases": ["182", "cs182", "cs 182", "deep neural networks"] },
-        { "name": "CS 194-26", "source": "https://www2.eecs.berkeley.edu/Courses/CS194", "aliases": ["194-26", "cs194-26", "computational photography"] },
-        { "name": "Data 8 (CS C8)", "source": "https://www2.eecs.berkeley.edu/Courses/CS", "aliases": ["data 8", "data8", "cs c8", "c8", "compsci c8", "data c8"] },
-        { "name": "Data 100 (CS C100)", "source": "https://www2.eecs.berkeley.edu/Courses/CS", "aliases": ["data 100", "data100", "cs c100", "c100", "compsci c100"] },
-        { "name": "CS 88 (C88C)", "source": "https://www2.eecs.berkeley.edu/Courses/CS", "aliases": ["cs 88", "cs88", "c88c", "cs c88c", "data c88c", "88"] },
-        { "name": "EECS 16A", "source": "https://guide.berkeley.edu/courses/eecs", "aliases": ["16a", "ee 16a", "eecs16a", "ee16a"] },
-        { "name": "EECS 16B", "source": "https://guide.berkeley.edu/courses/eecs", "aliases": ["16b", "ee 16b", "eecs16b", "ee16b"] }
+        {
+          "name": "CS 61A",
+          "source": "https://www2.eecs.berkeley.edu/Courses/CS61A",
+          "aliases": [
+            "61a",
+            "cs61a",
+            "cs 61a",
+            "compsci 61a",
+            "sicp",
+            "structure and interpretation of computer programs"
+          ]
+        },
+        {
+          "name": "CS 61B",
+          "source": "https://www2.eecs.berkeley.edu/Courses/CS61B",
+          "aliases": [
+            "61b",
+            "cs61b",
+            "cs 61b",
+            "compsci 61b",
+            "data structures"
+          ]
+        },
+        {
+          "name": "CS 61C",
+          "source": "https://www2.eecs.berkeley.edu/Courses/CS61C",
+          "aliases": [
+            "61c",
+            "cs61c",
+            "cs 61c",
+            "compsci 61c",
+            "great ideas in computer architecture",
+            "machine structures"
+          ]
+        },
+        {
+          "name": "CS 70",
+          "source": "https://www2.eecs.berkeley.edu/Courses/CS70",
+          "aliases": [
+            "70",
+            "cs70",
+            "cs 70",
+            "compsci 70",
+            "discrete math",
+            "discrete mathematics and probability theory"
+          ]
+        },
+        {
+          "name": "CS 170",
+          "source": "https://www2.eecs.berkeley.edu/Courses/CS170",
+          "aliases": [
+            "170",
+            "cs170",
+            "cs 170",
+            "compsci 170",
+            "efficient algorithms and intractable problems"
+          ]
+        },
+        {
+          "name": "CS 161",
+          "source": "https://www2.eecs.berkeley.edu/Courses/CS161",
+          "aliases": [
+            "161",
+            "cs161",
+            "cs 161",
+            "compsci 161",
+            "computer security"
+          ]
+        },
+        {
+          "name": "CS 162",
+          "source": "https://www2.eecs.berkeley.edu/Courses/CS162",
+          "aliases": [
+            "162",
+            "cs162",
+            "cs 162",
+            "compsci 162",
+            "operating systems and system programming"
+          ]
+        },
+        {
+          "name": "CS 188",
+          "source": "https://www2.eecs.berkeley.edu/Courses/CS188",
+          "aliases": [
+            "188",
+            "cs188",
+            "cs 188",
+            "compsci 188",
+            "intro to ai",
+            "introduction to artificial intelligence"
+          ]
+        },
+        {
+          "name": "CS 189",
+          "source": "https://www2.eecs.berkeley.edu/Courses/CS189",
+          "aliases": [
+            "189",
+            "cs189",
+            "cs 189",
+            "compsci 189",
+            "intro to machine learning",
+            "introduction to machine learning"
+          ]
+        },
+        {
+          "name": "CS 186",
+          "source": "https://www2.eecs.berkeley.edu/Courses/CS186",
+          "aliases": [
+            "186",
+            "cs186",
+            "cs 186",
+            "databases",
+            "introduction to database systems"
+          ]
+        },
+        {
+          "name": "CS 10",
+          "source": "https://www2.eecs.berkeley.edu/Courses/CS10",
+          "aliases": [
+            "cs10",
+            "cs 10",
+            "bjc",
+            "beauty and joy of computing"
+          ]
+        },
+        {
+          "name": "CS 160",
+          "source": "https://www2.eecs.berkeley.edu/Courses/CS160",
+          "aliases": [
+            "160",
+            "cs160",
+            "cs 160",
+            "user interface design and development"
+          ]
+        },
+        {
+          "name": "CS 164",
+          "source": "https://www2.eecs.berkeley.edu/Courses/CS164",
+          "aliases": [
+            "164",
+            "cs164",
+            "cs 164",
+            "compilers"
+          ]
+        },
+        {
+          "name": "CS 168",
+          "source": "https://www2.eecs.berkeley.edu/Courses/CS168",
+          "aliases": [
+            "168",
+            "cs168",
+            "cs 168",
+            "intro to the internet"
+          ]
+        },
+        {
+          "name": "CS 182",
+          "source": "https://www2.eecs.berkeley.edu/Courses/CS182",
+          "aliases": [
+            "182",
+            "cs182",
+            "cs 182",
+            "deep neural networks"
+          ]
+        },
+        {
+          "name": "CS 194-26",
+          "source": "https://www2.eecs.berkeley.edu/Courses/CS194",
+          "aliases": [
+            "194-26",
+            "cs194-26",
+            "computational photography"
+          ]
+        },
+        {
+          "name": "Data 8 (CS C8)",
+          "source": "https://www2.eecs.berkeley.edu/Courses/CS",
+          "aliases": [
+            "data 8",
+            "data8",
+            "cs c8",
+            "c8",
+            "compsci c8",
+            "data c8"
+          ]
+        },
+        {
+          "name": "Data 100 (CS C100)",
+          "source": "https://www2.eecs.berkeley.edu/Courses/CS",
+          "aliases": [
+            "data 100",
+            "data100",
+            "cs c100",
+            "c100",
+            "compsci c100"
+          ]
+        },
+        {
+          "name": "CS 88 (C88C)",
+          "source": "https://www2.eecs.berkeley.edu/Courses/CS",
+          "aliases": [
+            "cs 88",
+            "cs88",
+            "c88c",
+            "cs c88c",
+            "data c88c",
+            "88"
+          ]
+        },
+        {
+          "name": "EECS 16A",
+          "source": "https://guide.berkeley.edu/courses/eecs",
+          "aliases": [
+            "16a",
+            "ee 16a",
+            "eecs16a",
+            "ee16a"
+          ]
+        },
+        {
+          "name": "EECS 16B",
+          "source": "https://guide.berkeley.edu/courses/eecs",
+          "aliases": [
+            "16b",
+            "ee 16b",
+            "eecs16b",
+            "ee16b"
+          ]
+        }
       ]
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/courses?cq=COMPSCI&sortBy=code&page=1",
+      "itemPattern": "### \\[COMPSCI ([0-9A-Z]+) - ([^\\]\\n]+)\\]",
+      "nameTemplate": "CS $1",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/courses?cq=COMPSCI&sortBy=code&page=2",
+      "itemPattern": "### \\[COMPSCI ([0-9A-Z]+) - ([^\\]\\n]+)\\]",
+      "nameTemplate": "CS $1",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/courses?cq=COMPSCI&sortBy=code&page=3",
+      "itemPattern": "### \\[COMPSCI ([0-9A-Z]+) - ([^\\]\\n]+)\\]",
+      "nameTemplate": "CS $1",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/courses?cq=COMPSCI&sortBy=code&page=4",
+      "itemPattern": "### \\[COMPSCI ([0-9A-Z]+) - ([^\\]\\n]+)\\]",
+      "nameTemplate": "CS $1",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/courses?cq=COMPSCI&sortBy=code&page=5",
+      "itemPattern": "### \\[COMPSCI ([0-9A-Z]+) - ([^\\]\\n]+)\\]",
+      "nameTemplate": "CS $1",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/courses?cq=DATA&sortBy=code&page=1",
+      "itemPattern": "### \\[DATA ([0-9A-Z]+) - ([^\\]\\n]+)\\]",
+      "nameTemplate": "Data $1",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/courses?cq=DATA&sortBy=code&page=2",
+      "itemPattern": "### \\[DATA ([0-9A-Z]+) - ([^\\]\\n]+)\\]",
+      "nameTemplate": "Data $1",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/courses?cq=DATA&sortBy=code&page=3",
+      "itemPattern": "### \\[DATA ([0-9A-Z]+) - ([^\\]\\n]+)\\]",
+      "nameTemplate": "Data $1",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/courses?cq=EECS&sortBy=code&page=1",
+      "itemPattern": "### \\[EECS ([0-9A-Z]+) - ([^\\]\\n]+)\\]",
+      "nameTemplate": "EECS $1",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/courses?cq=EECS&sortBy=code&page=2",
+      "itemPattern": "### \\[EECS ([0-9A-Z]+) - ([^\\]\\n]+)\\]",
+      "nameTemplate": "EECS $1",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/courses?cq=EECS&sortBy=code&page=3",
+      "itemPattern": "### \\[EECS ([0-9A-Z]+) - ([^\\]\\n]+)\\]",
+      "nameTemplate": "EECS $1",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://graduate.catalog.berkeley.edu/courses?cq=COMPSCI&sortBy=code&page=1",
+      "itemPattern": "### \\[COMPSCI ([0-9A-Z]+) - ([^\\]\\n]+)\\]",
+      "nameTemplate": "CS $1",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://graduate.catalog.berkeley.edu/courses?cq=COMPSCI&sortBy=code&page=2",
+      "itemPattern": "### \\[COMPSCI ([0-9A-Z]+) - ([^\\]\\n]+)\\]",
+      "nameTemplate": "CS $1",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://graduate.catalog.berkeley.edu/courses?cq=COMPSCI&sortBy=code&page=3",
+      "itemPattern": "### \\[COMPSCI ([0-9A-Z]+) - ([^\\]\\n]+)\\]",
+      "nameTemplate": "CS $1",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://graduate.catalog.berkeley.edu/courses?cq=COMPSCI&sortBy=code&page=4",
+      "itemPattern": "### \\[COMPSCI ([0-9A-Z]+) - ([^\\]\\n]+)\\]",
+      "nameTemplate": "CS $1",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://graduate.catalog.berkeley.edu/courses?cq=COMPSCI&sortBy=code&page=5",
+      "itemPattern": "### \\[COMPSCI ([0-9A-Z]+) - ([^\\]\\n]+)\\]",
+      "nameTemplate": "CS $1",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://graduate.catalog.berkeley.edu/courses?cq=COMPSCI&sortBy=code&page=6",
+      "itemPattern": "### \\[COMPSCI ([0-9A-Z]+) - ([^\\]\\n]+)\\]",
+      "nameTemplate": "CS $1",
+      "catalog": true
     }
   ],
-  "signals": { "mentions": 1 },
+  "signals": {
+    "mentions": 1
+  },
   "corePool": 50,
   "exclude": [],
   "retier": false

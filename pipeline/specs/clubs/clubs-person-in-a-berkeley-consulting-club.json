@@ -98,7 +98,12 @@
       "type": "roster",
       "org": "American Chemical Society at Berkeley Student Chapter",
       "site": "https://acs.studentorg.berkeley.edu/",
-      "fromDirectory": true
+      "fromDirectory": true,
+      "pages": [
+        "https://acs.studentorg.berkeley.edu/our-family/past-leadership/"
+      ],
+      "waitFor": 6000,
+      "foundWith": "exa"
     },
     {
       "type": "roster",
@@ -236,12 +241,13 @@
     {
       "type": "roster",
       "org": "Blockchain at Berkeley",
-      "site": "https://blockchain.berkeley.edu",
+      "site": "https://blockchain.studentorg.berkeley.edu/",
       "fromDirectory": true,
       "pages": [
-        "https://blockchain.berkeley.edu/"
+        "https://blockchain.studentorg.berkeley.edu/apply/"
       ],
-      "waitFor": 6000
+      "waitFor": 6000,
+      "foundWith": "exa"
     },
     {
       "type": "roster",
@@ -301,8 +307,13 @@
     {
       "type": "roster",
       "org": "Global Research and Consulting Group at Berkeley",
-      "site": "https://grc.studentorg.berkeley.edu/",
-      "fromDirectory": true
+      "site": "https://www.grcglobalgroup.com/",
+      "fromDirectory": true,
+      "pages": [
+        "https://www.grcglobalgroup.com/berkeley"
+      ],
+      "waitFor": 6000,
+      "foundWith": "exa"
     },
     {
       "type": "roster",
@@ -398,8 +409,13 @@
     {
       "type": "roster",
       "org": "Optimir Consulting",
-      "site": "http://optimirconsulting.com/",
-      "fromDirectory": true
+      "site": "https://optimirconsulting.wixsite.com/",
+      "fromDirectory": true,
+      "pages": [
+        "https://optimirconsulting.wixsite.com/website/team-1"
+      ],
+      "waitFor": 6000,
+      "foundWith": "exa"
     },
     {
       "type": "roster",
@@ -770,9 +786,13 @@
     {
       "type": "roster",
       "org": "Phalanx Consulting",
-      "site": "http://phalanxberkeley.weebly.com/",
+      "site": "https://phalanxberkeley.weebly.com/",
       "waitFor": 6000,
-      "fromSearch": true
+      "fromSearch": true,
+      "pages": [
+        "https://phalanxberkeley.weebly.com/2022-consultants.html"
+      ],
+      "foundWith": "exa"
     },
     {
       "type": "roster",
@@ -791,9 +811,13 @@
     {
       "type": "roster",
       "org": "Analytics Consulting Organization",
-      "site": "https://sites.google.com/berkeley.edu/analyticsconsulting/home",
+      "site": "https://sites.google.com/",
       "waitFor": 6000,
-      "fromSearch": true
+      "fromSearch": true,
+      "pages": [
+        "https://sites.google.com/berkeley.edu/analyticsconsulting/our-teams"
+      ],
+      "foundWith": "exa"
     },
     {
       "type": "roster",

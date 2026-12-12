@@ -1,7 +1,7 @@
 {
   "prompt": "academic-berkeley-minor",
   "category": "academic",
-  "description": "Every undergraduate minor (incl. summer minors) in the official Berkeley Academic Guide Degree Programs index (2024-25 archive of guide.berkeley.edu; the live guide is now a JS catalog). Items are the entries the guide tags 'Minors'. The page is a mixed majors/minors list whose minor tag is only in HTML classes, which the page source strips, so the list is transcribed here. Ranked by Berkeley-corpus mentions.",
+  "description": "Every undergraduate minor (incl. summer minors) in the official Berkeley Academic Guide Degree Programs index (2024-25 archive of guide.berkeley.edu; the live guide is now a JS catalog). Items are the entries the guide tags 'Minors'. The page is a mixed majors/minors list whose minor tag is only in HTML classes, which the page source strips, so the list is transcribed here. Ranked by Berkeley-corpus mentions. Catalog pass: every minor in Berkeley's official undergraduate catalog.",
   "sources": [
     {
       "type": "list",
@@ -510,6 +510,90 @@
           "source": "https://berkeleyguidearchive.github.io/2024-25/undergraduate/degree-programs/turkish"
         }
       ]
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/programs?page=1",
+      "itemPattern": "\\*\\*([^*\\n]+)\\*\\* \\\\\\n\\\\\\nMinor\\]",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/programs?page=2",
+      "itemPattern": "\\*\\*([^*\\n]+)\\*\\* \\\\\\n\\\\\\nMinor\\]",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/programs?page=3",
+      "itemPattern": "\\*\\*([^*\\n]+)\\*\\* \\\\\\n\\\\\\nMinor\\]",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/programs?page=4",
+      "itemPattern": "\\*\\*([^*\\n]+)\\*\\* \\\\\\n\\\\\\nMinor\\]",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/programs?page=5",
+      "itemPattern": "\\*\\*([^*\\n]+)\\*\\* \\\\\\n\\\\\\nMinor\\]",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/programs?page=6",
+      "itemPattern": "\\*\\*([^*\\n]+)\\*\\* \\\\\\n\\\\\\nMinor\\]",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/programs?page=7",
+      "itemPattern": "\\*\\*([^*\\n]+)\\*\\* \\\\\\n\\\\\\nMinor\\]",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/programs?page=8",
+      "itemPattern": "\\*\\*([^*\\n]+)\\*\\* \\\\\\n\\\\\\nMinor\\]",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/programs?page=9",
+      "itemPattern": "\\*\\*([^*\\n]+)\\*\\* \\\\\\n\\\\\\nMinor\\]",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/programs?page=10",
+      "itemPattern": "\\*\\*([^*\\n]+)\\*\\* \\\\\\n\\\\\\nMinor\\]",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/programs?page=11",
+      "itemPattern": "\\*\\*([^*\\n]+)\\*\\* \\\\\\n\\\\\\nMinor\\]",
+      "catalog": true
+    },
+    {
+      "type": "page",
+      "render": true,
+      "url": "https://undergraduate.catalog.berkeley.edu/programs?page=12",
+      "itemPattern": "\\*\\*([^*\\n]+)\\*\\* \\\\\\n\\\\\\nMinor\\]",
+      "catalog": true
     }
   ],
   "signals": {

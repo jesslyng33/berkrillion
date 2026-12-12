@@ -32,7 +32,8 @@ export type SourceSpec =
   | { type: "wikidata"; query: string; source?: string }
   | { type: "bart-stations" }
   /** Any page; `render: true` uses Firecrawl for JavaScript-heavy pages. Regex group 1 = name, group 2 = alias. */
-  | { type: "page"; url: string; itemPattern: string; render?: boolean; raw?: boolean }
+  /** `nameTemplate` rewrites each name, "$1" = the captured name (e.g. "CS $1" turns "61A" into "CS 61A"). */
+  | { type: "page"; url: string; itemPattern: string; render?: boolean; raw?: boolean; nameTemplate?: string }
   /** Any JSON API: items at `itemsPath`, name (and optional aliases) at dotted paths inside each item. */
   | { type: "json"; url: string; itemsPath: string; nameField: string; aliasFields?: string[] }
   /** Every article in an English Wikipedia category (keeps the title for pageviews). */
