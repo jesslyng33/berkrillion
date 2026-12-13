@@ -3,6 +3,7 @@
 import { AnimatePresence, motion } from "framer-motion";
 import { X } from "lucide-react";
 import { useEffect, type ReactNode } from "react";
+import { createPortal } from "react-dom";
 import { DIVISIONS } from "@/lib/game/ranked";
 import { tierInfo } from "@/lib/game/resolver";
 
@@ -33,11 +34,14 @@ export function Modal({
     return () => window.removeEventListener("keydown", onKey);
   }, [open, onClose]);
 
-  return (
+  // Portaled straight to <body>, outside any ancestor that creates its own stacking context (e.g. the root
+  // layout's `isolate`), so z-[100] here is compared directly against everything else on the page instead of
+  // being trapped inside that ancestor's own bubble.
+  const modal = (
     <AnimatePresence>
       {open && (
         <motion.div
-          className={`fixed inset-0 z-50 flex justify-center ${compact ? "items-center bg-black/30 p-4" : "items-end bg-black/55 p-0 sm:items-center sm:p-4"}`}
+          className={`fixed inset-0 z-[100] flex justify-center ${compact ? "items-center bg-black/30 p-4" : "items-end bg-black/55 p-0 sm:items-center sm:p-4"}`}
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
@@ -68,6 +72,7 @@ export function Modal({
       )}
     </AnimatePresence>
   );
+  return typeof document === "undefined" ? modal : createPortal(modal, document.body);
 }
 
 export function TierChip({ pts, small = false }: { pts: number; small?: boolean }) {

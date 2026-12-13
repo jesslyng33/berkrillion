@@ -44,6 +44,7 @@ const ART = SCENE_ART_DIR;
 /** How long after the day art loads to start fetching the night tower. */
 const NIGHT_ART_DELAY_MS = 3000;
 const NIGHT_FILTER = "brightness(0.42) saturate(0.75) hue-rotate(-8deg)";
+const SUNSET_FILTER = "brightness(0.92) saturate(1.2) hue-rotate(-10deg) sepia(0.2)";
 
 // Berkeley landmarks at the same height. approx = estimated from the number of stories, not a published figure.
 type Comparison = { ft: number; label: string; approx?: boolean };
@@ -110,9 +111,11 @@ function useClimbOverride(): number | null {
   return v;
 }
 
+type TimeOfDay = "day" | "sunset" | "night";
+
 interface Props {
   feet: number;
-  night: boolean;
+  timeOfDay: TimeOfDay;
   /** "run" holds the climber higher on screen (the game panel covers the bottom) and shows the HUD. */
   mode?: "home" | "run";
   /** The answer that just landed: shakes the scene and sends the bear up, harder for rarer tiers. */
@@ -124,7 +127,9 @@ const RUN_ZOOM = 1.25;
 /** Speed of the zoom and camera move when a game starts or ends. Lower stiffness = slower (this settles in ~5s). */
 const CAMERA_EASE = { stiffness: 1.5, damping: 3 };
 
-export default function CampanileScene({ feet: realFeet, night, mode = "home", impact = null }: Props) {
+export default function CampanileScene({ feet: realFeet, timeOfDay, mode = "home", impact = null }: Props) {
+  const night = timeOfDay === "night";
+  const sunset = timeOfDay === "sunset";
   const override = useClimbOverride();
   const feet = override ?? realFeet;
   const { w, h } = useViewport();
@@ -222,14 +227,16 @@ export default function CampanileScene({ feet: realFeet, night, mode = "home", i
   const roomForLabels = mode === "run" && w > L.towerW + 380; // height markers only during a game
   const bearH = Math.max(52, h * 0.1);
   const bearW = bearH * 0.7;
-  const dim = night ? NIGHT_FILTER : undefined;
+  const dim = night ? NIGHT_FILTER : sunset ? SUNSET_FILTER : undefined;
   // Zoom toward the middle of the screen, where the camera keeps the bear, so the tower stays centered
   // and the spire stays in view at the top.
   const zoomOrigin = useTransform(focusMv, (f) => `50% ${(1 - f) * 100}%`);
 
   const sky = night
     ? { low: "linear-gradient(180deg,#070d1f 0%,#13203f 60%,#24345a 100%)", high: "linear-gradient(180deg,#02050d 0%,#0a1430 70%,#16244a 100%)" }
-    : { low: "linear-gradient(180deg,#4a9be6 0%,#8cc8f2 55%,#d6ecfa 100%)", high: "linear-gradient(180deg,#14569f 0%,#4f9be3 60%,#b3dbf7 100%)" };
+    : sunset
+      ? { low: "linear-gradient(180deg,#2b2140 0%,#8a4a6b 45%,#f0834e 75%,#ffd08a 100%)", high: "linear-gradient(180deg,#1b1733 0%,#5c3a63 55%,#c9683f 100%)" }
+      : { low: "linear-gradient(180deg,#4a9be6 0%,#8cc8f2 55%,#d6ecfa 100%)", high: "linear-gradient(180deg,#14569f 0%,#4f9be3 60%,#b3dbf7 100%)" };
 
   return (
     <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden" aria-hidden="true">
@@ -238,6 +245,7 @@ export default function CampanileScene({ feet: realFeet, night, mode = "home", i
       {/* Sky: deepens as you climb */}
       <div className="absolute inset-0" style={{ background: sky.low }} />
       <motion.div className="absolute inset-0" style={{ background: sky.high, opacity: highSky }} />
+      {night && <Moon h={h} />}
       {night && <Stars />}
 
       {/* Horizon: the Bay, SF and the Golden Gate */}
@@ -250,7 +258,7 @@ export default function CampanileScene({ feet: realFeet, night, mode = "home", i
       {/* Clouds */}
       <motion.div className="absolute inset-0" style={{ y: yClouds }}>
         {CLOUDS.map((c, i) => (
-          <Cloud key={i} {...c} h={h} night={night} still={!!reduce} />
+          <Cloud key={i} {...c} h={h} night={night} sunset={sunset} still={!!reduce} />
         ))}
       </motion.div>
 
@@ -300,7 +308,7 @@ export default function CampanileScene({ feet: realFeet, night, mode = "home", i
           className="absolute bottom-0"
           style={{ left: `calc(50% + ${L.towerW * SHAFT_HALF - bearW * 0.4}px)`, width: bearW, height: bearH, y: climberLift }}
         >
-          <ClimberBear climbing={!!climb && !reduce} stepMs={climb?.stepMs ?? 150} celebrating={target >= 1} night={night} />
+          <ClimberBear climbing={!!climb && !reduce} stepMs={climb?.stepMs ?? 150} celebrating={target >= 1} night={night} sunset={sunset} />
           <AnimatePresence>
             {pop && (
               <motion.div
@@ -398,7 +406,7 @@ function Wind({ night }: { night: boolean }) {
 const CLIMB_CYCLE = [1, 2, 3, 2];
 
 /** Sprite frames: 1 left arm up, 2 arms level, 3 right arm up, 4 celebrating. */
-function ClimberBear({ climbing, stepMs, celebrating, night }: { climbing: boolean; stepMs: number; celebrating: boolean; night: boolean }) {
+function ClimberBear({ climbing, stepMs, celebrating, night, sunset }: { climbing: boolean; stepMs: number; celebrating: boolean; night: boolean; sunset: boolean }) {
   const [step, setStep] = useState(0);
   useEffect(() => {
     if (!climbing) return;
@@ -421,7 +429,7 @@ function ClimberBear({ climbing, stepMs, celebrating, night }: { climbing: boole
           src={`${ART}/bear-${f}.webp`}
           alt=""
           className="absolute bottom-0 left-1/2 h-full w-auto -translate-x-1/2"
-          style={{ opacity: f === frame ? 1 : 0, filter: night ? "brightness(0.8)" : undefined }}
+          style={{ opacity: f === frame ? 1 : 0, filter: night ? "brightness(0.8)" : sunset ? "brightness(0.95) sepia(0.15)" : undefined }}
           draggable={false}
         />
       ))}
@@ -490,13 +498,20 @@ const CLOUDS = [
   { x: 66, y: 3.25, s: 0.9, d: 100, img: 2 },
 ];
 
-function Cloud({ x, y, s, d, img, h, night, still }: (typeof CLOUDS)[number] & { h: number; night: boolean; still: boolean }) {
+function Cloud({ x, y, s, d, img, h, night, sunset, still }: (typeof CLOUDS)[number] & { h: number; night: boolean; sunset: boolean; still: boolean }) {
+  // Clear night sky for the moon and stars to read against; warm, glowing clouds at sunset.
   return (
     <motion.img
       src={`${ART}/cloud-${img}.webp`}
       alt=""
       className="absolute block"
-      style={{ left: `${x}%`, bottom: y * h, width: h * 0.3 * s, opacity: night ? 0.25 : 0.95, filter: night ? "brightness(0.6)" : undefined }}
+      style={{
+        left: `${x}%`,
+        bottom: y * h,
+        width: h * 0.3 * s,
+        opacity: night ? 0 : sunset ? 0.85 : 0.95,
+        filter: sunset ? "brightness(0.95) saturate(1.3) sepia(0.35) hue-rotate(-14deg)" : undefined,
+      }}
       animate={still ? undefined : { x: [-h * 0.06, h * 0.06] }}
       transition={{ duration: d / 4, repeat: Infinity, repeatType: "mirror", ease: "easeInOut" }}
       draggable={false}
@@ -521,6 +536,24 @@ function Birds({ bottom, still, night }: { bottom: number; still: boolean; night
         <motion.path d="M38 32 q5 -6 10 0 q5 -6 10 0" animate={{ d: ["M38 32 q5 -6 10 0 q5 -6 10 0", "M38 29 q5 4 10 3 q5 1 10 -3"] }} transition={{ duration: 0.5, repeat: Infinity, repeatType: "mirror", delay: 0.1 }} />
       </svg>
     </motion.div>
+  );
+}
+
+/** Full moon, high in the night sky, behind the clouds and stars. */
+function Moon({ h }: { h: number }) {
+  const size = h * 0.085;
+  return (
+    <div
+      className="absolute"
+      style={{ top: h * 0.07, right: "14%", width: size, height: size, filter: "drop-shadow(0 0 16px rgba(255,250,220,0.5))" }}
+    >
+      <svg viewBox="0 0 100 100" width="100%" height="100%">
+        <circle cx="50" cy="50" r="46" fill="#f4f1de" />
+        <circle cx="34" cy="38" r="7" fill="#e3ddc0" opacity="0.6" />
+        <circle cx="62" cy="60" r="10" fill="#e3ddc0" opacity="0.5" />
+        <circle cx="68" cy="30" r="5" fill="#e3ddc0" opacity="0.5" />
+      </svg>
+    </div>
   );
 }
 

@@ -69,7 +69,7 @@ interface Persisted {
   badges: string[];
   career: Career;
   muted: boolean;
-  theme: "day" | "night";
+  theme: "day" | "sunset" | "night";
   faction: Faction;
   /** Name shown on the leaderboard. Empty until the player types one. */
   playerName: string;
@@ -83,7 +83,7 @@ interface Persisted {
 interface Actions {
   toggleMute: () => void;
   toggleTheme: () => void;
-  setTheme: (theme: "day" | "night") => void;
+  setTheme: (theme: "day" | "sunset" | "night") => void;
   setFaction: (f: Faction) => void;
   setPlayerName: (name: string) => void;
   toggleColorblind: () => void;
@@ -132,7 +132,7 @@ export const useGameStore = create<GameState>()(
     (set, get) => ({
       ...DEFAULTS,
       toggleMute: () => set((s) => ({ muted: !s.muted })),
-      toggleTheme: () => set((s) => ({ theme: s.theme === "day" ? "night" : "day" })),
+      toggleTheme: () => set((s) => ({ theme: s.theme === "day" ? "sunset" : s.theme === "sunset" ? "night" : "day" })),
       setTheme: (theme) => set({ theme }),
       setFaction: (faction) => set({ faction }),
       setPlayerName: (name) => set({ playerName: name.slice(0, PLAYER_NAME_MAX) }),
