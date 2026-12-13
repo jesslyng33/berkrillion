@@ -16,7 +16,7 @@ interface Props {
   rounds: number;
   /** Tier of each finished prompt, in order. */
   tiers: number[];
-  /** Renders a settings button stacked above the Climbed box, so it's never left to clash with it at any screen size. */
+  /** Renders a settings button right next to the Climbed box, in the same flex row, so it's never left to clash with it at any screen size. */
   onSettings?: () => void;
 }
 
@@ -30,16 +30,16 @@ export default function ClimbHud({ climbedFt, towerFt, score, round, rounds, tie
   const shownScore = useCountUp(score);
   return (
     <div className="vv-top pointer-events-none fixed inset-x-0 z-20 px-3 pt-3 sm:px-5 sm:pt-4">
-      <div className="relative flex items-start justify-between gap-2 sm:gap-3">
-        {/* Stacked (not just positioned beside) so the settings button can never overlap the Climbed box,
-            regardless of screen size. */}
-        <div className="flex flex-col items-start gap-1.5">
+      <div className="flex items-start justify-between gap-1.5 sm:gap-3">
+        {/* A real flex row (not independently-positioned elements) so the settings button sits right next to
+            the Climbed box and the two can never overlap, at any screen size. */}
+        <div className="flex min-w-0 shrink items-center gap-1.5 sm:gap-2">
           {onSettings && (
-            <button className="btn btn-icon pointer-events-auto" onClick={onSettings} aria-label="Settings">
+            <button className="btn btn-icon pointer-events-auto shrink-0" onClick={onSettings} aria-label="Settings">
               <Menu size={18} />
             </button>
           )}
-          <div className={`${BOX} min-w-[84px] sm:min-w-[130px]`} style={SHADOW}>
+          <div className={`${BOX} min-w-0 shrink-0 sm:min-w-[130px]`} style={SHADOW}>
             <p className="font-mono text-[10px] font-bold uppercase tracking-widest text-muted">Climbed</p>
             <p className="font-mono text-2xl font-extrabold leading-none sm:text-3xl">
               {shownFt}
@@ -51,8 +51,10 @@ export default function ClimbHud({ climbedFt, towerFt, score, round, rounds, tie
           </div>
         </div>
 
-        <div className="absolute left-1/2 top-0 flex -translate-x-1/2 flex-col items-center">
-          <ol className="flex gap-1 sm:gap-1.5" aria-label={`Prompt ${shown} of ${rounds}`}>
+        {/* A real flex-1 middle column (not absolutely centered) so it shrinks into whatever room is actually
+            left between the two side clusters instead of overlapping them on a narrow phone. */}
+        <div className="flex min-w-0 flex-1 flex-col items-center pt-1">
+          <ol className="flex flex-wrap justify-center gap-0.5 sm:gap-1.5" aria-label={`Prompt ${shown} of ${rounds}`}>
             {Array.from({ length: rounds }, (_, i) => {
               // The prompt you're on stays pulsing red through its result screen too, until you press Climb.
               const isCurrent = i === round;
@@ -62,7 +64,7 @@ export default function ClimbHud({ climbedFt, towerFt, score, round, rounds, tie
               return (
                 <li
                   key={i}
-                  className={`flex h-5 w-5 items-center justify-center rounded-[3px] border-2 border-ink font-mono text-[10px] font-bold sm:h-6 sm:w-6 sm:text-xs ${isCurrent ? "animate-[pulse_1s_cubic-bezier(0.4,0,0.6,1)_infinite] bg-crimson text-white" : done ? "" : "bg-surface text-muted"} ${tier === 100 ? "pip-shimmer" : ""}`}
+                  className={`flex h-4 w-4 shrink-0 items-center justify-center rounded-[3px] border-2 border-ink font-mono text-[9px] font-bold sm:h-6 sm:w-6 sm:text-xs ${isCurrent ? "animate-[pulse_1s_cubic-bezier(0.4,0,0.6,1)_infinite] bg-crimson text-white" : done ? "" : "bg-surface text-muted"} ${tier === 100 ? "pip-shimmer" : ""}`}
                   style={{
                     boxShadow: isCurrent ? "2px 2px 0 var(--shadow)" : undefined,
                     background: tier !== null ? tierInfo(tier).color : undefined,
@@ -75,12 +77,12 @@ export default function ClimbHud({ climbedFt, towerFt, score, round, rounds, tie
               );
             })}
           </ol>
-          <p className="mt-1.5 rounded-md border-2 border-ink bg-surface px-2 py-0.5 font-mono text-[10px] font-bold uppercase tracking-widest" style={SHADOW}>
+          <p className="mt-1.5 hidden rounded-md border-2 border-ink bg-surface px-2 py-0.5 font-mono text-[10px] font-bold uppercase tracking-widest sm:block" style={SHADOW}>
             Prompt {shown} of {rounds}
           </p>
         </div>
 
-        <div className={`${BOX} min-w-[84px] text-right sm:min-w-[130px]`} style={SHADOW}>
+        <div className={`${BOX} min-w-0 shrink-0 text-right sm:min-w-[130px]`} style={SHADOW}>
           <p className="font-mono text-[10px] font-bold uppercase tracking-widest text-muted">Score</p>
           <p className="font-mono text-2xl font-extrabold leading-none text-crimson sm:text-3xl">{fmt(shownScore)}</p>
         </div>
