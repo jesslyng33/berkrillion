@@ -1,8 +1,9 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { PROMPTS_BY_ID } from "@/data/bank";
-import type { LiveCheck, Prompt } from "@/data/schema";
-import { liveCheck, liveKey } from "@/lib/game/live";
+import type { Entity, LiveCheck, Prompt } from "@/data/schema";
+import { liveKey } from "@/lib/game/live";
+import { liveCheck } from "@/lib/game/liveServer";
 import { nameFits, typeFits } from "@/lib/game/places";
 import { matchLocal } from "@/lib/game/resolver";
 import { supabaseServer } from "@/lib/leaderboard/server";
@@ -14,7 +15,7 @@ import { checkWikidata } from "@/lib/live/wikidata";
  * The prompt's "live" setting says whether to ask Google Places or Wikidata, and for what (see src/lib/game/live.ts).
  *
  * Answers:
- * - { verdict: "bank", entityName }  it's already on the list under another name: score that answer.
+ * - { verdict: "bank", entityName, pts, note }  it's already on the list under another name: score that answer.
  * - { verdict: "live", name? }       real, and the right kind of answer for the prompt: scores LIVE_PTS.
  * - { verdict: "no" }                not found, wrong kind, or closed.
  * - { available: false }             not a live prompt, no Google key, or the source failed: the game treats it as a miss.
@@ -43,14 +44,17 @@ function allowed(ip: string): boolean {
   return true;
 }
 
-type Verdict = { verdict: "bank"; entityName: string } | { verdict: "live"; name?: string } | { verdict: "no" };
+type Verdict = { verdict: "bank"; entityName: string; pts: number; note: string } | { verdict: "live"; name?: string } | { verdict: "no" };
 type Found = { id: string; name: string } | null;
+
+/** "It's already on the list" for an answer, with what the browser needs to score it (it no longer has the list). */
+const bank = (e: Entity): Verdict => ({ verdict: "bank", entityName: e.name, pts: e.pts, note: e.note });
 
 function fromSaved(prompt: Prompt, valid: boolean, entityName: string | null): Verdict {
   if (!valid) return { verdict: "no" };
   if (!entityName) return { verdict: "live" };
   const listed = matchLocal(prompt, entityName);
-  if (listed?.via === "exact") return { verdict: "bank", entityName: listed.entity.name };
+  if (listed?.via === "exact") return bank(listed.entity);
   return { verdict: "live", name: entityName };
 }
 
@@ -76,7 +80,7 @@ export async function POST(req: Request) {
   const answerKey = liveKey(answer);
   if (answerKey.replace(/ /g, "").length < 3) return NextResponse.json({ verdict: "no" } satisfies Verdict);
   const onList = matchLocal(prompt, answer);
-  if (onList?.via === "exact") return NextResponse.json({ verdict: "bank", entityName: onList.entity.name } satisfies Verdict);
+  if (onList?.via === "exact") return NextResponse.json(bank(onList.entity));
 
   const db = supabaseServer();
   if (db) {
@@ -110,7 +114,7 @@ export async function POST(req: Request) {
   const verdict: Verdict = !hit
     ? { verdict: "no" }
     : listed?.via === "exact"
-      ? { verdict: "bank", entityName: listed.entity.name }
+      ? bank(listed.entity)
       : { verdict: "live", name: hit.name };
 
   if (db) {

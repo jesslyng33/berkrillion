@@ -2,12 +2,15 @@
 
 import { motion } from "framer-motion";
 import { CornerDownLeft, Ghost } from "lucide-react";
-import type { Prompt } from "@/data/schema";
-import { crowdFor, feetFor, prettyName, tierInfo, wrongLineFor, type RoundResult } from "@/lib/game/resolver";
+import type { Question } from "@/data/schema";
+import { useReveals } from "@/lib/game/remote";
+import { feetFor, prettyName, tierInfo, wrongLineFor, type RoundResult } from "@/lib/game/resolver";
 import { fmt } from "@/components/ui";
 
 interface Props {
-  prompt: Prompt;
+  /** The puzzle's date: the crowd bars come from the server, which has the answer list. */
+  date: string;
+  prompt: Question;
   result: RoundResult;
   ghostHandle?: string;
   isLast: boolean;
@@ -18,10 +21,10 @@ interface Props {
   onNext: () => void;
 }
 
-export default function RevealOverlay({ prompt, result, ghostHandle, isLast, autoMs, paused, onPause, onNext }: Props) {
+export default function RevealOverlay({ date, prompt, result, ghostHandle, isLast, autoMs, paused, onPause, onNext }: Props) {
   const t = tierInfo(result.tier);
-  const bars = crowdFor(prompt);
-  const maxPct = Math.max(...bars.map((b) => b.pct));
+  const bars = useReveals(date, [prompt.id])[prompt.id]?.bars ?? [];
+  const maxPct = Math.max(1, ...bars.map((b) => b.pct));
 
   return (
     <motion.div
@@ -90,6 +93,7 @@ export default function RevealOverlay({ prompt, result, ghostHandle, isLast, aut
         </div>
       </div>
 
+      {bars.length > 0 && (
       <div className="relative border-t-2 border-ink px-4 py-3">
         <p className="mb-2 text-[10px] font-extrabold uppercase tracking-widest text-muted">What the crowd guessed</p>
         <ul className="grid gap-1">
@@ -114,6 +118,7 @@ export default function RevealOverlay({ prompt, result, ghostHandle, isLast, aut
         </ul>
         <p className="mt-1 text-[10px] font-medium text-muted">Simulated crowd share. ✨ = hidden 100-point gems.</p>
       </div>
+      )}
 
       <div className="flex items-center justify-between gap-3 border-t-2 border-ink px-4 py-2">
         <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-line/60">

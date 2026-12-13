@@ -3,7 +3,8 @@
 import { motion } from "framer-motion";
 import { Check, ChevronDown, Home, Share2 } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
-import type { Prompt } from "@/data/schema";
+import type { Question } from "@/data/schema";
+import { useReveals } from "@/lib/game/remote";
 import { feetFor, prettyName, tierInfo, TOWER_FT, type RoundResult } from "@/lib/game/resolver";
 import { fetchDayScores, type SavedRun } from "@/lib/leaderboard/client";
 import { boardFor, standingIn } from "@/lib/leaderboard/distribution";
@@ -20,7 +21,7 @@ interface Props {
   /** The player's first scored climb of the day (vs a replay). */
   ranked: boolean;
   results: RoundResult[];
-  prompts: Prompt[];
+  prompts: Question[];
   /** "pending" while saving; null when it couldn't be saved (offline, no database). */
   saved: SavedRun | null | "pending";
   /** Whether to include the game link when sharing results. */
@@ -35,6 +36,8 @@ const gemTier = tierInfo(GEM_PTS);
 /** End-of-game card: where you stand, your score, and each answer. Share makes a link to a score card. */
 export default function ResultsCard({ date, dayNumber, dateLabel, ranked, results, prompts, saved, shareLink = true, onHome }: Props) {
   const score = results.reduce((sum, r) => sum + r.total, 0);
+  // The 1 in a Berkrillion answers come from the server once the game is over (the browser never has the lists).
+  const reveals = useReveals(date, results.map((r) => r.promptId));
   const feet = feetFor(score);
   const run = saved === "pending" ? null : saved;
   const shareRef = useRef<HTMLButtonElement>(null);
@@ -113,7 +116,7 @@ export default function ResultsCard({ date, dayNumber, dateLabel, ranked, result
             const t = tierInfo(r.tier);
             const prompt = prompts.find((p) => p.id === r.promptId);
             // The rarest answers on the list for this prompt, shown when the row is opened.
-            const gems = prompt?.entities.filter((e) => e.pts === GEM_PTS) ?? [];
+            const gems = reveals[r.promptId]?.gems ?? [];
             const isOpen = open.has(r.promptId);
             const panelId = `gems-${r.promptId}`;
             const row = (

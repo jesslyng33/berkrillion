@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { ALL_PROMPTS } from "@/data/bank";
-import { isLivePrompt, liveCheck, liveKey, livePts } from "./live";
+import { liveKey, livePts } from "./live";
+import { isLivePrompt, liveCheck } from "./liveServer";
 import { expandWhere, labelFits, wikidataQuery } from "./wikidataQuery";
 
 /** Categories of real places, people and things: each of their prompts must decide on a live check (or "live": false). */

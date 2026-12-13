@@ -4,9 +4,9 @@ import { AnimatePresence, motion, useAnimate, useReducedMotion } from "framer-mo
 import { CornerDownLeft, X } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { createPortal, flushSync } from "react-dom";
-import type { Entity, Prompt } from "@/data/schema";
-import { ghostTurn, type GhostMatch } from "@/lib/game/ranked";
-import { judgeGuess } from "@/lib/game/judge";
+import type { Entity, Question } from "@/data/schema";
+import type { GhostMatch } from "@/lib/game/ranked";
+import { fetchReveal, judgeRemote } from "@/lib/game/remote";
 import { liveCheckOf, livePts } from "@/lib/game/live";
 import { feetFor, missTauntFor, prettyName, ROUND_SECONDS, tierInfo, type RoundResult } from "@/lib/game/resolver";
 import { towerFeetFor } from "@/components/scene/CampanileScene";
@@ -40,18 +40,20 @@ type Phase = "ready" | "active" | "reveal";
 /** The last wrong guess this round, and the answer it was probably aiming at. */
 interface Miss {
   typed: string;
-  suggestion: Entity | null;
+  suggestion: { name: string } | null;
 }
 
 const REVEAL_MS = 2200;
 
 /** What /api/check says about a guess the list doesn't have (see src/app/api/check/route.ts). */
-type LiveVerdict = { verdict: "bank"; entityName: string } | { verdict: "live"; name?: string } | { verdict: "no" } | { available: false };
+type LiveVerdict = { verdict: "bank"; entityName: string; pts: Entity["pts"]; note: string } | { verdict: "live"; name?: string } | { verdict: "no" } | { available: false };
 
 interface Props {
   title: string;
   subtitle: string;
-  prompts: Prompt[];
+  /** The puzzle's date (YYYY-MM-DD): the server checks each guess against that day's answer lists. */
+  date: string;
+  prompts: Question[];
   ghost?: GhostMatch;
   onScore: (score: number) => void;
   onFinish: (results: RoundResult[]) => void;
@@ -69,7 +71,7 @@ function floatTo(node: React.ReactNode) {
   return typeof document === "undefined" ? node : createPortal(node, document.body);
 }
 
-export default function GameArena({ title, subtitle, prompts, ghost, onScore, onFinish, onQuit, variant = "full", onProgress, onImpact }: Props) {
+export default function GameArena({ title, subtitle, date, prompts, ghost, onScore, onFinish, onQuit, variant = "full", onProgress, onImpact }: Props) {
   const [idx, setIdx] = useState(0);
   const [phase, setPhase] = useState<Phase>("ready");
   const [value, setValue] = useState("");
@@ -78,7 +80,8 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
   const [paused, setPaused] = useState(false);
   const [miss, setMiss] = useState<Miss | null>(null);
   const [shakeKey, setShakeKey] = useState(0);
-  /** The guess being checked live (Google Places or Wikidata) right now; the clock is paused meanwhile. */
+  /** The guess being checked (by the server, or live by Google Places or Wikidata) when that's slow enough to say so.
+   *  The clock is paused for every check (checkingAtRef), whether or not this shows. */
   const [checking, setChecking] = useState<string | null>(null);
   const checkingAtRef = useRef<number | null>(null);
   const roundRef = useRef(0);
@@ -141,11 +144,10 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
 
   /** Ends the round: with the matched answer, or with nothing when the clock ran out. */
   const finishRound = useCallback(
-    (answer: string, entity: Entity | null, timedOut: boolean) => {
+    (answer: string, entity: Entity | null, timedOut: boolean, viaArbiter = false) => {
       if (phaseRef.current !== "active") return;
       const elapsed = Math.min(ROUND_SECONDS, (performance.now() - startRef.current) / 1000);
       const tier = entity?.pts ?? 0;
-      const viaArbiter = Boolean(entity && !prompt.entities.includes(entity));
       const result: RoundResult = {
         promptId: prompt.id,
         answer,
@@ -156,8 +158,10 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
         elapsed: Math.round(elapsed * 10) / 10,
         timedOut,
         viaArbiter,
-        ghost: ghost ? ghostTurn(ghost, prompt) : undefined,
+        // A rival's answer would need the answer list, which only the server has now; no mode starts a rival yet.
+        ghost: undefined,
       };
+      void fetchReveal(date, prompt.id); // so the round's reveal is ready by the time its card shows
       tierChime(tier);
       onImpact?.(tier);
       revealAtRef.current = performance.now();
@@ -171,14 +175,14 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
       phaseRef.current = "reveal";
       setPhase("reveal");
     },
-    [prompt, ghost, onScore, onImpact, variant],
+    [prompt, date, onScore, onImpact, variant],
   );
 
   /**
    * Exact answers send instantly. A near-miss never sends on its own: it asks "Did you mean X?" and
    * keeps the guess in the box. A plain miss clears the box so the player can try again.
    */
-  const showMiss = useCallback((typed: string, suggestion: Entity | null) => {
+  const showMiss = useCallback((typed: string, suggestion: { name: string } | null) => {
     buzz();
     setMiss({ typed, suggestion });
     if (!suggestion) setValue("");
@@ -188,13 +192,10 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
 
   /**
    * A miss on a place or people prompt gets one more chance: the server asks Google Places or Wikidata whether it's
-   * real and the right kind of answer. The clock pauses while it checks. Any failure is just a normal miss.
+   * real and the right kind of answer. Any failure is just a normal miss.
    */
   const checkLive = useCallback(
-    async (typed: string) => {
-      const round = roundRef.current;
-      checkingAtRef.current = performance.now();
-      setChecking(typed);
+    async (typed: string): Promise<{ entity: Entity; live: boolean } | null> => {
       let res: LiveVerdict | null = null;
       try {
         const r = await fetch("/api/check", {
@@ -207,40 +208,49 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
       } catch {
         res = null;
       }
+      if (res && "verdict" in res && res.verdict === "bank") {
+        return { entity: { name: res.entityName, pts: res.pts, note: res.note, aliases: [] }, live: false };
+      }
+      const check = liveCheckOf(prompt);
+      if (res && "verdict" in res && res.verdict === "live" && check) {
+        return { entity: { name: res.name?.trim() || prettyName(typed), pts: livePts(check), note: "", aliases: [] }, live: true };
+      }
+      return null;
+    },
+    [prompt],
+  );
+
+  /**
+   * Sends a guess to the server, which has the answer lists. The clock pauses while it checks, so a slow connection
+   * never costs time; "Checking answer…" only shows when it takes a moment.
+   */
+  const guess = useCallback(
+    async (raw: string) => {
+      if (phaseRef.current !== "active" || checkingAtRef.current !== null) return;
+      const typed = raw.trim();
+      if (!typed) return;
+      const round = roundRef.current;
+      checkingAtRef.current = performance.now();
+      const slow = setTimeout(() => setChecking(typed), 350);
+
+      const verdict = await judgeRemote(date, prompt.id, typed);
+      let found: { entity: Entity; live: boolean } | null = null;
+      if (verdict.kind === "miss" && liveCheckOf(prompt) && roundRef.current === round && phaseRef.current === "active") {
+        setChecking(typed);
+        found = await checkLive(typed);
+      }
+
+      clearTimeout(slow);
       if (checkingAtRef.current === null || roundRef.current !== round || phaseRef.current !== "active") return;
       startRef.current += performance.now() - checkingAtRef.current; // resume the clock where it stopped
       checkingAtRef.current = null;
       setChecking(null);
-      if (res && "verdict" in res && res.verdict === "bank") {
-        const entity = prompt.entities.find((e) => e.name === res.entityName);
-        if (entity) return finishRound(typed, entity, false);
-      }
-      const check = liveCheckOf(prompt);
-      if (res && "verdict" in res && res.verdict === "live" && check) {
-        return finishRound(typed, { name: res.name?.trim() || prettyName(typed), pts: livePts(check), note: "", aliases: [] }, false);
-      }
-      showMiss(typed, null);
-    },
-    [prompt, finishRound, showMiss],
-  );
 
-  const guess = useCallback(
-    (raw: string) => {
-      if (phaseRef.current !== "active" || checkingAtRef.current !== null) return;
-      const typed = raw.trim();
-      if (!typed) return;
-      const verdict = judgeGuess(prompt, typed);
-      if (verdict.kind === "match") {
-        finishRound(typed, verdict.entity, false);
-        return;
-      }
-      if (verdict.kind === "miss" && liveCheckOf(prompt)) {
-        void checkLive(typed);
-        return;
-      }
-      showMiss(typed, verdict.kind === "suggest" && suggestCorrections ? verdict.entity : null);
+      if (verdict.kind === "match") return finishRound(typed, { ...verdict.entity, aliases: [] }, false);
+      if (found) return finishRound(typed, found.entity, false, found.live);
+      showMiss(typed, verdict.kind === "suggest" && suggestCorrections ? { name: verdict.name } : null);
     },
-    [prompt, finishRound, checkLive, showMiss, suggestCorrections],
+    [date, prompt, finishRound, checkLive, showMiss, suggestCorrections],
   );
 
   /** Enter (or tapping the chip) puts the suggested answer in the box; a second Enter sends it. */
@@ -660,6 +670,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
 
           {phase === "reveal" && current && (
             <RevealOverlay
+              date={date}
               prompt={prompt}
               result={current}
               ghostHandle={ghost?.persona.handle}

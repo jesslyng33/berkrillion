@@ -8,8 +8,9 @@
  * The list always comes first: only a guess with no exact or close match on the list is checked. A confirmed answer
  * scores the setting's `pts` (default LIVE_PTS). The request is made by the server (src/app/api/check/route.ts) and
  * saved in answer_checks, so the leaderboard can count it.
+ *
+ * The game screen uses this file, so it must not import the answer bank (looking a prompt up by id is in liveServer.ts).
  */
-import { PROMPTS_BY_ID } from "@/data/bank";
 import type { LiveCheck, Prompt, Tier } from "@/data/schema";
 import { normalizeTokens } from "./resolver";
 
@@ -23,8 +24,6 @@ export function liveCheckOf(prompt: Pick<Prompt, "live"> | undefined): LiveCheck
   return prompt?.live || null;
 }
 
-export const liveCheck = (promptId: string): LiveCheck | null => liveCheckOf(PROMPTS_BY_ID.get(promptId));
-export const isLivePrompt = (promptId: string): boolean => liveCheck(promptId) !== null;
 export const livePts = (check: LiveCheck): Tier => check.pts ?? LIVE_PTS;
 
 /** The key a guess is saved under: its normalized words ("The Cheese Board!" → "cheese board"). */

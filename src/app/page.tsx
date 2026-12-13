@@ -9,16 +9,14 @@ import CampanileScene, { TOWER_FT, towerFeetFor } from "@/components/scene/Campa
 import ImpactLayer, { type ImpactEvent } from "@/components/scene/ImpactLayer";
 import HomeScreen from "@/components/home/HomeScreen";
 import ClimbHud from "@/components/game/ClimbHud";
-import BearTrapMode from "@/components/modes/BearTrapMode";
 import GameArena from "@/components/game/GameArena";
 import { primeKeyboard } from "@/lib/mobileKeyboard";
 import { useCssHeight } from "@/lib/viewportLayout";
 import ResultsCard from "@/components/game/ResultsCard";
 import SettingsModal from "@/components/SettingsModal";
-import { BERKELEY_PROMPTS } from "@/data/bank";
-import type { Prompt } from "@/data/schema";
+import type { Question } from "@/data/schema";
 import { addDays, dayNumber, LAUNCH_DATE, pacificDateKey, pacificTimeOfDay, prettyDate } from "@/lib/daily/calendar";
-import { promptsForDate } from "@/lib/daily/schedule";
+import { fetchPrompts } from "@/lib/game/remote";
 import type { GhostMatch } from "@/lib/game/ranked";
 import { submitRun, type SavedRun } from "@/lib/leaderboard/client";
 import { feetFor, type RoundResult } from "@/lib/game/resolver";
@@ -32,11 +30,11 @@ interface RunConfig {
   title: string;
   subtitle: string;
   shareTitle: string;
-  prompts: Prompt[];
+  prompts: Question[];
   ghost?: GhostMatch;
 }
 
-type View = "home" | "run" | "receipt" | "beartrap";
+type View = "home" | "run" | "receipt";
 
 export default function Page() {
   const [mounted, setMounted] = useState(false);
@@ -89,20 +87,38 @@ export default function Page() {
     setView("run");
   }, []);
 
+  /* The prompts come from the server (without their answers, which never reach the browser). Today's are fetched
+     as soon as the home screen knows the date, so Start usually launches straight away. */
+  const ready = useRef(new Map<string, Question[]>());
+  useEffect(() => {
+    if (!todayKey) return;
+    void fetchPrompts(todayKey).then((ps) => ready.current.set(todayKey, ps), () => {});
+  }, [todayKey]);
+
   const startDate = useCallback(
     (dateKey: string) => {
       if (dateKey < LAUNCH_DATE) return;
       const n = dayNumber(dateKey);
       const isToday = dateKey === todayKey;
       const ranked = isToday && !history[dateKey];
-      launch({
-        mode: isToday ? "daily" : "archive",
-        dateKey,
-        title: `${isToday ? "Daily Climb" : "Archive"} #${n}`,
-        subtitle: `${prettyDate(dateKey)} · ${ranked ? "Ranked" : "Unranked replay"}`,
-        shareTitle: `BERKRILLION #${n}`,
-        prompts: promptsForDate(dateKey),
-      });
+      const go = (prompts: Question[]) =>
+        launch({
+          mode: isToday ? "daily" : "archive",
+          dateKey,
+          title: `${isToday ? "Daily Climb" : "Archive"} #${n}`,
+          subtitle: `${prettyDate(dateKey)} · ${ranked ? "Ranked" : "Unranked replay"}`,
+          shareTitle: `BERKRILLION #${n}`,
+          prompts,
+        });
+      const cached = ready.current.get(dateKey);
+      if (cached) return go(cached);
+      fetchPrompts(dateKey).then(
+        (ps) => {
+          ready.current.set(dateKey, ps);
+          go(ps);
+        },
+        () => console.warn(`[berkrillion] couldn't load the prompts for ${dateKey}`),
+      );
     },
     [todayKey, history, launch],
   );
@@ -263,6 +279,7 @@ export default function Page() {
                   key={runId}
                   title={run.title}
                   subtitle={run.subtitle}
+                  date={run.dateKey}
                   prompts={run.prompts}
                   ghost={run.ghost}
                   onScore={setLiveScore}
@@ -290,7 +307,6 @@ export default function Page() {
             />
           )}
 
-          {view === "beartrap" && <BearTrapMode prompts={BERKELEY_PROMPTS} onExit={goHome} />}
 
         </main>
       </motion.div>
