@@ -29,7 +29,7 @@ export interface Entity {
 }
 
 /** Where a Google Places live check searches (rectangles in src/lib/game/places.ts). */
-export const LIVE_AREAS = ["berkeley", "oakland", "sf", "bay_area"] as const;
+export const LIVE_AREAS = ["berkeley", "downtown_berkeley", "oakland", "sf", "bay_area"] as const;
 export type LiveArea = (typeof LIVE_AREAS)[number];
 
 /**
