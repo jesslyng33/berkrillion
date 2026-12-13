@@ -1,5 +1,6 @@
 import type { Entity, Prompt } from "@/data/schema";
 import { hashString, mulberry32, shuffle } from "@/lib/random";
+import { canonicalCourseSubjects } from "./courseSubjects";
 
 /* ---------- Tiers ---------- */
 
@@ -207,15 +208,17 @@ function variants(tokens: string[]): string[] {
 /** Every key the matcher already accepts for a phrase (name or alias), with no help from aliases. */
 export function phraseKeys(phrase: string): string[] {
   const tokens = normalizeTokens(phrase);
-  return tokens.length ? variants(tokens) : [];
+  return tokens.length ? [...new Set([...variants(tokens), ...variants(canonicalCourseSubjects(tokens))])] : [];
 }
 
+/** Keys to try for a guess, most literal first; course-subject forms last so they never shadow a direct hit. */
 function inputKeys(raw: string): string[] {
   const tokens = normalizeTokens(raw);
   if (!tokens.length) return [];
   const out = new Set(variants(tokens));
   const expanded = tokens.flatMap((t) => (ACRONYMS[t] ? ACRONYMS[t].split(" ") : [t]));
   if (expanded.length !== tokens.length) variants(expanded).forEach((k) => out.add(k));
+  variants(canonicalCourseSubjects(tokens)).forEach((k) => out.add(k));
   return [...out];
 }
 
@@ -291,6 +294,7 @@ function indexFor(prompt: Prompt): PromptIndex {
   const exact = new Map<string, Entity>();
   const words = new Map<string, string[]>();
   const secondary: [string, Entity, string[]][] = [];
+  const courseForms: [string, Entity, string[]][] = [];
   for (const ent of prompt.entities) {
     for (const phrase of [ent.name, ...ent.aliases]) {
       const tokens = normalizeTokens(phrase);
@@ -301,10 +305,13 @@ function indexFor(prompt: Prompt): PromptIndex {
         words.set(full, meaningfulWords(tokens));
       }
       for (const v of variants(tokens)) if (v !== full) secondary.push([v, ent, meaningfulWords(tokens)]);
+      // Course subjects by their catalog code ("computer science 61a" → compsci 61a): extra keys, never overriding.
+      const course = canonicalCourseSubjects(tokens);
+      if (keyOf(course) !== full) for (const v of variants(course)) courseForms.push([v, ent, meaningfulWords(course)]);
     }
   }
-  // Shortened forms never override somebody's full name or alias.
-  for (const [k, ent, w] of secondary) {
+  // Shortened forms never override somebody's full name or alias; course-subject forms fill in last.
+  for (const [k, ent, w] of [...secondary, ...courseForms]) {
     if (exact.has(k)) continue;
     exact.set(k, ent);
     words.set(k, w);

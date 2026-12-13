@@ -13,6 +13,9 @@ import { levenshtein, normalizeTokens } from "./resolver";
 /** Google search rectangles for each live-check area. Berkeley matches the Overture pipeline source's box. */
 export const AREAS: Readonly<Record<LiveArea, { low: { latitude: number; longitude: number }; high: { latitude: number; longitude: number } }>> = {
   berkeley: { low: { latitude: 37.84, longitude: -122.33 }, high: { latitude: 37.91, longitude: -122.23 } },
+  // Downtown Berkeley, generously: a few blocks past its edges (Blake St to Virginia St, Grant St to Telegraph Ave),
+  // so a real downtown spot is never turned away for sitting on the line.
+  downtown_berkeley: { low: { latitude: 37.862, longitude: -122.277 }, high: { latitude: 37.8775, longitude: -122.2585 } },
   oakland: { low: { latitude: 37.7, longitude: -122.34 }, high: { latitude: 37.89, longitude: -122.11 } },
   sf: { low: { latitude: 37.7, longitude: -122.52 }, high: { latitude: 37.84, longitude: -122.35 } },
   // The nine Bay Area counties, roughly: Gilroy to Cloverdale, the coast to Fairfield.
