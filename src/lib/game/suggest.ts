@@ -37,6 +37,8 @@ interface Doc {
 
 interface Index {
   docs: Doc[];
+  /** Gram → positions in `docs` of the phrases that contain it, so a guess only visits phrases it shares a gram with. */
+  postings: Map<string, number[]>;
   idf: (gram: string) => number;
   /** How many different answers (not phrases) contain the gram. */
   answersWith: (gram: string) => number;
@@ -97,7 +99,11 @@ function indexFor(prompt: Prompt): Index {
   };
   const avgLen = docs.reduce((acc, d) => acc + d.len, 0) / Math.max(1, docs.length);
   const distinctiveMax = Math.max(1, Math.floor(n * 0.01));
-  const index = { docs, idf, answersWith, distinctiveMax, avgLen };
+  const postings = new Map<string, number[]>();
+  docs.forEach((d, i) => {
+    for (const g of d.tf.keys()) (postings.get(g) ?? postings.set(g, []).get(g)!).push(i);
+  });
+  const index = { docs, postings, idf, answersWith, distinctiveMax, avgLen };
   cache.set(prompt, index);
   return index;
 }
@@ -146,12 +152,34 @@ function sameWord(q: string, d: string): boolean {
  * Every word of the answer must be accounted for by something typed ("tony gonzalez" is not
  * "joseph gonzalez"). Long answers (4+ words) may have one word left out ("hearst mining bldg").
  */
-function covers(typed: string[], doc: Doc): boolean {
+function covers(typed: WordMatcher, doc: Doc): boolean {
   // A one-word answer ("big", "sliver") only counts when that word is all that was typed.
-  if (doc.tokens.length === 1 && !typed.every((q) => sameWord(q, doc.tokens[0]))) return false;
+  if (doc.tokens.length === 1 && !typed.isAll(doc.tokens[0])) return false;
   const words = doc.tokens.filter((d) => !FILLER.has(d));
-  const missing = words.filter((d) => !typed.some((q) => sameWord(q, d))).length;
+  const missing = words.filter((d) => !typed.has(d)).length;
   return missing <= (words.length >= 4 ? 1 : 0);
+}
+
+/** Whether an answer word was typed, by any typed word (`has`) or by every one of them (`isAll`). */
+interface WordMatcher {
+  has: (answerWord: string) => boolean;
+  isAll: (answerWord: string) => boolean;
+}
+
+/**
+ * Remembers each answer word's verdict for one guess. Big lists repeat the same words thousands of times
+ * ("introduction", "engineering" across 11,000 classes), and the typo comparison is the slow part.
+ */
+function wordMatcher(typed: string[]): WordMatcher {
+  const memo = (test: (d: string) => boolean) => {
+    const seen = new Map<string, boolean>();
+    return (d: string) => {
+      let v = seen.get(d);
+      if (v === undefined) seen.set(d, (v = test(d)));
+      return v;
+    };
+  };
+  return { has: memo((d) => typed.some((q) => sameWord(q, d))), isAll: memo((d) => typed.every((q) => sameWord(q, d))) };
 }
 
 /** Best-guess answer for a miss, or null when nothing is clearly meant. */
@@ -164,9 +192,15 @@ export function suggest(prompt: Prompt, raw: string): Suggestion | null {
   const query = countGrams(gramsOf(tokens));
   const numbers = numbersOf(tokens);
 
+  // Only a phrase sharing a gram with the guess can rank above 0. Visit just those, in list order (ties keep it).
+  const shared = new Set<number>();
+  for (const g of query.keys()) for (const i of index.postings.get(g) ?? []) shared.add(i);
+  const typed = wordMatcher(tokens);
+
   const bestByEntity = new Map<Entity, { rank: number; conf: number }>();
-  for (const doc of index.docs) {
-    if (doc.numbers !== numbers || !covers(tokens, doc)) continue;
+  for (const i of [...shared].sort((a, b) => a - b)) {
+    const doc = index.docs[i];
+    if (doc.numbers !== numbers || !covers(typed, doc)) continue;
     const rank = bm25(index, query, doc);
     if (rank <= 0) continue;
     const conf = confidence(index, query, doc);

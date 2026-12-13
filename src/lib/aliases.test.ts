@@ -107,5 +107,5 @@ describe("answer data", () => {
       }
     }
     expect(missing.slice(0, 10)).toEqual([]);
-  });
+  }, 30_000); // under 1s alone; scans every answer file, so it can pass 5s when all test files run at once on a busy machine
 });
