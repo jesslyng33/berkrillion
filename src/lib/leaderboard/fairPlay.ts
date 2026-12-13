@@ -1,7 +1,7 @@
 /**
  * Leaderboard fair play. A climb with 3+ "One in a Krillion" (100-point) answers is almost surely a cheat:
  * it still counts as a play (climber count, score chart, admin), but its name stays off the public board and
- * it doesn't push anyone else's rank down.
+ * it doesn't push anyone else's rank down. supabase/migrations/005_krillions.sql mirrors this rule in SQL.
  */
 
 export const KRILLION_PTS = 100;

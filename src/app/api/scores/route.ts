@@ -4,7 +4,7 @@ import { pacificDateKey, ROUNDS_PER_DAY } from "@/lib/daily/calendar";
 import { acceptedDate, cleanName, scoreRounds } from "@/lib/leaderboard/scoring";
 import { supabaseServer } from "@/lib/leaderboard/server";
 import { liveApprovals } from "@/lib/live/approvals";
-import { isHiddenFromBoard } from "@/lib/leaderboard/fairPlay";
+import { isHiddenFromBoard, MAX_KRILLIONS_SHOWN } from "@/lib/leaderboard/fairPlay";
 
 /**
  * Daily leaderboard.
@@ -92,7 +92,12 @@ export async function GET(req: Request) {
   const date = asked && DATE_RE.test(asked) ? asked : pacificDateKey();
   const playerId = z.uuid().safeParse(params.get("player")).data ?? null;
 
-  const board = await readBoardByScan(db, date, playerId);
+  let board = await readBoardByColumn(db, date, playerId);
+  if ("missingColumn" in board) {
+    // supabase/migrations/005_krillions.sql hasn't run yet: filter the day's top climbs here instead.
+    console.warn("[berkrillion] daily_scores.krillions is missing; run supabase/migrations/005_krillions.sql");
+    board = await readBoardByScan(db, date, playerId);
+  }
   if ("error" in board) {
     console.warn(`[berkrillion] leaderboard read failed: ${board.error}`);
     return NextResponse.json({ available: true, error: "Could not load leaderboard." }, { status: 502 });
@@ -107,7 +112,9 @@ export async function GET(req: Request) {
 
 type Db = NonNullable<ReturnType<typeof supabaseServer>>;
 type Me = { rank: number; name: string; score: number; feet: number } | null;
-type BoardResult = { total: number; top: ReturnType<typeof ranked>; me: Me } | { error: string };
+type BoardResult = { total: number; top: ReturnType<typeof ranked>; me: Me } | { error: string } | { missingColumn: true };
+
+const UNDEFINED_COLUMN = "42703";
 
 /** How many of the day's best climbs are read and filtered. Cheats score high, so they all land in here. */
 const SCAN_ROWS = 300;
@@ -122,7 +129,36 @@ async function myClimb(db: Db, date: string, playerId: string | null) {
   return data as { name: string; score: number; feet: number } | null;
 }
 
-/** Read the day's best climbs with their answers and drop the hidden ones. */
+/** The fast path, once daily_scores.krillions exists (supabase/migrations/005_krillions.sql). */
+async function readBoardByColumn(db: Db, date: string, playerId: string | null): Promise<BoardResult> {
+  const [topRes, totalRes, mine] = await Promise.all([
+    db
+      .from("daily_scores")
+      .select("name, score, feet, created_at")
+      .eq("date", date)
+      .lte("krillions", MAX_KRILLIONS_SHOWN)
+      .order("score", { ascending: false })
+      .order("created_at", { ascending: true })
+      .limit(TOP_N),
+    dayTotal(db, date),
+    myClimb(db, date, playerId),
+  ]);
+  const failed = topRes.error ?? totalRes.error;
+  if (failed) return failed.code === UNDEFINED_COLUMN ? { missingColumn: true } : { error: failed.message };
+  let me: Me = null;
+  if (mine) {
+    const { count: ahead } = await db
+      .from("daily_scores")
+      .select("id", { count: "exact", head: true })
+      .eq("date", date)
+      .lte("krillions", MAX_KRILLIONS_SHOWN)
+      .gt("score", mine.score);
+    me = { rank: (ahead ?? 0) + 1, ...mine };
+  }
+  return { total: totalRes.count ?? 0, top: ranked(topRes.data ?? []), me };
+}
+
+/** Until the migration runs: read the day's best climbs with their answers and drop the hidden ones here. */
 async function readBoardByScan(db: Db, date: string, playerId: string | null): Promise<BoardResult> {
   const [scanRes, totalRes, mine] = await Promise.all([
     db
