@@ -1844,7 +1844,10 @@
     {"name":"Product Space","tier":"Deep Cut","note":"product","source":"https://callink.berkeley.edu/organization/productspace","signals":{"mentions":0},"aliases":["product space berkeley"]},
     {"name":"Product Management Club of Berkeley Haas","tier":"Deep Cut","note":"product","source":"https://callink.berkeley.edu/organization/productmanagementclubofberkeleyhaas","signals":{"mentions":0},"aliases":["pmcbh","haas pm club","pm club","product management club"]},
     {"name":"Berkeley StEP (Student Entrepreneurship Program)","tier":"Rare","note":"startup incubator","source":"https://step.berkeley.edu","signals":{"mentions":0},"aliases":["berkeley step","step","student entrepreneurship program"]},
-    {"name":"Catalyst@Berkeley","tier":"Deep Cut","note":"startup incubator (health tech)","source":"https://startup.studentorg.berkeley.edu","signals":{"mentions":0},"aliases":["catalyst","catalyst at berkeley"]}
+    {"name":"Catalyst@Berkeley","tier":"Deep Cut","note":"startup incubator (health tech)","source":"https://startup.studentorg.berkeley.edu","signals":{"mentions":0},"aliases":["catalyst","catalyst at berkeley"]},
+    {"name":"Arrow Capital","tier":"Deep Cut","note":"Student-run venture fund for UC-affiliated startups, launched 2018","source":"https://news.berkeley.edu/2018/11/07/students-launch-venture-capital-fund-for-campus-related-startups","aliases":["arrow","arrow capital berkeley","arrow vc"]},
+    {"name":"Codeology","tier":"Schooler","note":"Student software club that runs semester-long project teams","source":"https://codeology.studentorg.berkeley.edu/","aliases":["codeology berkeley","codeology club"]},
+    {"name":"Haas FinTech Club","tier":"Rare","note":"Berkeley Haas MBA fintech club, founded 2016","source":"https://newsroom.haas.berkeley.edu/?p=29262","aliases":["fintech at berkeley","fintech club","fintech","berkeley fintech","berkeley haas fintech club","haas fintech","hfc"]}
   ],
   "clubs-berkeley-tech-club": [
     {"name":"Blueprint","tier":"Plankton","note":"pro-bono apps for nonprofits","source":"https://eecs.berkeley.edu/people/students-2/organizations/","website":"https://calblueprint.org/","signals":{"mentions":0},"aliases":["cal blueprint","bp","blueprint technology for nonprofits","Blueprint, Technology for Nonprofits","BTN"]},

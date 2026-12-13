@@ -1171,7 +1171,9 @@
     {"name":"Spats","tier":"Deep Cut","note":"1974 Shattuck Ave","source":"https://www.visitberkeley.com/directory/spats","signals":{"mentions":0}},
     {"name":"Berkeley Bagels","tier":"Rare","note":"1941 University Ave","source":"https://www.berkeleyside.org/2026/08/25/aks-anh-hong-berkeley-bagels-happy-express-philz","signals":{"mentions":0}},
     {"name":"Lox Stock & Bagel","tier":"Deep Cut","note":"2043 Allston Way","source":"https://www.openstreetmap.org/search?query=Lox%20Stock%20%26%20Bagel%20Berkeley","signals":{"mentions":0},"aliases":["lox stock"]},
-    {"name":"Cafe Rio","tier":"Deep Cut","note":"2066 University Ave","source":"https://www.openstreetmap.org/search?query=Cafe%20Rio%202066%20University%20Avenue%20Berkeley","signals":{"mentions":0}}
+    {"name":"Cafe Rio","tier":"Deep Cut","note":"2066 University Ave","source":"https://www.openstreetmap.org/search?query=Cafe%20Rio%202066%20University%20Avenue%20Berkeley","signals":{"mentions":0}},
+    {"name":"Bobby G's Pizzeria","tier":"Schooler","note":"2072 University Ave","source":"https://www.visitberkeley.com/directory/bobby-gs-pizzeria","aliases":["bobby gs","bobby g's","bobby g"]},
+    {"name":"Tasty Pot","tier":"Schooler","note":"Taiwanese hot pot, 2115 Kittredge St","source":"https://www.visitberkeley.com/directory/tasty-pot","aliases":["tasty pot berkeley"]}
   ],
   "food-berkeley-boba-or-coffee-spot": [
     {"name":"TP Tea","tier":"Plankton","note":"Telegraph; Daily Cal budget pick (Apr 2026); unconfirmed: not in OSM — possibly closed","source":"https://www.dailycal.org/lifestyle/local_guides/berkeley-s-best-boba-on-a-budget/article_28133e4e-dc2f-4f9e-9706-18a504e102e3.html","signals":{"mentions":6,"osm":0,"pageviews":0},"aliases":["tptea","tp tea berkeley","tea pot tea"]},
