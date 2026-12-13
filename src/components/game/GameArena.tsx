@@ -11,8 +11,9 @@ import { liveCheckOf, livePts } from "@/lib/game/live";
 import { feetFor, prettyName, ROUND_SECONDS, tierInfo, type RoundResult } from "@/lib/game/resolver";
 import { towerFeetFor } from "@/components/scene/CampanileScene";
 import { isTouchDevice } from "@/lib/mobileKeyboard";
-import { heartbeat, keyClick, tick, tierChime } from "@/lib/sound";
+import { buzz, heartbeat, keyClick, startAmbience, stopAmbience, tick, tierChime } from "@/lib/sound";
 import { impactFor, scaledImpact } from "@/lib/game/impact";
+import { useGameStore } from "@/store/useGameStore";
 import RevealOverlay from "./RevealOverlay";
 import { fmt } from "@/components/ui";
 
@@ -80,6 +81,8 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
   const [checking, setChecking] = useState<string | null>(null);
   const checkingAtRef = useRef<number | null>(null);
   const roundRef = useRef(0);
+  const [flashKey, setFlashKey] = useState(0);
+  const suggestCorrections = useGameStore((s) => s.suggestCorrections);
 
   const inputRef = useRef<HTMLInputElement>(null);
   const startRef = useRef(0);
@@ -114,6 +117,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
       setChecking(null);
       setRemaining(ROUND_SECONDS);
       setPaused(false);
+      setFlashKey(0);
       setPhase("active");
     };
     if (sync) flushSync(reset);
@@ -173,6 +177,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
    * keeps the guess in the box. A plain miss clears the box so the player can try again.
    */
   const showMiss = useCallback((typed: string, suggestion: Entity | null) => {
+    buzz();
     setMiss({ typed, suggestion });
     if (!suggestion) setValue("");
     setShakeKey((k) => k + 1);
@@ -231,9 +236,9 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
         void checkLive(typed);
         return;
       }
-      showMiss(typed, verdict.kind === "suggest" ? verdict.entity : null);
+      showMiss(typed, verdict.kind === "suggest" && suggestCorrections ? verdict.entity : null);
     },
-    [prompt, finishRound, checkLive, showMiss],
+    [prompt, finishRound, checkLive, showMiss, suggestCorrections],
   );
 
   /** Enter (or tapping the chip) puts the suggested answer in the box; a second Enter sends it. */
@@ -270,6 +275,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
       if (left <= 5 && Math.ceil(left) < lastBeatRef.current && left > 0) {
         lastBeatRef.current = Math.ceil(left);
         heartbeat();
+        setFlashKey((k) => k + 1);
       }
       if (left <= 0) finishRound(miss?.typed ?? "", null, true);
     }, 50);
@@ -296,6 +302,12 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
 
   useEffect(() => {
     mountedAtRef.current = performance.now();
+  }, []);
+
+  /* Background Berkeley soundscape for the duration of this run. */
+  useEffect(() => {
+    startAmbience();
+    return () => stopAmbience();
   }, []);
 
   /* The docked climb has no Start card: the first prompt begins as soon as the run opens. */
@@ -342,6 +354,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
     const climbedThisRound = current ? towerFeetFor(feetFor(score)) - towerFeetFor(feetFor(score - current.total)) : 0;
     return (
       <section className="flex flex-col gap-2" aria-label={title}>
+        {urgent && flashKey > 0 && floatTo(<div key={flashKey} className="vignette-flash" aria-hidden />)}
         {/* Prompt card: floats in the upper middle of the screen, over the scene. Portaled to <body> so the
             scrolling dock can't clip it or re-anchor it (iOS WebKit didn't paint it from inside the dock). */}
         {phase !== "ready" &&
@@ -374,13 +387,13 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                     initial={{ opacity: 0, scale: 0.96 }}
                     animate={{ opacity: 1, scale: 1 }}
                     exit={{ opacity: 0 }}
-                    transition={{ type: "spring", stiffness: 300, damping: 24 }}
+                    transition={{ type: "spring", stiffness: 300, damping: 18 }}
                   >
                     <motion.p
                       className="max-w-full text-balance break-words font-mono text-[clamp(1.05rem,5.4vw,1.5rem)] font-extrabold uppercase leading-tight tracking-[0.12em] sm:text-3xl sm:tracking-[0.25em]"
                       initial={reduce ? false : { scale: 1.7, opacity: 0, rotate: -4 }}
                       animate={{ scale: 1, opacity: 1, rotate: 0 }}
-                      transition={{ type: "spring", stiffness: 520, damping: current.tier >= 85 ? 14 : 22 }}
+                      transition={{ type: "spring", stiffness: 520, damping: current.tier >= 85 ? 12 : 17 }}
                     >
                       <span aria-hidden>{t.emoji} </span>
                       {t.label}
@@ -489,6 +502,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
 
   return (
     <section className="flex flex-col gap-2 sm:gap-3" aria-label={title}>
+      {urgent && flashKey > 0 && floatTo(<div key={flashKey} className="vignette-flash" aria-hidden />)}
       <div className="flex items-center justify-between gap-2">
         <div className="min-w-0">
           <p className="truncate font-display text-base font-black leading-tight sm:text-lg">{title}</p>
@@ -574,11 +588,11 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
               initial={{ rotateX: -70, opacity: 0 }}
               animate={{ rotateX: 0, opacity: 1 }}
               exit={{ opacity: 0 }}
-              transition={{ type: "spring", stiffness: 260, damping: 24 }}
+              transition={{ type: "spring", stiffness: 300, damping: 18 }}
               style={{ transformPerspective: 900 }}
             >
               <span className="pill bg-blue text-white">{CATEGORY_LABEL[prompt.category] ?? prompt.category}</span>
-              <h2 className="mt-1.5 font-display text-[1.2rem] font-black leading-[1.15] sm:mt-2 sm:text-3xl">{prompt.text}</h2>
+              <h2 className="mt-1.5 font-display text-xl font-black leading-[1.15] sm:mt-2 sm:text-3xl">{prompt.text}</h2>
             </motion.div>
           </AnimatePresence>
 

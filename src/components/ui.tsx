@@ -54,7 +54,7 @@ export function Modal({
             initial={{ y: 40, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             exit={{ y: 40, opacity: 0 }}
-            transition={{ type: "spring", stiffness: 380, damping: 30 }}
+            transition={{ type: "spring", stiffness: 380, damping: 22 }}
           >
             <div className={`flex items-center justify-between gap-3 border-b-2 border-ink ${compact ? "px-3 py-2" : "px-4 py-3"}`}>
               <h2 className={compact ? "font-mono text-xs font-bold uppercase tracking-widest" : "font-display text-xl font-black"}>{title}</h2>

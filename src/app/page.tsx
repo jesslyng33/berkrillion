@@ -1,6 +1,7 @@
 "use client";
 
-import { CalendarDays, Moon, Sun, Volume2, VolumeX } from "lucide-react";
+import { AnimatePresence, motion } from "framer-motion";
+import { CalendarDays, Menu, Moon, Sun, Volume2, VolumeX } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import ArchiveModal from "@/components/home/ArchiveModal";
 import CampanileScene, { TOWER_FT, towerFeetFor } from "@/components/scene/CampanileScene";
@@ -11,9 +12,10 @@ import BearTrapMode from "@/components/modes/BearTrapMode";
 import GameArena from "@/components/game/GameArena";
 import { primeKeyboard } from "@/lib/mobileKeyboard";
 import ResultsCard from "@/components/game/ResultsCard";
+import SettingsModal from "@/components/SettingsModal";
 import { BERKELEY_PROMPTS } from "@/data/bank";
 import type { Prompt } from "@/data/schema";
-import { addDays, dayNumber, LAUNCH_DATE, pacificDateKey, prettyDate } from "@/lib/daily/calendar";
+import { addDays, dayNumber, isPacificNight, LAUNCH_DATE, pacificDateKey, prettyDate } from "@/lib/daily/calendar";
 import { promptsForDate } from "@/lib/daily/schedule";
 import type { GhostMatch } from "@/lib/game/ranked";
 import { submitRun, type SavedRun } from "@/lib/leaderboard/client";
@@ -44,11 +46,12 @@ export default function Page() {
   const [progress, setProgress] = useState<{ round: number; tiers: number[] }>({ round: 0, tiers: [] });
   const [finished, setFinished] = useState<{ results: RoundResult[]; summary: RunSummary } | null>(null);
   const [archiveOpen, setArchiveOpen] = useState(false);
+  const [settingsOpen, setSettingsOpen] = useState(false);
   const [impact, setImpact] = useState<ImpactEvent | null>(null);
   /** The finished run as saved on the server (share id + percentile); "pending" while it saves. */
   const [saved, setSaved] = useState<SavedRun | null | "pending">(null);
 
-  const { muted, theme, history, playerName, toggleMute, toggleTheme, setTheme, setPlayerName, recordRun } = useGameStore();
+  const { muted, theme, colorblind, shareLink, history, playerName, toggleMute, toggleTheme, setTheme, setPlayerName, recordRun } = useGameStore();
 
   useEffect(() => {
     setMounted(true);
@@ -61,9 +64,12 @@ export default function Page() {
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
   }, [theme]);
+  useEffect(() => {
+    document.documentElement.dataset.colorblind = String(colorblind);
+  }, [colorblind]);
 
-  /* Every visit starts in day mode; the moon/sun button switches it for the rest of the visit. */
-  useEffect(() => setTheme("day"), [setTheme]);
+  /* Every visit starts matching real Pacific time of day; the moon/sun button overrides it for the rest of the visit. */
+  useEffect(() => setTheme(isPacificNight() ? "night" : "day"), [setTheme]);
   useEffect(() => setMuted(muted), [muted]);
 
   const todayRecord = todayKey ? history[todayKey] : undefined;
@@ -205,7 +211,9 @@ export default function Page() {
       <CampanileScene feet={view === "home" ? 0 : railFeet} night={theme === "night"} mode={view === "run" ? "run" : "home"} impact={view === "run" ? impact : null} />
       {view === "run" && <ImpactLayer impact={impact} />}
 
+      <AnimatePresence mode="wait">
       {view === "home" ? (
+        <motion.div key="home" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0, scale: 0.98 }} transition={{ duration: 0.25 }}>
         <HomeScreen
           dayNumber={dayNumber(todayKey)}
           dateLabel={prettyDate(todayKey)}
@@ -222,8 +230,9 @@ export default function Page() {
           onToggleTheme={toggleTheme}
           onToggleMute={toggleMute}
         />
+        </motion.div>
       ) : (
-      <div className="flex flex-1 gap-5">
+      <motion.div key="run" className="flex flex-1 gap-5" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.2 }}>
         <main className="flex min-w-0 flex-1 flex-col gap-3">
 
           {view === "run" && run && (
@@ -266,6 +275,7 @@ export default function Page() {
               results={finished.results}
               prompts={run.prompts}
               saved={saved}
+              shareLink={shareLink}
               onHome={goHome}
             />
           )}
@@ -273,13 +283,19 @@ export default function Page() {
           {view === "beartrap" && <BearTrapMode prompts={BERKELEY_PROMPTS} onExit={goHome} />}
 
         </main>
-      </div>
+      </motion.div>
       )}
+      </AnimatePresence>
 
       <ArchiveModal open={archiveOpen} onClose={() => setArchiveOpen(false)} todayKey={todayKey} onPlayDate={(d) => {
           primeKeyboard();
           startDate(d);
         }} />
+      <SettingsModal open={settingsOpen} onClose={() => setSettingsOpen(false)} />
+
+      <button className="btn btn-icon fixed bottom-4 right-4 z-40" onClick={() => setSettingsOpen(true)} aria-label="Settings">
+        <Menu size={18} />
+      </button>
     </div>
   );
 }

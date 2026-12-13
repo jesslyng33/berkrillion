@@ -27,6 +27,16 @@
   --moss: #4fa368;
 }
 
+[data-colorblind="true"] {
+  --tier-0: #d55e00;
+  --tier-10: #0072b2;
+  --tier-15: #e69f00;
+  --tier-30: #009e73;
+  --tier-60: #cc79a7;
+  --tier-85: #56b4e9;
+  --tier-100: #f0e442;
+}
+
 @theme inline {
   --color-canvas: var(--canvas);
   --color-surface: var(--surface);
@@ -225,6 +235,24 @@ body {
   .wind-streak,
   .pip-shimmer,
   .urgent-border { animation: none; }
+}
+
+/* Last five seconds: one soft diffused gold flash per second, synced to the heartbeat. */
+@keyframes vignette-flash {
+  0% { opacity: 0; }
+  18% { opacity: 1; }
+  100% { opacity: 0; }
+}
+.vignette-flash {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  pointer-events: none;
+  box-shadow: inset 0 0 130px 24px color-mix(in srgb, var(--gold) 55%, transparent);
+  animation: vignette-flash 0.7s ease-out forwards;
+}
+@media (prefers-reduced-motion: reduce) {
+  .vignette-flash { animation: none; opacity: 0; }
 }
 
 /* Touch screens have no Enter key to hint at. */
