@@ -8,7 +8,7 @@ import type { Entity, Prompt } from "@/data/schema";
 import { ghostTurn, type GhostMatch } from "@/lib/game/ranked";
 import { judgeGuess } from "@/lib/game/judge";
 import { liveCheckOf, livePts } from "@/lib/game/live";
-import { feetFor, prettyName, ROUND_SECONDS, tierInfo, type RoundResult } from "@/lib/game/resolver";
+import { feetFor, missTauntFor, prettyName, ROUND_SECONDS, tierInfo, type RoundResult } from "@/lib/game/resolver";
 import { towerFeetFor } from "@/components/scene/CampanileScene";
 import { isTouchDevice } from "@/lib/mobileKeyboard";
 import { buzz, heartbeat, keyClick, startAmbience, stopAmbience, tick, tierChime } from "@/lib/sound";
@@ -370,8 +370,12 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
             >
               <div className="flex items-center justify-between gap-3">
                 <span className="font-mono text-[11px] font-bold uppercase tracking-widest text-muted">
-                  Prompt {idx + 1} of {prompts.length}
-                  {ghost ? ` · vs ${fmt(ghostScore)}` : ""}
+                  {!revealing && (
+                    <>
+                      Prompt {idx + 1} of {prompts.length}
+                      {ghost ? ` · vs ${fmt(ghostScore)}` : ""}
+                    </>
+                  )}
                 </span>
                 <button className="focusable -mr-2 rounded p-0.5 text-muted hover:text-ink" onClick={onQuit} aria-label="Quit run">
                   <X size={18} />
@@ -441,7 +445,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
 
             {revealing && (
               <motion.div className="flex justify-center" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.25 }}>
-                <button className="btn btn-gold px-8 py-4 font-mono text-lg tracking-[0.18em] sm:px-10 sm:tracking-[0.25em]" onClick={advance}>
+                <button className="btn btn-gold px-8 py-4 font-mono text-lg font-black uppercase tracking-[0.18em] sm:px-10 sm:tracking-[0.25em]" onClick={advance}>
                   {isLast ? "See results" : "Climb ▲"} <span className="kbd">Enter</span>
                 </button>
               </motion.div>
@@ -663,7 +667,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
 /** Shown while a guess is checked live (the clock is paused). */
 function CheckingLive({ compact = false }: { compact?: boolean }) {
   return (
-    <p className={`${compact ? "-mt-1 text-xs" : "text-sm"} animate-pulse font-mono font-bold uppercase tracking-wide text-muted`} role="status" aria-live="polite">
+    <p className={`${compact ? "text-base" : "text-lg"} animate-pulse font-black text-muted`} role="status" aria-live="polite">
       Checking answer…
     </p>
   );
@@ -685,7 +689,9 @@ function MissFeedback({ miss, onFill, compact = false }: { miss: Miss; onFill: (
           </button>
         </>
       ) : (
-        <p className={`${text} font-semibold text-crimson`}>“{miss.typed}” isn’t on the list. Keep trying!</p>
+        <p className={`${compact ? "text-base" : "text-lg"} font-black text-crimson`}>
+          “{miss.typed}”? {missTauntFor(miss.typed)}
+        </p>
       )}
     </div>
   );

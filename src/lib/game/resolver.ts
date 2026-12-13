@@ -49,6 +49,22 @@ export function wrongLineFor(key: string): string {
   return WRONG_LINES[hashString(key) % WRONG_LINES.length];
 }
 
+/** Short in-round taunts for a guess that's not on the list at all (not a near-miss). */
+export const MISS_TAUNTS: string[] = [
+  "New around here?",
+  "Are you a freshman?",
+  "Not even Highschooler material.",
+  "The tower didn't feel that one.",
+  "Still stuck at BART Plaza.",
+  "You sure you go here?",
+  "That's not a Berkeley thing.",
+  "Southside who?",
+];
+
+export function missTauntFor(key: string): string {
+  return MISS_TAUNTS[hashString(key) % MISS_TAUNTS.length];
+}
+
 /* ---------- Scoring ---------- */
 
 export const ROUND_SECONDS = 25;

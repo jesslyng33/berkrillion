@@ -32,10 +32,12 @@ export function pacificHour(d: Date = new Date()): number {
   return Number(parts.find((p) => p.type === "hour")?.value ?? "12") % 24;
 }
 
-/** Night theme from 7pm to 6am Pacific. */
-export function isPacificNight(d: Date = new Date()): boolean {
+/** Day until 5pm, sunset from 5pm-8pm, night the rest, Pacific time. */
+export function pacificTimeOfDay(d: Date = new Date()): "day" | "sunset" | "night" {
   const h = pacificHour(d);
-  return h < 6 || h >= 19;
+  if (h < 6 || h >= 20) return "night";
+  if (h >= 17) return "sunset";
+  return "day";
 }
 
 const utcDays = (key: string): number => {
