@@ -269,13 +269,14 @@ body {
 .vv-bottom {
   bottom: var(--kb, 0px);
 }
+/* A quarter of the way down, or just under the HUD when the HUD reaches further than that (short screens). */
 .prompt-float {
-  top: calc(var(--vv-top, 0px) + 25vh);
+  top: calc(var(--vv-top, 0px) + max(25vh, var(--hud-h, 0px) + 0.375rem));
 }
 /* The prompt card never grows into the answer dock: it gets the room between its own top and the dock
    (--hud-h and --dock-h are measured, see useCssHeight), and its text shrinks to fit (useFitText). */
 .prompt-card {
-  max-height: max(4.5rem, calc(var(--vv-height, 100dvh) - 25vh - var(--dock-h, 0px) - 0.5rem));
+  max-height: max(4.5rem, calc(var(--vv-height, 100dvh) - max(25vh, var(--hud-h, 0px) + 0.375rem) - var(--dock-h, 0px) - 0.5rem));
 }
 /* Keyboard up, or just a short window: little room left, so the prompt sits right under the HUD. */
 html.kb-open .prompt-float,
@@ -310,6 +311,10 @@ html.vv-compact .hud-pill {
 }
 html.vv-compact .hud-value {
   font-size: 1.125rem;
+}
+/* Mid-answer with the keyboard up is no time for settings: the button comes back when the keyboard goes down. */
+html.kb-open .hud-settings {
+  display: none;
 }
 html.vv-compact .prompt-card {
   padding: 0.375rem 0.875rem 0.5rem;
