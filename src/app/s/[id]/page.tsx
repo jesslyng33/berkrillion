@@ -46,15 +46,7 @@ export default async function SharePage({ params }: Params) {
 
         <div className="card w-full overflow-hidden">
           <div className="border-b-2 border-ink bg-gold px-5 py-3 text-[#18181B]">
-            <p className="font-display text-xl font-black leading-tight">
-              {standing ? (
-                <>
-                  Better than <span className="text-crimson">{standing.betterThan}%</span> of today&apos;s players
-                </>
-              ) : (
-                lines.head
-              )}
-            </p>
+            <p className="font-display text-xl font-black leading-tight">{lines.head}</p>
             {lines.sub && <p className="font-mono text-[11px] font-bold uppercase tracking-wider opacity-80">{lines.sub}</p>}
           </div>
           <div className="px-5 py-4">

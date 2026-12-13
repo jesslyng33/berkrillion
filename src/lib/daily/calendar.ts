@@ -40,21 +40,6 @@ export function pacificTimeOfDay(d: Date = new Date()): "day" | "sunset" | "nigh
   return "day";
 }
 
-/** Seconds left until the next Pacific midnight (when the daily puzzle rolls over). */
-export function secondsUntilNextPacificMidnight(d: Date = new Date()): number {
-  const parts = new Intl.DateTimeFormat("en-US", {
-    timeZone: "America/Los_Angeles",
-    hour: "numeric",
-    minute: "numeric",
-    second: "numeric",
-    hour12: false,
-  }).formatToParts(d);
-  const get = (t: string) => Number(parts.find((p) => p.type === t)?.value ?? "0");
-  const h = get("hour") % 24;
-  const elapsed = h * 3600 + get("minute") * 60 + get("second");
-  return 86400 - elapsed;
-}
-
 const utcDays = (key: string): number => {
   const [y, m, d] = key.split("-").map(Number);
   return Math.floor(Date.UTC(y, m - 1, d) / 86400000);

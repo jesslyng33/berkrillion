@@ -78,16 +78,16 @@ export default function ResultsCard({ date, dayNumber, dateLabel, ranked, result
 
   return (
     <motion.section
-      className="mx-auto flex h-full w-full max-w-md min-h-0 flex-col gap-3 py-3"
+      className="mx-auto flex w-full max-w-md flex-col gap-3 pb-6"
       aria-label="Results"
       initial={{ y: 24, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ type: "spring", stiffness: 240, damping: 17 }}
     >
-      <div className="card flex min-h-0 flex-1 flex-col overflow-hidden">
+      <div className="card overflow-hidden">
         <StandingBanner standing={standing} ranked={ranked} dayNumber={dayNumber} loading={!board} />
 
-        <div className="shrink-0 px-5 pb-4 pt-4">
+        <div className="px-5 pb-4 pt-4">
           <p className="font-mono text-[11px] font-bold uppercase tracking-widest text-muted">
             BERKRILLION #{dayNumber} · {dateLabel}
             {ranked ? "" : " · replay"}
@@ -108,7 +108,7 @@ export default function ResultsCard({ date, dayNumber, dateLabel, ranked, result
           )}
         </div>
 
-        <ol className="min-h-0 flex-1 overflow-y-auto border-t-2 border-ink">
+        <ol className="border-t-2 border-ink">
           {results.map((r, i) => {
             const t = tierInfo(r.tier);
             const prompt = prompts.find((p) => p.id === r.promptId);
