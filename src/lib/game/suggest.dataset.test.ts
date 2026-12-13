@@ -41,10 +41,12 @@ describe("matching against the real dataset", () => {
     expect(outcome("people-cal-football-player", "aaron rogers")).toBe("match:Aaron Rodgers");
   });
 
-  it("rarely suggests anything for answers from other categories", () => {
+  it("rarely suggests anything for answers from other categories", async () => {
     let tried = 0;
     let suggested = 0;
     for (const p of BERKELEY_PROMPTS) {
+      // Yield between prompts: one long synchronous loop starves vitest's worker RPC ("Timeout calling onTaskUpdate").
+      await new Promise((resolve) => setImmediate(resolve));
       for (const other of BERKELEY_PROMPTS) {
         if (other.category === p.category) continue;
         for (const e of other.entities.slice(0, 15)) {
