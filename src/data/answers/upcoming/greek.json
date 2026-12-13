@@ -1660,7 +1660,7 @@
     {"name":"Liz Yun","tier":"Schooler","source":"https://sopi.studentorg.berkeley.edu/sisters.html","signals":{"mentions":0},"aliases":["yun"],"note":"Sigma Omicron Pi"},
     {"name":"Lyna Wais","tier":"Schooler","source":"https://www.phoenixconsultinggroup.org/membershome","signals":{"mentions":0},"aliases":["wais"],"note":"Phoenix Consulting Group"},
     {"name":"Madison Lam","tier":"Schooler","source":"https://sopi.studentorg.berkeley.edu/sisters.html","signals":{"mentions":0},"aliases":["lam"],"note":"Sigma Omicron Pi"},
-    {"name":"Mark Shi","tier":"Rare","source":"https://www.berkeleygenai.org/community","signals":{"mentions":0},"locked":true,"note":"GenAI at Berkeley"},
+    {"name":"Mark Shi","tier":"One in a Krillion","source":"https://www.berkeleygenai.org/community","signals":{"mentions":0},"locked":true,"note":"GenAI at Berkeley"},
     {"name":"Masaki Allwardt","tier":"Rare","source":"https://www.berkeleygenai.org/community","signals":{"mentions":0},"aliases":["allwardt"],"locked":true,"note":"GenAI at Berkeley"},
     {"name":"Max Zhuang","tier":"Rare","source":"https://www.phoenixconsultinggroup.org/membershome","signals":{"mentions":0},"note":"Phoenix Consulting Group"},
     {"name":"Melanie Thongthai","tier":"Plankton","source":"https://sopi.studentorg.berkeley.edu/sisters.html","signals":{"mentions":0},"aliases":["thongthai"],"note":"Sigma Omicron Pi"},
