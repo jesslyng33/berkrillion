@@ -1739,7 +1739,8 @@
     {"name":"Yanxi Lin","tier":"Deep Cut","source":"https://sopi.studentorg.berkeley.edu/sisters.html","signals":{"mentions":0},"note":"Sigma Omicron Pi"},
     {"name":"Yirina Wang","tier":"Rare","source":"https://www.berkeleygenai.org/community","signals":{"mentions":0},"locked":true,"note":"GenAI at Berkeley"},
     {"name":"Yumin Lee","tier":"Plankton","source":"https://www.phoenixconsultinggroup.org/membershome","signals":{"mentions":0},"note":"Phoenix Consulting Group"},
-    {"name":"Ziad de Clerck","tier":"Plankton","source":"https://www.phoenixconsultinggroup.org/membershome","signals":{"mentions":0},"aliases":["de clerck"],"note":"Phoenix Consulting Group"}
+    {"name":"Ziad de Clerck","tier":"Plankton","source":"https://www.phoenixconsultinggroup.org/membershome","signals":{"mentions":0},"aliases":["de clerck"],"note":"Phoenix Consulting Group"},
+    {"name":"Anish Suvarna","tier":"One in a Krillion","note":"GenAI at Berkeley","source":"https://www.linkedin.com/in/anish-suvarna-461b49244","aliases":["anish survana","suvarna"],"locked":true}
   ],
   "greek-person-in-sae-delta-sigma-theta-mdb-or-tamid": [
     {"name":"Cailyn Allen","tier":"Schooler","source":"https://www.caldeltasigma.com/officers","signals":{"mentions":50},"aliases":["allen"],"note":"Delta Sigma Theta"},

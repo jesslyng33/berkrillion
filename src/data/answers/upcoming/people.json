@@ -4447,7 +4447,16 @@
     {"name":"Carly Amborn","tier":"Rare","note":"Cal women's basketball, 2026-27 roster · G","source":"https://calbears.com/sports/womens-basketball/roster/carly-amborn/27742","aliases":["amborn"]},
     {"name":"Albina Syla","tier":"Rare","note":"Cal women's basketball, 2026-27 roster · C","source":"https://calbears.com/sports/womens-basketball/roster/albina-syla/27741","aliases":["syla"]},
     {"name":"Jovana Jevtovic","tier":"Rare","note":"Cal women's basketball, 2026-27 roster · C","source":"https://calbears.com/sports/womens-basketball/roster/jovana-jevtovic/27746","aliases":["jevtovic"]},
-    {"name":"Ruby Perkins","tier":"Rare","note":"Cal women's basketball, 2026-27 roster · G","source":"https://calbears.com/sports/womens-basketball/roster/ruby-perkins/27743"}
+    {"name":"Ruby Perkins","tier":"Rare","note":"Cal women's basketball, 2026-27 roster · G","source":"https://calbears.com/sports/womens-basketball/roster/ruby-perkins/27743"},
+    {"name":"Jovani Ruff","note":"Cal men's basketball, 2025-26 roster","source":"https://calbears.com/sports/mens-basketball/roster/2025-26","tier":"Plankton","aliases":["ruff"]},
+    {"name":"Jorell Clark","note":"Cal men's basketball, 2025-26 roster","source":"https://calbears.com/sports/mens-basketball/roster/2025-26","tier":"Plankton","aliases":["clark"]},
+    {"name":"Nolan Dorsey","note":"Cal men's basketball, 2025-26 roster","source":"https://calbears.com/sports/mens-basketball/roster/2025-26","tier":"Plankton","aliases":["dorsey"]},
+    {"name":"Chris Bell","note":"Cal men's basketball, 2025-26 roster","source":"https://calbears.com/sports/mens-basketball/roster/2025-26","tier":"Plankton"},
+    {"name":"Sammie Yeanay","note":"Cal men's basketball, 2025-26 roster","source":"https://calbears.com/sports/mens-basketball/roster/2025-26","tier":"Plankton","aliases":["yeanay"]},
+    {"name":"Naya Ojukwu","note":"Cal women's basketball, 2025-26 roster","source":"https://calbears.com/sports/womens-basketball/roster/2025-26","tier":"Plankton","aliases":["ojukwu"]},
+    {"name":"Anastasia Drosouni","note":"Cal women's basketball, 2025-26 roster","source":"https://calbears.com/sports/womens-basketball/roster/2025-26","tier":"Plankton","aliases":["drosouni"]},
+    {"name":"Sakima Walker","note":"Cal women's basketball, 2025-26 roster","source":"https://calbears.com/sports/womens-basketball/roster/2025-26","tier":"Plankton"},
+    {"name":"Sofia Bowes","note":"Cal women's basketball, 2025-26 roster","source":"https://calbears.com/sports/womens-basketball/roster/2025-26","tier":"Plankton","aliases":["bowes"]}
   ],
   "people-cal-olympian": [
     {"name":"Missy Franklin","tier":"Plankton","note":"2012 four golds; Cal 2013-15","source":"https://en.wikipedia.org/wiki/Missy_Franklin","signals":{"pageviews":28105,"sitelinks":38,"mentions":0},"aliases":["franklin","melissa franklin","missy the missile","Melissa Jeanette Franklin"]},
