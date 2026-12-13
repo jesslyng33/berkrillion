@@ -4,6 +4,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { CalendarDays, Menu, Moon, Sun, Volume2, VolumeX } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import ArchiveModal from "@/components/home/ArchiveModal";
+import FeedbackModal from "@/components/home/FeedbackModal";
 import CampanileScene, { TOWER_FT, towerFeetFor } from "@/components/scene/CampanileScene";
 import ImpactLayer, { type ImpactEvent } from "@/components/scene/ImpactLayer";
 import HomeScreen from "@/components/home/HomeScreen";
@@ -47,6 +48,7 @@ export default function Page() {
   const [finished, setFinished] = useState<{ results: RoundResult[]; summary: RunSummary } | null>(null);
   const [archiveOpen, setArchiveOpen] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(false);
+  const [feedbackOpen, setFeedbackOpen] = useState(false);
   const [impact, setImpact] = useState<ImpactEvent | null>(null);
   /** The finished run as saved on the server (share id + percentile); "pending" while it saves. */
   const [saved, setSaved] = useState<SavedRun | null | "pending">(null);
@@ -155,18 +157,18 @@ export default function Page() {
 
   /* Keyboard-first: Enter on the home screen starts today's climb. */
   useEffect(() => {
-    if (view !== "home" || archiveOpen || !todayKey) return;
+    if (view !== "home" || archiveOpen || feedbackOpen || !todayKey) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.key !== "Enter" || e.repeat) return;
       const t = e.target;
-      if (t instanceof HTMLButtonElement || t instanceof HTMLInputElement || t instanceof HTMLSelectElement) return;
+      if (t instanceof HTMLButtonElement || t instanceof HTMLInputElement || t instanceof HTMLTextAreaElement || t instanceof HTMLSelectElement) return;
       // Without this the same keypress would also "click" the freshly focused Start button.
       e.preventDefault();
       startDate(todayKey);
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [view, archiveOpen, todayKey, startDate]);
+  }, [view, archiveOpen, feedbackOpen, todayKey, startDate]);
 
   const railFeet = view === "run" ? feetFor(liveScore) : view === "receipt" && finished ? feetFor(finished.summary.score) : (todayRecord?.feet ?? 0);
 
@@ -227,6 +229,7 @@ export default function Page() {
             startDate(todayKey);
           }}
           onArchive={() => setArchiveOpen(true)}
+          onFeedback={() => setFeedbackOpen(true)}
           onToggleTheme={toggleTheme}
           onToggleMute={toggleMute}
         />
@@ -287,6 +290,7 @@ export default function Page() {
       )}
       </AnimatePresence>
 
+      <FeedbackModal open={feedbackOpen} onClose={() => setFeedbackOpen(false)} playerName={playerName} />
       <ArchiveModal open={archiveOpen} onClose={() => setArchiveOpen(false)} todayKey={todayKey} onPlayDate={(d) => {
           primeKeyboard();
           startDate(d);

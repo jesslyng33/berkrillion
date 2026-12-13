@@ -19,6 +19,7 @@ interface Props {
   muted: boolean;
   onStartToday: () => void;
   onArchive: () => void;
+  onFeedback: () => void;
   onToggleTheme: () => void;
   onToggleMute: () => void;
 }
@@ -31,7 +32,8 @@ export default function HomeScreen(p: Props) {
   return (
     <div className="relative flex min-h-dvh flex-col px-3 pb-4 pt-3 sm:px-5">
       {/* top-right controls */}
-      <nav className="absolute right-3 top-3 z-10 flex items-center gap-1 sm:right-5 sm:gap-2" aria-label="Game controls">
+      <nav className="absolute right-3 top-3 z-10 flex flex-col items-end gap-1.5 sm:right-5 sm:gap-2" aria-label="Game controls">
+        <div className="flex items-center gap-1 sm:gap-2">
         <button className="btn btn-icon" onClick={p.onArchive} aria-label="Past climbs" title="Past climbs">
           <CalendarDays size={18} />
         </button>
@@ -40,6 +42,14 @@ export default function HomeScreen(p: Props) {
         </button>
         <button className="btn btn-icon" onClick={p.onToggleMute} aria-pressed={p.muted} aria-label={p.muted ? "Unmute sound" : "Mute sound"}>
           {p.muted ? <VolumeX size={18} /> : <Volume2 size={18} />}
+        </button>
+        </div>
+        <button
+          className="btn font-extrabold uppercase tracking-widest"
+          style={{ minHeight: 0, padding: "3px 8px", fontSize: 10, boxShadow: "2px 2px 0 var(--shadow)" }}
+          onClick={p.onFeedback}
+        >
+          Feedback
         </button>
       </nav>
 
