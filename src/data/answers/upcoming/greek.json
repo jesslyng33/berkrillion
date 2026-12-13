@@ -86,7 +86,7 @@
     {"name":"Alpha Kappa Psi","tier":"Plankton","note":"Alpha Beta chapter, founded 1921. Berkeley's oldest and best-known business frat","source":"https://www.facebook.com/ucberkeleyakpsi/","signals":{"mentions":1},"aliases":["akpsi","ak psi","akψ","alpha kappa psi berkeley","cal akpsi","akp","akpsi berkeley"]},
     {"name":"Beta Alpha Psi","tier":"Plankton","note":"Lambda chapter, established in 1925. Accounting and finance honor/professional frat","source":"https://www.berkeleybap.org/","signals":{"mentions":0},"aliases":["bap","beta alpha psi berkeley","berkeley bap"]},
     {"name":"Alpha Epsilon Zeta","tier":"Schooler","note":"Multidisciplinary professional frat founded at Berkeley in 2003. Runs Paradigm, Zenith, and Innovate@Berkeley","source":"https://www.aezberkeley.org","signals":{"mentions":1},"aliases":["aez","alpha epsilon zeta berkeley"]},
-    {"name":"Phi Beta Lambda","tier":"Rare","note":"Collegiate arm of FBLA. A pick for people who were in FBLA in high school","source":"https://pbl.berkeley.edu","signals":{"mentions":0},"aliases":["pbl","berkeley pbl","phi beta lambda berkeley"]},
+    {"name":"Phi Beta Lambda","tier":"Rare","note":"Collegiate arm of FBLA. A pick for people who were in FBLA in high school","source":"https://pbl.berkeley.edu","signals":{"mentions":0},"aliases":["pbl","berkeley pbl","phi beta lambda berkeley","fbla","fbla pbl"]},
     {"name":"Phi Gamma Nu","tier":"Deep Cut","source":"https://callink.berkeley.edu/organization/phigammanu","signals":{"mentions":0},"aliases":["pgn","pgnu","phi gamma nu berkeley"]},
     {"name":"Theta Tau","tier":"Plankton","note":"Co-ed engineering frat, Epsilon chapter (1911, rechartered 2011)","source":"https://thetatau.org/about/chapters/","signals":{"mentions":0},"aliases":["theta tau berkeley","tt","cal theta tau"]},
     {"name":"Alpha Chi Sigma","tier":"Plankton","note":"Chemistry, Sigma chapter, has a house","source":"https://axs.berkeley.edu","signals":{"mentions":0},"aliases":["axs","alpha chi sig","acs","alchemists"]},
@@ -104,7 +104,7 @@
     {"name":"Tau Beta Pi","tier":"Schooler","source":"https://tbp.berkeley.edu","signals":{"mentions":0},"aliases":["tbp","tau beta pi berkeley","california alpha","tbp berkeley","tau beta"]},
     {"name":"Eta Kappa Nu","tier":"Plankton","source":"https://hkn.eecs.berkeley.edu/","signals":{"mentions":0},"aliases":["hkn","ieee hkn","ieee-hkn","eta kappa nu mu chapter","hkn berkeley","ekn","hkn eecs","ieee-eta kappa nu"]},
     {"name":"Pi Tau Sigma","tier":"Schooler","source":"https://pts.berkeley.edu/","signals":{"mentions":0},"aliases":["pts","pi tau sig","mechanical engineering honor society","pts berkeley","pi tau sigma pi omega"]},
-    {"name":"Chi Epsilon","tier":"Schooler","source":"https://esc.berkeley.edu/clubs.html","signals":{"mentions":0},"aliases":["xe","chi epsilon berkeley","civil engineering honor society","ce"]},
+    {"name":"Chi Epsilon","tier":"Schooler","source":"https://esc.berkeley.edu/clubs.html","signals":{"mentions":0},"aliases":["xe","chi epsilon berkeley","civil engineering honor society","ce","chi e"]},
     {"name":"Upsilon Pi Epsilon","tier":"Schooler","source":"https://esc.berkeley.edu/clubs.html","signals":{"mentions":0},"aliases":["upe","upsilon pi epsilon nu chapter","upe berkeley"]},
     {"name":"Order of the Golden Bear","tier":"One in a Krillion","source":"https://oac.cdlib.org/view?docId=hb4v19n9zb&doc.view=content&chunk.id=div00511&toc.depth=1&anchor.id=0","signals":{"mentions":80},"aliases":["golden bear","golden bear honor society","order of golden bear","ogb"],"locked":true,"note":"Secret-ish senior honor society founded in 1900"},
     {"name":"Phi Beta Kappa","tier":"Plankton","source":"https://oac.cdlib.org/view?docId=hb4v19n9zb&doc.view=content&chunk.id=div00511&toc.depth=1&anchor.id=0","signals":{"mentions":1},"aliases":["pbk","phi beta kappa berkeley","alpha of california","phi beta"]},
@@ -137,7 +137,7 @@
     {"name":"Sigma Gamma Rho","tier":"Rare","source":"https://lead.berkeley.edu/cal-greeks/find-a-chapter/","signals":{"mentions":0},"aliases":["sgrho","sgr","sigma gamma rho sorority"]},
     {"name":"Sigma Omicron Pi","tier":"Rare","source":"https://lead.berkeley.edu/cal-greeks/find-a-chapter/","signals":{"mentions":0},"aliases":["sop","sigma omicron pi sorority","sopi"]},
     {"name":"Sigma Pi Alpha","tier":"Deep Cut","source":"https://lead.berkeley.edu/cal-greeks/find-a-chapter/","signals":{"mentions":0},"aliases":["spa"]},
-    {"name":"Sigma Psi Zeta","tier":"Rare","source":"https://lead.berkeley.edu/cal-greeks/find-a-chapter/","signals":{"mentions":0},"aliases":["szp","sigma psi zeta sorority","sigma psi zeta sorority inc","spz","syz"]},
+    {"name":"Sigma Psi Zeta","tier":"Rare","source":"https://lead.berkeley.edu/cal-greeks/find-a-chapter/","signals":{"mentions":0},"aliases":["szp","sigma psi zeta sorority","sigma psi zeta sorority inc","spz","syz","sigma psi"]},
     {"name":"Zeta Phi Beta","tier":"Rare","source":"https://lead.berkeley.edu/cal-greeks/find-a-chapter/","signals":{"mentions":0},"aliases":["zpb","zetas","zeta phi beta sorority"]}
   ],
   "greek-person-in-a-berkeley-frat": [
