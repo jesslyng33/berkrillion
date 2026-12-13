@@ -46,12 +46,14 @@ export default function FeedbackModal({ open, onClose, playerName }: { open: boo
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/30 p-4 font-sans"
+      className="fixed inset-x-0 z-50 flex items-center justify-center bg-black/30 p-4 font-sans"
+      // Fills only what a phone keyboard leaves visible (vars set by ViewportVars), so Send is never under it.
+      style={{ top: "var(--vv-top, 0px)", height: "var(--vv-height, 100dvh)" }}
       onMouseDown={(e) => {
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div role="dialog" aria-modal="true" aria-label="Feedback" className="w-full max-w-sm rounded-lg bg-surface p-4 text-ink shadow-lg">
+      <div role="dialog" aria-modal="true" aria-label="Feedback" className="max-h-full w-full max-w-sm overflow-y-auto rounded-lg bg-surface p-4 text-ink shadow-lg">
         {status === "sent" ? (
           <div className="flex items-center justify-between gap-3">
             <p className="text-sm">Thanks for the feedback!</p>
@@ -62,7 +64,7 @@ export default function FeedbackModal({ open, onClose, playerName }: { open: boo
         ) : (
           <>
             <textarea
-              className="h-32 w-full resize-none rounded-md bg-canvas p-2 text-sm outline-none"
+              className="h-[min(8rem,calc(var(--vv-height,100dvh)-9rem))] w-full resize-none rounded-md bg-canvas p-2 text-base outline-none sm:text-sm"
               value={message}
               maxLength={MAX}
               placeholder="Feedback"

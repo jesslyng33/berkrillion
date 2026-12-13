@@ -11,6 +11,7 @@ import { liveCheckOf, livePts } from "@/lib/game/live";
 import { feetFor, missTauntFor, prettyName, ROUND_SECONDS, tierInfo, type RoundResult } from "@/lib/game/resolver";
 import { towerFeetFor } from "@/components/scene/CampanileScene";
 import { isTouchDevice } from "@/lib/mobileKeyboard";
+import { useFitText } from "@/lib/viewportLayout";
 import { buzz, heartbeat, keyClick, startAmbience, stopAmbience, tick, tierChime } from "@/lib/sound";
 import { impactFor, scaledImpact } from "@/lib/game/impact";
 import { useGameStore } from "@/store/useGameStore";
@@ -94,6 +95,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
   phaseRef.current = phase;
   const reduce = !!useReducedMotion();
   const [cardRef, animateCard] = useAnimate<HTMLDivElement>();
+  const fitRef = useFitText("#prompt-text");
 
   const prompt = prompts[idx];
   roundRef.current = idx;
@@ -362,14 +364,14 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
           <div className="prompt-float fixed inset-x-0 z-20 flex justify-center px-3" role="region" aria-label={`${title}: prompt ${idx + 1} of ${prompts.length}`}>
             <div
               ref={cardRef}
-              className={`relative w-full rounded-md border-2 border-ink px-5 py-4 transition-colors duration-300 sm:px-7 sm:py-5 ${revealing ? "max-w-md bg-surface/90 sm:bg-surface/45 sm:backdrop-blur-[2px]" : "max-w-xl bg-surface"} ${urgent ? "urgent-border" : ""}`}
+              className={`prompt-card relative flex w-full flex-col rounded-md border-2 border-ink px-5 py-4 transition-colors duration-300 sm:px-7 sm:py-5 ${revealing ? "max-w-md bg-surface/90 sm:bg-surface/45 sm:backdrop-blur-[2px]" : "max-w-xl bg-surface"} ${urgent ? "urgent-border" : ""}`}
               style={{
                 boxShadow: revealing && t && current.tier >= 60 ? `3px 3px 0 var(--shadow), 0 0 0 3px ${t.color}66, 0 0 28px ${t.color}55` : "3px 3px 0 var(--shadow)",
                 borderColor: revealing && t && current.tier >= 60 ? t.color : undefined,
               }}
             >
-              <div className="flex items-center justify-between gap-3">
-                <span className="font-mono text-[11px] font-bold uppercase tracking-widest text-muted">
+              <div className="prompt-head flex shrink-0 items-center justify-between gap-3">
+                <span className="prompt-count font-mono text-[11px] font-bold uppercase tracking-widest text-muted">
                   {!revealing && (
                     <>
                       Prompt {idx + 1} of {prompts.length}
@@ -381,6 +383,8 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                   <X size={18} />
                 </button>
               </div>
+              {/* Takes the room the card has; the prompt's text shrinks to fit it (useFitText) before it ever scrolls. */}
+              <div ref={fitRef} className="prompt-body min-h-0 overflow-y-auto">
               <AnimatePresence mode="wait">
                 {revealing ? (
                   <motion.div
@@ -420,10 +424,11 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                 ) : (
                   <motion.div key={prompt.id} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.2 }}>
                     <h2 id="prompt-text" className="mt-2 font-mono text-xl font-extrabold leading-snug tracking-wide sm:text-3xl">{prompt.text}</h2>
-                    <p className="mt-2 font-mono text-[11px] font-bold uppercase tracking-widest text-muted">▲ rarer answers climb higher ▲</p>
+                    <p className="prompt-hint mt-2 font-mono text-[11px] font-bold uppercase tracking-widest text-muted">▲ rarer answers climb higher ▲</p>
                   </motion.div>
                 )}
               </AnimatePresence>
+              </div>
             </div>
           </div>
         )}
@@ -445,7 +450,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
 
             {revealing && (
               <motion.div className="flex justify-center" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.25 }}>
-                <button className="btn btn-gold px-8 py-4 font-mono text-lg font-black uppercase tracking-[0.18em] sm:px-10 sm:tracking-[0.25em]" onClick={advance}>
+                <button className="dock-climb btn btn-gold px-8 py-4 font-mono text-lg font-black uppercase tracking-[0.18em] sm:px-10 sm:tracking-[0.25em]" onClick={advance}>
                   {isLast ? "See results" : "Climb ▲"} <span className="kbd">Enter</span>
                 </button>
               </motion.div>
@@ -461,7 +466,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                 id="answer"
                 ref={inputRef}
                 aria-describedby="prompt-text"
-                className="min-w-0 flex-1 rounded-md border-2 border-ink bg-surface px-3 py-3 font-mono text-base font-bold outline-none placeholder:font-mono placeholder:text-sm placeholder:font-bold placeholder:uppercase placeholder:tracking-widest placeholder:text-muted focus:border-gold"
+                className="dock-input min-w-0 flex-1 rounded-md border-2 border-ink bg-surface px-3 py-3 font-mono text-base font-bold outline-none placeholder:font-mono placeholder:text-sm placeholder:font-bold placeholder:uppercase placeholder:tracking-widest placeholder:text-muted focus:border-gold"
                 value={value}
                 onChange={(e) => {
                   if (phase !== "active") return;
@@ -482,7 +487,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                 data-lpignore="true"
                 aria-disabled={phase !== "active"}
               />
-              <button className="btn btn-gold px-6 py-3 font-mono tracking-widest" disabled={phase !== "active" || !value.trim() || !!checking} onClick={() => guess(value)} aria-label="Lock in answer">
+              <button className="dock-go btn btn-gold px-6 py-3 font-mono tracking-widest" disabled={phase !== "active" || !value.trim() || !!checking} onClick={() => guess(value)} aria-label="Lock in answer">
                 GO
               </button>
             </div>
@@ -493,7 +498,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
             )}
             {/* fixed-height slot under the input, so the message appears without pushing the input up */}
             {showInput && (
-              <div className="-mt-1 flex h-8 items-center overflow-hidden">
+              <div className="dock-slot -mt-1 flex h-10 items-center overflow-hidden pr-1">
                 {phase === "active" && checking && <CheckingLive compact />}
                 {phase === "active" && !checking && miss && <MissFeedback key={shakeKey} miss={miss} onFill={fillSuggestion} compact />}
               </div>
@@ -667,7 +672,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
 /** Shown while a guess is checked live (the clock is paused). */
 function CheckingLive({ compact = false }: { compact?: boolean }) {
   return (
-    <p className={`${compact ? "text-base" : "text-lg"} animate-pulse font-black text-muted`} role="status" aria-live="polite">
+    <p className={`${compact ? "dock-note text-base" : "text-lg"} animate-pulse font-black text-muted`} role="status" aria-live="polite">
       Checking answer…
     </p>
   );
@@ -676,18 +681,24 @@ function CheckingLive({ compact = false }: { compact?: boolean }) {
 /** Feedback under the input after a guess that didn't send. */
 function MissFeedback({ miss, onFill, compact = false }: { miss: Miss; onFill: () => void; compact?: boolean }) {
   const text = compact ? "text-xs" : "text-sm";
+  // The docked climb gives this one fixed-height line, so nothing wraps there: long names and guesses are cut with "…".
   return (
-    <div className={`miss-shake flex flex-wrap items-center gap-2 ${compact ? "-mt-1" : ""}`} role="status" aria-live="polite">
+    <div className={`miss-shake flex items-center gap-2 ${compact ? "min-w-0 max-w-full" : "flex-wrap"}`} role="status" aria-live="polite">
       {miss.suggestion ? (
         <>
-          <p className={`${text} font-semibold`}>Not quite an exact answer.</p>
-          <button type="button" className={`btn ${compact ? "btn-sm" : ""} ${text}`} onClick={onFill}>
-            <span>
+          <p className={`${text} font-semibold ${compact ? "hidden shrink-0 sm:block" : ""}`}>Not quite an exact answer.</p>
+          <button type="button" className={`btn ${compact ? "btn-sm min-w-0" : ""} ${text}`} onClick={onFill}>
+            <span className={compact ? "min-w-0 truncate" : ""}>
               Did you mean <span className="font-black">{miss.suggestion.name}</span>?
             </span>
             <span className="kbd hidden sm:inline">Enter to fill</span>
           </button>
         </>
+      ) : compact ? (
+        <p className={`dock-note flex min-w-0 ${text} font-semibold text-crimson`}>
+          <span className="truncate">“{miss.typed}”</span>
+          <span className="shrink-0">&nbsp;isn’t on the list. Keep trying!</span>
+        </p>
       ) : (
         <p className={`${compact ? "text-base" : "text-lg"} font-black text-crimson`}>
           “{miss.typed}”? {missTauntFor(miss.typed)}
@@ -703,7 +714,7 @@ function ClockDial({ secs, pct, urgent }: { secs: number; pct: number; urgent: b
   const C = 2 * Math.PI * R;
   return (
     <div
-      className="relative h-14 w-14 shrink-0 rounded-full border-2 border-ink bg-surface"
+      className="dock-dial relative h-14 w-14 shrink-0 rounded-full border-2 border-ink bg-surface"
       style={{ boxShadow: "3px 3px 0 var(--shadow)" }}
       role="timer"
       aria-label={`${secs} seconds left`}

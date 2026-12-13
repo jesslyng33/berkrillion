@@ -1,9 +1,14 @@
 "use client";
 
 import { useEffect } from "react";
+import { VIEWPORT_CHANGE } from "@/lib/viewportLayout";
 
 /** The keyboard counts as open once it covers more than this many px of the screen. */
 const KEYBOARD_MIN_PX = 120;
+/** Below this much visible height (a phone with its keyboard up), the climb screen switches to its compact layout. */
+const COMPACT_MAX_PX = 540;
+/** Below this (a phone on its side with the keyboard up), it drops everything but the prompt and the answer box. */
+const TINY_MAX_PX = 270;
 
 /**
  * Mirrors the visual viewport (the part of the page not covered by a phone's on-screen keyboard) into CSS:
@@ -11,6 +16,7 @@ const KEYBOARD_MIN_PX = 120;
  *   --kb         how much of the layout viewport's bottom the keyboard covers (0 when it's closed)
  *   --vv-height  height of the visible area
  *   html.kb-open while the keyboard is up
+ *   html.vv-compact / html.vv-tiny while the visible area is short (keyboard up, or just a short window)
  * Fixed UI uses these to stay in the visible area: see .vv-top, .vv-bottom and .prompt-float in globals.css.
  */
 export default function ViewportVars() {
@@ -35,6 +41,10 @@ export default function ViewportVars() {
         root.style.setProperty("--kb", `${keyboard ? gap : 0}px`);
         root.style.setProperty("--vv-height", `${zoomed ? layoutHeight : vv.height}px`);
         root.classList.toggle("kb-open", keyboard);
+        const visible = zoomed ? layoutHeight : vv.height;
+        root.classList.toggle("vv-compact", visible < COMPACT_MAX_PX);
+        root.classList.toggle("vv-tiny", visible < TINY_MAX_PX);
+        window.dispatchEvent(new Event(VIEWPORT_CHANGE));
       });
     };
     update();
@@ -46,7 +56,7 @@ export default function ViewportVars() {
       vv.removeEventListener("resize", update);
       vv.removeEventListener("scroll", update);
       window.removeEventListener("scroll", update);
-      root.classList.remove("kb-open");
+      root.classList.remove("kb-open", "vv-compact", "vv-tiny");
       for (const v of ["--vv-top", "--kb", "--vv-height"]) root.style.removeProperty(v);
     };
   }, []);
