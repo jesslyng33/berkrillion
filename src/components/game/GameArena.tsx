@@ -379,7 +379,11 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                     </>
                   )}
                 </span>
-                <button className="focusable -mr-2 rounded p-0.5 text-muted hover:text-ink" onClick={onQuit} aria-label="Quit run">
+                <button
+                  className="focusable -mr-2 rounded p-0.5 text-muted hover:text-ink"
+                  onClick={revealing ? advance : onQuit}
+                  aria-label={revealing ? "Next prompt" : "Quit run"}
+                >
                   <X size={18} />
                 </button>
               </div>
@@ -448,16 +452,18 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
         ) : (
           <>
 
-            {revealing && (
-              <motion.div className="flex justify-center" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.25 }}>
-                <button className="dock-climb btn btn-gold px-8 py-4 font-mono text-lg font-black uppercase tracking-[0.18em] sm:px-10 sm:tracking-[0.25em]" onClick={advance}>
-                  {isLast ? "See results" : "Climb ▲"} <span className="kbd">Enter</span>
-                </button>
-              </motion.div>
-            )}
-
-            {/* The input stays mounted (and focused) through the reveal so mobile keyboards stay up. */}
-            <div className={showInput ? "flex items-center gap-2 sm:gap-3" : "h-0 overflow-hidden opacity-0"}>
+            {/* The input stays mounted (and focused) through the reveal so mobile keyboards stay up; it's just
+                visually swapped out for the Climb button in the exact same spot, instead of the button
+                appearing in its own block above a collapsed row (which read as a layout jump). */}
+            <div className="relative">
+              {revealing && (
+                <motion.div className="flex justify-center" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.25 }}>
+                  <button className="dock-climb btn btn-gold px-8 py-4 font-mono text-lg font-black uppercase tracking-[0.18em] sm:px-10 sm:tracking-[0.25em]" onClick={advance}>
+                    {isLast ? "See results" : "Climb ▲"} <span className="kbd">Enter</span>
+                  </button>
+                </motion.div>
+              )}
+            <div className={showInput ? "flex items-center gap-2 sm:gap-3" : "pointer-events-none invisible absolute inset-0 flex items-center gap-2 sm:gap-3"}>
               <ClockDial secs={secs} pct={pct} urgent={urgent} />
               <label className="sr-only" htmlFor="answer">
                 Your answer
@@ -490,6 +496,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
               <button className="dock-go btn btn-gold px-6 py-3 font-mono tracking-widest" disabled={phase !== "active" || !value.trim() || !!checking} onClick={() => guess(value)} aria-label="Lock in answer">
                 GO
               </button>
+            </div>
             </div>
             {showInput && (
               <div className="h-2 overflow-hidden rounded-md border-2 border-ink bg-canvas" role="timer" aria-label={`${secs} seconds left`}>

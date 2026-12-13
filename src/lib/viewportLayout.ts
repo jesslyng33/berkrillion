@@ -9,7 +9,7 @@ import { useCallback } from "react";
 export const VIEWPORT_CHANGE = "vv-change";
 
 /** Text never shrinks below this; past it the box scrolls instead. */
-const MIN_FIT_PX = 12;
+const MIN_FIT_PX = 18;
 
 /** A ref that publishes its element's height as a CSS variable on <html>, so other fixed layers can leave room for it. */
 export function useCssHeight(name: string): (el: HTMLElement | null) => (() => void) | undefined {

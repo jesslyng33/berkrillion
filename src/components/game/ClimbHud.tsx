@@ -35,7 +35,7 @@ export default function ClimbHud({ climbedFt, towerFt, score, round, rounds, tie
       <div className="flex items-start justify-between gap-1.5 sm:gap-3">
         {/* A real flex row (not independently-positioned elements) so the settings button sits right next to
             the Climbed box and the two can never overlap, at any screen size. */}
-        <div className="flex min-w-0 shrink items-center gap-1.5 sm:gap-2">
+        <div className="flex min-w-0 shrink items-start gap-1.5 sm:gap-2">
           {onSettings && (
             <button className="hud-settings btn btn-icon pointer-events-auto shrink-0" onClick={onSettings} aria-label="Settings">
               <Menu size={18} />
@@ -66,7 +66,7 @@ export default function ClimbHud({ climbedFt, towerFt, score, round, rounds, tie
               return (
                 <li
                   key={i}
-                  className={`flex h-4 w-4 shrink-0 items-center justify-center rounded-[3px] border-2 border-ink font-mono text-[9px] font-bold sm:h-6 sm:w-6 sm:text-xs ${isCurrent ? "animate-[pulse_1s_cubic-bezier(0.4,0,0.6,1)_infinite] bg-crimson text-white" : done ? "" : "bg-surface text-muted"} ${tier === 100 ? "pip-shimmer" : ""}`}
+                  className={`flex h-4 w-4 shrink-0 items-center justify-center rounded-[3px] border-2 border-ink font-mono text-[9px] font-bold sm:h-6 sm:w-6 sm:text-xs ${isCurrent ? "bg-crimson text-white" : done ? "" : "bg-surface text-muted"} ${tier === 100 ? "pip-shimmer" : ""}`}
                   style={{
                     boxShadow: isCurrent ? "2px 2px 0 var(--shadow)" : undefined,
                     background: tier !== null ? tierInfo(tier).color : undefined,
