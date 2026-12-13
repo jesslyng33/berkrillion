@@ -1,9 +1,10 @@
 "use client";
 
 import { AnimatePresence, motion } from "framer-motion";
-import { CalendarDays, Menu, Moon, Sun, Volume2, VolumeX } from "lucide-react";
+import { CalendarDays, Menu, Moon, Sun, Sunset, Volume2, VolumeX } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import ArchiveModal from "@/components/home/ArchiveModal";
+import FeedbackModal from "@/components/home/FeedbackModal";
 import CampanileScene, { TOWER_FT, towerFeetFor } from "@/components/scene/CampanileScene";
 import ImpactLayer, { type ImpactEvent } from "@/components/scene/ImpactLayer";
 import HomeScreen from "@/components/home/HomeScreen";
@@ -16,7 +17,7 @@ import ResultsCard from "@/components/game/ResultsCard";
 import SettingsModal from "@/components/SettingsModal";
 import { BERKELEY_PROMPTS } from "@/data/bank";
 import type { Prompt } from "@/data/schema";
-import { addDays, dayNumber, isPacificNight, LAUNCH_DATE, pacificDateKey, prettyDate } from "@/lib/daily/calendar";
+import { addDays, dayNumber, LAUNCH_DATE, pacificDateKey, pacificTimeOfDay, prettyDate } from "@/lib/daily/calendar";
 import { promptsForDate } from "@/lib/daily/schedule";
 import type { GhostMatch } from "@/lib/game/ranked";
 import { submitRun, type SavedRun } from "@/lib/leaderboard/client";
@@ -48,6 +49,7 @@ export default function Page() {
   const [finished, setFinished] = useState<{ results: RoundResult[]; summary: RunSummary } | null>(null);
   const [archiveOpen, setArchiveOpen] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(false);
+  const [feedbackOpen, setFeedbackOpen] = useState(false);
   const [impact, setImpact] = useState<ImpactEvent | null>(null);
   /** The finished run as saved on the server (share id + percentile); "pending" while it saves. */
   const [saved, setSaved] = useState<SavedRun | null | "pending">(null);
@@ -70,7 +72,7 @@ export default function Page() {
   }, [colorblind]);
 
   /* Every visit starts matching real Pacific time of day; the moon/sun button overrides it for the rest of the visit. */
-  useEffect(() => setTheme(isPacificNight() ? "night" : "day"), [setTheme]);
+  useEffect(() => setTheme(pacificTimeOfDay()), [setTheme]);
   useEffect(() => setMuted(muted), [muted]);
 
   const todayRecord = todayKey ? history[todayKey] : undefined;
@@ -157,18 +159,18 @@ export default function Page() {
 
   /* Keyboard-first: Enter on the home screen starts today's climb. */
   useEffect(() => {
-    if (view !== "home" || archiveOpen || !todayKey) return;
+    if (view !== "home" || archiveOpen || feedbackOpen || !todayKey) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.key !== "Enter" || e.repeat) return;
       const t = e.target;
-      if (t instanceof HTMLButtonElement || t instanceof HTMLInputElement || t instanceof HTMLSelectElement) return;
+      if (t instanceof HTMLButtonElement || t instanceof HTMLInputElement || t instanceof HTMLTextAreaElement || t instanceof HTMLSelectElement) return;
       // Without this the same keypress would also "click" the freshly focused Start button.
       e.preventDefault();
       startDate(todayKey);
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [view, archiveOpen, todayKey, startDate]);
+  }, [view, archiveOpen, feedbackOpen, todayKey, startDate]);
 
   const railFeet = view === "run" ? feetFor(liveScore) : view === "receipt" && finished ? feetFor(finished.summary.score) : (todayRecord?.feet ?? 0);
 
@@ -200,8 +202,12 @@ export default function Page() {
           <button className="btn btn-icon" onClick={() => setArchiveOpen(true)} aria-label="Past climbs">
             <CalendarDays size={18} />
           </button>
-          <button className="btn btn-icon" onClick={toggleTheme} aria-label={theme === "day" ? "Switch to night mode" : "Switch to day mode"}>
-            {theme === "day" ? <Moon size={18} /> : <Sun size={18} />}
+          <button
+            className="btn btn-icon"
+            onClick={toggleTheme}
+            aria-label={theme === "day" ? "Switch to sunset mode" : theme === "sunset" ? "Switch to night mode" : "Switch to day mode"}
+          >
+            {theme === "day" ? <Sun size={18} /> : theme === "sunset" ? <Sunset size={18} /> : <Moon size={18} />}
           </button>
           <button className="btn btn-icon" onClick={toggleMute} aria-pressed={muted} aria-label={muted ? "Unmute sound" : "Mute sound"}>
             {muted ? <VolumeX size={18} /> : <Volume2 size={18} />}
@@ -210,7 +216,7 @@ export default function Page() {
       </header>
 
       {/* home always shows the bear back at the bottom, even after today's climb */}
-      <CampanileScene feet={view === "home" ? 0 : railFeet} night={theme === "night"} mode={view === "run" ? "run" : "home"} impact={view === "run" ? impact : null} />
+      <CampanileScene feet={view === "home" ? 0 : railFeet} timeOfDay={theme} mode={view === "run" ? "run" : "home"} impact={view === "run" ? impact : null} />
       {view === "run" && <ImpactLayer impact={impact} />}
 
       <AnimatePresence mode="wait">
@@ -229,6 +235,7 @@ export default function Page() {
             startDate(todayKey);
           }}
           onArchive={() => setArchiveOpen(true)}
+          onFeedback={() => setFeedbackOpen(true)}
           onToggleTheme={toggleTheme}
           onToggleMute={toggleMute}
         />
@@ -245,6 +252,7 @@ export default function Page() {
               round={progress.round}
               rounds={run.prompts.length}
               tiers={progress.tiers}
+              onSettings={() => setSettingsOpen(true)}
             />
           )}
           {view === "run" && run && (
@@ -289,15 +297,18 @@ export default function Page() {
       )}
       </AnimatePresence>
 
+      <FeedbackModal open={feedbackOpen} onClose={() => setFeedbackOpen(false)} playerName={playerName} />
       <ArchiveModal open={archiveOpen} onClose={() => setArchiveOpen(false)} todayKey={todayKey} onPlayDate={(d) => {
           primeKeyboard();
           startDate(d);
         }} />
       <SettingsModal open={settingsOpen} onClose={() => setSettingsOpen(false)} />
 
-      <button className="btn btn-icon fixed bottom-4 right-4 z-40" onClick={() => setSettingsOpen(true)} aria-label="Settings">
-        <Menu size={18} />
-      </button>
+      {view !== "run" && (
+        <button className="btn btn-icon fixed left-3 top-3 z-40" onClick={() => setSettingsOpen(true)} aria-label="Settings">
+          <Menu size={18} />
+        </button>
+      )}
     </div>
   );
 }

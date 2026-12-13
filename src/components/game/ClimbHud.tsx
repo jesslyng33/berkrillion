@@ -1,6 +1,7 @@
 "use client";
 
 import { animate, useReducedMotion } from "framer-motion";
+import { Menu } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { fmt } from "@/components/ui";
 import { tierInfo } from "@/lib/game/resolver";
@@ -16,32 +17,43 @@ interface Props {
   rounds: number;
   /** Tier of each finished prompt, in order. */
   tiers: number[];
+  /** Renders a settings button stacked above the Climbed box, so it's never left to clash with it at any screen size. */
+  onSettings?: () => void;
 }
 
 const BOX = "rounded-lg border-2 border-ink bg-surface px-3 py-1.5 sm:px-4 sm:py-2";
 const SHADOW = { boxShadow: "3px 3px 0 var(--shadow)" };
 
 /** Top bar of the climb screen: feet climbed on the left, prompt progress in the middle, score on the right. */
-export default function ClimbHud({ climbedFt, towerFt, score, round, rounds, tiers }: Props) {
+export default function ClimbHud({ climbedFt, towerFt, score, round, rounds, tiers, onSettings }: Props) {
   const shown = Math.min(round + 1, rounds);
   const shownFt = useCountUp(climbedFt);
   const shownScore = useCountUp(score);
   const hudRef = useCssHeight("--hud-h");
   return (
     <div ref={hudRef} className="hud vv-top pointer-events-none fixed inset-x-0 z-20 px-3 pt-3 sm:px-5 sm:pt-4">
-      <div className="mx-auto flex max-w-3xl items-start justify-between gap-2 sm:gap-3">
-        <div className={`hud-box ${BOX} min-w-[84px] sm:min-w-[130px]`} style={SHADOW}>
-          <p className="hud-label font-mono text-[10px] font-bold uppercase tracking-widest text-muted">Climbed</p>
-          <p className="hud-value font-mono text-2xl font-extrabold leading-none sm:text-3xl">
-            {shownFt}
-            <span className="ml-1 text-sm text-muted">ft</span>
-          </p>
-          <div className="hud-bar mt-1.5 h-1.5 overflow-hidden rounded-full bg-line">
-            <div className="h-full bg-gold transition-[width] duration-700" style={{ width: `${(climbedFt / towerFt) * 100}%` }} />
+      <div className="relative flex items-start justify-between gap-2 sm:gap-3">
+        {/* Stacked (not just positioned beside) so the settings button can never overlap the Climbed box,
+            regardless of screen size. */}
+        <div className="flex flex-col items-start gap-1.5">
+          {onSettings && (
+            <button className="hud-settings btn btn-icon pointer-events-auto" onClick={onSettings} aria-label="Settings">
+              <Menu size={18} />
+            </button>
+          )}
+          <div className={`hud-box ${BOX} min-w-[84px] sm:min-w-[130px]`} style={SHADOW}>
+            <p className="hud-label font-mono text-[10px] font-bold uppercase tracking-widest text-muted">Climbed</p>
+            <p className="hud-value font-mono text-2xl font-extrabold leading-none sm:text-3xl">
+              {shownFt}
+              <span className="ml-1 text-sm text-muted">ft</span>
+            </p>
+            <div className="hud-bar mt-1.5 h-1.5 overflow-hidden rounded-full bg-line">
+              <div className="h-full bg-gold transition-[width] duration-700" style={{ width: `${(climbedFt / towerFt) * 100}%` }} />
+            </div>
           </div>
         </div>
 
-        <div className="flex flex-col items-center pt-1">
+        <div className="absolute left-1/2 top-0 flex -translate-x-1/2 flex-col items-center">
           <ol className="flex gap-1 sm:gap-1.5" aria-label={`Prompt ${shown} of ${rounds}`}>
             {Array.from({ length: rounds }, (_, i) => {
               // The prompt you're on stays pulsing red through its result screen too, until you press Climb.
@@ -52,13 +64,16 @@ export default function ClimbHud({ climbedFt, towerFt, score, round, rounds, tie
               return (
                 <li
                   key={i}
-                  className={`h-3.5 w-3.5 rounded-[3px] border-2 border-ink sm:h-5 sm:w-5 ${isCurrent ? "animate-[pulse_1s_cubic-bezier(0.4,0,0.6,1)_infinite] bg-crimson" : done ? "" : "bg-surface"} ${tier === 100 ? "pip-shimmer" : ""}`}
+                  className={`flex h-5 w-5 items-center justify-center rounded-[3px] border-2 border-ink font-mono text-[10px] font-bold sm:h-6 sm:w-6 sm:text-xs ${isCurrent ? "animate-[pulse_1s_cubic-bezier(0.4,0,0.6,1)_infinite] bg-crimson text-white" : done ? "" : "bg-surface text-muted"} ${tier === 100 ? "pip-shimmer" : ""}`}
                   style={{
                     boxShadow: isCurrent ? "2px 2px 0 var(--shadow)" : undefined,
                     background: tier !== null ? tierInfo(tier).color : undefined,
+                    color: tier !== null ? tierInfo(tier).ink : undefined,
                   }}
                   title={tier !== null ? tierInfo(tier).label : undefined}
-                />
+                >
+                  {i + 1}
+                </li>
               );
             })}
           </ol>
