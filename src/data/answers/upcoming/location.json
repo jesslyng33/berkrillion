@@ -727,7 +727,16 @@
     {"name":"Williams Building","tier":"Deep Cut","source":"https://en.wikipedia.org/wiki/List_of_Berkeley_landmarks","signals":{"mentions":0,"pageviews":0,"osm":0}},
     {"name":"Wright Block","tier":"Deep Cut","source":"https://en.wikipedia.org/wiki/List_of_Berkeley_landmarks","signals":{"mentions":0,"pageviews":0,"osm":0}},
     {"name":"Wurts-Lenfest House","tier":"Deep Cut","source":"https://en.wikipedia.org/wiki/List_of_Berkeley_landmarks","signals":{"mentions":0,"pageviews":0,"osm":0}},
-    {"name":"Young-Ghego House","tier":"Deep Cut","source":"https://en.wikipedia.org/wiki/List_of_Berkeley_landmarks","signals":{"mentions":0,"pageviews":0,"osm":0}}
+    {"name":"Young-Ghego House","tier":"Deep Cut","source":"https://en.wikipedia.org/wiki/List_of_Berkeley_landmarks","signals":{"mentions":0,"pageviews":0,"osm":0}},
+    {"name":"International House","tier":"Plankton","note":"Domed residence at the top of Bancroft Way, opened 1930","source":"https://en.wikipedia.org/wiki/International_House_Berkeley","aliases":["i-house","ihouse","i house","international house berkeley","i-house berkeley"]},
+    {"name":"4.0 Hill","tier":"Schooler","note":"Roll down it at Faculty Glade for a 4.0, says the tradition","source":"https://bisp.berkeley.edu/student-experience/cal-traditions","aliases":["4.0 hill","four point oh hill","4 point 0 hill","four oh hill","the 4.0 hill"]},
+    {"name":"Ludwig's Fountain","tier":"Schooler","note":"Sproul Plaza fountain named for a dog, 1961","source":"https://berkeleyplaques.org/?p=7241","aliases":["ludwig fountain","ludwigs","ludwig","sproul fountain","sproul plaza fountain"]},
+    {"name":"Amoeba Music","tier":"Plankton","note":"The original Amoeba record store, 2455 Telegraph","source":"https://amoeba.com/our-stores","aliases":["amoeba","amoeba records","amoeba berkeley"]},
+    {"name":"Wat Mongkolratanaram","tier":"Schooler","note":"The Berkeley Thai Temple on Russell St, known for Sunday brunch","source":"https://en.wikipedia.org/wiki/Wat_Mongkolratanaram","aliases":["thai temple","berkeley thai temple","thai temple brunch","thai brunch","wat mongkol"]},
+    {"name":"Dwinelle Hall","tier":"Plankton","note":"Built 1952, the campus maze","source":"https://en.wikipedia.org/wiki/Dwinelle_Hall"},
+    {"name":"Evans Hall","tier":"Plankton","note":"Still standing; demolition is planned","source":"https://capitalstrategies.berkeley.edu/undergraduate-academic-building"},
+    {"name":"Valley Life Sciences Building","tier":"Plankton","note":"Built 1930, the largest building on campus","source":"https://www.berkeley.edu/map/valley-life-sciences-building","aliases":["valley life sciences","life sciences building","valley life science building"]},
+    {"name":"Free Speech Movement Café","tier":"Schooler","note":"Café at Moffitt Library's south entrance","source":"https://en.wikipedia.org/wiki/Moffitt_Library","aliases":["fsm cafe","fsm"]}
   ],
   "location-berkeley-dorm-or-place-to-live": [
     {"name":"Unit 1","tier":"Plankton","source":"https://housing.berkeley.edu/explore-housing-options/residence-halls/unit-1/","signals":{"mentions":34},"aliases":["unit one","u1"],"note":"core freshman dorm complex"},

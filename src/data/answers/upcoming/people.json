@@ -3833,7 +3833,17 @@
     {"name":"Victor Stoffel","tier":"Deep Cut","note":"Cal football, 2024 roster · OL","source":"https://calbears.com/sports/football/roster/2024","signals":{"mentions":0},"aliases":["stoffel"]},
     {"name":"Will McDonald","tier":"Deep Cut","note":"Cal football, 2024 roster · OL","source":"https://calbears.com/sports/football/roster/2024","signals":{"mentions":0},"aliases":["mcdonald"]},
     {"name":"Xavier Carlton","tier":"Deep Cut","note":"Cal football, 2024 roster · OLB","source":"https://calbears.com/sports/football/roster/2024","signals":{"mentions":0},"aliases":["carlton"]},
-    {"name":"Zurich Ashford","tier":"Deep Cut","note":"Cal football, 2024 roster · DL","source":"https://calbears.com/sports/football/roster/2024","signals":{"mentions":0},"aliases":["ashford"]}
+    {"name":"Zurich Ashford","tier":"Deep Cut","note":"Cal football, 2024 roster · DL","source":"https://calbears.com/sports/football/roster/2024","signals":{"mentions":0},"aliases":["ashford"]},
+    {"name":"Mariet Ford","tier":"Rare","note":"WR who made the last lateral of 'The Play' vs Stanford, 1982","source":"https://www.sports-reference.com/cfb/players/mariet-ford-1.html"},
+    {"name":"Geoff McArthur","tier":"Rare","note":"WR 2000-04. Cal's all-time leader in receiving yards","source":"https://calbears.com/honors/california-athletics-hall-of-fame/geoff-mcarthur/1318","aliases":["jeff mcarthur","mcarthur"]},
+    {"name":"Joe Igber","tier":"Rare","note":"Tailback from Honolulu, about 3,100 rushing yards for Cal","source":"https://calbears.com/news/2013/4/17/208198815.aspx","aliases":["igber"]},
+    {"name":"Jake Tonges","tier":"Schooler","note":"TE 2017-21, a walk-on who went on to the 49ers","source":"https://en.wikipedia.org/wiki/Jake_Tonges","aliases":["tonges"]},
+    {"name":"Nikko Remigio","tier":"Schooler","note":"WR and returner 2018-21. Won a Super Bowl with the Chiefs","source":"https://en.wikipedia.org/wiki/Nikko_Remigio","aliases":["remigio"]},
+    {"name":"Jack Plummer","tier":"Schooler","note":"Cal's QB in 2022, between Purdue and Louisville","source":"https://en.wikipedia.org/wiki/Jack_Plummer"},
+    {"name":"Jeremiah Hunter","tier":"Schooler","note":"WR 2020-23. Led Cal with 731 yards and 7 TDs in 2023","source":"https://en.wikipedia.org/wiki/Jeremiah_Hunter"},
+    {"name":"Jackson Sirmon","tier":"Rare","note":"LB 2022-23, transfer from Washington. All-Pac-12 first team 2022","source":"https://en.wikipedia.org/wiki/Jackson_Sirmon","aliases":["sirmon"]},
+    {"name":"Kuony Deng","tier":"Rare","note":"LB 2019-21, two-time captain","source":"https://calbears.com/sports/football/roster/kuony-deng/14253","aliases":["deng"]},
+    {"name":"Jake Curhan","tier":"Rare","note":"OT 2016-20, then the Seahawks","source":"https://en.wikipedia.org/wiki/Jake_Curhan","aliases":["curhan"]}
   ],
   "people-cal-basketball-player": [
     {"name":"Jason Kidd","tier":"Plankton","note":"PG 1992-94","source":"https://en.wikipedia.org/wiki/Jason_Kidd","signals":{"pageviews":531075,"sitelinks":43,"mentions":0},"aliases":["kidd","jkidd"]},
