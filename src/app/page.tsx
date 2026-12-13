@@ -264,6 +264,7 @@ export default function Page() {
                   title={run.title}
                   subtitle={run.subtitle}
                   prompts={run.prompts}
+                  findsDate={run.dateKey}
                   ghost={run.ghost}
                   onScore={setLiveScore}
                   onProgress={setProgress}

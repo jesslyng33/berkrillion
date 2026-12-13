@@ -16,6 +16,8 @@ import { buzz, heartbeat, keyClick, startAmbience, stopAmbience, tick, tierChime
 import { impactFor, scaledImpact } from "@/lib/game/impact";
 import { useGameStore } from "@/store/useGameStore";
 import RevealOverlay from "./RevealOverlay";
+import FirstFindLine from "./FirstFindLine";
+import { useFirstFinds } from "@/lib/leaderboard/useFirstFinds";
 import { fmt } from "@/components/ui";
 
 export const CATEGORY_LABEL: Record<string, string> = {
@@ -62,6 +64,8 @@ interface Props {
   onProgress?: (p: { round: number; tiers: number[] }) => void;
   /** Called once when an answer lands (or the clock runs out), with its tier, to drive screen effects. */
   onImpact?: (tier: number) => void;
+  /** The puzzle date, to show who first found each prompt's 100-point answer. Omit to hide that line. */
+  findsDate?: string;
 }
 
 /** Renders fixed overlays straight into <body>, outside any scrolling or transformed container. */
@@ -69,8 +73,11 @@ function floatTo(node: React.ReactNode) {
   return typeof document === "undefined" ? node : createPortal(node, document.body);
 }
 
-export default function GameArena({ title, subtitle, prompts, ghost, onScore, onFinish, onQuit, variant = "full", onProgress, onImpact }: Props) {
+export default function GameArena({ title, subtitle, prompts, ghost, onScore, onFinish, onQuit, variant = "full", onProgress, onImpact, findsDate }: Props) {
   const [idx, setIdx] = useState(0);
+  // Re-read after each round so a find made mid-climb (by anyone) shows up.
+  const finds = useFirstFinds(findsDate ?? "", findsDate ? idx : "off");
+  const showFinds = Boolean(findsDate) && finds !== null;
   const [phase, setPhase] = useState<Phase>("ready");
   const [value, setValue] = useState("");
   const [remaining, setRemaining] = useState(ROUND_SECONDS);
@@ -428,6 +435,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                 ) : (
                   <motion.div key={prompt.id} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.2 }}>
                     <h2 id="prompt-text" className="mt-2 font-mono text-xl font-extrabold leading-snug tracking-wide sm:text-3xl">{prompt.text}</h2>
+                    {showFinds && <FirstFindLine finder={finds?.[prompt.id]} className="mt-1.5" />}
                     <p className="prompt-hint mt-2 font-mono text-[11px] font-bold uppercase tracking-widest text-muted">▲ rarer answers climb higher ▲</p>
                   </motion.div>
                 )}
@@ -609,6 +617,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
             >
               <span className="pill bg-blue text-white">{CATEGORY_LABEL[prompt.category] ?? prompt.category}</span>
               <h2 className="mt-1.5 font-display text-xl font-black leading-[1.15] sm:mt-2 sm:text-3xl">{prompt.text}</h2>
+              {showFinds && <FirstFindLine finder={finds?.[prompt.id]} className="mt-1" />}
             </motion.div>
           </AnimatePresence>
 

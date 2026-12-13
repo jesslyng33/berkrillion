@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { ROUNDS_PER_DAY } from "@/lib/daily/calendar";
 import { boardFor, standingIn } from "@/lib/leaderboard/distribution";
+import { claimFirstFinds, firstFindsFor } from "@/lib/leaderboard/firstFinds";
 import { dayScores } from "@/lib/leaderboard/runs";
 import { acceptedDate, cleanName, replayableDate, scoreRounds } from "@/lib/leaderboard/scoring";
 import { supabaseServer } from "@/lib/leaderboard/server";
@@ -77,6 +78,9 @@ export async function POST(req: Request) {
     return NextResponse.json({ available: true, error: "Could not save run." }, { status: 502 });
   }
 
+  // Any run of today's puzzle played today (ranked or replay) can claim a first find.
+  if (acceptedDate(body.data.date)) await claimFirstFinds(db, { date, playerId, name, runId: id, answers });
+
   let onBoard = false;
   if (rankedDate) {
     // First climb of the day wins: a repeat from the same player is ignored.
@@ -90,5 +94,6 @@ export async function POST(req: Request) {
   // The day's real scores, so the card can draw where this one stands (filled out with simulated ones while few have played).
   const scores = (await dayScores(db, date)) ?? [];
   const standing = standingIn(boardFor(date, scores).scores, score, onBoard);
-  return NextResponse.json({ available: true, id, date, score, feet, standing, scores });
+  const finds = (await firstFindsFor(db, date)) ?? {};
+  return NextResponse.json({ available: true, id, date, score, feet, standing, scores, finds });
 }

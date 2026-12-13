@@ -97,7 +97,8 @@ export default function RevealOverlay({ prompt, result, ghostHandle, isLast, aut
             <li key={b.name} className="grid grid-cols-[minmax(0,9.5rem)_1fr_3rem] items-center gap-2 text-xs font-semibold sm:grid-cols-[minmax(0,13rem)_1fr_3rem]">
               <span className="truncate">
                 {b.gem && <span aria-hidden>✨ </span>}
-                {b.name}
+                {/* 100-point answers stay secret unless this player just found one. */}
+                {b.gem && b.name !== result.entityName ? "One in a Berkrillion (hidden)" : b.name}
               </span>
               <span className="h-2.5 rounded-sm bg-line/60">
                 <motion.span
@@ -112,7 +113,7 @@ export default function RevealOverlay({ prompt, result, ghostHandle, isLast, aut
             </li>
           ))}
         </ul>
-        <p className="mt-1 text-[10px] font-medium text-muted">Simulated crowd share. ✨ = hidden 100-point gems.</p>
+        <p className="mt-1 text-[10px] font-medium text-muted">Simulated crowd share. ✨ = 100-point answers, kept secret.</p>
       </div>
 
       <div className="flex items-center justify-between gap-3 border-t-2 border-ink px-4 py-2">
