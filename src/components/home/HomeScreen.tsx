@@ -1,13 +1,13 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { CalendarDays, Menu, Moon, Sun, Sunset, Trophy, Volume2, VolumeX } from "lucide-react";
+import { CalendarDays, Moon, Sun, Sunset, Trophy, Volume2, VolumeX } from "lucide-react";
 import { fmt, Modal } from "@/components/ui";
 import { useEffect, useState } from "react";
 import { LAUNCH_DATE, pacificDateKey, prettyDate, secondsUntilNextPacificMidnight } from "@/lib/daily/calendar";
 import { fetchBoard, type Board } from "@/lib/leaderboard/client";
 import { PLAYER_NAME_MAX, type DailyRecord } from "@/store/useGameStore";
-import { TOWER_FT } from "@/lib/game/resolver";
+import { TIER_LIST, TOWER_FT } from "@/lib/game/resolver";
 
 interface Props {
   dayNumber: number;
@@ -160,25 +160,14 @@ export default function HomeScreen(p: Props) {
           {live ? `The daily climb · #${p.dayNumber}` : `Opens ${prettyDate(LAUNCH_DATE)}`}
         </motion.p>
         <motion.p
-          className="mt-1 font-mono text-[11px] font-bold uppercase tracking-widest text-ink/55 sm:text-xs"
+          className="mt-1 font-mono text-[11px] font-bold uppercase tracking-widest text-ink sm:text-xs"
+          style={{ textShadow: "0 1px 3px rgba(0,0,0,0.35)" }}
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.8, duration: 0.3 }}
         >
           7 prompts · 25 seconds each · rarer answers climb higher
         </motion.p>
-
-        {board?.available && (
-          <motion.p
-            className="mx-auto mt-3 flex w-fit items-center gap-2 rounded-md border-2 border-ink/30 bg-surface/70 px-3 py-1 font-mono text-[11px] font-bold uppercase tracking-widest text-ink/70 backdrop-blur-sm sm:text-xs"
-            initial={{ opacity: 0, y: 10 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.88, duration: 0.3 }}
-          >
-            <span className="playing-dot h-2 w-2 rounded-sm bg-moss" aria-hidden />
-            {fmt(board.total ?? 0)} climbed today
-          </motion.p>
-        )}
       </header>
 
       {/* empty middle keeps the tower in view */}
@@ -197,15 +186,21 @@ export default function HomeScreen(p: Props) {
         <Leaderboard board={board} dayNumber={p.dayNumber} today={p.todayRecord} name={p.playerName} launched={live} plain />
       </Modal>
 
-      {/* main buttons + footer: pop in large, then settle */}
-      <motion.div
-        className="mx-auto mt-6 flex w-full max-w-xl flex-col items-center gap-3"
-        initial={{ opacity: 0, scale: 1.25, y: 20 }}
-        animate={{ opacity: 1, scale: 1, y: 0 }}
-        transition={{ type: "spring", stiffness: 260, damping: 16, delay: 0.95 }}
-      >
-        <NameBox name={p.playerName} onChange={p.onPlayerNameChange} />
-        <button className="btn btn-gold w-full max-w-md py-5 font-mono text-xl uppercase tracking-wide" onClick={p.onStartToday} disabled={!live} autoFocus={live}>
+      {/* main buttons + footer: each fades in top-to-bottom, after the title */}
+      <div className="mx-auto mt-6 flex w-full max-w-xl flex-col items-center gap-3">
+        <motion.div className="w-full" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.78, duration: 0.3 }}>
+          <NameBox name={p.playerName} onChange={p.onPlayerNameChange} />
+        </motion.div>
+
+        <motion.button
+          className="btn btn-gold w-full py-7 font-mono text-2xl uppercase tracking-wide"
+          onClick={p.onStartToday}
+          disabled={!live}
+          autoFocus={live}
+          initial={{ opacity: 0, scale: 1.2, y: 14 }}
+          animate={{ opacity: 1, scale: 1, y: 0 }}
+          transition={{ type: "spring", stiffness: 260, damping: 16, delay: 0.86 }}
+        >
           {live ? (
             <>
               {played ? "Replay today's climb" : "Start today's climb"} <span className="kbd">Enter</span>
@@ -213,19 +208,30 @@ export default function HomeScreen(p: Props) {
           ) : (
             `Opens ${prettyDate(LAUNCH_DATE)}`
           )}
-        </button>
+        </motion.button>
 
-        <div className="grid w-full max-w-md grid-cols-2 gap-2">
+        <motion.div
+          className="grid w-full grid-cols-2 gap-2"
+          initial={{ opacity: 0, y: 14 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 1.02, duration: 0.3 }}
+        >
           <button className="btn font-mono text-xs uppercase tracking-widest" onClick={() => setHowToOpen(true)}>
             How to play
           </button>
           <button className="btn font-mono text-xs uppercase tracking-widest" onClick={p.onSettings}>
-            <Menu size={14} /> Settings
+            Settings
           </button>
-        </div>
+        </motion.div>
 
         {/* ticker: this descent, the countdown to the next one, and the player's streak */}
-        <div className="w-full max-w-md rounded-md border-2 border-ink bg-ink px-4 py-2 font-mono text-[11px] font-bold uppercase tracking-widest text-gold" style={{ boxShadow: "3px 3px 0 var(--shadow)" }}>
+        <motion.div
+          className="w-full rounded-md border-2 border-ink bg-ink px-4 py-2 font-mono text-[11px] font-bold uppercase tracking-widest text-gold"
+          style={{ boxShadow: "3px 3px 0 var(--shadow)" }}
+          initial={{ opacity: 0, y: 14 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 1.1, duration: 0.3 }}
+        >
           <div className="flex items-center justify-between gap-2">
             <span>{live ? `Berkrillion #${p.dayNumber}` : "Not launched"}</span>
             <span>Next {nextReset}</span>
@@ -234,14 +240,35 @@ export default function HomeScreen(p: Props) {
             <span>Streak {p.streak} day{p.streak === 1 ? "" : "s"}</span>
             <span>Best {fmt(p.bestScore)}</span>
           </div>
-        </div>
-      </motion.div>
+        </motion.div>
+      </div>
 
       <Modal open={howToOpen} onClose={() => setHowToOpen(false)} title="How to play" compact>
         <ul className="grid gap-1.5 font-mono text-xs font-bold uppercase leading-snug tracking-wide text-ink/80">
           {RULES.map((r) => (
-            <li key={r}>{r}</li>
+            <li key={r}>▼ {r}</li>
           ))}
+        </ul>
+        <p className="mt-3 text-[10px] font-extrabold uppercase tracking-widest text-ink/50">What your answer is worth</p>
+        <ul className="mt-1.5 grid gap-1.5">
+          {TIER_LIST.map((t) => (
+            <li key={t.pts} className="flex items-center gap-2 text-xs font-bold">
+              <span
+                className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md border-2 border-ink text-sm"
+                style={{ background: t.color, color: t.ink }}
+                aria-hidden
+              >
+                {t.emoji}
+              </span>
+              <span className="min-w-0 flex-1 truncate">{t.label}</span>
+              <span className="shrink-0 font-mono text-ink/60">+{t.pts}</span>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-3 text-[10px] font-extrabold uppercase tracking-widest text-ink/50">How the game works</p>
+        <ul className="mt-1.5 grid gap-1.5 font-mono text-xs font-bold leading-snug text-ink/75">
+          <li>▼ Every prompt and its answers are checked by hand against the real thing.</li>
+          <li>▼ An answer's tier is set by how obscure it is, not by what other players type.</li>
         </ul>
       </Modal>
     </div>

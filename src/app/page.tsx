@@ -309,7 +309,7 @@ export default function Page() {
         }} />
       <SettingsModal open={settingsOpen} onClose={() => setSettingsOpen(false)} />
 
-      {view !== "run" && (
+      {view !== "run" && view !== "home" && (
         <button className="btn btn-icon fixed left-3 top-3 z-40" onClick={() => setSettingsOpen(true)} aria-label="Settings">
           <Menu size={18} />
         </button>

@@ -255,18 +255,6 @@ body {
   .vignette-flash { animation: none; opacity: 0; }
 }
 
-/* "Playing now" dot on the home screen: a quick on/off blip, like a beep. */
-@keyframes blip {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.25; }
-}
-.playing-dot {
-  animation: blip 1.2s step-start infinite;
-}
-@media (prefers-reduced-motion: reduce) {
-  .playing-dot { animation: none; }
-}
-
 /* Touch screens have no Enter key to hint at. */
 @media (hover: none) and (pointer: coarse) {
   .kbd {

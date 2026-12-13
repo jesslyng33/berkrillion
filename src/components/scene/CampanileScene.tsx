@@ -124,6 +124,8 @@ interface Props {
 
 /** How far the scene zooms in during a game (1 = no zoom). */
 const RUN_ZOOM = 1.25;
+/** Resting zoom on the home screen: close enough that the base and the climber actually read, not just tower shaft. */
+const HOME_ZOOM = 1;
 /** Speed of the zoom and camera move when a game starts or ends. Lower stiffness = slower (this settles in ~5s). */
 const CAMERA_EASE = { stiffness: 1.5, damping: 3 };
 
@@ -149,7 +151,10 @@ export default function CampanileScene({ feet: realFeet, timeOfDay, mode = "home
   }, [night, artReady]);
   const L = layoutFor(h);
   const reduce = useReducedMotion();
-  const focus = mode === "run" ? 0.37 : 0.42; // climber's height on screen, as a fraction from the bottom
+  // Climber's height on screen, as a fraction from the bottom. Home sits much higher than it used to (0.42):
+  // at 0.42 the ground itself landed exactly at the bottom clamp, so the base and the climber sat right behind
+  // the home screen's buttons instead of in the open space above them.
+  const focus = mode === "run" ? 0.37 : 0.5;
 
   const target = Math.min(1, Math.max(0, feet / SUMMIT_FEET));
   const progress = useSpring(target, { stiffness: 16, damping: 12, mass: 1.3 }); // lower stiffness = slower climb
@@ -158,26 +163,29 @@ export default function CampanileScene({ feet: realFeet, timeOfDay, mode = "home
   const hMv = useMotionValue(h);
   // Camera framing eases between home and game together with the zoom, so starting a climb is one smooth move.
   const focusMv = useSpring(focus, CAMERA_EASE);
-  // Ground stays pinned to the bottom so the campus art fills the screen behind the input.
+  // Ground stays pinned to the bottom during a run, so the campus art fills the screen behind the input. Home
+  // instead gets a permissive floor (never the binding constraint) so `focus` alone decides how far it lifts.
   const RUN_LIFT = 0;
-  const floorMv = useSpring(mode === "run" ? -RUN_LIFT : 0, CAMERA_EASE);
+  const HOME_FLOOR = 1;
+  const floorMv = useSpring(mode === "run" ? -RUN_LIFT : -HOME_FLOOR, CAMERA_EASE);
   useEffect(() => hMv.set(h), [h, hMv]);
   useEffect(() => focusMv.set(focus), [focus, focusMv]);
-  useEffect(() => floorMv.set(mode === "run" ? -RUN_LIFT : 0), [mode, floorMv]);
+  useEffect(() => floorMv.set(mode === "run" ? -RUN_LIFT : -HOME_FLOOR), [mode, floorMv]);
 
-  // During a run the whole scene zooms in a little toward the middle of the screen, so the climb is the focus.
+  // During a run the whole scene zooms in a little toward the middle of the screen, so the climb is the focus;
+  // at rest on home it zooms in modestly too, so the base and the climber actually read.
   const zoom = useSpring(1, CAMERA_EASE);
-  useEffect(() => zoom.set(mode === "run" && !reduce ? RUN_ZOOM : 1), [mode, reduce, zoom]);
+  useEffect(() => zoom.set(mode === "run" && !reduce ? RUN_ZOOM : mode === "home" && !reduce ? HOME_ZOOM : 1), [mode, reduce, zoom]);
 
   // Going home snaps straight back to the base: no panning down the tower or sliding the bear down.
   // (Declared after the effects above so it cancels the animations they just started.)
   useEffect(() => {
     if (mode !== "home" || target !== 0) return;
     progress.jump(0);
-    zoom.jump(1);
+    zoom.jump(reduce ? 1 : HOME_ZOOM);
     focusMv.jump(focus);
-    floorMv.jump(0);
-  }, [mode, target, focus, progress, zoom, focusMv, floorMv]);
+    floorMv.jump(-HOME_FLOOR);
+  }, [mode, target, focus, progress, zoom, focusMv, floorMv, reduce]);
 
   const climberY = useTransform([progress, hMv], ([p, hv]: number[]) => ftToY(layoutFor(hv), Math.min(p * TOWER_FT, PERCH_FT)));
   const cam = useTransform([climberY, hMv, focusMv, floorMv], ([y, hv, f, floor]: number[]) => {
