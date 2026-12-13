@@ -13,13 +13,13 @@ export interface TierInfo {
 }
 
 export const TIER_LIST: TierInfo[] = [
-  { pts: 0, label: "Out of Bounds", emoji: "❌", color: "#D9381E", ink: "#FFFFFF" },
-  { pts: 10, label: "Highschooler", emoji: "🎒", color: "#64748B", ink: "#FFFFFF" },
-  { pts: 15, label: "Freshman", emoji: "🐣", color: "#B45309", ink: "#FFFFFF" },
-  { pts: 30, label: "Sophomore", emoji: "📚", color: "#003262", ink: "#FFFFFF" },
-  { pts: 60, label: "Junior", emoji: "☕", color: "#2E6F40", ink: "#FFFFFF" },
-  { pts: 85, label: "Senior", emoji: "🎓", color: "#5B3A8C", ink: "#FFFFFF" },
-  { pts: 100, label: "1 in a Berkrillion", emoji: "✨", color: "#FDB515", ink: "#18181B" },
+  { pts: 0, label: "Out of Bounds", emoji: "❌", color: "var(--tier-0, #D9381E)", ink: "#FFFFFF" },
+  { pts: 10, label: "Highschooler", emoji: "🎒", color: "var(--tier-10, #64748B)", ink: "#FFFFFF" },
+  { pts: 15, label: "Freshman", emoji: "🐣", color: "var(--tier-15, #B45309)", ink: "#FFFFFF" },
+  { pts: 30, label: "Sophomore", emoji: "📚", color: "var(--tier-30, #003262)", ink: "#FFFFFF" },
+  { pts: 60, label: "Junior", emoji: "☕", color: "var(--tier-60, #2E6F40)", ink: "#FFFFFF" },
+  { pts: 85, label: "Senior", emoji: "🎓", color: "var(--tier-85, #5B3A8C)", ink: "#FFFFFF" },
+  { pts: 100, label: "1 in a Berkrillion", emoji: "✨", color: "var(--tier-100, #FDB515)", ink: "#18181B" },
 ];
 
 /** Saved games from before the tier change used 35 and 65. */
@@ -28,6 +28,25 @@ const LEGACY_TIER: Record<number, number> = { 35: 30, 65: 60 };
 export function tierInfo(pts: number): TierInfo {
   const p = LEGACY_TIER[pts] ?? pts;
   return TIER_LIST.find((t) => t.pts === p) ?? TIER_LIST[0];
+}
+
+/** Snarky Berkeley-flavored lines for a wrong guess, in place of a flat "try again". */
+export const WRONG_LINES: string[] = [
+  "You probably think Sproul Plaza is just a big sidewalk.",
+  "Never made it past the first switchback on Fire Trail.",
+  "You call the Campanile \"that clock thing.\"",
+  "Still says \"the UC Berkeley bookstore.\"",
+  "You've never once beaten the bus uphill.",
+  "Thinks Northside and Southside are the same place.",
+  "You get your Berkeley trivia from a parking app.",
+  "Never waited in the Cheese Board line past 11am.",
+  "You think Golden Bear Cafe is a Starbucks.",
+  "Still hasn't found the Wheeler steps shortcut.",
+];
+
+/** Deterministic pick so the same wrong result always shows the same line. */
+export function wrongLineFor(key: string): string {
+  return WRONG_LINES[hashString(key) % WRONG_LINES.length];
 }
 
 /* ---------- Scoring ---------- */

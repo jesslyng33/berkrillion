@@ -73,6 +73,11 @@ interface Persisted {
   faction: Faction;
   /** Name shown on the leaderboard. Empty until the player types one. */
   playerName: string;
+  colorblind: boolean;
+  /** Whether a near-miss guess gets a "Did you mean X?" suggestion, or is just scored wrong. */
+  suggestCorrections: boolean;
+  /** Whether shared results include the game link. */
+  shareLink: boolean;
 }
 
 interface Actions {
@@ -81,6 +86,9 @@ interface Actions {
   setTheme: (theme: "day" | "night") => void;
   setFaction: (f: Faction) => void;
   setPlayerName: (name: string) => void;
+  toggleColorblind: () => void;
+  toggleSuggestCorrections: () => void;
+  toggleShareLink: () => void;
   recordRun: (input: RunInput) => RunSummary;
   recordBearTrap: () => string[];
 }
@@ -101,6 +109,9 @@ const DEFAULTS: Persisted = {
   theme: "day",
   faction: "Southside",
   playerName: "",
+  colorblind: false,
+  suggestCorrections: true,
+  shareLink: true,
 };
 
 /**
@@ -125,6 +136,9 @@ export const useGameStore = create<GameState>()(
       setTheme: (theme) => set({ theme }),
       setFaction: (faction) => set({ faction }),
       setPlayerName: (name) => set({ playerName: name.slice(0, PLAYER_NAME_MAX) }),
+      toggleColorblind: () => set((s) => ({ colorblind: !s.colorblind })),
+      toggleSuggestCorrections: () => set((s) => ({ suggestCorrections: !s.suggestCorrections })),
+      toggleShareLink: () => set((s) => ({ shareLink: !s.shareLink })),
 
       recordRun: (input) => {
         const s = get();
@@ -245,6 +259,9 @@ export const useGameStore = create<GameState>()(
         theme: s.theme,
         faction: s.faction,
         playerName: s.playerName,
+        colorblind: s.colorblind,
+        suggestCorrections: s.suggestCorrections,
+        shareLink: s.shareLink,
       }),
       // Any older or partial save is layered over current defaults so new fields always exist.
       migrate: (persisted): Persisted => {

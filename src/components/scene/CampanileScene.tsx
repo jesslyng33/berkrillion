@@ -412,12 +412,15 @@ function ClimberBear({ climbing, stepMs, celebrating, night }: { climbing: boole
       animate={climbing ? { y: [0, -4, 0] } : { y: [0, -2, 0] }}
       transition={{ duration: climbing ? 0.3 : 2.4, repeat: Infinity, ease: "easeInOut" }}
     >
+      {/* Each frame's canvas is a different width (arms in vs. out), so the height is locked and the width
+          left to its own intrinsic ratio: object-contain inside a shared box would instead rescale the
+          whole bear shorter whenever a wider frame became width-constrained, making it visibly bob. */}
       {[1, 2, 3, 4].map((f) => (
         <img
           key={f}
           src={`${ART}/bear-${f}.webp`}
           alt=""
-          className="absolute inset-0 h-full w-full object-contain object-bottom"
+          className="absolute bottom-0 left-1/2 h-full w-auto -translate-x-1/2"
           style={{ opacity: f === frame ? 1 : 0, filter: night ? "brightness(0.8)" : undefined }}
           draggable={false}
         />
