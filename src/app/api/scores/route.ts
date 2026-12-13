@@ -4,6 +4,7 @@ import { pacificDateKey, ROUNDS_PER_DAY } from "@/lib/daily/calendar";
 import { acceptedDate, cleanName, scoreRounds } from "@/lib/leaderboard/scoring";
 import { supabaseServer } from "@/lib/leaderboard/server";
 import { liveApprovals } from "@/lib/live/approvals";
+import { isHiddenFromBoard } from "@/lib/leaderboard/fairPlay";
 
 /**
  * Daily leaderboard.
@@ -91,35 +92,63 @@ export async function GET(req: Request) {
   const date = asked && DATE_RE.test(asked) ? asked : pacificDateKey();
   const playerId = z.uuid().safeParse(params.get("player")).data ?? null;
 
-  const { data, error, count } = await db
-    .from("daily_scores")
-    .select("name, score, feet, created_at", { count: "exact" })
-    .eq("date", date)
-    .order("score", { ascending: false })
-    .order("created_at", { ascending: true })
-    .limit(TOP_N);
-  if (error) {
-    console.warn(`[berkrillion] leaderboard read failed: ${error.message}`);
+  const board = await readBoardByScan(db, date, playerId);
+  if ("error" in board) {
+    console.warn(`[berkrillion] leaderboard read failed: ${board.error}`);
     return NextResponse.json({ available: true, error: "Could not load leaderboard." }, { status: 502 });
   }
+  return NextResponse.json({ available: true, date, ...board });
+}
 
-  let me: { rank: number; name: string; score: number; feet: number } | null = null;
-  if (playerId) {
-    const { data: mine } = await db
+/*
+ * Fair play (src/lib/leaderboard/fairPlay.ts): a climb with too many krillions stays out of the top rows and out
+ * of everyone else's rank, but still counts in `total`. Its own player still sees their row, ranked as if shown.
+ */
+
+type Db = NonNullable<ReturnType<typeof supabaseServer>>;
+type Me = { rank: number; name: string; score: number; feet: number } | null;
+type BoardResult = { total: number; top: ReturnType<typeof ranked>; me: Me } | { error: string };
+
+/** How many of the day's best climbs are read and filtered. Cheats score high, so they all land in here. */
+const SCAN_ROWS = 300;
+
+async function dayTotal(db: Db, date: string) {
+  return db.from("daily_scores").select("id", { count: "exact", head: true }).eq("date", date);
+}
+
+async function myClimb(db: Db, date: string, playerId: string | null) {
+  if (!playerId) return null;
+  const { data } = await db.from("daily_scores").select("name, score, feet").eq("date", date).eq("player_id", playerId).maybeSingle();
+  return data as { name: string; score: number; feet: number } | null;
+}
+
+/** Read the day's best climbs with their answers and drop the hidden ones. */
+async function readBoardByScan(db: Db, date: string, playerId: string | null): Promise<BoardResult> {
+  const [scanRes, totalRes, mine] = await Promise.all([
+    db
       .from("daily_scores")
-      .select("name, score, feet")
+      .select("name, score, feet, created_at, answers")
       .eq("date", date)
-      .eq("player_id", playerId)
-      .maybeSingle();
-    if (mine) {
-      const { count: ahead } = await db
-        .from("daily_scores")
-        .select("id", { count: "exact", head: true })
-        .eq("date", date)
-        .gt("score", mine.score);
-      me = { rank: (ahead ?? 0) + 1, name: mine.name, score: mine.score, feet: mine.feet };
-    }
+      .order("score", { ascending: false })
+      .order("created_at", { ascending: true })
+      .limit(SCAN_ROWS),
+    dayTotal(db, date),
+    myClimb(db, date, playerId),
+  ]);
+  const failed = scanRes.error ?? totalRes.error;
+  if (failed) return { error: failed.message };
+  const scanned = (scanRes.data ?? []) as (Row & { answers: unknown })[];
+  const hidden = scanned.filter((r) => isHiddenFromBoard(r.answers));
+  const shown = scanned.filter((r) => !isHiddenFromBoard(r.answers));
+  let me: Me = null;
+  if (mine) {
+    const { count: ahead } = await db
+      .from("daily_scores")
+      .select("id", { count: "exact", head: true })
+      .eq("date", date)
+      .gt("score", mine.score);
+    const hiddenAhead = hidden.filter((r) => r.score > mine.score).length;
+    me = { rank: Math.max((ahead ?? 0) - hiddenAhead, 0) + 1, ...mine };
   }
-
-  return NextResponse.json({ available: true, date, total: count ?? 0, top: ranked(data ?? []), me });
+  return { total: totalRes.count ?? 0, top: ranked(shown.slice(0, TOP_N)), me };
 }
