@@ -54,7 +54,7 @@ export default function Page() {
   /** The finished run as saved on the server (share id + percentile); "pending" while it saves. */
   const [saved, setSaved] = useState<SavedRun | null | "pending">(null);
 
-  const { muted, theme, colorblind, shareLink, history, playerName, toggleMute, toggleTheme, setTheme, setPlayerName, recordRun } = useGameStore();
+  const { muted, theme, colorblind, shareLink, history, playerName, streak, career, toggleMute, toggleTheme, setTheme, setPlayerName, recordRun } = useGameStore();
 
   useEffect(() => {
     setMounted(true);
@@ -181,7 +181,9 @@ export default function Page() {
   }
 
   return (
-    <div className={`relative isolate mx-auto flex min-h-dvh w-full flex-col ${view === "home" ? "" : "max-w-6xl px-3 pb-6 sm:px-5"} ${view === "run" ? "pt-2 sm:pt-0" : ""}`}>
+    <div
+      className={`relative isolate mx-auto flex w-full flex-col ${view === "receipt" ? "h-dvh overflow-hidden" : "min-h-dvh"} ${view === "home" ? "" : "max-w-6xl px-3 pb-6 sm:px-5"} ${view === "run" ? "pt-2 sm:pt-0" : ""}`}
+    >
       <header className={`items-start justify-between gap-2 pb-4 pt-3 ${view === "run" || view === "home" ? "hidden" : "flex"}`}>
         <button className="focusable mt-5 min-w-0 rounded text-left sm:mt-9" onClick={goHome} aria-label="BERKRILLION home">
           {/* same look as the home title and its label badge, just smaller */}
@@ -236,13 +238,16 @@ export default function Page() {
           }}
           onArchive={() => setArchiveOpen(true)}
           onFeedback={() => setFeedbackOpen(true)}
+          onSettings={() => setSettingsOpen(true)}
           onToggleTheme={toggleTheme}
           onToggleMute={toggleMute}
+          streak={streak}
+          bestScore={career.bestScore}
         />
         </motion.div>
       ) : (
-      <motion.div key="run" className="flex flex-1 gap-5" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.2 }}>
-        <main className="flex min-w-0 flex-1 flex-col gap-3">
+      <motion.div key="run" className="flex min-h-0 flex-1 gap-5" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.2 }}>
+        <main className="flex min-h-0 min-w-0 flex-1 flex-col gap-3">
 
           {view === "run" && run && (
             <ClimbHud

@@ -33,23 +33,18 @@ export default function ClimbHud({ climbedFt, towerFt, score, round, rounds, tie
   return (
     <div ref={hudRef} className="hud vv-top pointer-events-none fixed inset-x-0 z-20 px-3 pt-3 sm:px-5 sm:pt-4">
       <div className="flex items-start justify-between gap-1.5 sm:gap-3">
-        {/* A real flex row (not independently-positioned elements) so the settings button sits right next to
-            the Climbed box and the two can never overlap, at any screen size. */}
-        <div className="flex min-w-0 shrink items-start gap-1.5 sm:gap-2">
+        {/* Score stacks directly under the settings button, both on the left (menu+score, matching the
+            reference); stacking vertically (not beside it) keeps this cluster no wider than the Score box
+            itself, so it still can't clash with anything on a narrow phone. */}
+        <div className="flex min-w-0 shrink flex-col items-start gap-1.5">
           {onSettings && (
             <button className="hud-settings btn btn-icon pointer-events-auto shrink-0" onClick={onSettings} aria-label="Settings">
               <Menu size={18} />
             </button>
           )}
           <div className={`hud-box ${BOX} min-w-0 shrink-0 sm:min-w-[130px]`} style={SHADOW}>
-            <p className="hud-label font-mono text-[10px] font-bold uppercase tracking-widest text-muted">Climbed</p>
-            <p className="hud-value font-mono text-2xl font-extrabold leading-none sm:text-3xl">
-              {shownFt}
-              <span className="ml-1 text-sm text-muted">ft</span>
-            </p>
-            <div className="hud-bar mt-1.5 h-1.5 overflow-hidden rounded-full bg-line">
-              <div className="h-full bg-gold transition-[width] duration-700" style={{ width: `${(climbedFt / towerFt) * 100}%` }} />
-            </div>
+            <p className="hud-label font-mono text-[10px] font-bold uppercase tracking-widest text-muted">Score</p>
+            <p className="hud-value font-mono text-2xl font-extrabold leading-none text-crimson sm:text-3xl">{fmt(shownScore)}</p>
           </div>
         </div>
 
@@ -58,17 +53,17 @@ export default function ClimbHud({ climbedFt, towerFt, score, round, rounds, tie
         <div className="flex min-w-0 flex-1 flex-col items-center pt-1">
           <ol className="flex flex-wrap justify-center gap-0.5 sm:gap-1.5" aria-label={`Prompt ${shown} of ${rounds}`}>
             {Array.from({ length: rounds }, (_, i) => {
-              // The prompt you're on stays pulsing red through its result screen too, until you press Climb.
+              // The prompt you're on through its result screen gets a gold glow ring, no fill of its own yet;
+              // once it's done, the ring drops and it settles into its tier's color.
               const isCurrent = i === round;
               const done = i < tiers.length && !isCurrent;
-              // finished = its tier's color (a krillion shimmers), current = pulsing red, upcoming = empty
               const tier = done ? tiers[i] : null;
               return (
                 <li
                   key={i}
-                  className={`flex h-4 w-4 shrink-0 items-center justify-center rounded-[3px] border-2 border-ink font-mono text-[9px] font-bold sm:h-6 sm:w-6 sm:text-xs ${isCurrent ? "bg-crimson text-white" : done ? "" : "bg-surface text-muted"} ${tier === 100 ? "pip-shimmer" : ""}`}
+                  className={`flex h-4 w-4 shrink-0 items-center justify-center rounded-[3px] border-2 border-ink font-mono text-[9px] font-bold sm:h-6 sm:w-6 sm:text-xs ${done ? "" : "bg-surface text-muted"} ${tier === 100 ? "pip-shimmer" : ""}`}
                   style={{
-                    boxShadow: isCurrent ? "2px 2px 0 var(--shadow)" : undefined,
+                    boxShadow: isCurrent ? "0 0 0 2px var(--gold), 0 0 6px 1px var(--gold)" : undefined,
                     background: tier !== null ? tierInfo(tier).color : undefined,
                     color: tier !== null ? tierInfo(tier).ink : undefined,
                   }}
@@ -85,8 +80,14 @@ export default function ClimbHud({ climbedFt, towerFt, score, round, rounds, tie
         </div>
 
         <div className={`hud-box ${BOX} min-w-0 shrink-0 text-right sm:min-w-[130px]`} style={SHADOW}>
-          <p className="hud-label font-mono text-[10px] font-bold uppercase tracking-widest text-muted">Score</p>
-          <p className="hud-value font-mono text-2xl font-extrabold leading-none text-crimson sm:text-3xl">{fmt(shownScore)}</p>
+          <p className="hud-label font-mono text-[10px] font-bold uppercase tracking-widest text-muted">Climbed</p>
+          <p className="hud-value font-mono text-2xl font-extrabold leading-none sm:text-3xl">
+            {shownFt}
+            <span className="ml-1 text-sm text-muted">ft</span>
+          </p>
+          <div className="hud-bar mt-1.5 h-1.5 overflow-hidden rounded-full bg-line">
+            <div className="h-full bg-gold transition-[width] duration-700" style={{ width: `${(climbedFt / towerFt) * 100}%` }} />
+          </div>
         </div>
       </div>
     </div>
