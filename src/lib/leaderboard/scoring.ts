@@ -1,5 +1,5 @@
 import { addDays, LAUNCH_DATE, pacificDateKey } from "@/lib/daily/calendar";
-import { promptsForDate } from "@/lib/daily/schedule";
+import type { Prompt } from "@/data/schema";
 import { liveCheckOf, liveKey, livePts } from "@/lib/game/live";
 import { feetFor, matchLocal } from "@/lib/game/resolver";
 
@@ -44,8 +44,7 @@ export interface LiveApproval {
 export const liveApprovalKey = (promptId: string, answer: string): string => `${promptId}\u0000${liveKey(answer)}`;
 
 /** The rounds whose guess is off the list but could have been confirmed by a live check. */
-export function liveLookups(date: string, rounds: readonly SubmittedRound[]): { promptId: string; answerKey: string }[] {
-  const prompts = promptsForDate(date);
+export function liveLookups(prompts: readonly Prompt[], rounds: readonly SubmittedRound[]): { promptId: string; answerKey: string }[] {
   return rounds.flatMap((r, i) => {
     const prompt = prompts[i];
     if (!prompt || !liveCheckOf(prompt) || !r.answer.trim()) return [];
@@ -55,8 +54,8 @@ export function liveLookups(date: string, rounds: readonly SubmittedRound[]): { 
   });
 }
 
-export function scoreRounds(date: string, rounds: readonly SubmittedRound[], approved: ReadonlyMap<string, LiveApproval> = new Map()): ScoredRun {
-  const prompts = promptsForDate(date);
+/** Scores a climb against its day's prompts (from dayPrompts(), src/lib/content/server.ts), in order. */
+export function scoreRounds(prompts: readonly Prompt[], rounds: readonly SubmittedRound[], approved: ReadonlyMap<string, LiveApproval> = new Map()): ScoredRun {
   const answers = rounds.map((r, i): ScoredAnswer => {
     const prompt = prompts[i];
     const picked = r.entityName ? prompt.entities.find((e) => e.name === r.entityName) : undefined;

@@ -1,12 +1,16 @@
 import { describe, expect, it } from "vitest";
-import { ALL_PROMPTS } from "@/data/bank";
-import { isLivePrompt, liveCheck, liveKey, livePts } from "./live";
+import { HAS_CONTENT, localBank } from "@/test/localBank";
+import { liveCheckOf, liveKey, livePts } from "./live";
 import { expandWhere, labelFits, wikidataQuery } from "./wikidataQuery";
 
 /** Categories of real places, people and things: each of their prompts must decide on a live check (or "live": false). */
 const REAL_THING_CATEGORIES = new Set(["food", "location", "bayarea", "people"]);
 
-describe("live settings in prompts/*.json", () => {
+describe.skipIf(!HAS_CONTENT)("live settings in prompts/*.json", () => {
+  const ALL_PROMPTS = HAS_CONTENT ? localBank().allPrompts : [];
+  const liveCheck = (id: string) => liveCheckOf(localBank().promptsById.get(id));
+  const isLivePrompt = (id: string) => liveCheck(id) !== null;
+
   it("every food, location, Bay Area and people prompt decides on a live check", () => {
     const undecided = ALL_PROMPTS.filter((p) => REAL_THING_CATEGORIES.has(p.category) && p.live === undefined).map((p) => p.id);
     expect(undecided, `Add "live": {...} or "live": false to these prompts in src/data/prompts/upcoming.json`).toEqual([]);

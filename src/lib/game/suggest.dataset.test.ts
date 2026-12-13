@@ -1,10 +1,10 @@
 import { describe, expect, it } from "vitest";
-import { BERKELEY_PROMPTS } from "@/data/bank";
+import { HAS_CONTENT, localBank } from "@/test/localBank";
 import { matchLocal } from "./resolver";
 import { judgeGuess } from "./judge";
 import { suggest } from "./suggest";
 
-const byId = Object.fromEntries(BERKELEY_PROMPTS.map((p) => [p.id, p]));
+const byId = HAS_CONTENT ? Object.fromEntries(localBank().playablePrompts.map((p) => [p.id, p])) : {};
 
 /** What happens to a typed answer: an instant match, a "did you mean", or a miss. */
 function outcome(promptId: string, typed: string): string {
@@ -16,7 +16,7 @@ function outcome(promptId: string, typed: string): string {
   return s ? `suggest:${s.entity.name}` : "miss";
 }
 
-describe("matching against the real dataset", () => {
+describe.skipIf(!HAS_CONTENT)("matching against the real dataset", () => {
   it("suggests the intended answer for realistic near-misses", () => {
     expect(outcome("food-berkeley-food-spot", "cheese bored pizza place")).toBe("suggest:Cheese Board Pizza");
     expect(outcome("location-berkeley-library-or-study-spot", "moffit lib")).toMatch(/^(match|suggest):Moffitt Library$/);
@@ -44,8 +44,8 @@ describe("matching against the real dataset", () => {
   it("rarely suggests anything for answers from other categories", () => {
     let tried = 0;
     let suggested = 0;
-    for (const p of BERKELEY_PROMPTS) {
-      for (const other of BERKELEY_PROMPTS) {
+    for (const p of localBank().playablePrompts) {
+      for (const other of localBank().playablePrompts) {
         if (other.category === p.category) continue;
         for (const e of other.entities.slice(0, 15)) {
           if (matchLocal(p, e.name)) continue;
@@ -60,9 +60,9 @@ describe("matching against the real dataset", () => {
 
   it("is fast enough to run on every guess", () => {
     // Build each prompt's index first (once per page load in the game); then time only the guesses.
-    for (const p of BERKELEY_PROMPTS) suggest(p, "warm up");
+    for (const p of localBank().playablePrompts) suggest(p, "warm up");
     const t = performance.now();
-    for (let i = 0; i < 500; i++) suggest(BERKELEY_PROMPTS[i % BERKELEY_PROMPTS.length], "some wrong guess");
+    for (let i = 0; i < 500; i++) suggest(localBank().playablePrompts[i % localBank().playablePrompts.length], "some wrong guess");
     expect((performance.now() - t) / 500).toBeLessThan(2);
   });
 });

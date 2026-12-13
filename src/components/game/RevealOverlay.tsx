@@ -2,12 +2,12 @@
 
 import { motion } from "framer-motion";
 import { CornerDownLeft, Ghost } from "lucide-react";
-import type { Prompt } from "@/data/schema";
-import { crowdFor, feetFor, prettyName, tierInfo, type RoundResult } from "@/lib/game/resolver";
+import type { PublicPrompt } from "@/lib/game/verdict";
+import { feetFor, prettyName, tierInfo, type RoundResult } from "@/lib/game/resolver";
 import { fmt } from "@/components/ui";
 
 interface Props {
-  prompt: Prompt;
+  prompt: PublicPrompt;
   result: RoundResult;
   ghostHandle?: string;
   isLast: boolean;
@@ -20,8 +20,6 @@ interface Props {
 
 export default function RevealOverlay({ prompt, result, ghostHandle, isLast, autoMs, paused, onPause, onNext }: Props) {
   const t = tierInfo(result.tier);
-  const bars = crowdFor(prompt);
-  const maxPct = Math.max(...bars.map((b) => b.pct));
 
   return (
     <motion.div
@@ -88,31 +86,6 @@ export default function RevealOverlay({ prompt, result, ghostHandle, isLast, aut
             </p>
           )}
         </div>
-      </div>
-
-      <div className="relative border-t-2 border-ink px-4 py-3">
-        <p className="mb-2 text-[10px] font-extrabold uppercase tracking-widest text-muted">What the crowd guessed</p>
-        <ul className="grid gap-1">
-          {bars.map((b) => (
-            <li key={b.name} className="grid grid-cols-[minmax(0,9.5rem)_1fr_3rem] items-center gap-2 text-xs font-semibold sm:grid-cols-[minmax(0,13rem)_1fr_3rem]">
-              <span className="truncate">
-                {b.gem && <span aria-hidden>✨ </span>}
-                {b.name}
-              </span>
-              <span className="h-2.5 rounded-sm bg-line/60">
-                <motion.span
-                  className="block h-full rounded-sm"
-                  style={{ background: b.gem ? "var(--gold)" : "var(--mist)" }}
-                  initial={{ width: 0 }}
-                  animate={{ width: `${Math.max(1.5, (b.pct / maxPct) * 100)}%` }}
-                  transition={{ duration: 0.5, ease: "easeOut" }}
-                />
-              </span>
-              <span className="text-right font-mono text-[11px] text-muted">{b.pct.toFixed(1)}%</span>
-            </li>
-          ))}
-        </ul>
-        <p className="mt-1 text-[10px] font-medium text-muted">Simulated crowd share. ✨ = hidden 100-point gems.</p>
       </div>
 
       <div className="flex items-center justify-between gap-3 border-t-2 border-ink px-4 py-2">

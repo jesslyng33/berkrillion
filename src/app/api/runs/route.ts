@@ -6,6 +6,7 @@ import { dayScores } from "@/lib/leaderboard/runs";
 import { acceptedDate, cleanName, replayableDate, scoreRounds } from "@/lib/leaderboard/scoring";
 import { supabaseServer } from "@/lib/leaderboard/server";
 import { liveApprovals } from "@/lib/live/approvals";
+import { ContentUnavailableError, dayPrompts } from "@/lib/content/server";
 import { newShareId } from "@/lib/leaderboard/shareId";
 
 /**
@@ -18,8 +19,11 @@ import { newShareId } from "@/lib/leaderboard/shareId";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
+export const preferredRegion = "sfo1";
 
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+/** The top tier ("1 in a Berkrillion"): the answers the results card reveals after a climb. */
+const GEM_PTS = 100;
 
 const RunSchema = z.object({
   date: z.string().regex(DATE_RE),
@@ -65,7 +69,15 @@ export async function POST(req: Request) {
   const date = rankedDate ?? body.data.date;
   if (!rankedDate && !replayableDate(date)) return NextResponse.json({ error: "That day can't be played yet." }, { status: 409 });
 
-  const { answers, tiers, score, feet } = scoreRounds(date, rounds, await liveApprovals(db, date, rounds));
+  let prompts;
+  try {
+    prompts = await dayPrompts(date);
+  } catch (err) {
+    if (!(err instanceof ContentUnavailableError)) console.warn(`[berkrillion] could not load ${date}'s prompts: ${(err as Error).message}`);
+    return NextResponse.json({ available: true, error: "Could not load that day's prompts." }, { status: 503 });
+  }
+  if (prompts.length !== rounds.length) return NextResponse.json({ error: "Invalid run." }, { status: 400 });
+  const { answers, tiers, score, feet } = scoreRounds(prompts, rounds, await liveApprovals(db, prompts, rounds));
   const name = cleanName(body.data.name);
   const id = newShareId();
 
@@ -90,5 +102,7 @@ export async function POST(req: Request) {
   // The day's real scores, so the card can draw where this one stands (filled out with simulated ones while few have played).
   const scores = (await dayScores(db, date)) ?? [];
   const standing = standingIn(boardFor(date, scores).scores, score, onBoard);
-  return NextResponse.json({ available: true, id, date, score, feet, standing, scores });
+  // Only now, with the climb saved, does the player get each prompt's 100-point answers (the results card shows them).
+  const gems = Object.fromEntries(prompts.map((p) => [p.id, p.entities.filter((e) => e.pts === GEM_PTS).map((e) => e.name)]));
+  return NextResponse.json({ available: true, id, date, score, feet, standing, scores, gems });
 }

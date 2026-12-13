@@ -72,14 +72,14 @@ export default function HomeScreen(p: Props) {
       {/* empty middle keeps the tower in view */}
       <div className="flex-1" />
 
-      {/* left column: name + leaderboard (wide screens only) */}
+      {/* left column: leaderboard (wide screens only) */}
       <div className="absolute left-5 top-1/2 hidden w-60 -translate-y-1/2 flex-col gap-3 lg:flex">
-        <NameBox name={p.playerName} onChange={p.onPlayerNameChange} />
         <Leaderboard dayNumber={p.dayNumber} today={p.todayRecord} name={p.playerName} launched={live} />
       </div>
 
       {/* main buttons + footer */}
       <div className="mx-auto mt-6 flex w-full max-w-xl flex-col items-center gap-3">
+        <NameBox name={p.playerName} onChange={p.onPlayerNameChange} />
         <button className="btn btn-gold w-full max-w-sm py-4 text-lg" onClick={p.onStartToday} disabled={!live} autoFocus={live}>
           {live ? (
             <>
@@ -201,16 +201,16 @@ function Leaderboard({ dayNumber, today, name, launched }: { dayNumber: number; 
   );
 }
 
-/** "Your name" box above the leaderboard, in a boxed style. Saved in the browser. */
+/** "Your name" box right above the start button, the same width as it. Saved in the browser. */
 function NameBox({ name, onChange }: { name: string; onChange: (name: string) => void }) {
   return (
     <label
-      className="block rounded-md border-2 border-ink bg-surface px-3 py-2 font-mono"
+      className="block w-full max-w-sm rounded-md border-2 border-ink bg-surface px-3 py-2 font-mono"
       style={{ boxShadow: "3px 3px 0 var(--shadow)" }}
     >
       <span className="text-[11px] font-bold uppercase tracking-widest">Your name:</span>
       <input
-        className="mt-1 w-full rounded border-2 border-ink bg-canvas px-2 py-1 text-sm font-bold outline-none focus:border-gold"
+        className="mt-1 w-full rounded border-2 border-ink bg-canvas px-2 py-1 text-base font-bold outline-none sm:text-sm focus:border-gold"
         value={name}
         maxLength={PLAYER_NAME_MAX}
         placeholder="You"

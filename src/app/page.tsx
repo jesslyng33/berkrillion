@@ -7,15 +7,12 @@ import CampanileScene, { TOWER_FT, towerFeetFor } from "@/components/scene/Campa
 import ImpactLayer, { type ImpactEvent } from "@/components/scene/ImpactLayer";
 import HomeScreen from "@/components/home/HomeScreen";
 import ClimbHud from "@/components/game/ClimbHud";
-import BearTrapMode from "@/components/modes/BearTrapMode";
 import GameArena from "@/components/game/GameArena";
 import { primeKeyboard } from "@/lib/mobileKeyboard";
 import ResultsCard from "@/components/game/ResultsCard";
-import { BERKELEY_PROMPTS } from "@/data/bank";
-import type { Prompt } from "@/data/schema";
 import { addDays, dayNumber, LAUNCH_DATE, pacificDateKey, prettyDate } from "@/lib/daily/calendar";
-import { promptsForDate } from "@/lib/daily/schedule";
-import type { GhostMatch } from "@/lib/game/ranked";
+import { judgeGuessRemote, loadDay } from "@/lib/content/client";
+import type { PublicPrompt } from "@/lib/game/verdict";
 import { submitRun, type SavedRun } from "@/lib/leaderboard/client";
 import { feetFor, type RoundResult } from "@/lib/game/resolver";
 import { impactFor } from "@/lib/game/impact";
@@ -28,11 +25,11 @@ interface RunConfig {
   title: string;
   subtitle: string;
   shareTitle: string;
-  prompts: Prompt[];
-  ghost?: GhostMatch;
+  /** The questions only: guesses are judged by the server. */
+  prompts: PublicPrompt[];
 }
 
-type View = "home" | "run" | "receipt" | "beartrap";
+type View = "home" | "run" | "receipt";
 
 export default function Page() {
   const [mounted, setMounted] = useState(false);
@@ -47,6 +44,9 @@ export default function Page() {
   const [impact, setImpact] = useState<ImpactEvent | null>(null);
   /** The finished run as saved on the server (share id + percentile); "pending" while it saves. */
   const [saved, setSaved] = useState<SavedRun | null | "pending">(null);
+  /** Why the last Start didn't open a climb (the puzzle couldn't be loaded). */
+  const [startError, setStartError] = useState<string | null>(null);
+  const starting = useRef(false);
 
   const { muted, theme, history, playerName, toggleMute, toggleTheme, setTheme, setPlayerName, recordRun } = useGameStore();
 
@@ -68,6 +68,11 @@ export default function Page() {
 
   const todayRecord = todayKey ? history[todayKey] : undefined;
 
+  /* Fetch today's questions as soon as the date is known, so Start opens the climb without waiting. */
+  useEffect(() => {
+    if (todayKey) loadDay(todayKey).catch(() => undefined); // a failure shows when Start is pressed
+  }, [todayKey]);
+
   const launch = useCallback((cfg: RunConfig) => {
     setRun(cfg);
     setRunId((n) => n + 1);
@@ -81,19 +86,28 @@ export default function Page() {
   }, []);
 
   const startDate = useCallback(
-    (dateKey: string) => {
-      if (dateKey < LAUNCH_DATE) return;
-      const n = dayNumber(dateKey);
-      const isToday = dateKey === todayKey;
-      const ranked = isToday && !history[dateKey];
-      launch({
-        mode: isToday ? "daily" : "archive",
-        dateKey,
-        title: `${isToday ? "Daily Climb" : "Archive"} #${n}`,
-        subtitle: `${prettyDate(dateKey)} · ${ranked ? "Ranked" : "Unranked replay"}`,
-        shareTitle: `BERKRILLION #${n}`,
-        prompts: promptsForDate(dateKey),
-      });
+    async (dateKey: string) => {
+      if (dateKey < LAUNCH_DATE || starting.current) return;
+      starting.current = true;
+      setStartError(null);
+      try {
+        const prompts = await loadDay(dateKey);
+        const n = dayNumber(dateKey);
+        const isToday = dateKey === todayKey;
+        const ranked = isToday && !history[dateKey];
+        launch({
+          mode: isToday ? "daily" : "archive",
+          dateKey,
+          title: `${isToday ? "Daily Climb" : "Archive"} #${n}`,
+          subtitle: `${prettyDate(dateKey)} · ${ranked ? "Ranked" : "Unranked replay"}`,
+          shareTitle: `BERKRILLION #${n}`,
+          prompts,
+        });
+      } catch (err) {
+        setStartError((err as Error).message);
+      } finally {
+        starting.current = false;
+      }
     },
     [todayKey, history, launch],
   );
@@ -107,13 +121,13 @@ export default function Page() {
     previewed.current = true;
     const dateKey = addDays(LAUNCH_DATE, n - 1);
     if (dateKey === todayKey) return; // today plays normally from the home screen
-    startDate(dateKey);
+    void startDate(dateKey);
   }, [todayKey, startDate]);
 
   const onFinish = useCallback(
     (results: RoundResult[]) => {
       if (!run) return;
-      const summary = recordRun({ mode: run.mode, dateKey: run.dateKey, todayKey, results, ghostMmr: run.ghost?.mmr });
+      const summary = recordRun({ mode: run.mode, dateKey: run.dateKey, todayKey, results, });
       // Every finished climb is saved (for its share link and answer data). The player's first scored
       // climb of the day also goes on the leaderboard; anything else is a replay.
       setSaved("pending");
@@ -156,11 +170,13 @@ export default function Page() {
       if (t instanceof HTMLButtonElement || t instanceof HTMLInputElement || t instanceof HTMLSelectElement) return;
       // Without this the same keypress would also "click" the freshly focused Start button.
       e.preventDefault();
-      startDate(todayKey);
+      void startDate(todayKey);
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [view, archiveOpen, todayKey, startDate]);
+
+  const judge = useCallback((promptId: string, answer: string) => judgeGuessRemote(run?.dateKey ?? todayKey, promptId, answer), [run, todayKey]);
 
   const railFeet = view === "run" ? feetFor(liveScore) : view === "receipt" && finished ? feetFor(finished.summary.score) : (todayRecord?.feet ?? 0);
 
@@ -216,7 +232,7 @@ export default function Page() {
           muted={muted}
           onStartToday={() => {
             primeKeyboard();
-            startDate(todayKey);
+            void startDate(todayKey);
           }}
           onArchive={() => setArchiveOpen(true)}
           onToggleTheme={toggleTheme}
@@ -245,7 +261,7 @@ export default function Page() {
                   title={run.title}
                   subtitle={run.subtitle}
                   prompts={run.prompts}
-                  ghost={run.ghost}
+                  judge={judge}
                   onScore={setLiveScore}
                   onProgress={setProgress}
                   onImpact={onImpact}
@@ -270,15 +286,23 @@ export default function Page() {
             />
           )}
 
-          {view === "beartrap" && <BearTrapMode prompts={BERKELEY_PROMPTS} onExit={goHome} />}
-
         </main>
       </div>
       )}
 
+      {startError && view === "home" && (
+        <p
+          className="fixed inset-x-0 bottom-28 z-30 mx-auto w-fit max-w-[90vw] rounded-md border-2 border-ink bg-surface px-3 py-2 text-center text-sm font-bold text-crimson"
+          style={{ boxShadow: "3px 3px 0 var(--shadow)" }}
+          role="alert"
+        >
+          {startError}
+        </p>
+      )}
+
       <ArchiveModal open={archiveOpen} onClose={() => setArchiveOpen(false)} todayKey={todayKey} onPlayDate={(d) => {
           primeKeyboard();
-          startDate(d);
+          void startDate(d);
         }} />
     </div>
   );

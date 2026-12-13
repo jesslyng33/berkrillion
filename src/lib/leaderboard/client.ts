@@ -44,7 +44,12 @@ export interface SavedRun {
   standing: Standing | null;
   /** Every ranked score that day (real players only), for the chart. */
   scores: number[];
+  /** Each prompt's 100-point answers, by prompt id: sent only once a climb is saved, for the results card. */
+  gems: Record<string, string[]>;
 }
+
+const isGems = (v: unknown): v is Record<string, string[]> =>
+  !!v && typeof v === "object" && Object.values(v).every((names) => Array.isArray(names) && names.every((n) => typeof n === "string"));
 
 /**
  * Saves a finished climb and returns its share id and standing. Sends answers, never the score:
@@ -67,7 +72,7 @@ export async function submitRun(input: { date: string; mode: "daily" | "archive"
     if (!res.ok) return null;
     const data = (await res.json()) as Partial<SavedRun> & { available?: boolean };
     if (!data.available || !data.id) return null;
-    return { id: data.id, score: data.score ?? 0, feet: data.feet ?? 0, standing: data.standing ?? null, scores: data.scores ?? [] };
+    return { id: data.id, score: data.score ?? 0, feet: data.feet ?? 0, standing: data.standing ?? null, scores: data.scores ?? [], gems: isGems(data.gems) ? data.gems : {} };
   } catch {
     return null;
   }
