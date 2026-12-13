@@ -10,6 +10,7 @@ import ClimbHud from "@/components/game/ClimbHud";
 import BearTrapMode from "@/components/modes/BearTrapMode";
 import GameArena from "@/components/game/GameArena";
 import { primeKeyboard } from "@/lib/mobileKeyboard";
+import { useCssHeight } from "@/lib/viewportLayout";
 import ResultsCard from "@/components/game/ResultsCard";
 import { BERKELEY_PROMPTS } from "@/data/bank";
 import type { Prompt } from "@/data/schema";
@@ -100,6 +101,7 @@ export default function Page() {
 
   /* Dev only: ?day=2 plays that day's prompts right away, as an unranked replay (never sent to the leaderboard). */
   const previewed = useRef(false);
+  const dockRef = useCssHeight("--dock-h");
   useEffect(() => {
     if (process.env.NODE_ENV === "production" || previewed.current || !todayKey) return;
     const n = Number(new URLSearchParams(window.location.search).get("day"));
@@ -176,7 +178,7 @@ export default function Page() {
         <button className="focusable mt-5 min-w-0 rounded text-left sm:mt-9" onClick={goHome} aria-label="BERKRILLION home">
           {/* same look as the home title and its label badge, just smaller */}
           <span
-            className="block font-display text-2xl font-black leading-none tracking-tight text-gold sm:text-4xl"
+            className="block font-display text-[clamp(1.2rem,6.4vw,1.5rem)] font-black leading-none tracking-tight text-gold sm:text-4xl"
             style={{ WebkitTextStroke: "2px #18181b", textShadow: "3px 3px 0 #18181b", paintOrder: "stroke fill" }}
           >
             BERKRILLION
@@ -238,7 +240,7 @@ export default function Page() {
           )}
           {view === "run" && run && (
             /* The game panel docks at the bottom so the Campanile climb fills the screen above it. */
-            <div className="vv-bottom fixed inset-x-0 z-20 max-h-[50dvh] overflow-y-auto px-2 pt-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-4">
+            <div ref={dockRef} className="vv-bottom fixed inset-x-0 z-20 max-h-[50dvh] overflow-y-auto px-2 pt-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-4">
               <div className="mx-auto max-w-2xl">
                 <GameArena
                   key={runId}
