@@ -1,22 +1,26 @@
 /**
  * Syncs the prompt bank between this machine and Supabase. The files (src/data/prompts, src/data/answers) are not in
- * git, because the repo is public; Supabase is where they live (supabase/migrations/004_content.sql).
+ * git, because the repo is public; Supabase is where they live (supabase/migrations/005_content.sql).
  *
  *   npm run content:pull            download the bank into src/data (refuses to overwrite unpushed local edits)
  *   npm run content:push            upload local edits (validated first; refuses if someone else pushed since your
  *                                   last pull or push)
  *   add -- --force                  to skip those checks
  *   npm run content:status          what differs between here and Supabase
+ *   npm run content:history -- <id>          the saved older versions of a prompt's answers (006_content_history.sql)
+ *   npm run content:history -- <id> <ver>    put that version back in the local files (then check and push)
  *
  * Only rows whose content changed are uploaded, so a push takes as long as the edit, not the whole bank.
  */
 import "../pipeline/env";
+import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 import { buildBank } from "../src/data/bank";
 import { hasLocalContent, readLocalFiles } from "../src/lib/content/localFiles";
 import { contentHash, filesToRows, rowsToFiles, type AnswerRow, type ContentRows, type DayRow, type PromptRow } from "../src/lib/content/rows";
+import { BUCKETS, CONTENT_CATEGORIES, type Bucket, type ContentCategory } from "../src/lib/content/types";
 import { DATA, ROOT, writeContentFiles } from "./lib/dataFiles";
 
 /** Remembers the bank's hash at this machine's last pull or push (gitignored). */
@@ -41,7 +45,8 @@ async function selectAll<T>(client: SupabaseClient, table: string, columns: stri
   const rows: T[] = [];
   for (let from = 0; ; from += PAGE) {
     const { data, error } = await client.from(table).select(columns).order(order).range(from, from + PAGE - 1);
-    if (error) throw new Error(`Could not read ${table}: ${error.message}${error.code === "42P01" ? " (run supabase/migrations/004_content.sql first)" : ""}`);
+    const missing = error?.code === "42P01" || error?.code === "PGRST205";
+    if (error) throw new Error(`Could not read ${table}: ${error.message}${missing ? " (run supabase/migrations/005_content.sql first)" : ""}`);
     rows.push(...((data ?? []) as T[]));
     if (!data || data.length < PAGE) return rows;
   }
@@ -84,11 +89,22 @@ function plan(local: ContentRows, remote: Remote) {
   };
 }
 
-async function upsert(client: SupabaseClient, table: string, rows: object[], onConflict: string): Promise<void> {
+/** Who is pushing, for content_history: CONTENT_AUTHOR, else `git config user.name`. */
+function author(): string | null {
+  if (process.env.CONTENT_AUTHOR) return process.env.CONTENT_AUTHOR;
+  try {
+    return execFileSync("git", ["config", "user.name"], { encoding: "utf8" }).trim() || null;
+  } catch {
+    return null;
+  }
+}
+
+async function upsert(client: SupabaseClient, table: string, rows: object[], onConflict: string, by?: string | null): Promise<void> {
   const now = new Date().toISOString();
+  const stamp = by === undefined ? {} : { updated_by: by };
   for (let i = 0; i < rows.length; i += BATCH) {
-    const { error } = await client.from(table).upsert(rows.slice(i, i + BATCH).map((r) => ({ ...r, updated_at: now })), { onConflict });
-    if (error) throw new Error(`Could not write ${table}: ${error.message}`);
+    const { error } = await client.from(table).upsert(rows.slice(i, i + BATCH).map((r) => ({ ...r, ...stamp, updated_at: now })), { onConflict });
+    if (error) throw new Error(`Could not write ${table}: ${error.message}${error.message.includes("updated_by") ? " (run supabase/migrations/006_content_history.sql first)" : ""}`);
   }
 }
 
@@ -117,8 +133,9 @@ async function push(force: boolean): Promise<void> {
   }
   const p = plan(rows, remote);
   // Questions first (answers reference them), stale answers out before their questions.
-  await upsert(client, "content_prompts", p.prompts, "id");
-  await upsert(client, "content_answers", p.answers, "prompt_id");
+  const by = author();
+  await upsert(client, "content_prompts", p.prompts, "id", by);
+  await upsert(client, "content_answers", p.answers, "prompt_id", by);
   await upsert(client, "content_days", p.days, "date");
   await remove(client, "content_answers", "prompt_id", p.deleteAnswers);
   await remove(client, "content_prompts", "id", p.deletePrompts);
@@ -158,6 +175,60 @@ async function status(): Promise<void> {
   console.log(`To push: ${p.prompts.length} question(s), ${p.answers.length} answer list(s), ${p.days.length} day(s); ${p.deletePrompts.length + p.deleteAnswers.length + p.deleteDays.length} to remove.`);
 }
 
+type HistoryRow = { id: number; table_name: string; action: string; changed_by: string | null; changed_at: string; old_row: Record<string, unknown> };
+
+/**
+ * Lists a prompt's saved versions (newest first), or puts one back: an answer list goes into its file in
+ * src/data/answers, a prompt line into prompts/<bucket>.json. Nothing is uploaded: check it, then content:push.
+ */
+async function history(promptId: string | undefined, version: string | undefined): Promise<void> {
+  if (!promptId) throw new Error("Usage: npm run content:history -- <prompt id> [version id]");
+  const client = db();
+  if (!version) {
+    const { data, error } = await client
+      .from("content_history")
+      .select("id, table_name, action, changed_by, changed_at, old_row")
+      .eq("prompt_id", promptId)
+      .order("changed_at", { ascending: false })
+      .limit(50);
+    const missing = error?.code === "42P01" || error?.code === "PGRST205" || /content_history/.test(error?.message ?? "");
+    if (error) throw new Error(`Could not read content_history: ${error.message}${missing ? " (run supabase/migrations/006_content_history.sql first)" : ""}`);
+    const rows = (data ?? []) as HistoryRow[];
+    if (!rows.length) return console.log(`No saved versions of "${promptId}" yet.`);
+    for (const r of rows) {
+      const what = r.table_name === "content_answers" ? `answers (${Array.isArray(r.old_row.answers) ? r.old_row.answers.length : "?"} before)` : "prompt line";
+      console.log(`#${r.id}  ${r.changed_at.slice(0, 16).replace("T", " ")}  ${what}  ${r.action}d by ${r.changed_by ?? "unknown"}`);
+    }
+    return console.log(`\nTo put one back in your local files: npm run content:history -- ${promptId} <#>`);
+  }
+
+  if (!/^\d+$/.test(version.replace(/^#/, ""))) throw new Error(`"${version}" isn't a version number: use the # from npm run content:history -- ${promptId}`);
+  const { data, error } = await client.from("content_history").select("table_name, old_row").eq("id", Number(version.replace(/^#/, ""))).eq("prompt_id", promptId).maybeSingle();
+  if (error) throw new Error(`Could not read content_history: ${error.message}`);
+  if (!data) throw new Error(`No version #${version} for "${promptId}".`);
+  const old = data.old_row as Record<string, unknown>;
+  const files = readLocalFiles();
+  // Put it back where the prompt is now (it may have been archived from upcoming to used since), else where it was.
+  const promptBucket = BUCKETS.find((b) => (files[b] as { id?: unknown }[]).some((q) => q.id === promptId));
+  const bucket = (promptBucket ?? old.bucket) as Bucket;
+  if (!BUCKETS.includes(bucket)) throw new Error(`Version #${version} has no bucket.`);
+  if (data.table_name === "content_answers") {
+    const category = old.category as ContentCategory;
+    if (!CONTENT_CATEGORIES.includes(category)) throw new Error(`Version #${version} has no category.`);
+    for (const b of BUCKETS) if (b !== bucket) delete files.answers[b][category][promptId];
+    files.answers[bucket][category][promptId] = old.answers;
+    writeContentFiles(files);
+    console.log(`Put version #${version} of "${promptId}" back in answers/${bucket}/${category}.json. Check it (npm run aliases, npm test), then npm run content:push.`);
+  } else {
+    const list = files[bucket] as Record<string, unknown>[];
+    const at = list.findIndex((q) => q.id === promptId);
+    if (at >= 0) list[at] = old.raw as Record<string, unknown>;
+    else list.splice(Number.isInteger(old.position) ? Math.min(old.position as number, list.length) : list.length, 0, old.raw as Record<string, unknown>);
+    writeContentFiles(files);
+    console.log(`Put version #${version} of the "${promptId}" prompt line back in prompts/${bucket}.json. Check it, then npm run content:push.`);
+  }
+}
+
 async function main(): Promise<void> {
   const [command, ...rest] = process.argv.slice(2);
   const force = rest.includes("--force");
@@ -166,7 +237,8 @@ async function main(): Promise<void> {
   if (command === "push") return push(force);
   if (command === "pull") return pull(force, outDir);
   if (command === "status") return status();
-  throw new Error("Usage: npm run content:pull | content:push | content:status  [-- --force] [-- --out <dir>]");
+  if (command === "history") return history(rest[0], rest[1]);
+  throw new Error("Usage: npm run content:pull | content:push | content:status | content:history  [-- --force] [-- --out <dir>]");
 }
 
 main().catch((err: Error) => {

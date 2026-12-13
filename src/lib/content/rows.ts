@@ -1,5 +1,5 @@
 /**
- * The prompt bank as Supabase rows (supabase/migrations/004_content.sql), and back.
+ * The prompt bank as Supabase rows (supabase/migrations/005_content.sql), and back.
  *
  *   content_prompts  one question per row, no answers: what the daily schedule needs
  *   content_answers  one prompt's answer list per row: the server loads only the day being played

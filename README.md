@@ -27,7 +27,7 @@ Saved climbs are re-scored on the server (`/api/runs`).
 
 ## Where the prompts and answers live
 
-The repo is public, so the prompt bank is **not in git**. It lives in Supabase (`supabase/migrations/004_content.sql`)
+The repo is public, so the prompt bank is **not in git**. It lives in Supabase (`supabase/migrations/005_content.sql`)
 and you edit it as local JSON files (`src/data/prompts/`, `src/data/answers/`, gitignored):
 
 ```bash
@@ -35,9 +35,12 @@ npm run content:pull     # first, on a new machine (and before editing, to get o
 # ...edit the files, run npm run aliases and npm test...
 npm run content:push     # upload; live on the site within 5 minutes
 npm run content:status   # what differs between here and Supabase
+npm run content:history -- <prompt id>        # older versions of that prompt's answers (who, when)
+npm run content:history -- <prompt id> <#>    # put one back in your local files, then check and push
 ```
 
-A push validates everything first and uploads only what changed. It refuses if someone else pushed since your last
+Every change to a prompt or an answer list is kept in `content_history` (`supabase/migrations/006_content_history.sql`),
+so a bad push can be undone. A push validates everything first and uploads only what changed. It refuses if someone else pushed since your last
 pull (and a pull refuses to overwrite edits you haven't pushed); add `-- --force` to override. Locally, `npm run dev`
 reads your local files (unpushed edits included); set `CONTENT_SOURCE=supabase` to play what's in Supabase instead.
 

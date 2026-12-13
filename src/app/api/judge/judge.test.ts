@@ -75,9 +75,9 @@ describe.skipIf(!HAS_CONTENT)("POST /api/judge", () => {
     vi.stubEnv("CONTENT_SOURCE", "local");
     const ip = nextIp();
     const statuses: number[] = [];
-    for (let i = 0; i < 61; i++) statuses.push((await post({ date: DATE, promptId: plain.id, answer: "nope" }, ip)).status);
-    expect(statuses.slice(0, 60).every((s) => s === 200)).toBe(true);
-    expect(statuses[60]).toBe(429);
+    for (let i = 0; i < 301; i++) statuses.push((await post({ date: DATE, promptId: plain.id, answer: "nope" }, ip)).status);
+    expect(statuses.slice(0, 300).every((s) => s === 200)).toBe(true);
+    expect(statuses[300]).toBe(429);
   });
 });
 

@@ -23,8 +23,12 @@ export const preferredRegion = "sfo1";
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 const Body = z.object({ date: z.string().regex(DATE_RE), promptId: z.string().max(120), answer: z.string().max(80) });
 
-/** Plenty for real play (a guess every second), not for a script trying every word. */
-const GUESSES_PER_MINUTE = 60;
+/**
+ * Per IP, and a whole dorm or lecture hall on campus wifi can share one IP, so this is high: it only stops a runaway
+ * script. Real players never get near it. Scripted cheating is the fair-play filter's job (src/lib/leaderboard/fairPlay.ts),
+ * and the paid Google lookups have their own, much lower limit (src/lib/game/liveCheck.server.ts).
+ */
+const GUESSES_PER_MINUTE = 300;
 const guessAllowed = createRateLimiter(GUESSES_PER_MINUTE);
 
 const matchOf = (e: Pick<Entity, "name" | "pts" | "note">, via: "bank" | "live"): Verdict => ({ kind: "match", name: e.name, pts: e.pts, note: e.note, via });
