@@ -1,8 +1,8 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { CalendarDays, Moon, Sun, Sunset, Volume2, VolumeX } from "lucide-react";
-import { fmt } from "@/components/ui";
+import { CalendarDays, Moon, Sun, Sunset, Trophy, Volume2, VolumeX } from "lucide-react";
+import { fmt, Modal } from "@/components/ui";
 import { useEffect, useState } from "react";
 import { LAUNCH_DATE, pacificDateKey, prettyDate } from "@/lib/daily/calendar";
 import { fetchBoard, type Board } from "@/lib/leaderboard/client";
@@ -28,12 +28,17 @@ interface Props {
 export default function HomeScreen(p: Props) {
   const played = !!p.todayRecord;
   const live = p.dayNumber >= 1;
+  const [boardOpen, setBoardOpen] = useState(false);
 
   return (
     <div className="relative flex min-h-dvh flex-col px-3 pb-4 pt-3 sm:px-5">
       {/* top-right controls */}
       <nav className="absolute right-3 top-3 z-10 flex flex-col items-end gap-1.5 sm:right-5 sm:gap-2" aria-label="Game controls">
         <div className="flex items-center gap-1 sm:gap-2">
+        {/* the leaderboard sits on the left on wide screens; narrower ones open it from here */}
+        <button className="btn btn-icon lg:hidden!" onClick={() => setBoardOpen(true)} aria-label="Leaderboard" title="Leaderboard">
+          <Trophy size={18} />
+        </button>
         <button className="btn btn-icon" onClick={p.onArchive} aria-label="Past climbs" title="Past climbs">
           <CalendarDays size={18} />
         </button>
@@ -113,6 +118,9 @@ export default function HomeScreen(p: Props) {
       >
         <Leaderboard dayNumber={p.dayNumber} today={p.todayRecord} name={p.playerName} launched={live} />
       </motion.div>
+      <Modal open={boardOpen} onClose={() => setBoardOpen(false)} title={live ? `Leaderboard · #${p.dayNumber}` : "Leaderboard"} compact>
+        <Leaderboard dayNumber={p.dayNumber} today={p.todayRecord} name={p.playerName} launched={live} plain />
+      </Modal>
 
       {/* main buttons + footer: pop in large, then settle */}
       <motion.div
@@ -158,7 +166,20 @@ function cachedBoard(date: string): Board | null {
   }
 }
 
-function Leaderboard({ dayNumber, today, name, launched }: { dayNumber: number; today?: DailyRecord; name: string; launched: boolean }) {
+/** `plain`: no box or heading of its own, for inside the mobile leaderboard modal (which has its own title). */
+function Leaderboard({
+  dayNumber,
+  today,
+  name,
+  launched,
+  plain = false,
+}: {
+  dayNumber: number;
+  today?: DailyRecord;
+  name: string;
+  launched: boolean;
+  plain?: boolean;
+}) {
   const date = pacificDateKey();
   const [board, setBoard] = useState<Board | null>(() => cachedBoard(date));
 
@@ -190,13 +211,15 @@ function Leaderboard({ dayNumber, today, name, launched }: { dayNumber: number; 
 
   return (
     <aside
-      className="rounded-md border-2 border-ink/25 bg-surface/55 px-4 py-3 font-mono text-ink/70 backdrop-blur-sm"
+      className={plain ? "font-mono text-ink/80" : "rounded-md border-2 border-ink/25 bg-surface/55 px-4 py-3 font-mono text-ink/70 backdrop-blur-sm"}
       aria-label="Leaderboard"
     >
-      <h2 className="text-[11px] font-bold uppercase tracking-widest text-ink/60">
-        {launched ? `Leaderboard · #${dayNumber}` : "Leaderboard"}
-      </h2>
-      <ol className="mt-2 grid gap-1 text-xs font-bold">
+      {!plain && (
+        <h2 className="text-[11px] font-bold uppercase tracking-widest text-ink/60">
+          {launched ? `Leaderboard · #${dayNumber}` : "Leaderboard"}
+        </h2>
+      )}
+      <ol className={`grid gap-1 text-xs font-bold ${plain ? "" : "mt-2"}`}>
         {board === null ? (
           <li className="px-2 py-1 text-ink/45">Loading…</li>
         ) : board.available ? (
