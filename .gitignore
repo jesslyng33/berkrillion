@@ -14,6 +14,16 @@ pipeline/reports/
 .DS_Store
 all-clubs-combined.csv
 
+# The prompt bank (questions + answers) lives in Supabase, not in this public repo.
+# `npm run content:pull` fills these folders; `npm run content:push` uploads edits (scripts/content.ts).
+/src/data/prompts/
+/src/data/answers/
+/.content-sync.json
+# Research notes name answers too: kept on this machine only.
+/research/answers/
+/research/sources/*
+!/research/sources/README.md
+!/research/sources/structured.json
 # Admin pages (/admin/*) and their helpers: owner-only, kept on this machine, never in this public repo.
 /src/app/admin/
 /src/lib/admin/

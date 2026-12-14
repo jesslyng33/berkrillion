@@ -2,6 +2,20 @@
 
 Daily Berkeley trivia game (Next.js). The README has the layout, the modes and the daily prompt workflow.
 
+## Answers never go in git or the browser
+
+The repo is **public**. The prompt and answer files (`src/data/prompts/`, `src/data/answers/`) are gitignored and
+live in Supabase. Edit them locally:
+
+1. `npm run content:pull` before editing (a fresh checkout has no files until you do).
+2. Edit, then `npm run aliases` and `npm test`.
+3. `npm run content:push`. It's live on the site within 5 minutes. Never `git add` these folders.
+
+The browser only ever gets a day's questions (`/api/day/<date>`, never a future day); every guess is judged by
+`/api/judge` on the server. So **never import `@/data/bank`, `src/lib/content/server.ts` or `localFiles.ts` from a
+`"use client"` file**, and never send a prompt's `entities` in an API response. `research/` notes with answer names
+must not be committed either.
+
 ## Adding or editing answers: always add aliases
 
 Answers live in `src/data/answers/upcoming/<category>.json`, keyed by prompt id, one answer per line:
@@ -33,8 +47,11 @@ and run `npm run aliases -- --add <file>`. They go through the same checks.
 
 ## Prompts
 
-- The daily asks one prompt per category, in `DAILY_CATEGORY_ORDER` (`src/lib/daily/schedule.ts`),
-  in the written order of `src/data/prompts/upcoming.json`. Never shuffle it.
+- The daily asks one prompt per category, taking each category's prompts in the written order of
+  `src/data/prompts/upcoming.json` (never reorder that file). Days before `SHUFFLE_FROM` (2026-12-14) ask the
+  categories in `DAILY_CATEGORY_ORDER`; from then on each day shuffles the category order with its date as the seed
+  (`categoryOrderFor` in `src/lib/daily/schedule.ts`), so all players see the same order on a given day. Never change
+  the order of a day that has already gone out.
 - **The app is not public yet: archive nothing.** Asked prompts and their answers move to `prompts/used.json` and
   `answers/used/` only when the owner says the app is live, by running `npm run prompts:archive` by hand. It no
   longer runs before `npm run dev`; don't add it back. Only add new answers to `answers/upcoming/`. Never re-add

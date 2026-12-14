@@ -4,10 +4,7 @@ import { AnimatePresence, motion, useAnimate, useReducedMotion } from "framer-mo
 import { CornerDownLeft, X } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { createPortal, flushSync } from "react-dom";
-import type { Entity, Prompt } from "@/data/schema";
-import { ghostTurn, type GhostMatch } from "@/lib/game/ranked";
-import { judgeGuess } from "@/lib/game/judge";
-import { liveCheckOf, livePts } from "@/lib/game/live";
+import type { PublicPrompt, Verdict } from "@/lib/game/verdict";
 import { feetFor, missTauntFor, prettyName, ROUND_SECONDS, tierInfo, type RoundResult } from "@/lib/game/resolver";
 import { towerFeetFor } from "@/components/scene/CampanileScene";
 import { isTouchDevice } from "@/lib/mobileKeyboard";
@@ -37,22 +34,29 @@ export const CATEGORY_LABEL: Record<string, string> = {
 
 type Phase = "ready" | "active" | "reveal";
 
-/** The last wrong guess this round, and the answer it was probably aiming at. */
+/** The last guess this round that didn't score: the answer it was probably aiming at, or that it couldn't be checked. */
 interface Miss {
   typed: string;
-  suggestion: Entity | null;
+  suggestion: string | null;
+  /** The server couldn't be reached: not a wrong answer, just try again. */
+  failed?: boolean;
 }
 
-const REVEAL_MS = 2200;
+/** An answer that scored. */
+type Landed = Extract<Verdict, { kind: "match" }>;
 
-/** What /api/check says about a guess the list doesn't have (see src/app/api/check/route.ts). */
-type LiveVerdict = { verdict: "bank"; entityName: string } | { verdict: "live"; name?: string } | { verdict: "no" } | { available: false };
+/** Show "Checking answer…" only when the server is slower than this, so a normal guess feels instant. */
+const CHECKING_LABEL_DELAY_MS = 150;
+
+const REVEAL_MS = 2200;
 
 interface Props {
   title: string;
   subtitle: string;
-  prompts: Prompt[];
-  ghost?: GhostMatch;
+  /** The questions only: the answers stay on the server. */
+  prompts: PublicPrompt[];
+  /** Judges a guess on the server (/api/judge). Null when it couldn't be checked. */
+  judge: (promptId: string, answer: string) => Promise<Verdict | null>;
   onScore: (score: number) => void;
   onFinish: (results: RoundResult[]) => void;
   onQuit: () => void;
@@ -69,7 +73,7 @@ function floatTo(node: React.ReactNode) {
   return typeof document === "undefined" ? node : createPortal(node, document.body);
 }
 
-export default function GameArena({ title, subtitle, prompts, ghost, onScore, onFinish, onQuit, variant = "full", onProgress, onImpact }: Props) {
+export default function GameArena({ title, subtitle, prompts, judge, onScore, onFinish, onQuit, variant = "full", onProgress, onImpact }: Props) {
   const [idx, setIdx] = useState(0);
   const [phase, setPhase] = useState<Phase>("ready");
   const [value, setValue] = useState("");
@@ -78,7 +82,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
   const [paused, setPaused] = useState(false);
   const [miss, setMiss] = useState<Miss | null>(null);
   const [shakeKey, setShakeKey] = useState(0);
-  /** The guess being checked live (Google Places or Wikidata) right now; the clock is paused meanwhile. */
+  /** The guess being checked on the server right now, once that takes a moment; the clock is paused meanwhile. */
   const [checking, setChecking] = useState<string | null>(null);
   const checkingAtRef = useRef<number | null>(null);
   const roundRef = useRef(0);
@@ -100,7 +104,6 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
   const prompt = prompts[idx];
   roundRef.current = idx;
   const score = results.reduce((acc, r) => acc + r.total, 0);
-  const ghostScore = results.reduce((acc, r) => acc + (r.ghost?.total ?? 0), 0);
   const current = results[idx];
 
   useEffect(() => {
@@ -141,22 +144,20 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
 
   /** Ends the round: with the matched answer, or with nothing when the clock ran out. */
   const finishRound = useCallback(
-    (answer: string, entity: Entity | null, timedOut: boolean) => {
+    (answer: string, landed: Landed | null, timedOut: boolean) => {
       if (phaseRef.current !== "active") return;
       const elapsed = Math.min(ROUND_SECONDS, (performance.now() - startRef.current) / 1000);
-      const tier = entity?.pts ?? 0;
-      const viaArbiter = Boolean(entity && !prompt.entities.includes(entity));
+      const tier = landed?.pts ?? 0;
       const result: RoundResult = {
         promptId: prompt.id,
         answer,
-        entityName: entity?.name ?? null,
-        note: entity?.note ?? null,
+        entityName: landed?.name ?? null,
+        note: landed?.note || null,
         tier,
         total: tier,
         elapsed: Math.round(elapsed * 10) / 10,
         timedOut,
-        viaArbiter,
-        ghost: ghost ? ghostTurn(ghost, prompt) : undefined,
+        viaArbiter: landed?.via === "live",
       };
       tierChime(tier);
       onImpact?.(tier);
@@ -171,82 +172,52 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
       phaseRef.current = "reveal";
       setPhase("reveal");
     },
-    [prompt, ghost, onScore, onImpact, variant],
+    [prompt, onScore, onImpact, variant],
   );
 
   /**
    * Exact answers send instantly. A near-miss never sends on its own: it asks "Did you mean X?" and
    * keeps the guess in the box. A plain miss clears the box so the player can try again.
    */
-  const showMiss = useCallback((typed: string, suggestion: Entity | null) => {
-    buzz();
-    setMiss({ typed, suggestion });
-    if (!suggestion) setValue("");
+  const showMiss = useCallback((next: Miss) => {
+    if (!next.failed) buzz(); // a wrong answer buzzes; "couldn't check" isn't one
+    setMiss(next);
+    if (!next.suggestion && !next.failed) setValue("");
     setShakeKey((k) => k + 1);
     inputRef.current?.focus({ preventScroll: true });
   }, []);
 
   /**
-   * A miss on a place or people prompt gets one more chance: the server asks Google Places or Wikidata whether it's
-   * real and the right kind of answer. The clock pauses while it checks. Any failure is just a normal miss.
+   * Every guess is judged by the server (the answer lists never reach the browser). The clock pauses while it
+   * checks, so the wait never costs time; a miss on a place or people prompt may take a second longer there,
+   * for a live check (Google Places or Wikidata).
    */
-  const checkLive = useCallback(
-    async (typed: string) => {
+  const guess = useCallback(
+    async (raw: string) => {
+      if (phaseRef.current !== "active" || checkingAtRef.current !== null) return;
+      const typed = raw.trim();
+      if (!typed) return;
       const round = roundRef.current;
       checkingAtRef.current = performance.now();
-      setChecking(typed);
-      let res: LiveVerdict | null = null;
-      try {
-        const r = await fetch("/api/check", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ promptId: prompt.id, answer: typed }),
-          signal: AbortSignal.timeout(7000),
-        });
-        res = r.ok ? ((await r.json()) as LiveVerdict) : null;
-      } catch {
-        res = null;
-      }
+      const label = window.setTimeout(() => setChecking(typed), CHECKING_LABEL_DELAY_MS);
+      const verdict = await judge(prompt.id, typed);
+      window.clearTimeout(label);
+      // The round may have ended (quit, or a timeout racing the reply) while this was out.
       if (checkingAtRef.current === null || roundRef.current !== round || phaseRef.current !== "active") return;
       startRef.current += performance.now() - checkingAtRef.current; // resume the clock where it stopped
       checkingAtRef.current = null;
       setChecking(null);
-      if (res && "verdict" in res && res.verdict === "bank") {
-        const entity = prompt.entities.find((e) => e.name === res.entityName);
-        if (entity) return finishRound(typed, entity, false);
-      }
-      const check = liveCheckOf(prompt);
-      if (res && "verdict" in res && res.verdict === "live" && check) {
-        return finishRound(typed, { name: res.name?.trim() || prettyName(typed), pts: livePts(check), note: "", aliases: [] }, false);
-      }
-      showMiss(typed, null);
+      if (!verdict) return showMiss({ typed, suggestion: null, failed: true });
+      if (verdict.kind === "match") return finishRound(typed, verdict, false);
+      showMiss({ typed, suggestion: verdict.kind === "suggest" && suggestCorrections ? verdict.name : null });
     },
-    [prompt, finishRound, showMiss],
-  );
-
-  const guess = useCallback(
-    (raw: string) => {
-      if (phaseRef.current !== "active" || checkingAtRef.current !== null) return;
-      const typed = raw.trim();
-      if (!typed) return;
-      const verdict = judgeGuess(prompt, typed);
-      if (verdict.kind === "match") {
-        finishRound(typed, verdict.entity, false);
-        return;
-      }
-      if (verdict.kind === "miss" && liveCheckOf(prompt)) {
-        void checkLive(typed);
-        return;
-      }
-      showMiss(typed, verdict.kind === "suggest" && suggestCorrections ? verdict.entity : null);
-    },
-    [prompt, finishRound, checkLive, showMiss, suggestCorrections],
+    [prompt, judge, finishRound, showMiss, suggestCorrections],
   );
 
   /** Enter (or tapping the chip) puts the suggested answer in the box; a second Enter sends it. */
   const fillSuggestion = useCallback(() => {
     if (!miss?.suggestion) return;
-    setValue(miss.suggestion.name);
+    setValue(miss.suggestion);
     setMiss(null);
     inputRef.current?.focus({ preventScroll: true });
   }, [miss]);
@@ -339,7 +310,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
       fillSuggestion();
       return;
     }
-    if (phase === "active" && value.trim()) guess(value);
+    if (phase === "active" && value.trim()) void guess(value);
     else if (phase === "reveal") advance();
   };
 
@@ -372,12 +343,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
             >
               <div className="prompt-head flex shrink-0 items-center justify-between gap-3">
                 <span className="prompt-count font-mono text-[11px] font-bold uppercase tracking-widest text-muted">
-                  {!revealing && (
-                    <>
-                      Prompt {idx + 1} of {prompts.length}
-                      {ghost ? ` · vs ${fmt(ghostScore)}` : ""}
-                    </>
-                  )}
+                  {!revealing && <>Prompt {idx + 1} of {prompts.length}</>}
                 </span>
                 <button
                   className="focusable -mr-2 rounded p-0.5 text-muted hover:text-ink"
@@ -418,11 +384,6 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                     </p>
                     {current.timedOut && (
                       <p className="mt-2 max-w-md font-mono text-xs font-medium tracking-wide text-muted">Nothing locked in before the clock ran out.</p>
-                    )}
-                    {current.ghost && ghost && (
-                      <p className="mt-2 font-mono text-[11px] font-bold uppercase tracking-widest text-muted">
-                        {ghost.persona.handle}: {current.ghost.entityName ?? "whiffed"} (+{current.ghost.total})
-                      </p>
                     )}
                   </motion.div>
                 ) : (
@@ -493,7 +454,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
                 data-lpignore="true"
                 aria-disabled={phase !== "active"}
               />
-              <button className="dock-go btn btn-gold px-6 py-3 font-mono tracking-widest" disabled={phase !== "active" || !value.trim() || !!checking} onClick={() => guess(value)} aria-label="Lock in answer">
+              <button className="dock-go btn btn-gold px-6 py-3 font-mono tracking-widest" disabled={phase !== "active" || !value.trim() || !!checking} onClick={() => void guess(value)} aria-label="Lock in answer">
                 GO
               </button>
             </div>
@@ -528,7 +489,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
           <div className="text-right">
             <p className="font-mono text-xl font-extrabold leading-none">{fmt(score)}</p>
             <p className="text-[10px] font-bold uppercase tracking-wider text-muted">
-              {ghost ? `vs ${fmt(ghostScore)}` : "points"}
+              points
             </p>
           </div>
           <button className="btn btn-icon" onClick={onQuit} aria-label="Quit run">
@@ -562,12 +523,6 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
           <p className="mx-auto mt-2 max-w-md text-sm font-medium text-muted">
             The clock starts as soon as the prompt appears. Name the most obscure answer that still counts.
           </p>
-          {ghost && (
-            <p className="mx-auto mt-3 max-w-md rounded-lg border-2 border-ink bg-canvas p-2 text-sm font-semibold">
-              Rival: <span className="font-mono">{ghost.persona.handle}</span> ({fmt(ghost.mmr)} MMR)
-              <span className="block text-xs font-medium text-muted">{ghost.persona.blurb}</span>
-            </p>
-          )}
           <button className="btn btn-gold mt-5 px-8 text-base" onClick={beginRound} autoFocus>
             Start <span className="kbd">Enter</span>
           </button>
@@ -646,7 +601,7 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
               <button
                 className="btn btn-gold"
                 disabled={phase !== "active" || !value.trim() || !!checking}
-                onClick={() => guess(value)}
+                onClick={() => void guess(value)}
                 aria-label="Lock in answer"
               >
                 <CornerDownLeft size={18} />
@@ -662,7 +617,6 @@ export default function GameArena({ title, subtitle, prompts, ghost, onScore, on
             <RevealOverlay
               prompt={prompt}
               result={current}
-              ghostHandle={ghost?.persona.handle}
               isLast={idx + 1 >= prompts.length}
               autoMs={REVEAL_MS}
               paused={paused}
@@ -696,11 +650,13 @@ function MissFeedback({ miss, onFill, compact = false }: { miss: Miss; onFill: (
           <p className={`${text} font-semibold ${compact ? "hidden shrink-0 sm:block" : ""}`}>Not quite an exact answer.</p>
           <button type="button" className={`btn ${compact ? "btn-sm min-w-0" : ""} ${text}`} onClick={onFill}>
             <span className={compact ? "min-w-0 truncate" : ""}>
-              Did you mean <span className="font-black">{miss.suggestion.name}</span>?
+              Did you mean <span className="font-black">{miss.suggestion}</span>?
             </span>
             <span className="kbd hidden sm:inline">Enter to fill</span>
           </button>
         </>
+      ) : miss.failed ? (
+        <p className={`${compact ? "dock-note truncate" : ""} ${text} font-semibold text-crimson`}>Couldn’t check that answer. Check your connection and press Enter again.</p>
       ) : compact ? (
         <p className={`dock-note flex min-w-0 ${text} font-semibold text-crimson`}>
           <span className="truncate">“{miss.typed}”</span>

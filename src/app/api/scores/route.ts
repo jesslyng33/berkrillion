@@ -5,6 +5,7 @@ import { acceptedDate, cleanName, scoreRounds } from "@/lib/leaderboard/scoring"
 import { supabaseServer } from "@/lib/leaderboard/server";
 import { liveApprovals } from "@/lib/live/approvals";
 import { isHiddenFromBoard } from "@/lib/leaderboard/fairPlay";
+import { ContentUnavailableError, dayPrompts } from "@/lib/content/server";
 
 /**
  * Daily leaderboard.
@@ -66,7 +67,15 @@ export async function POST(req: Request) {
   if (!date) return NextResponse.json({ error: "That day's leaderboard is closed." }, { status: 409 });
 
   // Re-score every round against the real prompts for that date.
-  const { answers, score, feet } = scoreRounds(date, body.data.rounds, await liveApprovals(db, date, body.data.rounds));
+  let prompts;
+  try {
+    prompts = await dayPrompts(date);
+  } catch (err) {
+    if (!(err instanceof ContentUnavailableError)) console.warn(`[berkrillion] could not load ${date}'s prompts: ${(err as Error).message}`);
+    return NextResponse.json({ available: true, error: "Could not load that day's prompts." }, { status: 503 });
+  }
+  if (prompts.length !== body.data.rounds.length) return NextResponse.json({ error: "Invalid submission." }, { status: 400 });
+  const { answers, score, feet } = scoreRounds(prompts, body.data.rounds, await liveApprovals(db, prompts, body.data.rounds));
 
   // First climb of the day wins: a repeat submission from the same player is ignored.
   const { error: insertError } = await db

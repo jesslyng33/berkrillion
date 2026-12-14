@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import { Check, ChevronDown, Home, Share2 } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
-import type { Prompt } from "@/data/schema";
+import type { PublicPrompt } from "@/lib/game/verdict";
 import { feetFor, prettyName, tierInfo, TOWER_FT, type RoundResult } from "@/lib/game/resolver";
 import { fetchDayScores, type SavedRun } from "@/lib/leaderboard/client";
 import { boardFor, standingIn } from "@/lib/leaderboard/distribution";
@@ -20,7 +20,7 @@ interface Props {
   /** The player's first scored climb of the day (vs a replay). */
   ranked: boolean;
   results: RoundResult[];
-  prompts: Prompt[];
+  prompts: PublicPrompt[];
   /** "pending" while saving; null when it couldn't be saved (offline, no database). */
   saved: SavedRun | null | "pending";
   /** Whether to include the game link when sharing results. */
@@ -113,7 +113,8 @@ export default function ResultsCard({ date, dayNumber, dateLabel, ranked, result
             const t = tierInfo(r.tier);
             const prompt = prompts.find((p) => p.id === r.promptId);
             // The rarest answers on the list for this prompt, shown when the row is opened.
-            const gems = prompt?.entities.filter((e) => e.pts === GEM_PTS) ?? [];
+            // The browser never has the answer lists: the server sends these once the climb is saved.
+            const gems = run?.gems[r.promptId] ?? [];
             const isOpen = open.has(r.promptId);
             const panelId = `gems-${r.promptId}`;
             const row = (
@@ -159,7 +160,7 @@ export default function ResultsCard({ date, dayNumber, dateLabel, ranked, result
                     <span className="text-muted">{gemTier.label}: </span>
                     {/* Gold darkened toward the ink colour: plain gold text is too faint to read on the card. */}
                     <span className="font-bold" style={{ color: "color-mix(in srgb, var(--gold) 68%, var(--ink))" }}>
-                      {gems.map((g) => g.name).join(", ")}
+                      {gems.join(", ")}
                     </span>
                   </p>
                 )}

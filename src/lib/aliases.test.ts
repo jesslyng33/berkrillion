@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import type { Prompt } from "@/data/schema";
+import { HAS_CONTENT } from "@/test/localBank";
 import { aliasAdditions, proposeAliases } from "./aliases";
 import { judgeGuess } from "./game/judge";
 
@@ -94,7 +95,7 @@ describe("aliases in play", () => {
   });
 });
 
-describe("answer data", () => {
+describe.skipIf(!HAS_CONTENT)("answer data", () => {
   it("has every rule-based alias (run `npm run aliases` if this fails)", () => {
     const dir = path.join(process.cwd(), "src/data/answers");
     const missing: string[] = [];

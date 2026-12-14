@@ -1,6 +1,8 @@
 /**
- * Which prompts each daily puzzle asks. No randomness: one prompt from each category, always in
- * DAILY_CATEGORY_ORDER, and within a category the prompts go in their written order.
+ * Which prompts each daily puzzle asks: one prompt from each category, and within a category the prompts go in
+ * their written order. Days before SHUFFLE_FROM ask the categories in DAILY_CATEGORY_ORDER; every day from then on
+ * asks them in its own order, shuffled with the date as the seed, so it is the same for every player and server but
+ * changes daily.
  *
  *   Day 1: 1st academic, 1st club, 1st person, 1st greek, 1st food, 1st location, 1st Bay Area
  *   Day 2: 2nd of each, and so on.
@@ -12,12 +14,25 @@
  * Archiving (moving a day's prompts to used/ and recording it in days.json) never changes any day:
  * it only turns rule 2 into rule 1 for days that have arrived.
  */
-import { BERKELEY_PROMPTS, PLAYED_DAYS, PROMPTS_BY_ID, QUEUE_PROMPTS } from "@/data/bank";
+import type { Bank } from "@/data/bank";
 import type { CategoryId, PlayedDay, Prompt } from "@/data/schema";
+import { hashString, mulberry32, shuffle } from "@/lib/random";
 import { LAUNCH_DATE, addDays, dayNumber, daysBetween } from "./calendar";
 
-/** The order categories appear in within every daily, one prompt each. */
+/** The fixed category order (one prompt each), used until SHUFFLE_FROM. Later days shuffle it: see categoryOrderFor. */
 export const DAILY_CATEGORY_ORDER: readonly CategoryId[] = ["academic", "clubs", "people", "greek", "food", "location", "bayarea"];
+
+/**
+ * The first date whose category order is shuffled. Days before it already went out in the fixed order, so they keep
+ * it (changing a day that has been played would change it for everyone who already played).
+ */
+export const SHUFFLE_FROM = "2026-12-14";
+
+/** The category order for a date: DAILY_CATEGORY_ORDER before SHUFFLE_FROM, then shuffled with the date as seed. */
+export function categoryOrderFor(date: string): readonly CategoryId[] {
+  if (date < SHUFFLE_FROM || date <= LAUNCH_DATE) return DAILY_CATEGORY_ORDER;
+  return shuffle(DAILY_CATEGORY_ORDER, mulberry32(hashString(`category-order:${date}`)));
+}
 
 type ByCategory = Readonly<Partial<Record<CategoryId, readonly string[]>>>;
 
@@ -44,7 +59,7 @@ export function scheduleInputFrom(played: readonly PlayedDay[], usedPlayable: re
 }
 
 /** The prompt ids for one date. Pure: same input, same answer. */
-export function planDay(date: string, input: ScheduleInput, order: readonly CategoryId[] = DAILY_CATEGORY_ORDER): string[] {
+export function planDay(date: string, input: ScheduleInput, order: readonly CategoryId[] = categoryOrderFor(date)): string[] {
   if (date < LAUNCH_DATE) return [];
   const pinned = input.played.find((d) => d.date === date);
   if (pinned) return [...pinned.ids];
@@ -61,16 +76,16 @@ export function planDay(date: string, input: ScheduleInput, order: readonly Cate
   });
 }
 
-/** The schedule input built from the prompt bank on disk. */
-export function bankSchedule(): ScheduleInput {
-  const queued = new Set(QUEUE_PROMPTS.map((p) => p.id));
-  return scheduleInputFrom(PLAYED_DAYS, BERKELEY_PROMPTS.filter((p) => !queued.has(p.id)), QUEUE_PROMPTS);
+/** The schedule input for a bank. */
+export function bankSchedule(bank: Pick<Bank, "playedDays" | "playablePrompts" | "queuePrompts">): ScheduleInput {
+  const queued = new Set(bank.queuePrompts.map((p) => p.id));
+  return scheduleInputFrom(bank.playedDays, bank.playablePrompts.filter((p) => !queued.has(p.id)), bank.queuePrompts);
 }
 
-/** The canonical prompts for a date: identical for every player, in fixed order. */
-export function promptsForDate(date: string): Prompt[] {
-  return planDay(date, bankSchedule()).map((id) => {
-    const p = PROMPTS_BY_ID.get(id);
+/** The canonical prompts for a date: identical for every player, in that date's category order. */
+export function promptsForDate(bank: Bank, date: string): Prompt[] {
+  return planDay(date, bankSchedule(bank)).map((id) => {
+    const p = bank.promptsById.get(id);
     if (!p) throw new Error(`Daily ${date} names unknown prompt "${id}"`);
     return p;
   });

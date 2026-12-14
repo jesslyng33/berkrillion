@@ -12,20 +12,42 @@ Open http://localhost:3000. No API keys are needed.
 
 ## Modes
 
-- **Daily Climb**: the same 7 prompts for everyone, one from each category in fixed order; flips at midnight Pacific. Your first run is ranked.
+- **Daily Climb**: the same 7 prompts for everyone, one from each category (Day 1 in a fixed order, then a new order each day); flips at midnight Pacific. Your first run is ranked.
 - **Archive**: replay any past date (unranked).
-- **Bear Trap**: 2–8 players on one keyboard, a shrinking fuse, three lives each.
 
 ## Answers
 
-Answers are judged only against the local answer bank (`src/data/`): an exact name or alias counts, a typo gets a
-"Did you mean?", anything else is a miss. There is no AI judge.
+Answers are judged on the server, against the answer bank: an exact name or alias counts, a typo gets a
+"Did you mean?", anything else is a miss (place and people prompts also get a Google Places / Wikidata check).
+There is no AI judge.
+
+**The browser never gets an answer list.** It loads only the day's questions (`/api/day/<date>`, no future days)
+and sends each guess to `/api/judge`, which loads just that day's prompts from Supabase and keeps them in memory.
+Saved climbs are re-scored on the server (`/api/runs`).
+
+## Where the prompts and answers live
+
+The repo is public, so the prompt bank is **not in git**. It lives in Supabase (`supabase/migrations/005_content.sql`)
+and you edit it as local JSON files (`src/data/prompts/`, `src/data/answers/`, gitignored):
+
+```bash
+npm run content:pull     # first, on a new machine (and before editing, to get others' changes)
+# ...edit the files, run npm run aliases and npm test...
+npm run content:push     # upload; live on the site within 5 minutes
+npm run content:status   # what differs between here and Supabase
+npm run content:history -- <prompt id>        # older versions of that prompt's answers (who, when)
+npm run content:history -- <prompt id> <#>    # put one back in your local files, then check and push
+```
+
+Every change to a prompt or an answer list is kept in `content_history` (`supabase/migrations/006_content_history.sql`),
+so a bad push can be undone. A push validates everything first and uploads only what changed. It refuses if someone else pushed since your last
+pull (and a pull refuses to overwrite edits you haven't pushed); add `-- --force` to override. Locally, `npm run dev`
+reads your local files (unpushed edits included); set `CONTENT_SOURCE=supabase` to play what's in Supabase instead.
 
 ## Notes
 
 - Progress is stored in `localStorage` under `berkrillion-storage-v1`.
-- The leaderboard and the "what the crowd guessed" bars are simulated on-device; there is no server.
-- Answer corrections are one-line edits in `src/data/answers/**/<category>.json`.
+- Answer corrections are one-line edits in `src/data/answers/**/<category>.json`, then `npm run content:push`.
 
 ## Daily prompts
 
@@ -33,7 +55,9 @@ Every daily asks one prompt from each category, always in this order: academic, 
 frat/sorority, food, location, Bay Area. Day 1 asks the first prompt of each category, day 2 the second,
 and so on, following the order in `src/data/prompts/upcoming.json`. No shuffling. A category that runs
 out starts over from its own first prompt. Prompts with no answers yet are skipped until they get some.
-The category order is `DAILY_CATEGORY_ORDER` in `src/lib/daily/schedule.ts`.
+Day 1 uses `DAILY_CATEGORY_ORDER`; later days shuffle it by date (`categoryOrderFor` in `src/lib/daily/schedule.ts`).
+
+These files are gitignored (see above: `npm run content:pull` / `content:push`).
 
 | Path | What it holds |
 |---|---|
@@ -68,14 +92,14 @@ See `CLAUDE.md` for the full rules.
 
 ```
 src/
-  app/                 Next.js page and API routes (api/scores)
+  app/                 Next.js page and API routes (api/day, api/judge, api/runs)
   components/
     game/              the climb: GameArena, RevealOverlay, ClimbHud, ElevationRail, ResultsReceipt
     home/              HomeScreen, ArchiveModal
     modes/             BearTrapMode
     scene/             CampanileScene
     ui.tsx             shared UI bits
-  data/                schema.ts, bank.ts (loader + validation), prompts/, answers/
+  data/                schema.ts, bank.ts (validation), prompts/ + answers/ (gitignored: npm run content:pull)
   lib/
     daily/             calendar.ts (Pacific dates), schedule.ts (which prompts each day)
     game/              resolver, judge, suggest, ranked (+ tests)
@@ -83,7 +107,7 @@ src/
     aliases.ts         alias rules
     random.ts, sound.ts
   store/               zustand game store
-scripts/               prompts.ts (status/archive), aliases.ts, build-sources.mjs, lib/ (data file I/O)
+scripts/               content.ts (pull/push), prompts.ts (status/archive), aliases.ts, build-sources.mjs, lib/ (data file I/O)
 research/
   answers/             research notes per round (round1, round2, round3)
   sources/             where answers come from + link checks (`npm run sources`)

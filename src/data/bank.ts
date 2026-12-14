@@ -7,38 +7,18 @@
  *   answers/upcoming/<cat>.json  answers for upcoming questions, keyed by prompt id
  *   answers/used/<cat>.json      answers for used questions, keyed by prompt id
  *
- * `npm run prompts:archive` moves each day's questions and answers from upcoming/ to used/ once
- * that day arrives. Moving never changes what any day shows (see src/lib/daily/schedule.ts).
- * Research notes behind the answers live in /research/answers/.
+ * These files are not in git (the repo is public). They live in Supabase and are edited locally:
+ * `npm run content:pull` / `npm run content:push` (scripts/content.ts). Nothing here imports them: buildBank()
+ * takes them already parsed, from disk (src/lib/content/localFiles.ts) or Supabase (src/lib/content/server.ts).
+ * The browser never gets this module or any answer: guesses are judged by /api/judge.
  */
 import { LAUNCH_DATE, addDays } from "@/lib/daily/calendar";
-import { CATEGORY_IDS, LIVE_AREAS, PACK_IDS, type CategoryId, type Entity, type LiveCheck, type PlayedDay, type Prompt, type Question, type Tier, type UsedQuestion } from "./schema";
-import upcomingQuestions from "./prompts/upcoming.json";
-import usedQuestions from "./prompts/used.json";
-import playedDays from "./prompts/days.json";
-import upAcademic from "./answers/upcoming/academic.json";
-import upBayarea from "./answers/upcoming/bayarea.json";
-import upClubs from "./answers/upcoming/clubs.json";
-import upFood from "./answers/upcoming/food.json";
-import upGreek from "./answers/upcoming/greek.json";
-import upLocation from "./answers/upcoming/location.json";
-import upPeople from "./answers/upcoming/people.json";
-import usedAcademic from "./answers/used/academic.json";
-import usedBayarea from "./answers/used/bayarea.json";
-import usedClubs from "./answers/used/clubs.json";
-import usedFood from "./answers/used/food.json";
-import usedGreek from "./answers/used/greek.json";
-import usedLocation from "./answers/used/location.json";
-import usedPeople from "./answers/used/people.json";
+import { BUCKETS, CONTENT_CATEGORIES, type Bucket, type ContentCategory, type ContentFiles } from "@/lib/content/types";
+import { CATEGORY_IDS, LIVE_AREAS, PACK_IDS, type Entity, type LiveCheck, type PlayedDay, type Prompt, type Question, type Tier, type UsedQuestion } from "./schema";
 
-export type Bucket = "upcoming" | "used";
+export type { Bucket };
 
-type AnswerFile = Record<string, unknown>;
 
-const ANSWER_FILES: Record<Bucket, Partial<Record<CategoryId, AnswerFile>>> = {
-  upcoming: { academic: upAcademic, bayarea: upBayarea, clubs: upClubs, food: upFood, greek: upGreek, location: upLocation, people: upPeople },
-  used: { academic: usedAcademic, bayarea: usedBayarea, clubs: usedClubs, food: usedFood, greek: usedGreek, location: usedLocation, people: usedPeople },
-};
 
 /** One answer as written in an answers/**.json file. */
 export interface RawAnswer {
@@ -67,6 +47,7 @@ const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 const isStr = (v: unknown): v is string => typeof v === "string" && v.trim() !== "";
 const isTierName = (t: unknown): t is TierName => typeof t === "string" && Object.hasOwn(TIER_POINTS, t);
 const isOneOf = <T extends string>(list: readonly T[], v: unknown): v is T => list.includes(v as T);
+export const isContentCategory = (c: string): c is ContentCategory => isOneOf(CONTENT_CATEGORIES, c);
 
 function isRawAnswer(a: unknown): a is RawAnswer {
   if (!a || typeof a !== "object") return false;
@@ -95,7 +76,7 @@ function isLive(v: unknown): v is LiveCheck | false {
   return l.source === "wikidata" && isStr(l.where);
 }
 
-function readQuestion(raw: unknown, file: string, i: number): Question {
+export function readQuestion(raw: unknown, file: string, i: number): Question {
   const q = (raw ?? {}) as Record<string, unknown>;
   if (!isStr(q.id) || !isOneOf(CATEGORY_IDS, q.category) || !isOneOf(PACK_IDS, q.pack) || !isStr(q.text)) {
     throw new Error(`prompts/${file} [${i}] is invalid: ${JSON.stringify(raw)}`);
@@ -104,31 +85,28 @@ function readQuestion(raw: unknown, file: string, i: number): Question {
   return { id: q.id, category: q.category, pack: q.pack, text: q.text, ...(q.live !== undefined ? { live: q.live as LiveCheck | false } : {}) };
 }
 
-function readUsedQuestion(raw: unknown, i: number): UsedQuestion {
+export function readUsedQuestion(raw: unknown, i: number): UsedQuestion {
   const usedOn = (raw as Record<string, unknown> | null)?.usedOn;
   if (typeof usedOn !== "string" || !DATE_RE.test(usedOn)) throw new Error(`prompts/used.json [${i}] needs a "usedOn" date`);
   return { ...readQuestion(raw, "used.json", i), usedOn };
 }
 
-/** Reads and validates the answers for one prompt; fails loudly on bad data so it's caught at build time. */
-function entitiesFor(bucket: Bucket, q: Question): Entity[] {
-  const file = ANSWER_FILES[bucket][q.category];
-  const where = `answers/${bucket}/${q.category}.json`;
-  if (!file) throw new Error(`No answers file for category "${q.category}" (expected src/data/${where})`);
-  const raw = file[q.id] ?? [];
-  if (!Array.isArray(raw)) throw new Error(`${where} → "${q.id}" must be an array`);
+/** Validates one prompt's answer list (as written in its answers file); fails loudly on bad data. */
+export function entitiesFrom(raw: unknown, where: string): Entity[] {
+  if (raw === undefined) return [];
+  if (!Array.isArray(raw)) throw new Error(`${where} must be an array`);
   return raw.map((a, i) => {
-    if (!isRawAnswer(a)) throw new Error(`${where} → "${q.id}"[${i}] is invalid: ${JSON.stringify(a)}`);
+    if (!isRawAnswer(a)) throw new Error(`${where}[${i}] is invalid: ${JSON.stringify(a)}`);
     return { name: a.name, pts: TIER_POINTS[a.tier], note: a.note ?? "", aliases: a.aliases ?? [] };
   });
 }
 
 /** Answers must sit in the same bucket as their question, so used/ really is everything that was asked. */
-function checkAnswerPlacement(byBucket: Record<Bucket, readonly Question[]>): void {
-  for (const bucket of ["upcoming", "used"] as const) {
+function checkAnswerPlacement(answers: ContentFiles["answers"], byBucket: Record<Bucket, readonly Question[]>): void {
+  for (const bucket of BUCKETS) {
     const known = new Set(byBucket[bucket].map((q) => q.id));
-    for (const [category, file] of Object.entries(ANSWER_FILES[bucket])) {
-      for (const id of Object.keys(file ?? {})) {
+    for (const category of CONTENT_CATEGORIES) {
+      for (const id of Object.keys(answers[bucket][category] ?? {})) {
         if (!known.has(id)) throw new Error(`answers/${bucket}/${category}.json has answers for "${id}", which is not in prompts/${bucket}.json`);
       }
     }
@@ -136,7 +114,7 @@ function checkAnswerPlacement(byBucket: Record<Bucket, readonly Question[]>): vo
 }
 
 /** Past days must run day by day from launch, and only name known prompts. */
-function readPlayedDays(raw: unknown, knownIds: ReadonlySet<string>): PlayedDay[] {
+export function readPlayedDays(raw: unknown, knownIds: ReadonlySet<string>): PlayedDay[] {
   if (!Array.isArray(raw)) throw new Error("prompts/days.json must be an array");
   return raw.map((d, i) => {
     const day = (d ?? {}) as Record<string, unknown>;
@@ -149,42 +127,78 @@ function readPlayedDays(raw: unknown, knownIds: ReadonlySet<string>): PlayedDay[
   });
 }
 
-const UPCOMING_QUESTIONS: Question[] = (upcomingQuestions as unknown[]).map((q, i) => readQuestion(q, "upcoming.json", i));
-const USED_QUESTIONS: UsedQuestion[] = (usedQuestions as unknown[]).map(readUsedQuestion);
-
-const seen = new Set<string>();
-for (const q of [...USED_QUESTIONS, ...UPCOMING_QUESTIONS]) {
-  if (seen.has(q.id)) throw new Error(`Prompt id "${q.id}" appears twice across prompts/used.json and prompts/upcoming.json`);
-  seen.add(q.id);
+export interface Questions {
+  upcoming: Question[];
+  used: UsedQuestion[];
 }
-checkAnswerPlacement({ upcoming: UPCOMING_QUESTIONS, used: USED_QUESTIONS });
 
-const toPrompt = (bucket: Bucket) => (q: Question): Prompt => ({
+/** Validates both question lists and checks no id appears twice. */
+export function readQuestions(upcoming: unknown, used: unknown): Questions {
+  const asList = (v: unknown, file: string): unknown[] => {
+    if (!Array.isArray(v)) throw new Error(`prompts/${file} must be an array`);
+    return v;
+  };
+  const result = {
+    upcoming: asList(upcoming, "upcoming.json").map((q, i) => readQuestion(q, "upcoming.json", i)),
+    used: asList(used, "used.json").map(readUsedQuestion),
+  };
+  const seen = new Set<string>();
+  for (const q of [...result.used, ...result.upcoming]) {
+    if (seen.has(q.id)) throw new Error(`Prompt id "${q.id}" appears twice across prompts/used.json and prompts/upcoming.json`);
+    seen.add(q.id);
+  }
+  return result;
+}
+
+export const toPrompt = (q: Question, entities: Entity[]): Prompt => ({
   id: q.id,
   category: q.category,
   pack: q.pack,
   text: q.text,
   ...(q.live !== undefined ? { live: q.live } : {}),
-  entities: entitiesFor(bucket, q),
+  entities,
 });
 
-/** Prompts already asked, in the order they were asked. */
-export const USED_PROMPTS: Prompt[] = USED_QUESTIONS.map(toPrompt("used"));
-/** Prompts not asked yet, in the order they will be asked (including ones still waiting for answers). */
-export const UPCOMING_PROMPTS: Prompt[] = UPCOMING_QUESTIONS.map(toPrompt("upcoming"));
-/** Every prompt in canonical order: used first, then upcoming. */
-export const ALL_PROMPTS: Prompt[] = [...USED_PROMPTS, ...UPCOMING_PROMPTS];
+export interface Bank {
+  /** Prompts already asked, in the order they were asked. */
+  usedPrompts: Prompt[];
+  /** Prompts not asked yet, in the order they will be asked (including ones still waiting for answers). */
+  upcomingPrompts: Prompt[];
+  /** Every prompt in canonical order: used first, then upcoming. */
+  allPrompts: Prompt[];
+  /** Every prompt that can be played (has answers), in canonical order. */
+  playablePrompts: Prompt[];
+  /** Upcoming prompts with no answers yet: skipped by the daily until answers are added. */
+  unansweredPrompts: Prompt[];
+  /** The daily's queue of fresh prompts, in asking order. */
+  queuePrompts: Prompt[];
+  promptsById: ReadonlyMap<string, Prompt>;
+  playedDays: PlayedDay[];
+  totalEntities: number;
+}
 
-const hasAnswers = (p: Prompt) => p.entities.length > 0;
-
-/** Every prompt that can be played (has answers), in canonical order. */
-export const BERKELEY_PROMPTS: Prompt[] = ALL_PROMPTS.filter(hasAnswers);
-/** Upcoming prompts with no answers yet: skipped by the daily until answers are added. */
-export const UNANSWERED_PROMPTS: Prompt[] = UPCOMING_PROMPTS.filter((p) => !hasAnswers(p));
-/** The daily's queue of fresh prompts, in asking order. */
-export const QUEUE_PROMPTS: Prompt[] = UPCOMING_PROMPTS.filter(hasAnswers);
-
-export const PROMPTS_BY_ID: ReadonlyMap<string, Prompt> = new Map(ALL_PROMPTS.map((p) => [p.id, p]));
-export const PLAYED_DAYS: PlayedDay[] = readPlayedDays(playedDays, seen);
-
-export const TOTAL_ENTITIES: number = BERKELEY_PROMPTS.reduce((acc, p) => acc + p.entities.length, 0);
+/** Validates the source files and joins every question with its answers. Throws on bad data. */
+export function buildBank(files: ContentFiles): Bank {
+  const questions = readQuestions(files.upcoming, files.used);
+  checkAnswerPlacement(files.answers, questions);
+  const join = (bucket: Bucket) => (q: Question) => {
+    if (!isContentCategory(q.category)) throw new Error(`No answers file for category "${q.category}" (expected src/data/answers/${bucket}/${q.category}.json)`);
+    return toPrompt(q, entitiesFrom(files.answers[bucket][q.category]?.[q.id], `answers/${bucket}/${q.category}.json → "${q.id}"`));
+  };
+  const usedPrompts = questions.used.map(join("used"));
+  const upcomingPrompts = questions.upcoming.map(join("upcoming"));
+  const allPrompts = [...usedPrompts, ...upcomingPrompts];
+  const hasAnswers = (p: Prompt) => p.entities.length > 0;
+  const playablePrompts = allPrompts.filter(hasAnswers);
+  return {
+    usedPrompts,
+    upcomingPrompts,
+    allPrompts,
+    playablePrompts,
+    unansweredPrompts: upcomingPrompts.filter((p) => !hasAnswers(p)),
+    queuePrompts: upcomingPrompts.filter(hasAnswers),
+    promptsById: new Map(allPrompts.map((p) => [p.id, p])),
+    playedDays: readPlayedDays(files.days, new Set(allPrompts.map((p) => p.id))),
+    totalEntities: playablePrompts.reduce((acc, p) => acc + p.entities.length, 0),
+  };
+}

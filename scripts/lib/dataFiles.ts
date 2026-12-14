@@ -2,6 +2,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { BUCKETS as CONTENT_BUCKETS, CONTENT_CATEGORIES, type ContentFiles } from "../../src/lib/content/types";
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 export const DATA = path.join(ROOT, "src/data");
@@ -52,4 +53,21 @@ export function saveAnswerFile(loaded: LoadedAnswerFile, data: AnswerFile): void
   const tmp = `${file}.${process.pid}.tmp`;
   fs.writeFileSync(tmp, formatAnswerFile(data));
   fs.renameSync(tmp, file);
+}
+
+/** Writes the whole bank (as rebuilt by `npm run content:pull`) in this same style. Temp file + rename per file. */
+export function writeContentFiles(files: ContentFiles, dir = DATA): void {
+  const write = (rel: string, text: string) => {
+    const file = path.join(dir, rel);
+    fs.mkdirSync(path.dirname(file), { recursive: true });
+    const tmp = `${file}.${process.pid}.tmp`;
+    fs.writeFileSync(tmp, text);
+    fs.renameSync(tmp, file);
+  };
+  write("prompts/upcoming.json", formatList(files.upcoming as unknown[]));
+  write("prompts/used.json", formatList(files.used as unknown[]));
+  write("prompts/days.json", formatList(files.days as unknown[]));
+  for (const bucket of CONTENT_BUCKETS) {
+    for (const category of CONTENT_CATEGORIES) write(`answers/${bucket}/${category}.json`, formatAnswerFile(files.answers[bucket][category] as AnswerFile));
+  }
 }

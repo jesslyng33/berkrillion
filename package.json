@@ -16,7 +16,12 @@
     "prompts:archive": "tsx scripts/prompts.ts archive",
     "aliases": "tsx scripts/aliases.ts",
     "aliases:check": "tsx scripts/aliases.ts --check",
-    "tiers:rebalance": "tsx scripts/rebalance.ts"
+    "tiers:rebalance": "tsx scripts/rebalance.ts",
+    "tiers:fallback": "tsx scripts/rank-fallback.ts",
+    "content:pull": "tsx scripts/content.ts pull",
+    "content:push": "tsx scripts/content.ts push",
+    "content:status": "tsx scripts/content.ts status",
+    "content:history": "tsx scripts/content.ts history"
   },
   "dependencies": {
     "@fontsource-variable/fraunces": "^5.3.1",
