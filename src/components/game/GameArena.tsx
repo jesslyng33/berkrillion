@@ -1,7 +1,7 @@
 "use client";
 
 import { AnimatePresence, motion, useAnimate, useReducedMotion } from "framer-motion";
-import { CornerDownLeft, X } from "lucide-react";
+import { CornerDownLeft, Users, X } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { createPortal, flushSync } from "react-dom";
 import type { PublicPrompt, Verdict } from "@/lib/game/verdict";
@@ -13,6 +13,7 @@ import { buzz, heartbeat, keyClick, startAmbience, stopAmbience, tick, tierChime
 import { impactFor, scaledImpact } from "@/lib/game/impact";
 import { useGameStore } from "@/store/useGameStore";
 import RevealOverlay from "./RevealOverlay";
+import { sameAnswerText } from "@/lib/game/sameAnswerText";
 import { fmt } from "@/components/ui";
 
 export const CATEGORY_LABEL: Record<string, string> = {
@@ -324,6 +325,7 @@ export default function GameArena({ title, subtitle, prompts, judge, onScore, on
     const isLast = idx + 1 >= prompts.length;
     const secs = Math.ceil(remaining);
     const revealing = phase === "reveal" && current && t;
+    const sameLine = current ? sameAnswerText(current.others, current.tier > 0 && current.entityName !== null) : null;
     // Feet this answer climbed on the real 307 ft tower (what the top bar shows).
     const climbedThisRound = current ? towerFeetFor(feetFor(score)) - towerFeetFor(feetFor(score - current.total)) : 0;
     return (
@@ -383,6 +385,18 @@ export default function GameArena({ title, subtitle, prompts, judge, onScore, on
                     <p className="mt-3 font-mono text-xs font-extrabold uppercase tracking-wider sm:text-base sm:tracking-widest">
                       +{current.total} pts · climb {climbedThisRound} ft
                     </p>
+                    {sameLine && (
+                      <motion.p
+                        className="mt-2 inline-flex items-center gap-1.5 rounded-md border-2 border-ink bg-canvas px-2 py-0.5 font-mono text-xs font-bold sm:text-sm"
+                        initial={reduce ? false : { opacity: 0, y: 4 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ delay: 0.3, duration: 0.25 }}
+                        data-testid="same-answer"
+                      >
+                        <Users size={14} aria-hidden />
+                        {sameLine}
+                      </motion.p>
+                    )}
                     {current.timedOut && (
                       <p className="mt-2 max-w-md font-mono text-xs font-medium tracking-wide text-muted">Nothing locked in before the clock ran out.</p>
                     )}
