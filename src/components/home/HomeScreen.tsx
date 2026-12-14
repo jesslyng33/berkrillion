@@ -78,6 +78,31 @@ export default function HomeScreen(p: Props) {
           ))}
         </h1>
 
+        {/* stock-ticker strip under the title: the message scrolls right to left on a loop. Its width is fixed (not
+            "fill the parent") so the long hidden row can't widen the page on phones. */}
+        <motion.div
+          role="marquee"
+          aria-label="Good luck for finals"
+          className="ticker mx-auto mt-3 w-[min(42rem,calc(100vw-2rem))] overflow-hidden border-y-2 py-1"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 0.7, duration: 0.4 }}
+        >
+          <div className="ticker-track flex w-max" aria-hidden>
+            {[0, 1].map((copy) => (
+              <div key={copy} className="flex shrink-0">
+                {Array.from({ length: 6 }, (_, i) => (
+                  <span key={i} className="flex items-center whitespace-nowrap font-mono text-[10px] font-black uppercase sm:text-xs">
+                    {/* the negative margin cancels the letter-spacing after the last letter, so the star sits exactly halfway */}
+                    <span className="ticker-text -mr-[0.25em] tracking-[0.25em]">Good luck for finals</span>
+                    <span className="ticker-star px-4">★</span>
+                  </span>
+                ))}
+              </div>
+            ))}
+          </div>
+        </motion.div>
+
         {/* collapsible rules, closed by default */}
         <motion.details
           className="group mx-auto mt-3 w-fit max-w-lg text-left"
