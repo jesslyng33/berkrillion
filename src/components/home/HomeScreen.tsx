@@ -1,11 +1,10 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { CalendarDays, Moon, Sun, Volume2, VolumeX } from "lucide-react";
-import { fmt } from "@/components/ui";
-import { useEffect, useState } from "react";
-import { LAUNCH_DATE, pacificDateKey, prettyDate } from "@/lib/daily/calendar";
-import { fetchBoard, type Board } from "@/lib/leaderboard/client";
+import { CalendarDays, Moon, Sun, Trophy, Volume2, VolumeX } from "lucide-react";
+import { useState } from "react";
+import { LAUNCH_DATE, prettyDate } from "@/lib/daily/calendar";
+import { LeaderboardModal, LeaderboardPanel, useBoard } from "./Leaderboard";
 import { PLAYER_NAME_MAX, type DailyRecord } from "@/store/useGameStore";
 import { TOWER_FT } from "@/lib/game/resolver";
 
@@ -28,12 +27,22 @@ interface Props {
 export default function HomeScreen(p: Props) {
   const played = !!p.todayRecord;
   const live = p.dayNumber >= 1;
+  const board = useBoard(p.todayRecord);
+  const [boardOpen, setBoardOpen] = useState(false);
+  const boardProps = { board, dayNumber: p.dayNumber, today: p.todayRecord, name: p.playerName, launched: live };
 
   return (
     <div className="relative flex min-h-dvh flex-col px-3 pb-4 pt-3 sm:px-5">
       {/* top-right controls */}
       <nav className="absolute right-3 top-3 z-10 flex flex-col items-end gap-1.5 sm:right-5 sm:gap-2" aria-label="Game controls">
         <div className="flex items-center gap-1 sm:gap-2">
+        {/* the side panel is hidden below lg, so phones get a button for the board instead (the wrapper does the
+            hiding: .btn's own display would beat lg:hidden) */}
+        <span className="contents lg:hidden">
+          <button className="btn btn-icon" onClick={() => setBoardOpen(true)} aria-label="Leaderboard" title="Leaderboard">
+            <Trophy size={18} />
+          </button>
+        </span>
         <button className="btn btn-icon" onClick={p.onArchive} aria-label="Past climbs" title="Past climbs">
           <CalendarDays size={18} />
         </button>
@@ -136,8 +145,9 @@ export default function HomeScreen(p: Props) {
         animate={{ opacity: 1, x: 0 }}
         transition={{ delay: 1.0, duration: 0.4 }}
       >
-        <Leaderboard dayNumber={p.dayNumber} today={p.todayRecord} name={p.playerName} launched={live} />
+        <LeaderboardPanel {...boardProps} onExpand={() => setBoardOpen(true)} />
       </motion.div>
+      <LeaderboardModal {...boardProps} open={boardOpen} onClose={() => setBoardOpen(false)} />
 
       {/* main buttons + footer: pop in large, then settle */}
       <motion.div
@@ -163,108 +173,6 @@ export default function HomeScreen(p: Props) {
         </p>
       </motion.div>
     </div>
-  );
-}
-
-const BOARD_ROWS = 5;
-const BOARD_REFRESH_MS = 60_000;
-
-/**
- * Today's leaderboard on the left of the home screen (wide screens only), from /api/scores.
- * Shows the top rows, plus the player's own row if they're further down.
- * Until Supabase is set up it falls back to just the player's own score.
- */
-function cachedBoard(date: string): Board | null {
-  try {
-    const raw = sessionStorage.getItem(`berkrillion-board:${date}`);
-    return raw ? (JSON.parse(raw) as Board) : null;
-  } catch {
-    return null;
-  }
-}
-
-function Leaderboard({ dayNumber, today, name, launched }: { dayNumber: number; today?: DailyRecord; name: string; launched: boolean }) {
-  const date = pacificDateKey();
-  const [board, setBoard] = useState<Board | null>(() => cachedBoard(date));
-
-  useEffect(() => {
-    let live = true;
-    const load = () =>
-      fetchBoard(date)
-        .then((b) => {
-          if (!live) return;
-          setBoard(b);
-          try {
-            sessionStorage.setItem(`berkrillion-board:${date}`, JSON.stringify(b));
-          } catch {
-            /* private mode */
-          }
-        })
-        .catch(() => live && setBoard({ available: false }));
-    load();
-    const id = window.setInterval(load, BOARD_REFRESH_MS);
-    return () => {
-      live = false;
-      window.clearInterval(id);
-    };
-  }, [date, today?.score]);
-
-  const top = board?.available ? (board.top ?? []).slice(0, BOARD_ROWS) : [];
-  const me = board?.available ? board.me : null;
-  const meInTop = !!me && top.some((r) => r.rank === me.rank && r.name === me.name && r.score === me.score);
-
-  return (
-    <aside
-      className="rounded-md border-2 border-ink/25 bg-surface/55 px-4 py-3 font-mono text-ink/70 backdrop-blur-sm"
-      aria-label="Leaderboard"
-    >
-      <h2 className="text-[11px] font-bold uppercase tracking-widest text-ink/60">
-        {launched ? `Leaderboard · #${dayNumber}` : "Leaderboard"}
-      </h2>
-      <ol className="mt-2 grid gap-1 text-xs font-bold">
-        {board === null ? (
-          <li className="px-2 py-1 text-ink/45">Loading…</li>
-        ) : board.available ? (
-          <>
-            {top.map((r, i) => {
-              const mine = meInTop && me && r.rank === me.rank && r.name === me.name && r.score === me.score;
-              return (
-                <li
-                  key={i}
-                  className={`flex items-center justify-between gap-2 rounded px-2 py-1 ${mine ? "bg-gold/25 text-ink/80" : ""}`}
-                >
-                  <span className="truncate">
-                    {r.rank}. {r.name}
-                  </span>
-                  <span className="shrink-0">{fmt(r.score)} pts</span>
-                </li>
-              );
-            })}
-            {top.length === 0 && <li className="px-2 py-1 text-ink/45">No climbs yet today. Be the first.</li>}
-            {me && !meInTop && (
-              <li className="mt-1 flex items-center justify-between gap-2 rounded bg-gold/25 px-2 py-1 text-ink/80">
-                <span className="truncate">
-                  {me.rank}. {me.name}
-                </span>
-                <span className="shrink-0">{fmt(me.score)} pts</span>
-              </li>
-            )}
-          </>
-        ) : (
-          <li className="flex items-center justify-between rounded bg-gold/25 px-2 py-1 text-ink/80">
-            <span className="truncate">{name.trim() || "You"}</span>
-            <span>{today ? `${fmt(today.score)} pts` : "not played"}</span>
-          </li>
-        )}
-      </ol>
-      <p className="mt-2 text-[10px] font-semibold uppercase tracking-wide text-ink/45">
-        {board === null
-          ? "\u00a0"
-          : board.available
-            ? `${fmt(board.total ?? 0)} climber${board.total === 1 ? "" : "s"} today`
-            : "Live rankings coming soon"}
-      </p>
-    </aside>
   );
 }
 
