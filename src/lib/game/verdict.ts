@@ -7,7 +7,15 @@ import type { Question, Tier } from "@/data/schema";
  * - miss:    not on the list (and not confirmed by a live check).
  */
 export type Verdict =
-  | { kind: "match"; name: string; pts: Tier; note: string; via: "bank" | "live" }
+  | {
+      kind: "match";
+      name: string;
+      pts: Tier;
+      note: string;
+      via: "bank" | "live";
+      /** How many other players' saved climbs that day gave this same answer. Null/absent when unknown. */
+      others?: number | null;
+    }
   | { kind: "suggest"; name: string }
   | { kind: "miss" };
 

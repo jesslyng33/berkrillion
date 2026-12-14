@@ -9,6 +9,8 @@ import { prettyName } from "@/lib/game/resolver";
 import type { Verdict } from "@/lib/game/verdict";
 import { clientIp, createRateLimiter } from "@/lib/http/rateLimit";
 import { replayableDate } from "@/lib/leaderboard/scoring";
+import { sameAnswerCount } from "@/lib/leaderboard/sameAnswer";
+import { supabaseServer } from "@/lib/leaderboard/server";
 
 /**
  * POST { date, promptId, answer } → Verdict: judges one guess against that day's answer list, which never leaves the
@@ -21,7 +23,13 @@ export const dynamic = "force-dynamic";
 export const preferredRegion = "sfo1";
 
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
-const Body = z.object({ date: z.string().regex(DATE_RE), promptId: z.string().max(120), answer: z.string().max(80) });
+const Body = z.object({
+  date: z.string().regex(DATE_RE),
+  promptId: z.string().max(120),
+  answer: z.string().max(80),
+  /** The player's browser id, so the "others answered this too" count leaves them out. Optional. */
+  playerId: z.uuid().optional(),
+});
 
 /**
  * Per IP, and a whole dorm or lecture hall on campus wifi can share one IP, so this is high: it only stops a runaway
@@ -55,7 +63,7 @@ export async function POST(req: Request) {
   if (!guessAllowed(ip)) return NextResponse.json({ error: "Slow down." }, { status: 429 });
   const parsed = Body.safeParse(await req.json().catch(() => null));
   if (!parsed.success) return NextResponse.json({ error: "Invalid request." }, { status: 400 });
-  const { date, promptId, answer } = parsed.data;
+  const { date, promptId, answer, playerId } = parsed.data;
   if (!replayableDate(date)) return NextResponse.json({ error: "No puzzle for that day." }, { status: 404 });
 
   let prompts: Prompt[];
@@ -69,5 +77,9 @@ export async function POST(req: Request) {
   const prompt = prompts.find((p) => p.id === promptId);
   if (!prompt) return NextResponse.json({ error: "That prompt isn't in this puzzle." }, { status: 404 });
   if (!answer.trim()) return NextResponse.json({ kind: "miss" } satisfies Verdict);
-  return NextResponse.json(await judge(prompt, answer, ip));
+  const verdict = await judge(prompt, answer, ip);
+  if (verdict.kind !== "match") return NextResponse.json(verdict);
+  // Only for a real match: the count can't be used to test whether a made-up answer is on the list.
+  const others = await sameAnswerCount(supabaseServer(), { date, promptId, name: verdict.name, playerId: playerId ?? null });
+  return NextResponse.json({ ...verdict, others } satisfies Verdict);
 }
