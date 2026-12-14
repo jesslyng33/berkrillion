@@ -3,7 +3,7 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 
 /**
  * "N other players answered the same thing": how many other players' saved climbs on a date matched the same answer
- * for a prompt. Counted from `runs` (every finished climb, ranked or replay), one per player however many times they
+ * for a prompt. Counted in the database by `same_answer_count` (migration 008), from `runs` (every finished climb, ranked or replay), one per player however many times they
  * played. Only ever asked for after the server itself judged a guess a match (see /api/judge), so nobody can probe
  * counts for made-up answers to learn what's on the list.
  */
@@ -31,6 +31,17 @@ export async function sameAnswerCount(
 ): Promise<number | null> {
   if (!db) return null;
   const query = (async () => {
+    // Preferred: the database counts and sends back one number (same_answer_count, migration 008).
+    const rpc = await db.rpc("same_answer_count", {
+      p_date: q.date,
+      p_prompt: q.promptId,
+      p_name: q.name,
+      p_player: q.playerId,
+    });
+    if (!rpc.error && typeof rpc.data === "number") return rpc.data;
+    if (rpc.error) console.warn(`[berkrillion] same_answer_count rpc failed, counting rows instead: ${rpc.error.message}`);
+
+    // Fallback (e.g. before migration 008 is run): fetch the matching runs and count players here.
     const { data, error } = await db
       .from("runs")
       .select("player_id")

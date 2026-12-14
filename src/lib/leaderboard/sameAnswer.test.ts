@@ -6,8 +6,13 @@ const ME = "11111111-1111-4111-8111-111111111111";
 const A = "22222222-2222-4222-8222-222222222222";
 const B = "33333333-3333-4333-8333-333333333333";
 
-/** A stand-in for the Supabase query chain: records the filters, resolves to `result` (optionally after `delayMs`). */
-function fakeDb(result: { data: unknown; error: { message: string } | null }, delayMs = 0) {
+type Result = { data: unknown; error: { message: string } | null };
+
+/**
+ * A stand-in for Supabase: `rpc` resolves to `rpcResult` (default: the function is missing, so the code falls back),
+ * and the query chain records its filters and resolves to `result` (optionally after `delayMs`).
+ */
+function fakeDb(result: Result, delayMs = 0, rpcResult: Result = { data: null, error: { message: "function not found" } }) {
   const calls: { method: string; args: unknown[] }[] = [];
   const chain: Record<string, unknown> = {};
   for (const m of ["from", "select", "eq", "filter"]) {
@@ -19,6 +24,10 @@ function fakeDb(result: { data: unknown; error: { message: string } | null }, de
   chain.limit = (...args: unknown[]) => {
     calls.push({ method: "limit", args });
     return new Promise((done) => setTimeout(() => done(result), delayMs));
+  };
+  chain.rpc = (...args: unknown[]) => {
+    calls.push({ method: "rpc", args });
+    return new Promise((done) => setTimeout(() => done(rpcResult), delayMs));
   };
   return { db: chain as unknown as SupabaseClient, calls };
 }
@@ -51,12 +60,24 @@ describe("sameAnswerCount", () => {
     expect(await sameAnswerCount(null, q)).toBeNull();
   });
 
-  it("counts distinct other players from that day's runs with the same matched answer", async () => {
+  it("uses the database's same_answer_count when it's there, without fetching any rows", async () => {
+    const { db, calls } = fakeDb({ data: [], error: null }, 0, { data: 7, error: null });
+    expect(await sameAnswerCount(db, q)).toBe(7);
+    expect(calls).toContainEqual({
+      method: "rpc",
+      args: ["same_answer_count", { p_date: q.date, p_prompt: q.promptId, p_name: q.name, p_player: ME }],
+    });
+    expect(calls.some((c) => c.method === "from")).toBe(false);
+  });
+
+  it("falls back to counting distinct other players from that day's runs when the function is missing", async () => {
+    const warn = vi.spyOn(console, "warn").mockImplementation(() => {});
     const { db, calls } = fakeDb({ data: [{ player_id: A }, { player_id: B }, { player_id: A }, { player_id: ME }], error: null });
     expect(await sameAnswerCount(db, q)).toBe(2);
     expect(calls).toContainEqual({ method: "from", args: ["runs"] });
     expect(calls).toContainEqual({ method: "eq", args: ["date", q.date] });
     expect(calls).toContainEqual({ method: "filter", args: ["answers", "cs", answersFilter(q.promptId, q.name)] });
+    warn.mockRestore();
   });
 
   it("returns null when the query fails", async () => {
@@ -74,7 +95,7 @@ describe("sameAnswerCount", () => {
   });
 
   it("returns null when the query throws", async () => {
-    const db = { from: () => { throw new Error("network"); } } as unknown as SupabaseClient;
+    const db = { rpc: () => { throw new Error("network"); }, from: () => { throw new Error("network"); } } as unknown as SupabaseClient;
     expect(await sameAnswerCount(db, q)).toBeNull();
   });
 });

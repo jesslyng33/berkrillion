@@ -1,4 +1,4 @@
-import { afterEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeAll, describe, expect, it, vi } from "vitest";
 import type { Prompt } from "@/data/schema";
 import { LAUNCH_DATE } from "@/lib/daily/calendar";
 
@@ -18,6 +18,8 @@ vi.mock("@/lib/leaderboard/server", () => ({
       return chain;
     };
     chain.limit = async () => ({ data: state.rows, error: null });
+    // No same_answer_count function in this fake, so the route takes the row-counting fallback these tests check.
+    chain.rpc = async () => ({ data: null, error: { message: "function not found" } });
     return chain;
   },
 }));
@@ -56,6 +58,11 @@ afterEach(() => {
 });
 
 describe("POST /api/judge: same-answer count", () => {
+  // The fallback logs a warning when the rpc is missing; keep test output quiet.
+  beforeAll(() => {
+    vi.spyOn(console, "warn").mockImplementation(() => {});
+  });
+
   it("adds how many other players gave the same answer, leaving out the asker", async () => {
     state.rows = [{ player_id: A }, { player_id: B }, { player_id: A }, { player_id: ME }];
     const e = plain.entities[0];
