@@ -34,7 +34,7 @@ describe.skipIf(!HAS_CONTENT)("POST /api/judge", () => {
     const e = plain.entities[0];
     const res = await post({ date: DATE, promptId: plain.id, answer: e.name.toUpperCase() });
     expect(res.status).toBe(200);
-    expect(await res.json()).toEqual({ kind: "match", name: e.name, pts: e.pts, note: e.note, via: "bank" });
+    expect(await res.json()).toEqual({ kind: "match", name: e.name, pts: e.pts, note: e.note, via: "bank", others: null });
   });
 
   it("offers a near miss as a suggestion, without scoring it", async () => {

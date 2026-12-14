@@ -1,4 +1,5 @@
 import type { PublicPrompt, Verdict } from "@/lib/game/verdict";
+import { playerId } from "@/lib/leaderboard/client";
 
 /**
  * The browser's side of the prompt bank: questions from /api/day, guesses judged by /api/judge.
@@ -42,7 +43,24 @@ function isVerdict(v: unknown): v is Verdict {
   if (!r || typeof r.kind !== "string") return false;
   if (r.kind === "miss") return true;
   if (r.kind === "suggest") return typeof r.name === "string";
-  return r.kind === "match" && typeof r.name === "string" && typeof r.pts === "number" && typeof r.note === "string" && (r.via === "bank" || r.via === "live");
+  const othersOk = r.others === undefined || r.others === null || (typeof r.others === "number" && Number.isInteger(r.others) && r.others >= 0);
+  return (
+    r.kind === "match" &&
+    typeof r.name === "string" &&
+    typeof r.pts === "number" &&
+    typeof r.note === "string" &&
+    (r.via === "bank" || r.via === "live") &&
+    othersOk
+  );
+}
+
+/** The browser id for the same-answer count; undefined if storage is blocked, so judging never breaks over it. */
+function safePlayerId(): string | undefined {
+  try {
+    return playerId();
+  } catch {
+    return undefined;
+  }
 }
 
 /** One try: the verdict, "retry" for a failure worth trying again (no connection, timeout, server error), or null. */
@@ -51,7 +69,7 @@ async function judgeOnce(date: string, promptId: string, answer: string, timeout
     const res = await fetch("/api/judge", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ date, promptId, answer }),
+      body: JSON.stringify({ date, promptId, answer, playerId: safePlayerId() }),
       signal: AbortSignal.timeout(timeoutMs),
     });
     // 5xx: the server or Supabase hiccuped. 4xx (bad request, wrong day, rate limited) won't change on a retry.

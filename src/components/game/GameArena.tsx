@@ -158,6 +158,7 @@ export default function GameArena({ title, subtitle, prompts, judge, onScore, on
         elapsed: Math.round(elapsed * 10) / 10,
         timedOut,
         viaArbiter: landed?.via === "live",
+        others: landed?.others ?? null,
       };
       tierChime(tier);
       onImpact?.(tier);

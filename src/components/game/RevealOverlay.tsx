@@ -1,10 +1,11 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { CornerDownLeft, Ghost } from "lucide-react";
+import { CornerDownLeft, Ghost, Users } from "lucide-react";
 import type { PublicPrompt } from "@/lib/game/verdict";
 import { feetFor, prettyName, tierInfo, wrongLineFor, type RoundResult } from "@/lib/game/resolver";
 import { fmt } from "@/components/ui";
+import { sameAnswerText } from "@/lib/game/sameAnswerText";
 
 interface Props {
   prompt: PublicPrompt;
@@ -20,6 +21,7 @@ interface Props {
 
 export default function RevealOverlay({ prompt, result, ghostHandle, isLast, autoMs, paused, onPause, onNext }: Props) {
   const t = tierInfo(result.tier);
+  const same = sameAnswerText(result.others, result.tier > 0 && result.entityName !== null);
 
   return (
     <motion.div
@@ -68,6 +70,18 @@ export default function RevealOverlay({ prompt, result, ghostHandle, isLast, aut
                 ? "The clock hit 0.0 before you locked anything in."
                 : wrongLineFor(`${result.promptId}:${result.answer}`))}
           </p>
+          {same && (
+            <motion.p
+              className="mt-2 inline-flex items-center gap-1.5 rounded-md border-2 border-ink bg-canvas px-2 py-0.5 text-xs font-bold"
+              initial={{ opacity: 0, y: 4 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.25, duration: 0.25 }}
+              data-testid="same-answer"
+            >
+              <Users size={13} aria-hidden />
+              {same}
+            </motion.p>
+          )}
           <p className="mt-2 font-mono text-xs font-semibold">
             {result.tier > 0 ? (
               <>

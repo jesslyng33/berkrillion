@@ -1,0 +1,45 @@
+import "server-only";
+import type { SupabaseClient } from "@supabase/supabase-js";
+
+/**
+ * "N other players answered the same thing": how many other players' saved climbs on a date matched the same answer
+ * for a prompt. Counted from `runs` (every finished climb, ranked or replay), one per player however many times they
+ * played. Only ever asked for after the server itself judged a guess a match (see /api/judge), so nobody can probe
+ * counts for made-up answers to learn what's on the list.
+ */
+
+/** Plenty for any realistic day; past this the count is a floor, not exact. */
+const MAX_ROWS = 20_000;
+/** The count is a nice-to-have: never hold up a verdict longer than this for it. */
+export const SAME_ANSWER_TIMEOUT_MS = 800;
+
+/** Distinct players among the rows, leaving out `me`. Pure, so it can be tested without a database. */
+export function countOtherPlayers(rows: readonly { player_id: string }[], me: string | null): number {
+  const players = new Set(rows.map((r) => r.player_id));
+  if (me) players.delete(me);
+  return players.size;
+}
+
+/** The count, or null when it can't be had (no database, query failed, or too slow). */
+export async function sameAnswerCount(
+  db: SupabaseClient | null,
+  q: { date: string; promptId: string; name: string; playerId: string | null },
+  timeoutMs = SAME_ANSWER_TIMEOUT_MS,
+): Promise<number | null> {
+  if (!db) return null;
+  const query = (async () => {
+    const { data, error } = await db
+      .from("runs")
+      .select("player_id")
+      .eq("date", q.date)
+      .contains("answers", [{ promptId: q.promptId, matched: q.name }])
+      .limit(MAX_ROWS);
+    if (error) {
+      console.warn(`[berkrillion] same-answer count failed: ${error.message}`);
+      return null;
+    }
+    return countOtherPlayers((data ?? []) as { player_id: string }[], q.playerId);
+  })();
+  const timeout = new Promise<null>((done) => setTimeout(() => done(null), timeoutMs));
+  return Promise.race([query, timeout]).catch(() => null);
+}

@@ -88,6 +88,8 @@ export interface RoundResult {
   timedOut: boolean;
   viaArbiter: boolean;
   ghost?: GhostRound;
+  /** How many other players gave this same answer that day (from /api/judge). Null/absent when unknown. */
+  others?: number | null;
 }
 
 export interface GhostRound {
