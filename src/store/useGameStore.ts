@@ -69,7 +69,7 @@ interface Persisted {
   badges: string[];
   career: Career;
   muted: boolean;
-  theme: "day" | "sunset" | "night";
+  theme: "day" | "night";
   faction: Faction;
   /** Name shown on the leaderboard. Empty until the player types one. */
   playerName: string;
@@ -83,7 +83,7 @@ interface Persisted {
 interface Actions {
   toggleMute: () => void;
   toggleTheme: () => void;
-  setTheme: (theme: "day" | "sunset" | "night") => void;
+  setTheme: (theme: "day" | "night") => void;
   setFaction: (f: Faction) => void;
   setPlayerName: (name: string) => void;
   toggleColorblind: () => void;
@@ -127,12 +127,15 @@ export const STORAGE_KEY = "berkrillion-storage-v1";
 export const PLAYER_NAME_MAX = 20;
 const STORE_VERSION = 1;
 
+/** Sunset mode was removed: a save from before then that still says "sunset" opens at night. */
+const noSunset = (old: Partial<Persisted>): Partial<Persisted> => ((old.theme as string) === "sunset" ? { theme: "night" } : {});
+
 export const useGameStore = create<GameState>()(
   persist(
     (set, get) => ({
       ...DEFAULTS,
       toggleMute: () => set((s) => ({ muted: !s.muted })),
-      toggleTheme: () => set((s) => ({ theme: s.theme === "day" ? "sunset" : s.theme === "sunset" ? "night" : "day" })),
+      toggleTheme: () => set((s) => ({ theme: s.theme === "day" ? "night" : "day" })),
       setTheme: (theme) => set({ theme }),
       setFaction: (faction) => set({ faction }),
       setPlayerName: (name) => set({ playerName: name.slice(0, PLAYER_NAME_MAX) }),
@@ -266,11 +269,11 @@ export const useGameStore = create<GameState>()(
       // Any older or partial save is layered over current defaults so new fields always exist.
       migrate: (persisted): Persisted => {
         const old = (persisted ?? {}) as Partial<Persisted>;
-        return { ...DEFAULTS, ...old, career: { ...DEFAULTS.career, ...(old.career ?? {}) } };
+        return { ...DEFAULTS, ...old, ...noSunset(old), career: { ...DEFAULTS.career, ...(old.career ?? {}) } };
       },
       merge: (persisted, current) => {
         const old = (persisted ?? {}) as Partial<Persisted>;
-        return { ...current, ...old, career: { ...DEFAULTS.career, ...(old.career ?? {}) } };
+        return { ...current, ...old, ...noSunset(old), career: { ...DEFAULTS.career, ...(old.career ?? {}) } };
       },
     },
   ),

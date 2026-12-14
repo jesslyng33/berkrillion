@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { CalendarDays, Moon, Sun, Sunset, Volume2, VolumeX } from "lucide-react";
+import { CalendarDays, Moon, Sun, Volume2, VolumeX } from "lucide-react";
 import { fmt } from "@/components/ui";
 import { useEffect, useState } from "react";
 import { LAUNCH_DATE, pacificDateKey, prettyDate } from "@/lib/daily/calendar";
@@ -15,7 +15,7 @@ interface Props {
   todayRecord?: DailyRecord;
   playerName: string;
   onPlayerNameChange: (name: string) => void;
-  theme: "day" | "sunset" | "night";
+  theme: "day" | "night";
   muted: boolean;
   onStartToday: () => void;
   onArchive: () => void;
@@ -40,9 +40,9 @@ export default function HomeScreen(p: Props) {
         <button
           className="btn btn-icon"
           onClick={p.onToggleTheme}
-          aria-label={p.theme === "day" ? "Switch to sunset mode" : p.theme === "sunset" ? "Switch to night mode" : "Switch to day mode"}
+          aria-label={p.theme === "day" ? "Switch to night mode" : "Switch to day mode"}
         >
-          {p.theme === "day" ? <Sun size={18} /> : p.theme === "sunset" ? <Sunset size={18} /> : <Moon size={18} />}
+          {p.theme === "day" ? <Sun size={18} /> : <Moon size={18} />}
         </button>
         <button className="btn btn-icon" onClick={p.onToggleMute} aria-pressed={p.muted} aria-label={p.muted ? "Unmute sound" : "Mute sound"}>
           {p.muted ? <VolumeX size={18} /> : <Volume2 size={18} />}
