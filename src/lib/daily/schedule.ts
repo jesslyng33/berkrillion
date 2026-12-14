@@ -28,9 +28,19 @@ export const DAILY_CATEGORY_ORDER: readonly CategoryId[] = ["academic", "clubs",
  */
 export const SHUFFLE_FROM = "2026-12-14";
 
-/** The category order for a date: DAILY_CATEGORY_ORDER before SHUFFLE_FROM, then shuffled with the date as seed. */
+/**
+ * Owner-chosen orders for specific dates, used instead of the shuffle. Pin a date only before it goes out: changing
+ * a played day's order changes it for everyone who already played. Each must list every category once.
+ */
+export const PINNED_CATEGORY_ORDERS: Readonly<Record<string, readonly CategoryId[]>> = {
+  "2026-12-14": ["bayarea", "academic", "greek", "people", "location", "food", "clubs"],
+};
+
+/** The category order for a date: DAILY_CATEGORY_ORDER before SHUFFLE_FROM, a pinned order, else shuffled by date. */
 export function categoryOrderFor(date: string): readonly CategoryId[] {
   if (date < SHUFFLE_FROM || date <= LAUNCH_DATE) return DAILY_CATEGORY_ORDER;
+  const pinned = PINNED_CATEGORY_ORDERS[date];
+  if (pinned) return pinned;
   return shuffle(DAILY_CATEGORY_ORDER, mulberry32(hashString(`category-order:${date}`)));
 }
 

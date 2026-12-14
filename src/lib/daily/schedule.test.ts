@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import type { CategoryId } from "@/data/schema";
 import { LAUNCH_DATE, ROUNDS_PER_DAY, addDays } from "./calendar";
 import { HAS_CONTENT, localBank } from "@/test/localBank";
-import { DAILY_CATEGORY_ORDER, SHUFFLE_FROM, categoryOrderFor, planDay, promptsForDate as promptsFor, scheduleInputFrom } from "./schedule";
+import { DAILY_CATEGORY_ORDER, PINNED_CATEGORY_ORDERS, SHUFFLE_FROM, categoryOrderFor, planDay, promptsForDate as promptsFor, scheduleInputFrom } from "./schedule";
 
 const promptsForDate = (date: string) => promptsFor(localBank(), date);
 
@@ -38,6 +38,20 @@ describe("planDay", () => {
     const used = queue.filter((r) => day1.includes(r.id));
     const archived = scheduleInputFrom([{ date: day(1), ids: day1 }], used, queue.filter((r) => !day1.includes(r.id)));
     for (let n = 1; n <= 8; n++) expect(planDay(day(n), archived, ORDER)).toEqual(planDay(day(n), fresh, ORDER));
+  });
+});
+
+describe("pinned category orders", () => {
+  it("asks Dec 14 street first, then professor", () => {
+    expect(categoryOrderFor("2026-12-14").slice(0, 2)).toEqual(["bayarea", "academic"]);
+  });
+
+  it("pins only full orders: every category exactly once", () => {
+    for (const order of Object.values(PINNED_CATEGORY_ORDERS)) expect([...order].sort()).toEqual([...DAILY_CATEGORY_ORDER].sort());
+  });
+
+  it("leaves other dates shuffled", () => {
+    expect(categoryOrderFor("2026-12-15")).not.toBe(PINNED_CATEGORY_ORDERS["2026-12-14"]);
   });
 });
 
