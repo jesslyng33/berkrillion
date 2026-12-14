@@ -8,7 +8,7 @@ import { tierInfo } from "@/lib/game/resolver";
 import { useCssHeight } from "@/lib/viewportLayout";
 
 interface Props {
-  /** Feet climbed up the real 307 ft tower. */
+  /** Feet climbed up the tower (0–TOWER_FT). */
   climbedFt: number;
   towerFt: number;
   score: number;

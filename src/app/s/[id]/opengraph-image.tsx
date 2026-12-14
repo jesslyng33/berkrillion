@@ -1,7 +1,7 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { ImageResponse } from "next/og";
-import { tierInfo } from "@/lib/game/resolver";
+import { tierInfo, TOWER_FT } from "@/lib/game/resolver";
 import { loadShareCard } from "@/lib/leaderboard/share";
 
 /** The preview image when a share link is posted (iMessage, Slack, X…): a simple score card. */
@@ -81,7 +81,7 @@ export default async function Image({ params }: { params: Promise<{ id: string }
                 {String(run.score)}
                 <span style={{ fontSize: 36, fontWeight: 700, color: "#5b6472", marginLeft: 12, marginBottom: 14, fontFamily: "JetBrains Mono" }}>pts</span>
               </div>
-              <div style={{ display: "flex", fontSize: 36, fontWeight: 700, color: INK, marginBottom: 14, fontFamily: "JetBrains Mono" }}>{`${run.feet} / 307 ft`}</div>
+              <div style={{ display: "flex", fontSize: 36, fontWeight: 700, color: INK, marginBottom: 14, fontFamily: "JetBrains Mono" }}>{`${run.feet} / ${TOWER_FT} ft`}</div>
             </div>
             <div style={{ display: "flex", marginTop: 22 }}>
               {run.tiers.map((t, i) => (
