@@ -23,6 +23,8 @@ interface Props {
   prompts: PublicPrompt[];
   /** "pending" while saving; null when it couldn't be saved (offline, no database). */
   saved: SavedRun | null | "pending";
+  /** Whether to include the game link when sharing results. */
+  shareLink?: boolean;
   onHome: () => void;
 }
 
@@ -31,7 +33,7 @@ const GEM_PTS = 100;
 const gemTier = tierInfo(GEM_PTS);
 
 /** End-of-game card: where you stand, your score, and each answer. Share makes a link to a score card. */
-export default function ResultsCard({ date, dayNumber, dateLabel, ranked, results, prompts, saved, onHome }: Props) {
+export default function ResultsCard({ date, dayNumber, dateLabel, ranked, results, prompts, saved, shareLink = true, onHome }: Props) {
   const score = results.reduce((sum, r) => sum + r.total, 0);
   const feet = feetFor(score);
   const run = saved === "pending" ? null : saved;
@@ -67,7 +69,7 @@ export default function ResultsCard({ date, dayNumber, dateLabel, ranked, result
   }, []);
 
   const onShare = async () => {
-    const outcome = await shareRun({ dayNumber, score, run, betterThan: standing?.betterThan ?? null });
+    const outcome = await shareRun({ dayNumber, score, run: shareLink ? run : null, betterThan: standing?.betterThan ?? null });
     if (outcome === "copied") {
       setShared("copied");
       window.setTimeout(() => setShared(null), 1800);
@@ -80,7 +82,7 @@ export default function ResultsCard({ date, dayNumber, dateLabel, ranked, result
       aria-label="Results"
       initial={{ y: 24, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
-      transition={{ type: "spring", stiffness: 220, damping: 24 }}
+      transition={{ type: "spring", stiffness: 240, damping: 17 }}
     >
       <div className="card overflow-hidden">
         <StandingBanner standing={standing} ranked={ranked} dayNumber={dayNumber} loading={!board} />

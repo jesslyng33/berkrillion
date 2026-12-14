@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import { CornerDownLeft, Ghost } from "lucide-react";
 import type { PublicPrompt } from "@/lib/game/verdict";
-import { feetFor, prettyName, tierInfo, type RoundResult } from "@/lib/game/resolver";
+import { feetFor, prettyName, tierInfo, wrongLineFor, type RoundResult } from "@/lib/game/resolver";
 import { fmt } from "@/components/ui";
 
 interface Props {
@@ -26,7 +26,7 @@ export default function RevealOverlay({ prompt, result, ghostHandle, isLast, aut
       className="card relative overflow-hidden"
       initial={{ opacity: 0, y: 14 }}
       animate={{ opacity: 1, y: 0 }}
-      transition={{ type: "spring", stiffness: 420, damping: 30 }}
+      transition={{ type: "spring", stiffness: 420, damping: 22 }}
       onMouseEnter={() => onPause(true)}
       onMouseLeave={() => onPause(false)}
       onClick={onNext}
@@ -66,7 +66,7 @@ export default function RevealOverlay({ prompt, result, ghostHandle, isLast, aut
             {result.note ??
               (result.timedOut
                 ? "The clock hit 0.0 before you locked anything in."
-                : "Not on the map for this prompt. Check the hidden gems below.")}
+                : wrongLineFor(`${result.promptId}:${result.answer}`))}
           </p>
           <p className="mt-2 font-mono text-xs font-semibold">
             {result.tier > 0 ? (

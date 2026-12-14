@@ -5,11 +5,13 @@ import { CornerDownLeft, X } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { createPortal, flushSync } from "react-dom";
 import type { PublicPrompt, Verdict } from "@/lib/game/verdict";
-import { feetFor, prettyName, ROUND_SECONDS, tierInfo, type RoundResult } from "@/lib/game/resolver";
+import { feetFor, missTauntFor, prettyName, ROUND_SECONDS, tierInfo, type RoundResult } from "@/lib/game/resolver";
 import { towerFeetFor } from "@/components/scene/CampanileScene";
 import { isTouchDevice } from "@/lib/mobileKeyboard";
-import { heartbeat, keyClick, tick, tierChime } from "@/lib/sound";
+import { useFitText } from "@/lib/viewportLayout";
+import { buzz, heartbeat, keyClick, startAmbience, stopAmbience, tick, tierChime } from "@/lib/sound";
 import { impactFor, scaledImpact } from "@/lib/game/impact";
+import { useGameStore } from "@/store/useGameStore";
 import RevealOverlay from "./RevealOverlay";
 import { fmt } from "@/components/ui";
 
@@ -84,6 +86,8 @@ export default function GameArena({ title, subtitle, prompts, judge, onScore, on
   const [checking, setChecking] = useState<string | null>(null);
   const checkingAtRef = useRef<number | null>(null);
   const roundRef = useRef(0);
+  const [flashKey, setFlashKey] = useState(0);
+  const suggestCorrections = useGameStore((s) => s.suggestCorrections);
 
   const inputRef = useRef<HTMLInputElement>(null);
   const startRef = useRef(0);
@@ -95,6 +99,7 @@ export default function GameArena({ title, subtitle, prompts, judge, onScore, on
   phaseRef.current = phase;
   const reduce = !!useReducedMotion();
   const [cardRef, animateCard] = useAnimate<HTMLDivElement>();
+  const fitRef = useFitText("#prompt-text");
 
   const prompt = prompts[idx];
   roundRef.current = idx;
@@ -117,6 +122,7 @@ export default function GameArena({ title, subtitle, prompts, judge, onScore, on
       setChecking(null);
       setRemaining(ROUND_SECONDS);
       setPaused(false);
+      setFlashKey(0);
       setPhase("active");
     };
     if (sync) flushSync(reset);
@@ -174,6 +180,7 @@ export default function GameArena({ title, subtitle, prompts, judge, onScore, on
    * keeps the guess in the box. A plain miss clears the box so the player can try again.
    */
   const showMiss = useCallback((next: Miss) => {
+    if (!next.failed) buzz(); // a wrong answer buzzes; "couldn't check" isn't one
     setMiss(next);
     if (!next.suggestion && !next.failed) setValue("");
     setShakeKey((k) => k + 1);
@@ -202,9 +209,9 @@ export default function GameArena({ title, subtitle, prompts, judge, onScore, on
       setChecking(null);
       if (!verdict) return showMiss({ typed, suggestion: null, failed: true });
       if (verdict.kind === "match") return finishRound(typed, verdict, false);
-      showMiss({ typed, suggestion: verdict.kind === "suggest" ? verdict.name : null });
+      showMiss({ typed, suggestion: verdict.kind === "suggest" && suggestCorrections ? verdict.name : null });
     },
-    [prompt, judge, finishRound, showMiss],
+    [prompt, judge, finishRound, showMiss, suggestCorrections],
   );
 
   /** Enter (or tapping the chip) puts the suggested answer in the box; a second Enter sends it. */
@@ -241,6 +248,7 @@ export default function GameArena({ title, subtitle, prompts, judge, onScore, on
       if (left <= 5 && Math.ceil(left) < lastBeatRef.current && left > 0) {
         lastBeatRef.current = Math.ceil(left);
         heartbeat();
+        setFlashKey((k) => k + 1);
       }
       if (left <= 0) finishRound(miss?.typed ?? "", null, true);
     }, 50);
@@ -267,6 +275,12 @@ export default function GameArena({ title, subtitle, prompts, judge, onScore, on
 
   useEffect(() => {
     mountedAtRef.current = performance.now();
+  }, []);
+
+  /* Background Berkeley soundscape for the duration of this run. */
+  useEffect(() => {
+    startAmbience();
+    return () => stopAmbience();
   }, []);
 
   /* The docked climb has no Start card: the first prompt begins as soon as the run opens. */
@@ -313,6 +327,7 @@ export default function GameArena({ title, subtitle, prompts, judge, onScore, on
     const climbedThisRound = current ? towerFeetFor(feetFor(score)) - towerFeetFor(feetFor(score - current.total)) : 0;
     return (
       <section className="flex flex-col gap-2" aria-label={title}>
+        {urgent && flashKey > 0 && floatTo(<div key={flashKey} className="vignette-flash" aria-hidden />)}
         {/* Prompt card: floats in the upper middle of the screen, over the scene. Portaled to <body> so the
             scrolling dock can't clip it or re-anchor it (iOS WebKit didn't paint it from inside the dock). */}
         {phase !== "ready" &&
@@ -320,20 +335,26 @@ export default function GameArena({ title, subtitle, prompts, judge, onScore, on
           <div className="prompt-float fixed inset-x-0 z-20 flex justify-center px-3" role="region" aria-label={`${title}: prompt ${idx + 1} of ${prompts.length}`}>
             <div
               ref={cardRef}
-              className={`relative w-full rounded-md border-2 border-ink px-5 py-4 transition-colors duration-300 sm:px-7 sm:py-5 ${revealing ? "max-w-md bg-surface/90 sm:bg-surface/45 sm:backdrop-blur-[2px]" : "max-w-xl bg-surface"} ${urgent ? "urgent-border" : ""}`}
+              className={`prompt-card relative flex w-full flex-col rounded-md border-2 border-ink px-5 py-4 transition-colors duration-300 sm:px-7 sm:py-5 ${revealing ? "max-w-md bg-surface/90 sm:bg-surface/45 sm:backdrop-blur-[2px]" : "max-w-xl bg-surface"} ${urgent ? "urgent-border" : ""}`}
               style={{
                 boxShadow: revealing && t && current.tier >= 60 ? `3px 3px 0 var(--shadow), 0 0 0 3px ${t.color}66, 0 0 28px ${t.color}55` : "3px 3px 0 var(--shadow)",
                 borderColor: revealing && t && current.tier >= 60 ? t.color : undefined,
               }}
             >
-              <div className="flex items-center justify-between gap-3">
-                <span className="font-mono text-[11px] font-bold uppercase tracking-widest text-muted">
-                  Prompt {idx + 1} of {prompts.length}
+              <div className="prompt-head flex shrink-0 items-center justify-between gap-3">
+                <span className="prompt-count font-mono text-[11px] font-bold uppercase tracking-widest text-muted">
+                  {!revealing && <>Prompt {idx + 1} of {prompts.length}</>}
                 </span>
-                <button className="focusable -mr-2 rounded p-0.5 text-muted hover:text-ink" onClick={onQuit} aria-label="Quit run">
+                <button
+                  className="focusable -mr-2 rounded p-0.5 text-muted hover:text-ink"
+                  onClick={revealing ? advance : onQuit}
+                  aria-label={revealing ? "Next prompt" : "Quit run"}
+                >
                   <X size={18} />
                 </button>
               </div>
+              {/* Takes the room the card has; the prompt's text shrinks to fit it (useFitText) before it ever scrolls. */}
+              <div ref={fitRef} className="prompt-body min-h-0 overflow-y-auto">
               <AnimatePresence mode="wait">
                 {revealing ? (
                   <motion.div
@@ -344,13 +365,13 @@ export default function GameArena({ title, subtitle, prompts, judge, onScore, on
                     initial={{ opacity: 0, scale: 0.96 }}
                     animate={{ opacity: 1, scale: 1 }}
                     exit={{ opacity: 0 }}
-                    transition={{ type: "spring", stiffness: 300, damping: 24 }}
+                    transition={{ type: "spring", stiffness: 300, damping: 18 }}
                   >
                     <motion.p
                       className="max-w-full text-balance break-words font-mono text-[clamp(1.05rem,5.4vw,1.5rem)] font-extrabold uppercase leading-tight tracking-[0.12em] sm:text-3xl sm:tracking-[0.25em]"
                       initial={reduce ? false : { scale: 1.7, opacity: 0, rotate: -4 }}
                       animate={{ scale: 1, opacity: 1, rotate: 0 }}
-                      transition={{ type: "spring", stiffness: 520, damping: current.tier >= 85 ? 14 : 22 }}
+                      transition={{ type: "spring", stiffness: 520, damping: current.tier >= 85 ? 12 : 17 }}
                     >
                       <span aria-hidden>{t.emoji} </span>
                       {t.label}
@@ -368,10 +389,11 @@ export default function GameArena({ title, subtitle, prompts, judge, onScore, on
                 ) : (
                   <motion.div key={prompt.id} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.2 }}>
                     <h2 id="prompt-text" className="mt-2 font-mono text-xl font-extrabold leading-snug tracking-wide sm:text-3xl">{prompt.text}</h2>
-                    <p className="mt-2 font-mono text-[11px] font-bold uppercase tracking-widest text-muted">▲ rarer answers climb higher ▲</p>
+                    <p className="prompt-hint mt-2 font-mono text-[11px] font-bold uppercase tracking-widest text-muted">▲ rarer answers climb higher ▲</p>
                   </motion.div>
                 )}
               </AnimatePresence>
+              </div>
             </div>
           </div>
         )}
@@ -391,16 +413,18 @@ export default function GameArena({ title, subtitle, prompts, judge, onScore, on
         ) : (
           <>
 
-            {revealing && (
-              <motion.div className="flex justify-center" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.25 }}>
-                <button className="btn btn-gold px-8 py-4 font-mono text-lg tracking-[0.18em] sm:px-10 sm:tracking-[0.25em]" onClick={advance}>
-                  {isLast ? "See results" : "Climb ▲"} <span className="kbd">Enter</span>
-                </button>
-              </motion.div>
-            )}
-
-            {/* The input stays mounted (and focused) through the reveal so mobile keyboards stay up. */}
-            <div className={showInput ? "flex items-center gap-2 sm:gap-3" : "h-0 overflow-hidden opacity-0"}>
+            {/* The input stays mounted (and focused) through the reveal so mobile keyboards stay up; it's just
+                visually swapped out for the Climb button in the exact same spot, instead of the button
+                appearing in its own block above a collapsed row (which read as a layout jump). */}
+            <div className="relative">
+              {revealing && (
+                <motion.div className="flex justify-center" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.25 }}>
+                  <button className="dock-climb btn btn-gold px-8 py-4 font-mono text-lg font-black uppercase tracking-[0.18em] sm:px-10 sm:tracking-[0.25em]" onClick={advance}>
+                    {isLast ? "See results" : "Climb ▲"} <span className="kbd">Enter</span>
+                  </button>
+                </motion.div>
+              )}
+            <div className={showInput ? "flex items-center gap-2 sm:gap-3" : "pointer-events-none invisible absolute inset-0 flex items-center gap-2 sm:gap-3"}>
               <ClockDial secs={secs} pct={pct} urgent={urgent} />
               <label className="sr-only" htmlFor="answer">
                 Your answer
@@ -409,7 +433,7 @@ export default function GameArena({ title, subtitle, prompts, judge, onScore, on
                 id="answer"
                 ref={inputRef}
                 aria-describedby="prompt-text"
-                className="min-w-0 flex-1 rounded-md border-2 border-ink bg-surface px-3 py-3 font-mono text-base font-bold outline-none placeholder:font-mono placeholder:text-sm placeholder:font-bold placeholder:uppercase placeholder:tracking-widest placeholder:text-muted focus:border-gold"
+                className="dock-input min-w-0 flex-1 rounded-md border-2 border-ink bg-surface px-3 py-3 font-mono text-base font-bold outline-none placeholder:font-mono placeholder:text-sm placeholder:font-bold placeholder:uppercase placeholder:tracking-widest placeholder:text-muted focus:border-gold"
                 value={value}
                 onChange={(e) => {
                   if (phase !== "active") return;
@@ -430,9 +454,10 @@ export default function GameArena({ title, subtitle, prompts, judge, onScore, on
                 data-lpignore="true"
                 aria-disabled={phase !== "active"}
               />
-              <button className="btn btn-gold px-6 py-3 font-mono tracking-widest" disabled={phase !== "active" || !value.trim() || !!checking} onClick={() => void guess(value)} aria-label="Lock in answer">
+              <button className="dock-go btn btn-gold px-6 py-3 font-mono tracking-widest" disabled={phase !== "active" || !value.trim() || !!checking} onClick={() => void guess(value)} aria-label="Lock in answer">
                 GO
               </button>
+            </div>
             </div>
             {showInput && (
               <div className="h-2 overflow-hidden rounded-md border-2 border-ink bg-canvas" role="timer" aria-label={`${secs} seconds left`}>
@@ -441,7 +466,7 @@ export default function GameArena({ title, subtitle, prompts, judge, onScore, on
             )}
             {/* fixed-height slot under the input, so the message appears without pushing the input up */}
             {showInput && (
-              <div className="-mt-1 flex h-8 items-center overflow-hidden">
+              <div className="dock-slot -mt-1 flex h-10 items-center overflow-hidden pr-1">
                 {phase === "active" && checking && <CheckingLive compact />}
                 {phase === "active" && !checking && miss && <MissFeedback key={shakeKey} miss={miss} onFill={fillSuggestion} compact />}
               </div>
@@ -454,6 +479,7 @@ export default function GameArena({ title, subtitle, prompts, judge, onScore, on
 
   return (
     <section className="flex flex-col gap-2 sm:gap-3" aria-label={title}>
+      {urgent && flashKey > 0 && floatTo(<div key={flashKey} className="vignette-flash" aria-hidden />)}
       <div className="flex items-center justify-between gap-2">
         <div className="min-w-0">
           <p className="truncate font-display text-base font-black leading-tight sm:text-lg">{title}</p>
@@ -533,11 +559,11 @@ export default function GameArena({ title, subtitle, prompts, judge, onScore, on
               initial={{ rotateX: -70, opacity: 0 }}
               animate={{ rotateX: 0, opacity: 1 }}
               exit={{ opacity: 0 }}
-              transition={{ type: "spring", stiffness: 260, damping: 24 }}
+              transition={{ type: "spring", stiffness: 300, damping: 18 }}
               style={{ transformPerspective: 900 }}
             >
               <span className="pill bg-blue text-white">{CATEGORY_LABEL[prompt.category] ?? prompt.category}</span>
-              <h2 className="mt-1.5 font-display text-[1.2rem] font-black leading-[1.15] sm:mt-2 sm:text-3xl">{prompt.text}</h2>
+              <h2 className="mt-1.5 font-display text-xl font-black leading-[1.15] sm:mt-2 sm:text-3xl">{prompt.text}</h2>
             </motion.div>
           </AnimatePresence>
 
@@ -607,7 +633,7 @@ export default function GameArena({ title, subtitle, prompts, judge, onScore, on
 /** Shown while a guess is checked live (the clock is paused). */
 function CheckingLive({ compact = false }: { compact?: boolean }) {
   return (
-    <p className={`${compact ? "-mt-1 text-xs" : "text-sm"} animate-pulse font-mono font-bold uppercase tracking-wide text-muted`} role="status" aria-live="polite">
+    <p className={`${compact ? "dock-note text-base" : "text-lg"} animate-pulse font-black text-muted`} role="status" aria-live="polite">
       Checking answer…
     </p>
   );
@@ -616,22 +642,30 @@ function CheckingLive({ compact = false }: { compact?: boolean }) {
 /** Feedback under the input after a guess that didn't send. */
 function MissFeedback({ miss, onFill, compact = false }: { miss: Miss; onFill: () => void; compact?: boolean }) {
   const text = compact ? "text-xs" : "text-sm";
+  // The docked climb gives this one fixed-height line, so nothing wraps there: long names and guesses are cut with "…".
   return (
-    <div className={`miss-shake flex flex-wrap items-center gap-2 ${compact ? "-mt-1" : ""}`} role="status" aria-live="polite">
+    <div className={`miss-shake flex items-center gap-2 ${compact ? "min-w-0 max-w-full" : "flex-wrap"}`} role="status" aria-live="polite">
       {miss.suggestion ? (
         <>
-          <p className={`${text} font-semibold`}>Not quite an exact answer.</p>
-          <button type="button" className={`btn ${compact ? "btn-sm" : ""} ${text}`} onClick={onFill}>
-            <span>
+          <p className={`${text} font-semibold ${compact ? "hidden shrink-0 sm:block" : ""}`}>Not quite an exact answer.</p>
+          <button type="button" className={`btn ${compact ? "btn-sm min-w-0" : ""} ${text}`} onClick={onFill}>
+            <span className={compact ? "min-w-0 truncate" : ""}>
               Did you mean <span className="font-black">{miss.suggestion}</span>?
             </span>
             <span className="kbd hidden sm:inline">Enter to fill</span>
           </button>
         </>
       ) : miss.failed ? (
-        <p className={`${text} font-semibold text-crimson`}>Couldn’t check that answer. Check your connection and press Enter again.</p>
+        <p className={`${compact ? "dock-note truncate" : ""} ${text} font-semibold text-crimson`}>Couldn’t check that answer. Check your connection and press Enter again.</p>
+      ) : compact ? (
+        <p className={`dock-note flex min-w-0 ${text} font-semibold text-crimson`}>
+          <span className="truncate">“{miss.typed}”</span>
+          <span className="shrink-0">&nbsp;isn’t on the list. Keep trying!</span>
+        </p>
       ) : (
-        <p className={`${text} font-semibold text-crimson`}>“{miss.typed}” isn’t on the list. Keep trying!</p>
+        <p className={`${compact ? "text-base" : "text-lg"} font-black text-crimson`}>
+          “{miss.typed}”? {missTauntFor(miss.typed)}
+        </p>
       )}
     </div>
   );
@@ -643,7 +677,7 @@ function ClockDial({ secs, pct, urgent }: { secs: number; pct: number; urgent: b
   const C = 2 * Math.PI * R;
   return (
     <div
-      className="relative h-14 w-14 shrink-0 rounded-full border-2 border-ink bg-surface"
+      className="dock-dial relative h-14 w-14 shrink-0 rounded-full border-2 border-ink bg-surface"
       style={{ boxShadow: "3px 3px 0 var(--shadow)" }}
       role="timer"
       aria-label={`${secs} seconds left`}

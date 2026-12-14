@@ -80,11 +80,13 @@ export function heartbeat(): void {
   tone(a, { freq: 58, slideTo: 40, start: 0.17, dur: 0.12, gain: 0.34 });
 }
 
+/** 8-bit "wrong answer" cue: three descending square-wave blips, like a retro game-show buzzer. */
 export function buzz(): void {
   const a = audio();
   if (!a) return;
-  tone(a, { freq: 150, slideTo: 70, dur: 0.32, gain: 0.16, type: "sawtooth" });
-  tone(a, { freq: 104, slideTo: 60, dur: 0.32, gain: 0.12, type: "square" });
+  tone(a, { freq: 196, dur: 0.1, gain: 0.24, type: "square" });
+  tone(a, { freq: 185, start: 0.1, dur: 0.1, gain: 0.24, type: "square" });
+  tone(a, { freq: 123, start: 0.2, dur: 0.24, gain: 0.22, type: "square" });
 }
 
 export function tick(): void {
@@ -142,4 +144,98 @@ export function fanfare(): void {
   [392.0, 523.25, 659.25, 783.99].forEach((f, i) =>
     tone(a, { freq: f, start: i * 0.11, dur: 0.4, gain: 0.14, type: "triangle" }),
   );
+}
+
+/* ---------- Background Berkeley soundscape ---------- */
+
+function noiseBurst(a: { ctx: AudioContext; out: GainNode }, o: { dur: number; gain: number; freq: number; q?: number }): void {
+  const len = Math.floor(a.ctx.sampleRate * o.dur);
+  const buf = a.ctx.createBuffer(1, len, a.ctx.sampleRate);
+  const data = buf.getChannelData(0);
+  for (let i = 0; i < len; i++) data[i] = (Math.random() * 2 - 1) * (1 - i / len) ** 1.5;
+  const src = a.ctx.createBufferSource();
+  src.buffer = buf;
+  const bp = a.ctx.createBiquadFilter();
+  bp.type = "bandpass";
+  bp.frequency.value = o.freq;
+  bp.Q.value = o.q ?? 1;
+  const g = a.ctx.createGain();
+  g.gain.value = o.gain;
+  src.connect(bp).connect(g).connect(a.out);
+  src.start();
+}
+
+/** A single real strike of the Campanile (Sather Tower) bell, quiet and distant. */
+export function campanileToll(): void {
+  const a = audio();
+  if (!a) return;
+  bell(a, 293.66, 0, 0.1);
+  bell(a, 293.66, 0.55, 0.07);
+}
+
+/** A bike bell ding-ding rolling past on Bancroft. */
+export function bikeBell(): void {
+  const a = audio();
+  if (!a) return;
+  tone(a, { freq: 2600, dur: 0.12, gain: 0.07, type: "triangle" });
+  tone(a, { freq: 2600, start: 0.14, dur: 0.12, gain: 0.06, type: "triangle" });
+}
+
+/** A bus's air brakes hissing as it pulls away. */
+export function busHiss(): void {
+  const a = audio();
+  if (!a) return;
+  noiseBurst(a, { dur: 0.5, gain: 0.05, freq: 3200, q: 0.7 });
+  tone(a, { freq: 70, slideTo: 45, dur: 0.6, gain: 0.04, type: "sawtooth" });
+}
+
+/** A pedestrian-signal chirp at a Telegraph crosswalk. */
+export function crosswalkChirp(): void {
+  const a = audio();
+  if (!a) return;
+  for (let i = 0; i < 4; i++) tone(a, { freq: 2100, start: i * 0.12, dur: 0.05, gain: 0.045, type: "square" });
+}
+
+/** Distant BART rumble passing underneath. */
+export function bartRumble(): void {
+  const a = audio();
+  if (!a) return;
+  tone(a, { freq: 48, dur: 2.2, gain: 0.06, type: "sawtooth" });
+  tone(a, { freq: 52, start: 0.1, dur: 2.0, gain: 0.04, type: "sawtooth" });
+}
+
+interface AmbientCue {
+  every: [number, number];
+  play: () => void;
+}
+
+const AMBIENCE: AmbientCue[] = [
+  { every: [26, 48], play: campanileToll },
+  { every: [9, 20], play: bikeBell },
+  { every: [16, 30], play: busHiss },
+  { every: [7, 15], play: crosswalkChirp },
+  { every: [22, 40], play: bartRumble },
+];
+
+let ambienceTimers: number[] = [];
+
+function scheduleCue(cue: AmbientCue): void {
+  const [lo, hi] = cue.every;
+  const delay = (lo + Math.random() * (hi - lo)) * 1000;
+  const id = window.setTimeout(() => {
+    cue.play();
+    scheduleCue(cue);
+  }, delay);
+  ambienceTimers.push(id);
+}
+
+/** Start the background Berkeley soundscape: bike bells, buses, BART, the Campanile tolling. Idempotent. */
+export function startAmbience(): void {
+  stopAmbience();
+  for (const cue of AMBIENCE) scheduleCue(cue);
+}
+
+export function stopAmbience(): void {
+  ambienceTimers.forEach((id) => window.clearTimeout(id));
+  ambienceTimers = [];
 }

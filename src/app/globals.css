@@ -27,6 +27,16 @@
   --moss: #4fa368;
 }
 
+[data-colorblind="true"] {
+  --tier-0: #d55e00;
+  --tier-10: #0072b2;
+  --tier-15: #e69f00;
+  --tier-30: #009e73;
+  --tier-60: #cc79a7;
+  --tier-85: #56b4e9;
+  --tier-100: #f0e442;
+}
+
 @theme inline {
   --color-canvas: var(--canvas);
   --color-surface: var(--surface);
@@ -227,6 +237,24 @@ body {
   .urgent-border { animation: none; }
 }
 
+/* Last five seconds: one soft diffused gold flash per second, synced to the heartbeat. */
+@keyframes vignette-flash {
+  0% { opacity: 0; }
+  18% { opacity: 1; }
+  100% { opacity: 0; }
+}
+.vignette-flash {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  pointer-events: none;
+  box-shadow: inset 0 0 130px 24px color-mix(in srgb, var(--gold) 55%, transparent);
+  animation: vignette-flash 0.7s ease-out forwards;
+}
+@media (prefers-reduced-motion: reduce) {
+  .vignette-flash { animation: none; opacity: 0; }
+}
+
 /* Touch screens have no Enter key to hint at. */
 @media (hover: none) and (pointer: coarse) {
   .kbd {
@@ -241,16 +269,122 @@ body {
 .vv-bottom {
   bottom: var(--kb, 0px);
 }
+/* A quarter of the way down, or just under the HUD when the HUD reaches further than that (short screens). */
 .prompt-float {
-  top: calc(var(--vv-top, 0px) + 25vh);
+  top: calc(var(--vv-top, 0px) + max(25vh, var(--hud-h, 0px) + 0.375rem));
 }
-/* Keyboard up: little room left, so the prompt sits right under the HUD, clear of the answer box. */
-html.kb-open .prompt-float {
-  top: calc(var(--vv-top, 0px) + 5.25rem);
+/* The prompt card never grows into the answer dock: it gets the room between its own top and the dock
+   (--hud-h and --dock-h are measured, see useCssHeight), and its text shrinks to fit (useFitText). */
+.prompt-card {
+  max-height: max(4.5rem, calc(var(--vv-height, 100dvh) - max(25vh, var(--hud-h, 0px) + 0.375rem) - var(--dock-h, 0px) - 0.5rem));
 }
+/* Keyboard up, or just a short window: little room left, so the prompt sits right under the HUD. */
+html.kb-open .prompt-float,
+html.vv-compact .prompt-float {
+  top: calc(var(--vv-top, 0px) + var(--hud-h, 5rem) + 0.375rem);
+}
+html.kb-open .prompt-card,
+html.vv-compact .prompt-card {
+  max-height: max(3rem, calc(var(--vv-height, 100dvh) - var(--hud-h, 5rem) - var(--dock-h, 0px) - 0.75rem));
+}
+
 /* No transform here: the prompt card is position: fixed inside the dock, and a transform would re-anchor it. */
 html.kb-open .vv-bottom {
   padding-bottom: 0.5rem;
   /* dvh doesn't shrink for the iOS keyboard: cap the dock to what's actually visible. */
   max-height: calc(var(--vv-height, 100dvh) - 6rem);
+}
+
+/* Compact climb screen (ViewportVars sets html.vv-compact under 540px of visible height): every layer gives up
+   its padding and labels so the top bar, the whole prompt and the answer box all fit above a phone keyboard. */
+html.vv-compact .hud {
+  padding-top: 0.375rem;
+}
+html.vv-compact .hud-box {
+  min-width: 0;
+  padding: 0.25rem 0.625rem;
+}
+html.vv-compact .hud-label,
+html.vv-compact .hud-bar,
+html.vv-compact .hud-pill {
+  display: none;
+}
+html.vv-compact .hud-value {
+  font-size: 1.125rem;
+}
+/* Mid-answer with the keyboard up is no time for settings: the button comes back when the keyboard goes down. */
+html.kb-open .hud-settings {
+  display: none;
+}
+html.vv-compact .prompt-card {
+  padding: 0.375rem 0.875rem 0.5rem;
+}
+html.vv-compact .prompt-hint {
+  display: none;
+}
+html.vv-compact #prompt-text {
+  margin-top: 0.125rem;
+  line-height: 1.25;
+}
+html.vv-compact .vv-bottom {
+  padding-top: 0.375rem;
+}
+html.vv-compact .dock-dial {
+  height: 2.75rem;
+  width: 2.75rem;
+}
+html.vv-compact .dock-input,
+html.vv-compact .dock-go {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+html.vv-compact .dock-climb {
+  padding-top: 0.625rem;
+  padding-bottom: 0.625rem;
+}
+/* The dock sits straight on the scene art, so its messages get a plate to stay readable. */
+.dock-note {
+  border: 2px solid var(--ink);
+  border-radius: 6px;
+  background: var(--surface);
+  padding: 0.1rem 0.5rem;
+}
+/* The line under the answer box holds one message or one "Did you mean?" button, never taller than the line. */
+.dock-slot .btn-sm {
+  min-height: 34px;
+}
+html.vv-compact .dock-slot {
+  height: 2rem;
+}
+html.vv-compact .dock-slot .btn-sm {
+  min-height: 28px;
+  padding: 0.1rem 0.6rem;
+  box-shadow: 2px 2px 0 var(--shadow);
+}
+/* A phone on its side with the keyboard up: only the prompt and the answer box. */
+html.vv-tiny .hud,
+html.vv-tiny .prompt-count {
+  display: none;
+}
+html.vv-tiny .prompt-float {
+  top: calc(var(--vv-top, 0px) + 0.25rem);
+}
+html.vv-tiny .prompt-card {
+  max-height: max(2.5rem, calc(var(--vv-height, 100dvh) - var(--dock-h, 0px) - 0.5rem));
+}
+html.vv-tiny .prompt-card {
+  flex-direction: row-reverse;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+html.vv-tiny .prompt-body {
+  flex: 1;
+  align-self: stretch;
+}
+html.vv-tiny .dock-slot:empty {
+  display: none;
+}
+/* With no HUD to leave room for, the dock may use nearly all of what's visible. */
+html.vv-tiny .vv-bottom {
+  max-height: calc(var(--vv-height, 100dvh) - 2.75rem);
 }

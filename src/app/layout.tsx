@@ -6,10 +6,15 @@ import "./globals.css";
 import ViewportVars from "@/components/ViewportVars";
 import { SCENE_DAY_ART } from "@/components/scene/art";
 
+const FAVICON_VERSION = 2;
+
 export const metadata: Metadata = {
   title: "BERKRILLION — the Berkeley deep-cut trivia climb",
   description:
     "A daily and ranked inverse-trivia game about Berkeley and Cal. Seven prompts, 25 seconds each: the more obscure your valid answer, the higher you climb.",
+  // The ?v= makes browsers fetch the icon fresh: ones that cached an old icon link (the removed PNG pack, now
+  // 404s) otherwise keep showing no icon. Bump it whenever public/favicon.ico changes.
+  icons: { icon: [{ url: `/favicon.ico?v=${FAVICON_VERSION}`, sizes: "any" }], shortcut: `/favicon.ico?v=${FAVICON_VERSION}` },
 };
 
 export const viewport: Viewport = {

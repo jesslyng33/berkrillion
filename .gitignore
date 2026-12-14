@@ -24,3 +24,6 @@ all-clubs-combined.csv
 /research/sources/*
 !/research/sources/README.md
 !/research/sources/structured.json
+# Admin pages (/admin/*) and their helpers: owner-only, kept on this machine, never in this public repo.
+/src/app/admin/
+/src/lib/admin/

@@ -26,6 +26,18 @@ export function pacificCalendarKey(d: Date = new Date()): string {
   return `${get("year")}-${get("month")}-${get("day")}`;
 }
 
+/** 0-23 hour of "now" in America/Los_Angeles. */
+export function pacificHour(d: Date = new Date()): number {
+  const parts = new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", hour: "numeric", hour12: false }).formatToParts(d);
+  return Number(parts.find((p) => p.type === "hour")?.value ?? "12") % 24;
+}
+
+/** Day from 6am to 8pm, night the rest, Pacific time. */
+export function pacificTimeOfDay(d: Date = new Date()): "day" | "night" {
+  const h = pacificHour(d);
+  return h < 6 || h >= 20 ? "night" : "day";
+}
+
 const utcDays = (key: string): number => {
   const [y, m, d] = key.split("-").map(Number);
   return Math.floor(Date.UTC(y, m - 1, d) / 86400000);

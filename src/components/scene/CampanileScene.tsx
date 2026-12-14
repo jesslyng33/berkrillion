@@ -110,9 +110,11 @@ function useClimbOverride(): number | null {
   return v;
 }
 
+type TimeOfDay = "day" | "night";
+
 interface Props {
   feet: number;
-  night: boolean;
+  timeOfDay: TimeOfDay;
   /** "run" holds the climber higher on screen (the game panel covers the bottom) and shows the HUD. */
   mode?: "home" | "run";
   /** The answer that just landed: shakes the scene and sends the bear up, harder for rarer tiers. */
@@ -124,7 +126,8 @@ const RUN_ZOOM = 1.25;
 /** Speed of the zoom and camera move when a game starts or ends. Lower stiffness = slower (this settles in ~5s). */
 const CAMERA_EASE = { stiffness: 1.5, damping: 3 };
 
-export default function CampanileScene({ feet: realFeet, night, mode = "home", impact = null }: Props) {
+export default function CampanileScene({ feet: realFeet, timeOfDay, mode = "home", impact = null }: Props) {
+  const night = timeOfDay === "night";
   const override = useClimbOverride();
   const feet = override ?? realFeet;
   const { w, h } = useViewport();
@@ -238,6 +241,7 @@ export default function CampanileScene({ feet: realFeet, night, mode = "home", i
       {/* Sky: deepens as you climb */}
       <div className="absolute inset-0" style={{ background: sky.low }} />
       <motion.div className="absolute inset-0" style={{ background: sky.high, opacity: highSky }} />
+      {night && <Moon h={h} />}
       {night && <Stars />}
 
       {/* Horizon: the Bay, SF and the Golden Gate */}
@@ -412,12 +416,15 @@ function ClimberBear({ climbing, stepMs, celebrating, night }: { climbing: boole
       animate={climbing ? { y: [0, -4, 0] } : { y: [0, -2, 0] }}
       transition={{ duration: climbing ? 0.3 : 2.4, repeat: Infinity, ease: "easeInOut" }}
     >
+      {/* Each frame's canvas is a different width (arms in vs. out), so the height is locked and the width
+          left to its own intrinsic ratio: object-contain inside a shared box would instead rescale the
+          whole bear shorter whenever a wider frame became width-constrained, making it visibly bob. */}
       {[1, 2, 3, 4].map((f) => (
         <img
           key={f}
           src={`${ART}/bear-${f}.webp`}
           alt=""
-          className="absolute inset-0 h-full w-full object-contain object-bottom"
+          className="absolute bottom-0 left-1/2 h-full w-auto -translate-x-1/2"
           style={{ opacity: f === frame ? 1 : 0, filter: night ? "brightness(0.8)" : undefined }}
           draggable={false}
         />
@@ -488,12 +495,18 @@ const CLOUDS = [
 ];
 
 function Cloud({ x, y, s, d, img, h, night, still }: (typeof CLOUDS)[number] & { h: number; night: boolean; still: boolean }) {
+  // Clear night sky for the moon and stars to read against.
   return (
     <motion.img
       src={`${ART}/cloud-${img}.webp`}
       alt=""
       className="absolute block"
-      style={{ left: `${x}%`, bottom: y * h, width: h * 0.3 * s, opacity: night ? 0.25 : 0.95, filter: night ? "brightness(0.6)" : undefined }}
+      style={{
+        left: `${x}%`,
+        bottom: y * h,
+        width: h * 0.3 * s,
+        opacity: night ? 0 : 0.95,
+      }}
       animate={still ? undefined : { x: [-h * 0.06, h * 0.06] }}
       transition={{ duration: d / 4, repeat: Infinity, repeatType: "mirror", ease: "easeInOut" }}
       draggable={false}
@@ -518,6 +531,24 @@ function Birds({ bottom, still, night }: { bottom: number; still: boolean; night
         <motion.path d="M38 32 q5 -6 10 0 q5 -6 10 0" animate={{ d: ["M38 32 q5 -6 10 0 q5 -6 10 0", "M38 29 q5 4 10 3 q5 1 10 -3"] }} transition={{ duration: 0.5, repeat: Infinity, repeatType: "mirror", delay: 0.1 }} />
       </svg>
     </motion.div>
+  );
+}
+
+/** Full moon, high in the night sky, behind the clouds and stars. */
+function Moon({ h }: { h: number }) {
+  const size = h * 0.085;
+  return (
+    <div
+      className="absolute"
+      style={{ top: h * 0.07, right: "14%", width: size, height: size, filter: "drop-shadow(0 0 16px rgba(255,250,220,0.5))" }}
+    >
+      <svg viewBox="0 0 100 100" width="100%" height="100%">
+        <circle cx="50" cy="50" r="46" fill="#f4f1de" />
+        <circle cx="34" cy="38" r="7" fill="#e3ddc0" opacity="0.6" />
+        <circle cx="62" cy="60" r="10" fill="#e3ddc0" opacity="0.5" />
+        <circle cx="68" cy="30" r="5" fill="#e3ddc0" opacity="0.5" />
+      </svg>
+    </div>
   );
 }
 

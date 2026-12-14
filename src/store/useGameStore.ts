@@ -73,6 +73,11 @@ interface Persisted {
   faction: Faction;
   /** Name shown on the leaderboard. Empty until the player types one. */
   playerName: string;
+  colorblind: boolean;
+  /** Whether a near-miss guess gets a "Did you mean X?" suggestion, or is just scored wrong. */
+  suggestCorrections: boolean;
+  /** Whether shared results include the game link. */
+  shareLink: boolean;
 }
 
 interface Actions {
@@ -81,6 +86,9 @@ interface Actions {
   setTheme: (theme: "day" | "night") => void;
   setFaction: (f: Faction) => void;
   setPlayerName: (name: string) => void;
+  toggleColorblind: () => void;
+  toggleSuggestCorrections: () => void;
+  toggleShareLink: () => void;
   recordRun: (input: RunInput) => RunSummary;
   recordBearTrap: () => string[];
 }
@@ -101,6 +109,9 @@ const DEFAULTS: Persisted = {
   theme: "day",
   faction: "Southside",
   playerName: "",
+  colorblind: false,
+  suggestCorrections: true,
+  shareLink: true,
 };
 
 /**
@@ -116,6 +127,9 @@ export const STORAGE_KEY = "berkrillion-storage-v1";
 export const PLAYER_NAME_MAX = 20;
 const STORE_VERSION = 1;
 
+/** Sunset mode was removed: a save from before then that still says "sunset" opens at night. */
+const noSunset = (old: Partial<Persisted>): Partial<Persisted> => ((old.theme as string) === "sunset" ? { theme: "night" } : {});
+
 export const useGameStore = create<GameState>()(
   persist(
     (set, get) => ({
@@ -125,6 +139,9 @@ export const useGameStore = create<GameState>()(
       setTheme: (theme) => set({ theme }),
       setFaction: (faction) => set({ faction }),
       setPlayerName: (name) => set({ playerName: name.slice(0, PLAYER_NAME_MAX) }),
+      toggleColorblind: () => set((s) => ({ colorblind: !s.colorblind })),
+      toggleSuggestCorrections: () => set((s) => ({ suggestCorrections: !s.suggestCorrections })),
+      toggleShareLink: () => set((s) => ({ shareLink: !s.shareLink })),
 
       recordRun: (input) => {
         const s = get();
@@ -245,15 +262,18 @@ export const useGameStore = create<GameState>()(
         theme: s.theme,
         faction: s.faction,
         playerName: s.playerName,
+        colorblind: s.colorblind,
+        suggestCorrections: s.suggestCorrections,
+        shareLink: s.shareLink,
       }),
       // Any older or partial save is layered over current defaults so new fields always exist.
       migrate: (persisted): Persisted => {
         const old = (persisted ?? {}) as Partial<Persisted>;
-        return { ...DEFAULTS, ...old, career: { ...DEFAULTS.career, ...(old.career ?? {}) } };
+        return { ...DEFAULTS, ...old, ...noSunset(old), career: { ...DEFAULTS.career, ...(old.career ?? {}) } };
       },
       merge: (persisted, current) => {
         const old = (persisted ?? {}) as Partial<Persisted>;
-        return { ...current, ...old, career: { ...DEFAULTS.career, ...(old.career ?? {}) } };
+        return { ...current, ...old, ...noSunset(old), career: { ...DEFAULTS.career, ...(old.career ?? {}) } };
       },
     },
   ),

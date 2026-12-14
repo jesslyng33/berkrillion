@@ -25,7 +25,7 @@ describe.skipIf(!HAS_CONTENT)("live settings in prompts/*.json", () => {
   });
 
   it("reads a prompt's setting, defaulting to 85 points", () => {
-    expect(liveCheck("food-berkeley-restaurant")).toMatchObject({ source: "google_places", area: "berkeley" });
+    expect(liveCheck("food-berkeley-restaurant")).toMatchObject({ source: "google_places", area: "downtown_berkeley" });
     expect(livePts(liveCheck("food-berkeley-restaurant")!)).toBe(85);
     expect(livePts(liveCheck("bayarea-bay-area-beach")!)).toBe(60);
     expect(liveCheck("people-berkeley-founder")?.source).toBe("wikidata");

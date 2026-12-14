@@ -1,16 +1,20 @@
 "use client";
 
-import { CalendarDays, Moon, Sun, Volume2, VolumeX } from "lucide-react";
+import { AnimatePresence, motion } from "framer-motion";
+import { CalendarDays, Menu, Moon, Sun, Volume2, VolumeX } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import ArchiveModal from "@/components/home/ArchiveModal";
+import FeedbackModal from "@/components/home/FeedbackModal";
 import CampanileScene, { TOWER_FT, towerFeetFor } from "@/components/scene/CampanileScene";
 import ImpactLayer, { type ImpactEvent } from "@/components/scene/ImpactLayer";
 import HomeScreen from "@/components/home/HomeScreen";
 import ClimbHud from "@/components/game/ClimbHud";
 import GameArena from "@/components/game/GameArena";
 import { primeKeyboard } from "@/lib/mobileKeyboard";
+import { useCssHeight } from "@/lib/viewportLayout";
 import ResultsCard from "@/components/game/ResultsCard";
-import { addDays, dayNumber, LAUNCH_DATE, pacificDateKey, prettyDate } from "@/lib/daily/calendar";
+import SettingsModal from "@/components/SettingsModal";
+import { addDays, dayNumber, LAUNCH_DATE, pacificDateKey, pacificTimeOfDay, prettyDate } from "@/lib/daily/calendar";
 import { judgeGuessRemote, loadDay } from "@/lib/content/client";
 import type { PublicPrompt } from "@/lib/game/verdict";
 import { submitRun, type SavedRun } from "@/lib/leaderboard/client";
@@ -41,6 +45,8 @@ export default function Page() {
   const [progress, setProgress] = useState<{ round: number; tiers: number[] }>({ round: 0, tiers: [] });
   const [finished, setFinished] = useState<{ results: RoundResult[]; summary: RunSummary } | null>(null);
   const [archiveOpen, setArchiveOpen] = useState(false);
+  const [settingsOpen, setSettingsOpen] = useState(false);
+  const [feedbackOpen, setFeedbackOpen] = useState(false);
   const [impact, setImpact] = useState<ImpactEvent | null>(null);
   /** The finished run as saved on the server (share id + percentile); "pending" while it saves. */
   const [saved, setSaved] = useState<SavedRun | null | "pending">(null);
@@ -48,7 +54,7 @@ export default function Page() {
   const [startError, setStartError] = useState<string | null>(null);
   const starting = useRef(false);
 
-  const { muted, theme, history, playerName, toggleMute, toggleTheme, setTheme, setPlayerName, recordRun } = useGameStore();
+  const { muted, theme, colorblind, shareLink, history, playerName, toggleMute, toggleTheme, setTheme, setPlayerName, recordRun } = useGameStore();
 
   useEffect(() => {
     setMounted(true);
@@ -61,9 +67,12 @@ export default function Page() {
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
   }, [theme]);
+  useEffect(() => {
+    document.documentElement.dataset.colorblind = String(colorblind);
+  }, [colorblind]);
 
-  /* Every visit starts in day mode; the moon/sun button switches it for the rest of the visit. */
-  useEffect(() => setTheme("day"), [setTheme]);
+  /* Every visit starts matching real Pacific time of day; the moon/sun button overrides it for the rest of the visit. */
+  useEffect(() => setTheme(pacificTimeOfDay()), [setTheme]);
   useEffect(() => setMuted(muted), [muted]);
 
   const todayRecord = todayKey ? history[todayKey] : undefined;
@@ -114,6 +123,7 @@ export default function Page() {
 
   /* Dev only: ?day=2 plays that day's prompts right away, as an unranked replay (never sent to the leaderboard). */
   const previewed = useRef(false);
+  const dockRef = useCssHeight("--dock-h");
   useEffect(() => {
     if (process.env.NODE_ENV === "production" || previewed.current || !todayKey) return;
     const n = Number(new URLSearchParams(window.location.search).get("day"));
@@ -163,18 +173,18 @@ export default function Page() {
 
   /* Keyboard-first: Enter on the home screen starts today's climb. */
   useEffect(() => {
-    if (view !== "home" || archiveOpen || !todayKey) return;
+    if (view !== "home" || archiveOpen || feedbackOpen || !todayKey) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.key !== "Enter" || e.repeat) return;
       const t = e.target;
-      if (t instanceof HTMLButtonElement || t instanceof HTMLInputElement || t instanceof HTMLSelectElement) return;
+      if (t instanceof HTMLButtonElement || t instanceof HTMLInputElement || t instanceof HTMLTextAreaElement || t instanceof HTMLSelectElement) return;
       // Without this the same keypress would also "click" the freshly focused Start button.
       e.preventDefault();
       void startDate(todayKey);
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [view, archiveOpen, todayKey, startDate]);
+  }, [view, archiveOpen, feedbackOpen, todayKey, startDate]);
 
   const judge = useCallback((promptId: string, answer: string) => judgeGuessRemote(run?.dateKey ?? todayKey, promptId, answer), [run, todayKey]);
 
@@ -192,7 +202,7 @@ export default function Page() {
         <button className="focusable mt-5 min-w-0 rounded text-left sm:mt-9" onClick={goHome} aria-label="BERKRILLION home">
           {/* same look as the home title and its label badge, just smaller */}
           <span
-            className="block font-display text-2xl font-black leading-none tracking-tight text-gold sm:text-4xl"
+            className="block font-display text-[clamp(1.2rem,6.4vw,1.5rem)] font-black leading-none tracking-tight text-gold sm:text-4xl"
             style={{ WebkitTextStroke: "2px #18181b", textShadow: "3px 3px 0 #18181b", paintOrder: "stroke fill" }}
           >
             BERKRILLION
@@ -208,8 +218,12 @@ export default function Page() {
           <button className="btn btn-icon" onClick={() => setArchiveOpen(true)} aria-label="Past climbs">
             <CalendarDays size={18} />
           </button>
-          <button className="btn btn-icon" onClick={toggleTheme} aria-label={theme === "day" ? "Switch to night mode" : "Switch to day mode"}>
-            {theme === "day" ? <Moon size={18} /> : <Sun size={18} />}
+          <button
+            className="btn btn-icon"
+            onClick={toggleTheme}
+            aria-label={theme === "day" ? "Switch to night mode" : "Switch to day mode"}
+          >
+            {theme === "day" ? <Sun size={18} /> : <Moon size={18} />}
           </button>
           <button className="btn btn-icon" onClick={toggleMute} aria-pressed={muted} aria-label={muted ? "Unmute sound" : "Mute sound"}>
             {muted ? <VolumeX size={18} /> : <Volume2 size={18} />}
@@ -218,10 +232,12 @@ export default function Page() {
       </header>
 
       {/* home always shows the bear back at the bottom, even after today's climb */}
-      <CampanileScene feet={view === "home" ? 0 : railFeet} night={theme === "night"} mode={view === "run" ? "run" : "home"} impact={view === "run" ? impact : null} />
+      <CampanileScene feet={view === "home" ? 0 : railFeet} timeOfDay={theme} mode={view === "run" ? "run" : "home"} impact={view === "run" ? impact : null} />
       {view === "run" && <ImpactLayer impact={impact} />}
 
+      <AnimatePresence mode="wait">
       {view === "home" ? (
+        <motion.div key="home" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0, scale: 0.98 }} transition={{ duration: 0.25 }}>
         <HomeScreen
           dayNumber={dayNumber(todayKey)}
           dateLabel={prettyDate(todayKey)}
@@ -235,11 +251,13 @@ export default function Page() {
             void startDate(todayKey);
           }}
           onArchive={() => setArchiveOpen(true)}
+          onFeedback={() => setFeedbackOpen(true)}
           onToggleTheme={toggleTheme}
           onToggleMute={toggleMute}
         />
+        </motion.div>
       ) : (
-      <div className="flex flex-1 gap-5">
+      <motion.div key="run" className="flex flex-1 gap-5" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.2 }}>
         <main className="flex min-w-0 flex-1 flex-col gap-3">
 
           {view === "run" && run && (
@@ -250,11 +268,12 @@ export default function Page() {
               round={progress.round}
               rounds={run.prompts.length}
               tiers={progress.tiers}
+              onSettings={() => setSettingsOpen(true)}
             />
           )}
           {view === "run" && run && (
             /* The game panel docks at the bottom so the Campanile climb fills the screen above it. */
-            <div className="vv-bottom fixed inset-x-0 z-20 max-h-[50dvh] overflow-y-auto px-2 pt-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-4">
+            <div ref={dockRef} className="vv-bottom fixed inset-x-0 z-20 max-h-[50dvh] overflow-y-auto px-2 pt-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-4">
               <div className="mx-auto max-w-2xl">
                 <GameArena
                   key={runId}
@@ -282,13 +301,15 @@ export default function Page() {
               results={finished.results}
               prompts={run.prompts}
               saved={saved}
+              shareLink={shareLink}
               onHome={goHome}
             />
           )}
 
         </main>
-      </div>
+      </motion.div>
       )}
+      </AnimatePresence>
 
       {startError && view === "home" && (
         <p
@@ -300,10 +321,18 @@ export default function Page() {
         </p>
       )}
 
+      <FeedbackModal open={feedbackOpen} onClose={() => setFeedbackOpen(false)} playerName={playerName} />
       <ArchiveModal open={archiveOpen} onClose={() => setArchiveOpen(false)} todayKey={todayKey} onPlayDate={(d) => {
           primeKeyboard();
           void startDate(d);
         }} />
+      <SettingsModal open={settingsOpen} onClose={() => setSettingsOpen(false)} />
+
+      {view !== "run" && (
+        <button className="btn btn-icon fixed left-3 top-3 z-40" onClick={() => setSettingsOpen(true)} aria-label="Settings">
+          <Menu size={18} />
+        </button>
+      )}
     </div>
   );
 }

@@ -1,5 +1,6 @@
 import type { Entity, Prompt } from "@/data/schema";
 import { hashString, mulberry32, shuffle } from "@/lib/random";
+import { canonicalCourseSubjects } from "./courseSubjects";
 
 /* ---------- Tiers ---------- */
 
@@ -13,13 +14,13 @@ export interface TierInfo {
 }
 
 export const TIER_LIST: TierInfo[] = [
-  { pts: 0, label: "Out of Bounds", emoji: "❌", color: "#D9381E", ink: "#FFFFFF" },
-  { pts: 10, label: "Highschooler", emoji: "🎒", color: "#64748B", ink: "#FFFFFF" },
-  { pts: 15, label: "Freshman", emoji: "🐣", color: "#B45309", ink: "#FFFFFF" },
-  { pts: 30, label: "Sophomore", emoji: "📚", color: "#003262", ink: "#FFFFFF" },
-  { pts: 60, label: "Junior", emoji: "☕", color: "#2E6F40", ink: "#FFFFFF" },
-  { pts: 85, label: "Senior", emoji: "🎓", color: "#5B3A8C", ink: "#FFFFFF" },
-  { pts: 100, label: "1 in a Berkrillion", emoji: "✨", color: "#FDB515", ink: "#18181B" },
+  { pts: 0, label: "Out of Bounds", emoji: "❌", color: "var(--tier-0, #D9381E)", ink: "#FFFFFF" },
+  { pts: 10, label: "Highschooler", emoji: "🎒", color: "var(--tier-10, #64748B)", ink: "#FFFFFF" },
+  { pts: 15, label: "Freshman", emoji: "🐣", color: "var(--tier-15, #B45309)", ink: "#FFFFFF" },
+  { pts: 30, label: "Sophomore", emoji: "📚", color: "var(--tier-30, #003262)", ink: "#FFFFFF" },
+  { pts: 60, label: "Junior", emoji: "☕", color: "var(--tier-60, #2E6F40)", ink: "#FFFFFF" },
+  { pts: 85, label: "Senior", emoji: "🎓", color: "var(--tier-85, #5B3A8C)", ink: "#FFFFFF" },
+  { pts: 100, label: "1 in a Berkrillion", emoji: "✨", color: "var(--tier-100, #FDB515)", ink: "#18181B" },
 ];
 
 /** Saved games from before the tier change used 35 and 65. */
@@ -28,6 +29,41 @@ const LEGACY_TIER: Record<number, number> = { 35: 30, 65: 60 };
 export function tierInfo(pts: number): TierInfo {
   const p = LEGACY_TIER[pts] ?? pts;
   return TIER_LIST.find((t) => t.pts === p) ?? TIER_LIST[0];
+}
+
+/** Snarky Berkeley-flavored lines for a wrong guess, in place of a flat "try again". */
+export const WRONG_LINES: string[] = [
+  "You probably think Sproul Plaza is just a big sidewalk.",
+  "Never made it past the first switchback on Fire Trail.",
+  "You call the Campanile \"that clock thing.\"",
+  "Still says \"the UC Berkeley bookstore.\"",
+  "You've never once beaten the bus uphill.",
+  "Thinks Northside and Southside are the same place.",
+  "You get your Berkeley trivia from a parking app.",
+  "Never waited in the Cheese Board line past 11am.",
+  "You think Golden Bear Cafe is a Starbucks.",
+  "Still hasn't found the Wheeler steps shortcut.",
+];
+
+/** Deterministic pick so the same wrong result always shows the same line. */
+export function wrongLineFor(key: string): string {
+  return WRONG_LINES[hashString(key) % WRONG_LINES.length];
+}
+
+/** Short in-round taunts for a guess that's not on the list at all (not a near-miss). */
+export const MISS_TAUNTS: string[] = [
+  "New around here?",
+  "Are you a freshman?",
+  "Not even Highschooler material.",
+  "The tower didn't feel that one.",
+  "Still stuck at BART Plaza.",
+  "You sure you go here?",
+  "That's not a Berkeley thing.",
+  "Southside who?",
+];
+
+export function missTauntFor(key: string): string {
+  return MISS_TAUNTS[hashString(key) % MISS_TAUNTS.length];
 }
 
 /* ---------- Scoring ---------- */
@@ -172,15 +208,17 @@ function variants(tokens: string[]): string[] {
 /** Every key the matcher already accepts for a phrase (name or alias), with no help from aliases. */
 export function phraseKeys(phrase: string): string[] {
   const tokens = normalizeTokens(phrase);
-  return tokens.length ? variants(tokens) : [];
+  return tokens.length ? [...new Set([...variants(tokens), ...variants(canonicalCourseSubjects(tokens))])] : [];
 }
 
+/** Keys to try for a guess, most literal first; course-subject forms last so they never shadow a direct hit. */
 function inputKeys(raw: string): string[] {
   const tokens = normalizeTokens(raw);
   if (!tokens.length) return [];
   const out = new Set(variants(tokens));
   const expanded = tokens.flatMap((t) => (ACRONYMS[t] ? ACRONYMS[t].split(" ") : [t]));
   if (expanded.length !== tokens.length) variants(expanded).forEach((k) => out.add(k));
+  variants(canonicalCourseSubjects(tokens)).forEach((k) => out.add(k));
   return [...out];
 }
 
@@ -256,6 +294,7 @@ function indexFor(prompt: Prompt): PromptIndex {
   const exact = new Map<string, Entity>();
   const words = new Map<string, string[]>();
   const secondary: [string, Entity, string[]][] = [];
+  const courseForms: [string, Entity, string[]][] = [];
   for (const ent of prompt.entities) {
     for (const phrase of [ent.name, ...ent.aliases]) {
       const tokens = normalizeTokens(phrase);
@@ -266,10 +305,13 @@ function indexFor(prompt: Prompt): PromptIndex {
         words.set(full, meaningfulWords(tokens));
       }
       for (const v of variants(tokens)) if (v !== full) secondary.push([v, ent, meaningfulWords(tokens)]);
+      // Course subjects by their catalog code ("computer science 61a" → compsci 61a): extra keys, never overriding.
+      const course = canonicalCourseSubjects(tokens);
+      if (keyOf(course) !== full) for (const v of variants(course)) courseForms.push([v, ent, meaningfulWords(course)]);
     }
   }
-  // Shortened forms never override somebody's full name or alias.
-  for (const [k, ent, w] of secondary) {
+  // Shortened forms never override somebody's full name or alias; course-subject forms fill in last.
+  for (const [k, ent, w] of [...secondary, ...courseForms]) {
     if (exact.has(k)) continue;
     exact.set(k, ent);
     words.set(k, w);
