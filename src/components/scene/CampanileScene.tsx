@@ -152,7 +152,7 @@ export default function CampanileScene({ feet: realFeet, timeOfDay, mode = "home
   const focus = mode === "run" ? 0.37 : 0.42; // climber's height on screen, as a fraction from the bottom
 
   const target = Math.min(1, Math.max(0, feet / SUMMIT_FEET));
-  const progress = useSpring(target, { stiffness: 7, damping: 8, mass: 1.3 }); // lower stiffness = slower climb
+  const progress = useSpring(target, { stiffness: 16, damping: 12, mass: 1.3 }); // lower stiffness = slower climb
   useEffect(() => progress.set(target), [target, progress]);
 
   const hMv = useMotionValue(h);
