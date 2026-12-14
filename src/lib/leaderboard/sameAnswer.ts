@@ -20,6 +20,9 @@ export function countOtherPlayers(rows: readonly { player_id: string }[], me: st
   return players.size;
 }
 
+/** The jsonb containment filter for runs whose answers include this prompt matched to this name. */
+export const answersFilter = (promptId: string, name: string): string => JSON.stringify([{ promptId, matched: name }]);
+
 /** The count, or null when it can't be had (no database, query failed, or too slow). */
 export async function sameAnswerCount(
   db: SupabaseClient | null,
@@ -32,7 +35,8 @@ export async function sameAnswerCount(
       .from("runs")
       .select("player_id")
       .eq("date", q.date)
-      .contains("answers", [{ promptId: q.promptId, matched: q.name }])
+      // JSON text, not a JS array: supabase-js would send an array as a Postgres array literal, which jsonb rejects.
+      .filter("answers", "cs", answersFilter(q.promptId, q.name))
       .limit(MAX_ROWS);
     if (error) {
       console.warn(`[berkrillion] same-answer count failed: ${error.message}`);

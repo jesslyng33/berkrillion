@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from "vitest";
 import type { SupabaseClient } from "@supabase/supabase-js";
-import { countOtherPlayers, sameAnswerCount } from "./sameAnswer";
+import { answersFilter, countOtherPlayers, sameAnswerCount } from "./sameAnswer";
 
 const ME = "11111111-1111-4111-8111-111111111111";
 const A = "22222222-2222-4222-8222-222222222222";
@@ -10,7 +10,7 @@ const B = "33333333-3333-4333-8333-333333333333";
 function fakeDb(result: { data: unknown; error: { message: string } | null }, delayMs = 0) {
   const calls: { method: string; args: unknown[] }[] = [];
   const chain: Record<string, unknown> = {};
-  for (const m of ["from", "select", "eq", "contains"]) {
+  for (const m of ["from", "select", "eq", "filter"]) {
     chain[m] = (...args: unknown[]) => {
       calls.push({ method: m, args });
       return chain;
@@ -36,6 +36,14 @@ describe("countOtherPlayers", () => {
   });
 });
 
+describe("answersFilter", () => {
+  it("is valid JSON for a one-element array (what Postgres jsonb @> needs), with quotes escaped", () => {
+    const f = answersFilter("p-1", 'Joe\'s "Cafe"');
+    expect(f.startsWith("[{")).toBe(true);
+    expect(JSON.parse(f)).toEqual([{ promptId: "p-1", matched: 'Joe\'s "Cafe"' }]);
+  });
+});
+
 describe("sameAnswerCount", () => {
   const q = { date: "2026-12-14", promptId: "location-berkeley-building", name: "Senior Hall", playerId: ME };
 
@@ -48,7 +56,7 @@ describe("sameAnswerCount", () => {
     expect(await sameAnswerCount(db, q)).toBe(2);
     expect(calls).toContainEqual({ method: "from", args: ["runs"] });
     expect(calls).toContainEqual({ method: "eq", args: ["date", q.date] });
-    expect(calls).toContainEqual({ method: "contains", args: ["answers", [{ promptId: q.promptId, matched: q.name }]] });
+    expect(calls).toContainEqual({ method: "filter", args: ["answers", "cs", answersFilter(q.promptId, q.name)] });
   });
 
   it("returns null when the query fails", async () => {

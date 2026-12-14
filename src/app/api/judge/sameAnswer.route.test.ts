@@ -13,8 +13,8 @@ vi.mock("@/lib/leaderboard/server", () => ({
     };
     chain.select = () => chain;
     chain.eq = () => chain;
-    chain.contains = (_col: string, v: unknown) => {
-      state.contains.push(v);
+    chain.filter = (_col: string, _op: string, v: string) => {
+      state.contains.push(JSON.parse(v));
       return chain;
     };
     chain.limit = async () => ({ data: state.rows, error: null });
