@@ -28,6 +28,8 @@ const SYNC_FILE = path.join(ROOT, ".content-sync.json");
 const META_KEY = "content_hash";
 const PAGE = 1000;
 const BATCH = 300;
+/** Most JSON per upsert request: one big answer list (a Bay Area prompt holds ~15,000 answers) per request. */
+const BATCH_BYTES = 1_000_000;
 
 type Remote = { prompts: Map<string, string>; answers: Map<string, string>; days: Map<string, string>; hash: string | null };
 
@@ -102,10 +104,29 @@ function author(): string | null {
 async function upsert(client: SupabaseClient, table: string, rows: object[], onConflict: string, by?: string | null): Promise<void> {
   const now = new Date().toISOString();
   const stamp = by === undefined ? {} : { updated_by: by };
-  for (let i = 0; i < rows.length; i += BATCH) {
-    const { error } = await client.from(table).upsert(rows.slice(i, i + BATCH).map((r) => ({ ...r, ...stamp, updated_at: now })), { onConflict });
+  for (const batch of batches(rows)) {
+    const { error } = await client.from(table).upsert(batch.map((r) => ({ ...r, ...stamp, updated_at: now })), { onConflict });
     if (error) throw new Error(`Could not write ${table}: ${error.message}${error.message.includes("updated_by") ? " (run supabase/migrations/006_content_history.sql first)" : ""}`);
   }
+}
+
+/** Splits rows into requests of at most BATCH rows and about BATCH_BYTES of JSON (a big row goes alone). */
+function batches(rows: object[]): object[][] {
+  const out: object[][] = [];
+  let cur: object[] = [];
+  let bytes = 0;
+  for (const r of rows) {
+    const size = JSON.stringify(r).length;
+    if (cur.length && (cur.length >= BATCH || bytes + size > BATCH_BYTES)) {
+      out.push(cur);
+      cur = [];
+      bytes = 0;
+    }
+    cur.push(r);
+    bytes += size;
+  }
+  if (cur.length) out.push(cur);
+  return out;
 }
 
 async function remove(client: SupabaseClient, table: string, column: string, keys: string[]): Promise<void> {

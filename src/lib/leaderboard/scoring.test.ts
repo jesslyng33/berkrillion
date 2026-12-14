@@ -39,35 +39,37 @@ describe.skipIf(!HAS_CONTENT)("scoreRounds", () => {
 });
 
 describe.skipIf(!HAS_CONTENT)("live check approvals", () => {
-  const i = prompts.findIndex((p) => p.live && p.live.source === "google_places" && (p.live.pts ?? LIVE_PTS) === LIVE_PTS);
-  const place = prompts[i];
+  // No real prompt has a live check right now (every answer is on its list), so give the food prompt one.
+  const i = prompts.findIndex((p) => p.category === "food");
+  const livePrompts = prompts.map((p, j) => (j === i ? { ...p, entities: p.entities.filter((e) => !/dumpling/i.test(e.name)), live: { source: "google_places" as const, types: ["restaurant"], area: "berkeley" as const } } : p));
+  const place = livePrompts[i];
   const rounds = prompts.map((_, j) => (j === i ? { answer: "Dumplings Family", entityName: "Dumplings Family" } : blank));
 
   it("asks for approval only for off-list guesses on place prompts", () => {
     expect(i).toBeGreaterThanOrEqual(0);
-    expect(liveLookups(prompts, rounds)).toEqual([{ promptId: place.id, answerKey: "dumplings family" }]);
+    expect(liveLookups(livePrompts, rounds)).toEqual([{ promptId: place.id, answerKey: "dumplings family" }]);
     const onList = prompts.map((_, j) => (j === i ? { answer: place.entities[0].name, entityName: null } : blank));
-    expect(liveLookups(prompts, onList)).toEqual([]);
+    expect(liveLookups(livePrompts, onList)).toEqual([]);
   });
 
   it("scores a confirmed place as a deep cut, keeping only the player's words", () => {
-    expect(scoreRounds(prompts, rounds).score).toBe(0);
+    expect(scoreRounds(livePrompts, rounds).score).toBe(0);
     const approved = new Map([[liveApprovalKey(place.id, "dumplings family"), { entityName: null }]]);
-    const out = scoreRounds(prompts, rounds, approved);
+    const out = scoreRounds(livePrompts, rounds, approved);
     expect(out.score).toBe(LIVE_PTS);
     expect(out.answers[i]).toMatchObject({ matched: "Dumplings Family", pts: LIVE_PTS, via: "live" });
   });
 
   it("still scores as a deep cut when the live source stored its own name", () => {
     const approved = new Map([[liveApprovalKey(place.id, "dumplings family"), { entityName: "Dumpling Family" }]]);
-    const out = scoreRounds(prompts, rounds, approved);
+    const out = scoreRounds(livePrompts, rounds, approved);
     expect(out.answers[i]).toMatchObject({ matched: "Dumplings Family", pts: LIVE_PTS, via: "live" });
   });
 
   it("scores Google's place as the listed answer when it's already on the list", () => {
     const listed = place.entities[0];
     const approved = new Map([[liveApprovalKey(place.id, "Dumplings Family"), { entityName: listed.name }]]);
-    const out = scoreRounds(prompts, rounds, approved);
+    const out = scoreRounds(livePrompts, rounds, approved);
     expect(out.answers[i]).toMatchObject({ matched: listed.name, pts: listed.pts, via: "bank" });
   });
 });

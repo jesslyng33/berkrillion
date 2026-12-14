@@ -2,6 +2,10 @@ import { describe, expect, it } from "vitest";
 import { HAS_CONTENT, localBank } from "@/test/localBank";
 import { liveCheckOf, liveKey, livePts } from "./live";
 import { expandWhere, labelFits, wikidataQuery } from "./wikidataQuery";
+import type { Prompt } from "@/data/schema";
+
+/** A minimal prompt to hang a live setting on. */
+const localPrompt = (): Prompt => ({ id: "test-prompt", category: "food", pack: "eats", text: "Name a test spot", entities: [] }) as unknown as Prompt;
 
 /** Categories of real places, people and things: each of their prompts must decide on a live check (or "live": false). */
 const REAL_THING_CATEGORIES = new Set(["food", "location", "bayarea", "people"]);
@@ -24,13 +28,23 @@ describe.skipIf(!HAS_CONTENT)("live settings in prompts/*.json", () => {
     }
   });
 
-  it("reads a prompt's setting, defaulting to 85 points", () => {
-    expect(liveCheck("food-berkeley-restaurant")).toMatchObject({ source: "google_places", area: "downtown_berkeley" });
-    expect(livePts(liveCheck("food-berkeley-restaurant")!)).toBe(85);
-    expect(livePts(liveCheck("bayarea-bay-area-beach")!)).toBe(60);
-    expect(liveCheck("people-berkeley-founder")?.source).toBe("wikidata");
+  it("treats \"live\": false and no setting as no live check", () => {
     expect(isLivePrompt("bayarea-bart-stop-or-line")).toBe(false); // "live": false
     expect(isLivePrompt("clubs-berkeley-tech-club")).toBe(false); // no setting
+  });
+});
+
+describe("liveCheckOf and livePts", () => {
+  const base = localPrompt();
+  it("reads a prompt's setting, defaulting to 85 points", () => {
+    const place = { ...base, live: { source: "google_places" as const, types: ["restaurant"], area: "downtown_berkeley" as const } };
+    const broad = { ...base, live: { source: "google_places" as const, types: ["beach"], area: "bay_area" as const, pts: 60 as const } };
+    const person = { ...base, live: { source: "wikidata" as const, where: "$alum" } };
+    expect(liveCheckOf(place)).toMatchObject({ source: "google_places", area: "downtown_berkeley" });
+    expect(livePts(liveCheckOf(place)!)).toBe(85);
+    expect(livePts(liveCheckOf(broad)!)).toBe(60);
+    expect(liveCheckOf(person)?.source).toBe("wikidata");
+    expect(liveCheckOf({ ...base, live: false })).toBeNull();
   });
 });
 
