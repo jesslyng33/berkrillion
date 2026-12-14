@@ -1,7 +1,8 @@
 /**
  * Which prompts each daily puzzle asks: one prompt from each category, and within a category the prompts go in
- * their written order. Day 1 asks the categories in DAILY_CATEGORY_ORDER; every later day asks them in its own
- * order, shuffled with the date as the seed, so it is the same for every player and server but changes daily.
+ * their written order. Days before SHUFFLE_FROM ask the categories in DAILY_CATEGORY_ORDER; every day from then on
+ * asks them in its own order, shuffled with the date as the seed, so it is the same for every player and server but
+ * changes daily.
  *
  *   Day 1: 1st academic, 1st club, 1st person, 1st greek, 1st food, 1st location, 1st Bay Area
  *   Day 2: 2nd of each, and so on.
@@ -18,12 +19,18 @@ import type { CategoryId, PlayedDay, Prompt } from "@/data/schema";
 import { hashString, mulberry32, shuffle } from "@/lib/random";
 import { LAUNCH_DATE, addDays, dayNumber, daysBetween } from "./calendar";
 
-/** Day 1's category order (one prompt each). Later days shuffle it: see categoryOrderFor. */
+/** The fixed category order (one prompt each), used until SHUFFLE_FROM. Later days shuffle it: see categoryOrderFor. */
 export const DAILY_CATEGORY_ORDER: readonly CategoryId[] = ["academic", "clubs", "people", "greek", "food", "location", "bayarea"];
 
-/** The category order for a date: Day 1 keeps DAILY_CATEGORY_ORDER, later days are shuffled with the date as seed. */
+/**
+ * The first date whose category order is shuffled. Days before it already went out in the fixed order, so they keep
+ * it (changing a day that has been played would change it for everyone who already played).
+ */
+export const SHUFFLE_FROM = "2026-12-14";
+
+/** The category order for a date: DAILY_CATEGORY_ORDER before SHUFFLE_FROM, then shuffled with the date as seed. */
 export function categoryOrderFor(date: string): readonly CategoryId[] {
-  if (date <= LAUNCH_DATE) return DAILY_CATEGORY_ORDER;
+  if (date < SHUFFLE_FROM || date <= LAUNCH_DATE) return DAILY_CATEGORY_ORDER;
   return shuffle(DAILY_CATEGORY_ORDER, mulberry32(hashString(`category-order:${date}`)));
 }
 

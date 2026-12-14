@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import type { CategoryId } from "@/data/schema";
 import { LAUNCH_DATE, ROUNDS_PER_DAY, addDays } from "./calendar";
 import { HAS_CONTENT, localBank } from "@/test/localBank";
-import { DAILY_CATEGORY_ORDER, categoryOrderFor, planDay, promptsForDate as promptsFor, scheduleInputFrom } from "./schedule";
+import { DAILY_CATEGORY_ORDER, SHUFFLE_FROM, categoryOrderFor, planDay, promptsForDate as promptsFor, scheduleInputFrom } from "./schedule";
 
 const promptsForDate = (date: string) => promptsFor(localBank(), date);
 
@@ -42,9 +42,10 @@ describe("planDay", () => {
 });
 
 describe.skipIf(!HAS_CONTENT)("the real prompt bank", () => {
-  it("asks one of each category per day: Day 1 in the agreed order, later days shuffled per date", () => {
+  it("asks one of each category per day: the agreed order before SHUFFLE_FROM, shuffled per date after", () => {
     expect(DAILY_CATEGORY_ORDER).toHaveLength(ROUNDS_PER_DAY);
     expect(promptsForDate(day(1)).map((p) => p.category)).toEqual(DAILY_CATEGORY_ORDER);
+    for (let d = LAUNCH_DATE; d < SHUFFLE_FROM; d = addDays(d, 1)) expect(categoryOrderFor(d)).toEqual(DAILY_CATEGORY_ORDER);
     const orders = new Set<string>();
     for (let n = 2; n <= 26; n++) {
       const cats = promptsForDate(day(n)).map((p) => p.category);

@@ -48,9 +48,10 @@ and run `npm run aliases -- --add <file>`. They go through the same checks.
 ## Prompts
 
 - The daily asks one prompt per category, taking each category's prompts in the written order of
-  `src/data/prompts/upcoming.json` (never reorder that file). Day 1 asks the categories in `DAILY_CATEGORY_ORDER`;
-  every later day shuffles the category order with its date as the seed (`categoryOrderFor` in
-  `src/lib/daily/schedule.ts`), so all players see the same order on a given day.
+  `src/data/prompts/upcoming.json` (never reorder that file). Days before `SHUFFLE_FROM` (2026-12-14) ask the
+  categories in `DAILY_CATEGORY_ORDER`; from then on each day shuffles the category order with its date as the seed
+  (`categoryOrderFor` in `src/lib/daily/schedule.ts`), so all players see the same order on a given day. Never change
+  the order of a day that has already gone out.
 - **The app is not public yet: archive nothing.** Asked prompts and their answers move to `prompts/used.json` and
   `answers/used/` only when the owner says the app is live, by running `npm run prompts:archive` by hand. It no
   longer runs before `npm run dev`; don't add it back. Only add new answers to `answers/upcoming/`. Never re-add
