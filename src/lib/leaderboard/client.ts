@@ -23,10 +23,23 @@ export interface Board {
 export function playerId(): string {
   let id = localStorage.getItem(PLAYER_ID_KEY);
   if (!id) {
-    id = crypto.randomUUID();
+    id = randomUuid();
     localStorage.setItem(PLAYER_ID_KEY, id);
   }
   return id;
+}
+
+/**
+ * A random v4 UUID. crypto.randomUUID only exists on secure pages (https, or localhost), so a phone testing the dev
+ * server at http://<laptop's address>:3000 doesn't have it; getRandomValues works everywhere.
+ */
+export function randomUuid(): string {
+  if (typeof crypto.randomUUID === "function") return crypto.randomUUID();
+  const b = crypto.getRandomValues(new Uint8Array(16));
+  b[6] = (b[6] & 0x0f) | 0x40; // version 4
+  b[8] = (b[8] & 0x3f) | 0x80; // RFC 4122 variant
+  const hex = Array.from(b, (x) => x.toString(16).padStart(2, "0")).join("");
+  return `${hex.slice(0, 8)}-${hex.slice(8, 12)}-${hex.slice(12, 16)}-${hex.slice(16, 20)}-${hex.slice(20)}`;
 }
 
 export interface Standing {

@@ -9,6 +9,7 @@ import { fetchDayScores, type SavedRun } from "@/lib/leaderboard/client";
 import { boardFor, standingIn } from "@/lib/leaderboard/distribution";
 import { fanfare } from "@/lib/sound";
 import { fmt } from "@/components/ui";
+import AnswerList from "./AnswerList";
 import DistributionChart from "./DistributionChart";
 import { StandingBanner } from "./ScoreBits";
 
@@ -28,10 +29,6 @@ interface Props {
   onHome: () => void;
 }
 
-/** The top tier: the answers a row reveals when opened. */
-const GEM_PTS = 100;
-const gemTier = tierInfo(GEM_PTS);
-
 /** End-of-game card: where you stand, your score, and each answer. Share makes a link to a score card. */
 export default function ResultsCard({ date, dayNumber, dateLabel, ranked, results, prompts, saved, shareLink = true, onHome }: Props) {
   const score = results.reduce((sum, r) => sum + r.total, 0);
@@ -39,7 +36,7 @@ export default function ResultsCard({ date, dayNumber, dateLabel, ranked, result
   const run = saved === "pending" ? null : saved;
   const shareRef = useRef<HTMLButtonElement>(null);
   const [shared, setShared] = useState<"copied" | null>(null);
-  /** Which rows have their 1-in-a-Berkrillion answers showing. */
+  /** Which rows have their full answer list showing. */
   const [open, setOpen] = useState<ReadonlySet<string>>(new Set());
   const toggle = (id: string) =>
     setOpen((prev) => {
@@ -112,11 +109,11 @@ export default function ResultsCard({ date, dayNumber, dateLabel, ranked, result
           {results.map((r, i) => {
             const t = tierInfo(r.tier);
             const prompt = prompts.find((p) => p.id === r.promptId);
-            // The rarest answers on the list for this prompt, shown when the row is opened.
-            // The browser never has the answer lists: the server sends these once the climb is saved.
-            const gems = run?.gems[r.promptId] ?? [];
+            // Opening a row shows every answer on this prompt's list. The browser never has the lists during a game:
+            // they come from the server one prompt at a time, and only for a saved climb (/api/answers).
+            const canOpen = !!run;
             const isOpen = open.has(r.promptId);
-            const panelId = `gems-${r.promptId}`;
+            const panelId = `answers-${r.promptId}`;
             const row = (
               <>
                 <div className="min-w-0 flex-1">
@@ -125,7 +122,7 @@ export default function ResultsCard({ date, dayNumber, dateLabel, ranked, result
                     <p className="line-clamp-2 min-w-0 break-words text-sm font-bold leading-snug">
                       {r.entityName ? prettyName(r.entityName) : <span className="text-muted">—</span>}
                     </p>
-                    {gems.length > 0 && (
+                    {canOpen && (
                       <ChevronDown size={16} strokeWidth={2.5} aria-hidden className={`shrink-0 text-muted transition-transform ${isOpen ? "rotate-180" : ""}`} />
                     )}
                   </div>
@@ -147,22 +144,18 @@ export default function ResultsCard({ date, dayNumber, dateLabel, ranked, result
             const rowClass = "flex w-full items-center justify-between gap-3 px-4 py-2 text-left sm:px-5";
             return (
               <li key={r.promptId} className="border-b border-line last:border-b-0">
-                {gems.length ? (
+                {canOpen ? (
                   <button type="button" className={`${rowClass} cursor-pointer`} aria-expanded={isOpen} aria-controls={panelId} onClick={() => toggle(r.promptId)}>
                     {row}
-                    <span className="sr-only">{isOpen ? "Hide" : "Show"} the {gemTier.label} answers</span>
+                    <span className="sr-only">{isOpen ? "Hide" : "Show"} all answers</span>
                   </button>
                 ) : (
                   <div className={rowClass}>{row}</div>
                 )}
-                {isOpen && gems.length > 0 && (
-                  <p id={panelId} className="px-4 pb-2.5 text-xs leading-snug sm:px-5">
-                    <span className="text-muted">{gemTier.label}: </span>
-                    {/* Gold darkened toward the ink colour: plain gold text is too faint to read on the card. */}
-                    <span className="font-bold" style={{ color: "color-mix(in srgb, var(--gold) 68%, var(--ink))" }}>
-                      {gems.join(", ")}
-                    </span>
-                  </p>
+                {isOpen && run && (
+                  <div id={panelId}>
+                    <AnswerList runId={run.id} promptId={r.promptId} yours={r.entityName} />
+                  </div>
                 )}
               </li>
             );
