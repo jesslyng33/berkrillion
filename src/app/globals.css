@@ -388,3 +388,31 @@ html.vv-tiny .dock-slot:empty {
 html.vv-tiny .vv-bottom {
   max-height: calc(var(--vv-height, 100dvh) - 2.75rem);
 }
+
+/* Home-screen ticker: two identical copies side by side, so sliding left by half loops seamlessly. */
+@keyframes ticker-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.ticker-track {
+  animation: ticker-scroll 28s linear infinite;
+}
+.ticker {
+  mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+  /* day: a light strip with dark text */
+  background: color-mix(in srgb, var(--surface) 80%, transparent);
+  border-color: color-mix(in srgb, var(--ink) 25%, transparent);
+  backdrop-filter: blur(4px);
+}
+.ticker-text { color: var(--ink); }
+.ticker-star { color: var(--gold); }
+/* night: the dark board with gold text */
+[data-theme="night"] .ticker {
+  background: rgb(24 24 27 / 0.9);
+  border-color: #18181b;
+}
+[data-theme="night"] .ticker-text { color: var(--gold); }
+[data-theme="night"] .ticker-star { color: color-mix(in srgb, var(--gold) 60%, transparent); }
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track { animation: none; }
+}
