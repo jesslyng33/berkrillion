@@ -57,7 +57,7 @@ export function isPersonPrompt(promptId: string): boolean {
     /-person-in-/.test(promptId) ||
     /professor$/.test(promptId) ||
     promptId === "bayarea-bay-area-athlete" ||
-    (promptId.startsWith("people-") && !/content-creator|microinfluencer/.test(promptId))
+    (promptId.startsWith("people-") && !/content-creator|microinfluencer|greek-theatre-artist/.test(promptId))
   );
 }
 
