@@ -1,7 +1,7 @@
 "use client";
 
 import { AnimatePresence, motion } from "framer-motion";
-import { CalendarDays, Menu, Moon, Sun, Sunset, Volume2, VolumeX } from "lucide-react";
+import { CalendarDays, Menu, Moon, Sun, Volume2, VolumeX } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import ArchiveModal from "@/components/home/ArchiveModal";
 import FeedbackModal from "@/components/home/FeedbackModal";
@@ -205,9 +205,9 @@ export default function Page() {
           <button
             className="btn btn-icon"
             onClick={toggleTheme}
-            aria-label={theme === "day" ? "Switch to sunset mode" : theme === "sunset" ? "Switch to night mode" : "Switch to day mode"}
+            aria-label={theme === "day" ? "Switch to night mode" : "Switch to day mode"}
           >
-            {theme === "day" ? <Sun size={18} /> : theme === "sunset" ? <Sunset size={18} /> : <Moon size={18} />}
+            {theme === "day" ? <Sun size={18} /> : <Moon size={18} />}
           </button>
           <button className="btn btn-icon" onClick={toggleMute} aria-pressed={muted} aria-label={muted ? "Unmute sound" : "Mute sound"}>
             {muted ? <VolumeX size={18} /> : <Volume2 size={18} />}
