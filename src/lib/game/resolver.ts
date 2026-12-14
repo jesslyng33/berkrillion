@@ -344,6 +344,20 @@ export function wordsClose(typed: string[], answer: string[]): boolean {
   return typed.every((t, i) => levenshtein(t, answer[i]) <= (Math.max(t.length, answer[i].length) >= 7 ? 2 : 1));
 }
 
+const SINGLE_SLIP = 1;
+
+/** Whether b is a and one slip apart: one letter added, dropped, wrong, or two neighbours swapped. Linear time. */
+export function oneSlip(a: string, b: string): boolean {
+  if (a === b || Math.abs(a.length - b.length) > 1) return false;
+  let i = 0;
+  while (i < a.length && i < b.length && a[i] === b[i]) i++;
+  if (a.length === b.length) {
+    if (a.slice(i + 1) === b.slice(i + 1)) return true;
+    return a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2);
+  }
+  return a.length > b.length ? a.slice(i + 1) === b.slice(i) : a.slice(i) === b.slice(i + 1);
+}
+
 /** Stage 1: instant local resolution. Exact key first, then guarded fuzzy. */
 export function matchLocal(prompt: Prompt, raw: string): LocalMatch | null {
   const idx = indexFor(prompt);
@@ -352,7 +366,7 @@ export function matchLocal(prompt: Prompt, raw: string): LocalMatch | null {
     const ent = idx.exact.get(k);
     if (ent) return { entity: ent, via: "exact" };
   }
-  let best: { entity: Entity; score: number } | null = null;
+  let best: { entity: Entity; edits: number; score: number } | null = null;
   const typedWords = meaningfulWords(normalizeTokens(raw));
   for (const k of keys) {
     // Course numbers, bus lines and the like must match exactly: "61A" is not "61B".
@@ -364,10 +378,12 @@ export function matchLocal(prompt: Prompt, raw: string): LocalMatch | null {
     for (const [cand, ent] of idx.keys) {
       if (hasDigit(cand) || Math.abs(cand.length - k.length) > maxEdits) continue;
       const jw = jaroWinkler(k, cand);
-      if (jw < minSimilarity) continue;
-      if (levenshtein(k, cand) > maxEdits) continue;
+      // One slip (a letter added, dropped, swapped or wrong) is always a typo, even at the very start, where
+      // Jaro-Winkler punishes it hardest ("asam chapman", "jo igber"). The per-word check still guards it.
+      const edits = oneSlip(k, cand) ? SINGLE_SLIP : jw >= minSimilarity ? levenshtein(k, cand) : Infinity;
+      if (edits > maxEdits) continue;
       if (!wordsClose(typedWords, idx.words.get(cand) ?? [])) continue;
-      if (!best || jw > best.score) best = { entity: ent, score: jw };
+      if (!best || edits < best.edits || (edits === best.edits && jw > best.score)) best = { entity: ent, edits, score: jw };
     }
   }
   return best ? { entity: best.entity, via: "fuzzy" } : (shortAliasTypo(idx, keys) ?? null);

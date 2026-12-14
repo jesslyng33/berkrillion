@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { Prompt } from "@/data/schema";
 import { judgeGuess } from "./judge";
-import { matchLocal, wordsClose } from "./resolver";
+import { matchLocal, oneSlip, wordsClose } from "./resolver";
 
 const prompt = (names: string[]): Prompt =>
   ({ id: "t", category: "people", text: "t", entities: names.map((name) => ({ name, pts: 30, aliases: [], note: "" })) }) as unknown as Prompt;
@@ -25,6 +25,27 @@ describe("typo matching", () => {
     expect(hit(people, "marshon lynche")).toBe("fuzzy:Marshawn Lynch");
     const mcb = judgeGuess(prompt(["Molecular and Cell Biology", "Integrative Biology"]), "molecular sell biollogy");
     expect(mcb.kind === "suggest" && mcb.entity.name).toBe("Molecular and Cell Biology");
+  });
+
+  it("forgives a single extra, missing or wrong letter anywhere in a full name, start and end included", () => {
+    const players = prompt(["Sam Chapman", "Joe Igber", "Fernando Mendoza", "Aaron Rodgers"]);
+    for (const typed of ["asam chapman", "am chapman", "sam chapmann", "jo igber", "joe igberr", "fernando mendozaa", "ernando mendoza", "fernando mendoz", "xaron rodgers", "aaron rodgersa"]) {
+      expect(hit(players, typed), typed).toMatch(/^fuzzy:/);
+    }
+    expect(hit(players, "asam chapman")).toBe("fuzzy:Sam Chapman");
+    expect(hit(players, "jo igber")).toBe("fuzzy:Joe Igber");
+  });
+
+  it("oneSlip spots exactly one added, dropped, wrong or swapped letter", () => {
+    for (const [a, b] of [["asam", "sam"], ["sam", "sams"], ["xam", "sam"], ["sma", "sam"], ["mendozaa", "mendoza"], ["sma", "sam"]]) {
+      expect(oneSlip(a, b), `${a}/${b}`).toBe(true);
+      expect(oneSlip(b, a), `${b}/${a}`).toBe(true);
+    }
+    for (const [a, b] of [["sam", "sam"], ["sam", "samuel"], ["sam", "tom"], ["asams", "sam"], ["abcd", "badc"]]) expect(oneSlip(a, b), `${a}/${b}`).toBe(false);
+  });
+
+  it("prefers the answer fewer edits away", () => {
+    expect(hit(prompt(["Dave Smith", "Dave Smithers"]), "dave smiths")).toBe("fuzzy:Dave Smith");
   });
 
   it("allows 1 typo per short word and 2 per word of 7+ letters", () => {
