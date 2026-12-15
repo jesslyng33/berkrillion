@@ -20,6 +20,7 @@ import { impactFor, scaledImpact, type Impact } from "@/lib/game/impact";
 import type { ImpactEvent } from "./ImpactLayer";
 import { useImagesReady } from "@/lib/useImagesReady";
 import { SCENE_ART_DIR, SCENE_DAY_ART } from "./art";
+import Blimp, { blimpFits } from "./Blimp";
 
 export { TOWER_FT };
 /** Points needed to reach the top of the tower. */
@@ -32,7 +33,7 @@ const PERCH_FT = 245; // the climber stops on the ledge under the belfry
 const TOWER_SCREENS = 3.4; // tower height in viewport heights
 
 // Measured from the art files.
-const TOWER_ASPECT = 542 / 5424; // width / height of tower.webp
+const TOWER_ASPECT = 639 / 5612; // width / height of tower.webp
 const SHAFT_HALF = 0.405; // shaft half-width as a fraction of the image width
 const GROUND_ASPECT = 3200 / 620; // ground.webp
 const GROUND_GAP = 0.117; // gap between the balustrades, as a fraction of ground width
@@ -257,6 +258,13 @@ export default function CampanileScene({ feet: realFeet, timeOfDay, mode = "home
           <Cloud key={i} {...c} h={h} night={night} still={!!reduce} />
         ))}
       </motion.div>
+
+      {/* Blimp: home screen only, in the open sky right of the tower; hidden when there isn't room */}
+      {mode === "home" && blimpFits(w, L.towerW) && (
+        <div className="absolute inset-0">
+          <Blimp night={night} />
+        </div>
+      )}
 
       {/* The world: tower, campus, climber */}
       <motion.div className="absolute inset-0" style={{ y: cam, ...artFade }}>
