@@ -222,7 +222,7 @@ export default function CampanileScene({ feet: realFeet, timeOfDay, mode = "home
     if (passed) setLandmark({ id: Date.now(), label: passed.label });
   }, [climbedFt, mode]);
   const roomForLabels = mode === "run" && w > L.towerW + 380; // height markers only during a game
-  const bearH = Math.max(52, h * 0.1);
+  const bearH = Math.max(65, h * 0.125);
   const bearW = bearH * 0.7;
   const dim = night ? NIGHT_FILTER : undefined;
   // Zoom toward the middle of the screen, where the camera keeps the bear, so the tower stays centered
@@ -301,7 +301,7 @@ export default function CampanileScene({ feet: realFeet, timeOfDay, mode = "home
         {/* the climber, hugging the right edge of the shaft */}
         <motion.div
           className="absolute bottom-0"
-          style={{ left: `calc(50% + ${L.towerW * SHAFT_HALF - bearW * 0.4}px)`, width: bearW, height: bearH, y: climberLift }}
+          style={{ left: `calc(50% + ${L.towerW * SHAFT_HALF - bearW * 0.85}px)`, width: bearW, height: bearH, y: climberLift }}
         >
           <ClimberBear climbing={!!climb && !reduce} stepMs={climb?.stepMs ?? 150} celebrating={target >= 1} night={night} />
           <AnimatePresence>
