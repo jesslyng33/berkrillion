@@ -6,7 +6,7 @@
  *
  * Art lives in /public/scene (pixel art, green-screen cut out). Layers move at
  * different speeds (parallax) as the camera rises:
- *   sky (fixed) → horizon (0.08×) → clouds (0.55×) → tower + campus (1×) → foreground trees (1.35×)
+ *   sky (fixed) → horizon (0.08×) → clouds (0.55×) → tower + campus (1×)
  *
  * Tuning:
  *   FEET_PER_POINT (in lib/resolver) sets how fast the bear climbs
@@ -32,8 +32,8 @@ const PERCH_FT = 245; // the climber stops on the ledge under the belfry
 const TOWER_SCREENS = 3.4; // tower height in viewport heights
 
 // Measured from the art files.
-const TOWER_ASPECT = 542 / 5424; // width / height of tower.webp
-const SHAFT_HALF = 0.405; // shaft half-width as a fraction of the image width
+const TOWER_ASPECT = 579 / 5405; // width / height of tower.webp
+const SHAFT_HALF = 0.42; // shaft half-width as a fraction of the image width
 const GROUND_ASPECT = 3200 / 620; // ground.webp
 const GROUND_GAP = 0.117; // gap between the balustrades, as a fraction of ground width
 const GROUND_STAIRS_TOP = 0.592; // top of the stairs, as a fraction of ground height from the top
@@ -186,7 +186,6 @@ export default function CampanileScene({ feet: realFeet, timeOfDay, mode = "home
   const climberLift = useTransform(climberY, (y) => -y);
   const yFar = useTransform(cam, (v) => v * 0.08);
   const yClouds = useTransform(cam, (v) => v * 0.55);
-  const yFront = useTransform(cam, (v) => (v > 0 ? v * 1.35 : v)); // stays planted when the ground is lifted
   const highSky = useTransform(progress, [0, 1], [0, 1]);
 
 
@@ -345,17 +344,6 @@ export default function CampanileScene({ feet: realFeet, timeOfDay, mode = "home
         </motion.div>
       </motion.div>
 
-      {/* Foreground: pollarded plane trees, moving faster than the world */}
-      <motion.div className="absolute inset-0" style={{ y: yFront, ...artFade }}>
-        <img src={`${ART}/tree.webp`} alt="" className="absolute block" style={{ left: -h * 0.12, bottom: -h * 0.05, height: h * 0.62, filter: dim }} draggable={false} />
-        <img
-          src={`${ART}/tree.webp`}
-          alt=""
-          className="absolute block"
-          style={{ right: -h * 0.14, bottom: -h * 0.07, height: h * 0.55, transform: "scaleX(-1)", filter: dim }}
-          draggable={false}
-        />
-      </motion.div>
       </motion.div>
       </div>
 
