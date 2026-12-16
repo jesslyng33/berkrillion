@@ -31,6 +31,8 @@ export const SUMMIT_FEET = TOWER_FT;
 export const towerFeetFor = (feet: number): number => Math.round(Math.min(TOWER_FT, Math.max(0, feet)));
 const PERCH_FT = 245; // the climber stops on the ledge under the belfry
 const TOWER_SCREENS = 3.4; // tower height in viewport heights
+/** On narrow (phone) screens the tower is at most this share of the screen width, so more sky shows around it. */
+const TOWER_MAX_W_SHARE = 0.38;
 
 // Measured from the art files.
 const TOWER_ASPECT = 579 / 5405; // width / height of tower.webp
@@ -82,14 +84,25 @@ function useViewport() {
   return size;
 }
 
-/** Layout in px, derived from the viewport height so everything stays aligned. */
-function layoutFor(h: number) {
-  const towerH = h * TOWER_SCREENS;
+/**
+ * Layout in px, derived from the viewport height so everything stays aligned. On narrow screens the whole scene
+ * (tower, ground, bear) shrinks by `scale` so the tower takes at most TOWER_MAX_W_SHARE of the width.
+ */
+function layoutFor(h: number, w: number) {
+  const fullTowerW = h * TOWER_SCREENS * TOWER_ASPECT;
+  const scale = Math.min(1, (w * TOWER_MAX_W_SHARE) / fullTowerW);
+  const towerH = h * TOWER_SCREENS * scale;
   const towerW = towerH * TOWER_ASPECT;
   const groundW = towerW / (GROUND_GAP * 0.97); // tower fits just inside the balustrade gap
   const groundH = groundW / GROUND_ASPECT;
   const towerBottom = groundH * (1 - GROUND_STAIRS_TOP) - groundH * 0.015; // tucked behind the top step
-  return { h, towerH, towerW, groundW, groundH, towerBottom };
+  const fullBearH = Math.max(65, h * 0.125);
+  const bearH = fullBearH * scale;
+  // Shrinking the ground drops the tower base down the screen, and the smaller bear's head drops with it.
+  // The camera lifts the scene by this much so the bear's head stays where it is at full size, clear of the
+  // name box. The lawn below the ground art fills the gap.
+  const lift = towerBottom * (1 / scale - 1) + (fullBearH - bearH);
+  return { h, scale, towerH, towerW, groundW, groundH, towerBottom, bearH, lift };
 }
 type Layout = ReturnType<typeof layoutFor>;
 
@@ -146,7 +159,7 @@ export default function CampanileScene({ feet: realFeet, timeOfDay, mode = "home
     const id = window.setTimeout(() => setNightSeen(true), NIGHT_ART_DELAY_MS);
     return () => window.clearTimeout(id);
   }, [night, artReady]);
-  const L = layoutFor(h);
+  const L = layoutFor(h, w);
   const reduce = useReducedMotion();
   const focus = mode === "run" ? 0.37 : 0.42; // climber's height on screen, as a fraction from the bottom
 
@@ -155,12 +168,14 @@ export default function CampanileScene({ feet: realFeet, timeOfDay, mode = "home
   useEffect(() => progress.set(target), [target, progress]);
 
   const hMv = useMotionValue(h);
+  const wMv = useMotionValue(w);
   // Camera framing eases between home and game together with the zoom, so starting a climb is one smooth move.
   const focusMv = useSpring(focus, CAMERA_EASE);
   // Ground stays pinned to the bottom so the campus art fills the screen behind the input.
   const RUN_LIFT = 0;
   const floorMv = useSpring(mode === "run" ? -RUN_LIFT : 0, CAMERA_EASE);
   useEffect(() => hMv.set(h), [h, hMv]);
+  useEffect(() => wMv.set(w), [w, wMv]);
   useEffect(() => focusMv.set(focus), [focus, focusMv]);
   useEffect(() => floorMv.set(mode === "run" ? -RUN_LIFT : 0), [mode, floorMv]);
 
@@ -178,11 +193,11 @@ export default function CampanileScene({ feet: realFeet, timeOfDay, mode = "home
     floorMv.jump(0);
   }, [mode, target, focus, progress, zoom, focusMv, floorMv]);
 
-  const climberY = useTransform([progress, hMv], ([p, hv]: number[]) => ftToY(layoutFor(hv), Math.min(p * TOWER_FT, PERCH_FT)));
-  const cam = useTransform([climberY, hMv, focusMv, floorMv], ([y, hv, f, floor]: number[]) => {
-    const l = layoutFor(hv);
+  const climberY = useTransform([progress, hMv, wMv], ([p, hv, wv]: number[]) => ftToY(layoutFor(hv, wv), Math.min(p * TOWER_FT, PERCH_FT)));
+  const cam = useTransform([climberY, hMv, wMv, focusMv, floorMv], ([y, hv, wv, f, floor]: number[]) => {
+    const l = layoutFor(hv, wv);
     const top = l.towerBottom + l.towerH + hv * 0.16 - hv; // spire tip ~16% below the top edge
-    return Math.max(floor * hv, Math.min(y - f * hv, top));
+    return Math.max(floor * hv - l.lift, Math.min(y - f * hv, top));
   });
   const climberLift = useTransform(climberY, (y) => -y);
   const yFar = useTransform(cam, (v) => v * 0.08);
@@ -223,7 +238,7 @@ export default function CampanileScene({ feet: realFeet, timeOfDay, mode = "home
     if (passed) setLandmark({ id: Date.now(), label: passed.label });
   }, [climbedFt, mode]);
   const roomForLabels = mode === "run" && w > L.towerW + 380; // height markers only during a game
-  const bearH = Math.max(65, h * 0.125);
+  const bearH = L.bearH;
   const bearW = bearH * 0.7;
   const dim = night ? NIGHT_FILTER : undefined;
   // Zoom toward the middle of the screen, where the camera keeps the bear, so the tower stays centered
