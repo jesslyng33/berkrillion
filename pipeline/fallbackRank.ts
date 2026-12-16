@@ -195,6 +195,5 @@ export function kindFor(promptId: string): FallbackKind | null {
   if (promptId === "academic-berkeley-haas-professor") return "faculty";
   if (promptId === "academic-berkeley-minor") return "minor";
   if (promptId === "location-berkeley-landmark") return "landmark";
-  if (promptId === "greek-berkeley-professional-cultural-or-honor-greek-org") return "greek-org";
   return null;
 }
