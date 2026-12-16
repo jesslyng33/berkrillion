@@ -2,85 +2,94 @@
 
 import { useEffect, useState } from "react";
 import { SCENE_ART_DIR } from "./art";
+import { useGameStore } from "@/store/useGameStore";
 
 /*
- * The duffl blimp: drifts back and forth in the open sky to the right of the Campanile on the home screen.
- * Pure CSS animation (transform and opacity only). Three nested elements so their transforms never overwrite each other:
- *   travel (left/right) → bob (up/down + slight tilt) → turn (scaleX 1 → 0 → 1, image swap at 0).
- * Travel, turn and the image swap share one cycle length, so they can't drift out of sync.
+ * The duffl blimp: flies right to left across the whole sky on the home screen, passing behind the Campanile
+ * (the scene draws the tower after it), then comes round again from the right. It tows a banner that greets the
+ * player by their saved name ("HI ERIC!"), or "HIII!" when they haven't saved one; it changes as they edit it.
+ * Pure CSS animation (transform only). Two nested elements so their transforms never overwrite each other:
+ *   travel (right → left, linear, loops) → bob (up/down + slight tilt).
  */
 
-/** One-way trip, in seconds (eases in and out, so it slows before turning). */
-export const BLIMP_TRIP_S = 30;
-/** Turnaround at each end, in seconds, while stopped. */
-export const BLIMP_TURN_S = 1.2;
+/** One crossing of the screen, in seconds. */
+export const BLIMP_CROSSING_S = 60;
+/** How far into a crossing the blimp is when the page loads, in seconds, so it's already in view. */
+const BLIMP_START_S = 14;
 /** Gentle bob, in seconds each way. */
 const BLIMP_BOB_S = 5;
+/** Banner flutter, in seconds each way. */
+const BANNER_FLUTTER_S = 0.9;
 /** Fallback height of the blimp's top edge, as % of the screen height, if the title and banner can't be measured. */
 const BLIMP_TOP_PCT = 30;
 /** Gap kept between the bottom of the title/banner and the top of the blimp, in px (covers the bob too). */
 const BLIMP_CLEARANCE_PX = 30;
 /** What the blimp flies just below: the home title and the scrolling banner under it. */
 const BLIMP_AVOID_SELECTOR = "header h1, .ticker";
-/** Width, as % of the screen width, capped in px. */
-const BLIMP_WIDTH_VW = 6.4;
-const BLIMP_MAX_WIDTH_PX = 128;
-/** Where its left edge travels between, as % of the screen width. */
-export const BLIMP_LEFT_MIN_VW = 62;
-const BLIMP_LEFT_MAX_VW = 82;
+/** Blimp width: a share of the screen width, kept between a min and max in px. */
+const BLIMP_WIDTH = "clamp(72px, 6.4vw, 128px)";
+/** Where it sits when motion is reduced, as % of the screen width (open sky right of the tower). */
+const BLIMP_STILL_VW = 66;
 
 const NIGHT_FILTER = "brightness(0.65) saturate(0.85)";
 
-/** True when the blimp's nearest point stays clear of the tower's right edge (plus a margin), so it can be shown. */
-export function blimpFits(viewportW: number, towerW: number, marginPx = 16): boolean {
-  return (viewportW * BLIMP_LEFT_MIN_VW) / 100 >= viewportW / 2 + towerW / 2 + marginPx;
+// Colours picked from the blimp art.
+const BANNER_CLOTH = "#efe6d2";
+const BANNER_EDGE = "#2b3245";
+const BANNER_TEXT = "#ee6a2c";
+
+/** The banner text: "HI <NAME>!" for a saved name, "HIII!" without one. */
+export function bannerText(name: string): string {
+  const n = name.trim();
+  return n ? `HI ${n.toUpperCase()}!` : "HIII!";
 }
 
-// Cycle: fly left (trip) → turn → fly right (trip) → turn. Keyframe percentages come from the constants above.
-const CYCLE_S = 2 * (BLIMP_TRIP_S + BLIMP_TURN_S);
-const pct = (s: number) => `${((s / CYCLE_S) * 100).toFixed(3)}%`;
-const AT_TOWER = pct(BLIMP_TRIP_S); // arrives at the tower end
-const TURNED_1 = pct(BLIMP_TRIP_S + BLIMP_TURN_S); // done turning, starts flying right
-const AT_EDGE = pct(2 * BLIMP_TRIP_S + BLIMP_TURN_S); // arrives at the screen-edge end
-const SWAP_1 = pct(BLIMP_TRIP_S + BLIMP_TURN_S / 2); // edge-on at the tower end: swap to right-facing
-const SWAP_2 = pct(2 * BLIMP_TRIP_S + 1.5 * BLIMP_TURN_S); // edge-on at the screen end: swap to left-facing
-const TRAVEL_VW = BLIMP_LEFT_MAX_VW - BLIMP_LEFT_MIN_VW;
-
+// All sizes scale with the blimp width (--bw), so the banner stays in proportion on every screen.
 const CSS = `
-.blimp { position: absolute; left: ${BLIMP_LEFT_MIN_VW}vw; width: min(${BLIMP_WIDTH_VW}vw, ${BLIMP_MAX_WIDTH_PX}px); }
-.blimp-travel { animation: blimp-travel ${CYCLE_S}s infinite; }
-.blimp-bob { animation: blimp-bob ${BLIMP_BOB_S}s ease-in-out infinite alternate; }
-.blimp-turn { position: relative; animation: blimp-turn ${CYCLE_S}s linear infinite; }
-.blimp-turn img { display: block; width: 100%; height: auto; }
-.blimp-turn .blimp-right { position: absolute; inset: 0; opacity: 0; }
-.blimp-left { animation: blimp-left ${CYCLE_S}s step-end infinite; }
-.blimp-right { animation: blimp-right ${CYCLE_S}s step-end infinite; }
+.blimp { position: absolute; left: 0; --bw: ${BLIMP_WIDTH}; }
+.blimp-travel {
+  width: max-content;
+  animation: blimp-travel ${BLIMP_CROSSING_S}s linear infinite;
+  animation-delay: -${BLIMP_START_S}s;
+}
+.blimp-bob { display: flex; align-items: flex-start; animation: blimp-bob ${BLIMP_BOB_S}s ease-in-out infinite alternate; }
+.blimp-bob img { display: block; width: var(--bw); height: auto; flex: none; }
+/* Rope from the tail fin (about 44% down the art) to the banner. */
+.blimp-tow { display: flex; align-items: center; margin-top: calc(var(--bw) * 0.429 * 0.44 - var(--bw) * 0.13); }
+.blimp-rope { width: calc(var(--bw) * 0.16); height: max(1.5px, calc(var(--bw) * 0.018)); background: ${BANNER_EDGE}; flex: none; }
+.blimp-banner {
+  flex: none;
+  height: calc(var(--bw) * 0.26);
+  padding: 0 calc(var(--bw) * 0.1);
+  display: flex; align-items: center;
+  background: ${BANNER_CLOTH};
+  border: max(1.5px, calc(var(--bw) * 0.02)) solid ${BANNER_EDGE};
+  color: ${BANNER_TEXT};
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-weight: 800;
+  font-size: calc(var(--bw) * 0.14);
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+  transform-origin: left center;
+  animation: blimp-flutter ${BANNER_FLUTTER_S}s ease-in-out infinite alternate;
+}
 
-/* Starts at the screen-edge end, facing left. Each leg eases in and out; it holds still while turning. */
+/* From just off the right edge to fully off the left edge (-100% is the blimp plus its banner), then again. */
 @keyframes blimp-travel {
-  0% { transform: translateX(${TRAVEL_VW}vw); animation-timing-function: ease-in-out; }
-  ${AT_TOWER} { transform: translateX(0); }
-  ${TURNED_1} { transform: translateX(0); animation-timing-function: ease-in-out; }
-  ${AT_EDGE} { transform: translateX(${TRAVEL_VW}vw); }
-  100% { transform: translateX(${TRAVEL_VW}vw); }
+  from { transform: translateX(100vw); }
+  to { transform: translateX(-100%); }
 }
-/* Narrow to nothing and widen back at each end. Never negative, so the logo is never mirrored. */
-@keyframes blimp-turn {
-  0%, ${AT_TOWER} { transform: scaleX(1); }
-  ${SWAP_1} { transform: scaleX(0); }
-  ${TURNED_1}, ${AT_EDGE} { transform: scaleX(1); }
-  ${SWAP_2} { transform: scaleX(0); }
-  100% { transform: scaleX(1); }
-}
-/* Which way it faces, switched while it's edge-on (scaleX 0), so the swap is never seen. */
-@keyframes blimp-left { 0% { opacity: 1; } ${SWAP_1} { opacity: 0; } ${SWAP_2} { opacity: 1; } }
-@keyframes blimp-right { 0% { opacity: 0; } ${SWAP_1} { opacity: 1; } ${SWAP_2} { opacity: 0; } }
 @keyframes blimp-bob {
   from { transform: translateY(-2.5px) rotate(-0.4deg); }
   to { transform: translateY(2.5px) rotate(0.4deg); }
 }
+@keyframes blimp-flutter {
+  from { transform: skewY(-1.5deg); }
+  to { transform: skewY(1.5deg); }
+}
 @media (prefers-reduced-motion: reduce) {
-  .blimp-travel, .blimp-bob, .blimp-turn, .blimp-left, .blimp-right { animation: none; }
+  .blimp-travel { animation: none; transform: translateX(${BLIMP_STILL_VW}vw); }
+  .blimp-bob, .blimp-banner { animation: none; }
 }
 `;
 
@@ -102,16 +111,18 @@ function useTopBelowTitle(): number | null {
 
 export default function Blimp({ night }: { night: boolean }) {
   const top = useTopBelowTitle();
-  // Only the filter and top change after mount; nothing remounts, so the animation never restarts.
+  const name = useGameStore((s) => s.playerName);
+  const text = bannerText(name);
+  // Only the filter, top and banner text change after mount; nothing remounts, so the flight never restarts.
   return (
     <div className="blimp" style={{ top: top ?? `${BLIMP_TOP_PCT}%`, filter: night ? NIGHT_FILTER : undefined }}>
       <style>{CSS}</style>
       <div className="blimp-travel">
         <div className="blimp-bob">
-          <div className="blimp-turn">
-            {/* Both images load up front, so the first turn doesn't flicker. */}
-            <img className="blimp-left" src={`${SCENE_ART_DIR}/blimp-day-left.png`} alt="duffl blimp" draggable={false} />
-            <img className="blimp-right" src={`${SCENE_ART_DIR}/blimp-day-right.png`} alt="" draggable={false} />
+          <img src={`${SCENE_ART_DIR}/blimp-day-left.png`} alt="duffl blimp" draggable={false} />
+          <div className="blimp-tow">
+            <div className="blimp-rope" />
+            <div className="blimp-banner">{text}</div>
           </div>
         </div>
       </div>

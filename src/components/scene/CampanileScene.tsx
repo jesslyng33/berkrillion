@@ -20,7 +20,7 @@ import { impactFor, scaledImpact, type Impact } from "@/lib/game/impact";
 import type { ImpactEvent } from "./ImpactLayer";
 import { useImagesReady } from "@/lib/useImagesReady";
 import { SCENE_ART_DIR, SCENE_DAY_ART } from "./art";
-import Blimp, { blimpFits } from "./Blimp";
+import Blimp from "./Blimp";
 
 export { TOWER_FT };
 /** Points needed to reach the top of the tower. */
@@ -258,8 +258,8 @@ export default function CampanileScene({ feet: realFeet, timeOfDay, mode = "home
         ))}
       </motion.div>
 
-      {/* Blimp: home screen only, in the open sky right of the tower; hidden when there isn't room */}
-      {mode === "home" && blimpFits(w, L.towerW) && (
+      {/* Blimp: home screen only. Drawn before the tower, so it passes behind it. */}
+      {mode === "home" && (
         <div className="absolute inset-0">
           <Blimp night={night} />
         </div>
