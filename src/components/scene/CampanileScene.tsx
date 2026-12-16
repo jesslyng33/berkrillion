@@ -33,8 +33,8 @@ const PERCH_FT = 245; // the climber stops on the ledge under the belfry
 const TOWER_SCREENS = 3.4; // tower height in viewport heights
 
 // Measured from the art files.
-const TOWER_ASPECT = 579 / 5405; // width / height of tower.webp
-const SHAFT_HALF = 0.42; // shaft half-width as a fraction of the image width
+const TOWER_ASPECT = 639 / 5612; // width / height of tower.webp
+const SHAFT_HALF = 0.405; // shaft half-width as a fraction of the image width
 const GROUND_ASPECT = 3200 / 620; // ground.webp
 const GROUND_GAP = 0.117; // gap between the balustrades, as a fraction of ground width
 const GROUND_STAIRS_TOP = 0.592; // top of the stairs, as a fraction of ground height from the top
