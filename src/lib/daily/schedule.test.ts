@@ -50,13 +50,17 @@ describe("pinned category orders", () => {
     expect(categoryOrderFor("2026-12-15")[0]).toBe("location");
   });
 
+  it("asks Dec 16 content creators second", () => {
+    expect(categoryOrderFor("2026-12-16")[1]).toBe("bayarea");
+  });
+
   it("pins only full orders: every category exactly once", () => {
     for (const order of Object.values(PINNED_CATEGORY_ORDERS)) expect([...order].sort()).toEqual([...DAILY_CATEGORY_ORDER].sort());
   });
 
   it("leaves other dates shuffled", () => {
-    expect(PINNED_CATEGORY_ORDERS["2026-12-16"]).toBeUndefined();
-    expect(categoryOrderFor("2026-12-16")).not.toBe(PINNED_CATEGORY_ORDERS["2026-12-15"]);
+    expect(PINNED_CATEGORY_ORDERS["2026-12-17"]).toBeUndefined();
+    expect(categoryOrderFor("2026-12-17")).not.toBe(PINNED_CATEGORY_ORDERS["2026-12-15"]);
   });
 });
 
