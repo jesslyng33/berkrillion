@@ -27,9 +27,11 @@ export { TOWER_FT };
 export const SUMMIT_POINTS = Math.round(TOWER_FT / FEET_PER_POINT);
 export const SUMMIT_FEET = TOWER_FT;
 
-/** Game feet are already feet up the real 307 ft tower; this just keeps them in range. */
+/** Game feet map straight onto the tower art (TOWER_FT tall); this just keeps them in range. */
 export const towerFeetFor = (feet: number): number => Math.round(Math.min(TOWER_FT, Math.max(0, feet)));
-const PERCH_FT = 245; // the climber stops on the ledge under the belfry
+/** Where things sit on the tower art, as a fraction of its height (measured when the art was 307 ft tall). */
+const artFt = (realFt: number) => Math.round((realFt / 307) * TOWER_FT);
+const PERCH_FT = artFt(245); // the climber stops on the ledge under the belfry
 const TOWER_SCREENS = 3.4; // tower height in viewport heights
 /** On narrow (phone) screens the tower is at most this share of the screen width, so more sky shows around it. */
 const TOWER_MAX_W_SHARE = 0.38;
@@ -54,9 +56,9 @@ const COMPARISONS: Comparison[] = [
   { ft: 60, label: "Wheeler Hall", approx: true },
   { ft: 100, label: "Doe Library", approx: true },
   { ft: 195, label: "Tallest building in Berkeley" }, // Residence Inn, downtown
-  { ft: 200, label: "Campanile observation deck" },
+  { ft: artFt(200), label: "Campanile observation deck" }, // kept at the deck in the art
   { ft: 285, label: "Stanford's Hoover Tower" },
-  { ft: 307, label: "Top of the Campanile" },
+  { ft: TOWER_FT, label: "Top of the Campanile" },
 ];
 const ftLabel = (c: Comparison) => `${c.ft} ft`;
 
@@ -470,9 +472,9 @@ function Comparisons({ L, climbedFt }: { L: Layout; climbedFt: number }) {
   );
 }
 
-/** Tick marks for the tower's real height, 0–307 ft. */
+/** Tick marks up the tower, 0–TOWER_FT ft. */
 function HeightTape({ L }: { L: Layout }) {
-  const marks = [...Array.from({ length: 13 }, (_, i) => i * 25), TOWER_FT]; // every 25 ft (0–300), plus the top
+  const marks = [...Array.from({ length: Math.floor((TOWER_FT - 1) / 25) + 1 }, (_, i) => i * 25), TOWER_FT]; // every 25 ft, plus the top
   return (
     <>
       {marks.map((ft) => (

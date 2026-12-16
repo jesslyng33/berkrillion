@@ -69,9 +69,9 @@ export function missTauntFor(key: string): string {
 /* ---------- Scoring ---------- */
 
 export const ROUND_SECONDS = 25;
-/** Real height of Sather Tower (the Campanile): the top of the climb. */
-export const TOWER_FT = 307;
-/** Feet up the Campanile per point. 0.8 → the top takes about 384 points (of 700 possible). */
+/** Height of the climb in game feet (the real Campanile is 307 ft; the game stretches it for more room to climb). */
+export const TOWER_FT = 407;
+/** Feet up the climb per point. 0.8 → the top takes about 509 points (of 700 possible). */
 export const FEET_PER_POINT = 0.8;
 
 export interface RoundResult {

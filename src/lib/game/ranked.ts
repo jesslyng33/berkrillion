@@ -273,7 +273,7 @@ export interface Badge {
 export const BADGES: Badge[] = [
   { id: "first-ascent", name: "First Ascent", emoji: "🥾", how: "Finish a Daily Climb." },
   { id: "carillon", name: "Noon Carillon", emoji: "🔔", how: "Land a 1 in a Berkrillion." },
-  { id: "above-fog", name: "Top of the Campanile", emoji: "🔔", how: "Climb all 307 ft of Sather Tower in one run." },
+  { id: "above-fog", name: "Top of the Campanile", emoji: "🔔", how: "Climb all 407 ft of Sather Tower in one run." },
   { id: "clean-sheet", name: "Clean Sheet", emoji: "🧾", how: "Finish a run with no Out of Bounds." },
   { id: "berkeley-time", name: "Berkeley Time", emoji: "⏰", how: "Keep a 7-day Daily Climb streak." },
   { id: "promoted", name: "Promoted", emoji: "📈", how: "Climb into a new ranked division." },

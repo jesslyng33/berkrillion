@@ -326,7 +326,7 @@ export default function GameArena({ title, subtitle, prompts, judge, onScore, on
     const secs = Math.ceil(remaining);
     const revealing = phase === "reveal" && current && t;
     const sameLine = current ? sameAnswerText(current.others, current.tier > 0 && current.entityName !== null) : null;
-    // Feet this answer climbed on the real 307 ft tower (what the top bar shows).
+    // Feet this answer climbed up the tower (what the top bar shows).
     const climbedThisRound = current ? towerFeetFor(feetFor(score)) - towerFeetFor(feetFor(score - current.total)) : 0;
     return (
       <section className="flex flex-col gap-2" aria-label={title}>
