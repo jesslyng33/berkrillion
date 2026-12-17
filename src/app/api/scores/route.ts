@@ -147,8 +147,8 @@ async function readBoardByScan(db: Db, date: string, playerId: string | null): P
   const failed = scanRes.error ?? totalRes.error;
   if (failed) return { error: failed.message };
   const scanned = (scanRes.data ?? []) as (Row & { answers: unknown })[];
-  const hidden = scanned.filter((r) => isHiddenFromBoard(r.answers));
-  const shown = scanned.filter((r) => !isHiddenFromBoard(r.answers));
+  const hidden = scanned.filter((r) => isHiddenFromBoard(r.answers, r.score));
+  const shown = scanned.filter((r) => !isHiddenFromBoard(r.answers, r.score));
   let me: Me = null;
   if (mine) {
     const { count: ahead } = await db

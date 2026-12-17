@@ -157,7 +157,7 @@ async function readDay(db: SupabaseClient, date: string): Promise<DayEntry[]> {
       at: s.created_at,
       answers: Array.isArray(s.answers) ? s.answers : [],
       krillions: krillionCount(s.answers),
-      hidden: isHiddenFromBoard(s.answers),
+      hidden: isHiddenFromBoard(s.answers, s.score),
       extraGames: Math.max((gamesBy.get(s.player_id) ?? 1) - 1, 0),
     };
   });

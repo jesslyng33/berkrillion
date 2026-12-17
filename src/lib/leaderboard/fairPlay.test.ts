@@ -19,6 +19,13 @@ describe("fair play", () => {
     expect(isHiddenFromBoard(Array.from({ length: 7 }, () => round(100)))).toBe(true);
   });
 
+  it("hides climbs that score exactly 625", () => {
+    expect(isHiddenFromBoard([round(85)], 625)).toBe(true);
+    expect(isHiddenFromBoard([round(85)], 624)).toBe(false);
+    expect(isHiddenFromBoard([round(85)], 626)).toBe(false);
+    expect(isHiddenFromBoard([round(85)])).toBe(false);
+  });
+
   it("treats missing or malformed answers as nothing to hide", () => {
     expect(isHiddenFromBoard(null)).toBe(false);
     expect(isHiddenFromBoard("oops")).toBe(false);
