@@ -38,6 +38,8 @@ export const PINNED_CATEGORY_ORDERS: Readonly<Record<string, readonly CategoryId
   "2026-12-15": ["location", "academic", "clubs", "people", "bayarea", "food", "greek"],
   // The content-creator prompt (in the Bay Area slot) goes second; the rest keep the order the shuffle gave this date.
   "2026-12-16": ["food", "bayarea", "academic", "clubs", "location", "greek", "people"],
+  // The dining hall food prompt goes third and the Cal Olympian prompt last; the rest keep the shuffle's order.
+  "2026-12-17": ["academic", "location", "food", "greek", "bayarea", "clubs", "people"],
 };
 
 /** The category order for a date: DAILY_CATEGORY_ORDER before SHUFFLE_FROM, a pinned order, else shuffled by date. */

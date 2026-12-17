@@ -59,8 +59,12 @@ describe("pinned category orders", () => {
   });
 
   it("leaves other dates shuffled", () => {
-    expect(PINNED_CATEGORY_ORDERS["2026-12-17"]).toBeUndefined();
-    expect(categoryOrderFor("2026-12-17")).not.toBe(PINNED_CATEGORY_ORDERS["2026-12-15"]);
+    expect(PINNED_CATEGORY_ORDERS["2026-12-18"]).toBeUndefined();
+    expect(categoryOrderFor("2026-12-18")).not.toBe(PINNED_CATEGORY_ORDERS["2026-12-15"]);
+  });
+
+  it("asks dining hall food third and the Cal Olympian last on Dec 17", () => {
+    expect(categoryOrderFor("2026-12-17")).toEqual(["academic", "location", "food", "greek", "bayarea", "clubs", "people"]);
   });
 });
 
