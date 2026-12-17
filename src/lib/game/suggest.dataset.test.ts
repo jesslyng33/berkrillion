@@ -32,7 +32,7 @@ describe.skipIf(!HAS_CONTENT)("matching against the real dataset", () => {
     };
     expect(judge("greek-berkeley-frat-or-sorority", "pkie")).toBe("suggest:Pi Kappa Alpha");
     expect(judge("location-berkeley-building", "vlbs")).toBe("suggest:Valley Life Sciences Building");
-    expect(judge("food-berkeley-dining-hall-or-grocery-store", "tjss")).toBe("suggest:Trader Joe's");
+    expect(judge("food-berkeley-boba-or-coffee-spot", "fsmm")).toBe("suggest:Free Speech Movement Cafe");
     expect(judge("greek-berkeley-frat-or-sorority", "dgg")).toBe("miss");
   });
 
