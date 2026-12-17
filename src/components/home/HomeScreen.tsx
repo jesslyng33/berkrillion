@@ -7,6 +7,10 @@ import { LAUNCH_DATE, prettyDate } from "@/lib/daily/calendar";
 import { LeaderboardModal, LeaderboardPanel, useBoard } from "./Leaderboard";
 import { PLAYER_NAME_MAX, type DailyRecord } from "@/store/useGameStore";
 import { TOWER_FT } from "@/lib/game/resolver";
+import { PROMO_ENTRY, PROMO_TEXT } from "@/lib/promo";
+
+/** Copies of the message in each half of the ticker; enough that one half is wider than the strip. */
+const TICKER_REPEATS = 2;
 
 interface Props {
   dayNumber: number;
@@ -91,7 +95,7 @@ export default function HomeScreen(p: Props) {
             "fill the parent") so the long hidden row can't widen the page on phones. */}
         <motion.div
           role="marquee"
-          aria-label="Good luck for finals"
+          aria-label={PROMO_TEXT}
           className="ticker mx-auto mt-3 w-[min(42rem,calc(100vw-2rem))] overflow-hidden border-y-2 py-1"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
@@ -100,10 +104,10 @@ export default function HomeScreen(p: Props) {
           <div className="ticker-track flex w-max" aria-hidden>
             {[0, 1].map((copy) => (
               <div key={copy} className="flex shrink-0">
-                {Array.from({ length: 6 }, (_, i) => (
+                {Array.from({ length: TICKER_REPEATS }, (_, i) => (
                   <span key={i} className="flex items-center whitespace-nowrap font-mono text-[10px] font-black uppercase sm:text-xs">
                     {/* the negative margin cancels the letter-spacing after the last letter, so the star sits exactly halfway */}
-                    <span className="ticker-text -mr-[0.25em] tracking-[0.25em]">Good luck for finals</span>
+                    <span className="ticker-text -mr-[0.25em] tracking-[0.25em]">{PROMO_TEXT}</span>
                     <span className="ticker-star px-4">★</span>
                   </span>
                 ))}
@@ -200,7 +204,8 @@ function NameBox({ name, onChange }: { name: string; onChange: (name: string) =>
           }
         }}
       />
-      <span className="mt-1.5 block text-[10px] font-semibold leading-snug text-ink/60">
+      <span className="mt-1.5 block text-[11px] font-bold leading-snug text-[#ee6a2c]">{PROMO_ENTRY}</span>
+      <span className="mt-0.5 block text-[10px] font-semibold leading-snug text-ink/60">
         Add your name before you climb to show up on the leaderboard.
       </span>
     </label>

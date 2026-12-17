@@ -2,12 +2,12 @@
 
 import { useEffect, useState } from "react";
 import { SCENE_ART_DIR } from "./art";
-import { useGameStore } from "@/store/useGameStore";
+import { PROMO_LINES, PROMO_TEXT } from "@/lib/promo";
 
 /*
  * The duffl blimp: flies right to left across the whole sky on the home screen, passing behind the Campanile
- * (the scene draws the tower after it), then comes round again from the right. It tows a banner that greets the
- * player by their saved name ("HI ERIC!"), or "HIII!" when they haven't saved one; it changes as they edit it.
+ * (the scene draws the tower after it), then comes round again from the right. It tows a two-line banner with the
+ * current giveaway message (src/lib/promo.ts), sized to be readable rather than in proportion to the small blimp.
  * Pure CSS animation (transform only). Two nested elements so their transforms never overwrite each other:
  *   travel (right → left, linear, loops) → bob (up/down + slight tilt).
  */
@@ -20,6 +20,9 @@ const BLIMP_START_S = 14;
 const BLIMP_BOB_S = 5;
 /** Banner flutter, in seconds each way. */
 const BANNER_FLUTTER_S = 0.9;
+/** Banner font size: grows with the blimp, never below the floor. */
+const BANNER_FONT = "max(11px, calc(var(--bw) * 0.14))";
+
 /** Fallback height of the blimp's top edge, as % of the screen height, if the title and banner can't be measured. */
 const BLIMP_TOP_PCT = 30;
 /** Gap kept between the bottom of the title/banner and the top of the blimp, in px (covers the bob too). */
@@ -38,13 +41,7 @@ const BANNER_CLOTH = "#efe6d2";
 const BANNER_EDGE = "#2b3245";
 const BANNER_TEXT = "#ee6a2c";
 
-/** The banner text: "HI <NAME>!" for a saved name, "HIII!" without one. */
-export function bannerText(name: string): string {
-  const n = name.trim();
-  return n ? `HI ${n.toUpperCase()}!` : "HIII!";
-}
-
-// All sizes scale with the blimp width (--bw), so the banner stays in proportion on every screen.
+// Sizes scale with the blimp width (--bw); the banner text has a floor so it stays readable on phones.
 const CSS = `
 .blimp { position: absolute; left: 0; --bw: ${BLIMP_WIDTH}; }
 .blimp-travel {
@@ -59,16 +56,17 @@ const CSS = `
 .blimp-rope { width: calc(var(--bw) * 0.16); height: max(1.5px, calc(var(--bw) * 0.018)); background: ${BANNER_EDGE}; flex: none; }
 .blimp-banner {
   flex: none;
-  height: calc(var(--bw) * 0.26);
-  padding: 0 calc(var(--bw) * 0.1);
-  display: flex; align-items: center;
+  padding: 0.35em 0.7em;
+  display: flex; flex-direction: column; align-items: flex-start; gap: 0.15em;
   background: ${BANNER_CLOTH};
   border: max(1.5px, calc(var(--bw) * 0.02)) solid ${BANNER_EDGE};
   color: ${BANNER_TEXT};
   font-family: var(--font-mono, ui-monospace, monospace);
   font-weight: 800;
-  font-size: calc(var(--bw) * 0.14);
-  letter-spacing: 0.06em;
+  font-size: ${BANNER_FONT};
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
   white-space: nowrap;
   transform-origin: left center;
   animation: blimp-flutter ${BANNER_FLUTTER_S}s ease-in-out infinite alternate;
@@ -111,9 +109,7 @@ function useTopBelowTitle(): number | null {
 
 export default function Blimp({ night }: { night: boolean }) {
   const top = useTopBelowTitle();
-  const name = useGameStore((s) => s.playerName);
-  const text = bannerText(name);
-  // Only the filter, top and banner text change after mount; nothing remounts, so the flight never restarts.
+  // Only the filter and top change after mount; nothing remounts, so the flight never restarts.
   return (
     <div className="blimp" style={{ top: top ?? `${BLIMP_TOP_PCT}%`, filter: night ? NIGHT_FILTER : undefined }}>
       <style>{CSS}</style>
@@ -122,7 +118,13 @@ export default function Blimp({ night }: { night: boolean }) {
           <img src={`${SCENE_ART_DIR}/blimp-day-left.png`} alt="duffl blimp" draggable={false} />
           <div className="blimp-tow">
             <div className="blimp-rope" />
-            <div className="blimp-banner">{text}</div>
+            <div className="blimp-banner" aria-label={PROMO_TEXT}>
+              {PROMO_LINES.map((line) => (
+                <span key={line} aria-hidden>
+                  {line}
+                </span>
+              ))}
+            </div>
           </div>
         </div>
       </div>

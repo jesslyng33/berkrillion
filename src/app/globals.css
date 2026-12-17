@@ -395,7 +395,7 @@ html.vv-tiny .vv-bottom {
   to { transform: translateX(-50%); }
 }
 .ticker-track {
-  animation: ticker-scroll 28s linear infinite;
+  animation: ticker-scroll 45s linear infinite; /* the giveaway message is long: slower keeps it readable */
 }
 .ticker {
   mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
